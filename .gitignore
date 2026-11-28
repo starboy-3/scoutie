@@ -1,0 +1,49 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Model weights, training output and local state
+models/
+checkpoints/
+artifacts/
+runs/
+local-data/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.tar
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+# Editor and OS files
+.DS_Store
+.idea/
+*.log

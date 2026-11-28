@@ -1,0 +1,102 @@
+# Offline scout companion — hackathon plan
+
+Status: planning draft. Laptop-only and a maximum 4B model are confirmed. Training budget is pending; no paid jobs have been launched.
+
+## Product
+
+A practical scout companion that works without internet: explain a skill, help solve a problem, adapt instructions to available equipment, and keep track of the trip.
+
+The product spans cooking, camp setup, knots and repairs, packing and supplies, outdoor learning, and navigation using saved route data. A few demonstration scenarios show that breadth; they do not define the whole product.
+
+The central interaction is a conversation with follow-ups, supported by a local handbook, diagrams, inventory and trip notes. The assistant should explain what to do next and why, and ask a short question when a missing detail changes the answer.
+
+## Hackathon implementation
+
+- Local browser interface served by a Python backend. All scripts, fonts and assets bundled locally.
+- Qwen3.5-4B as the primary model candidate, trained with Distil Labs and exported to Q4_K_M GGUF for llama.cpp. Validate hardware fit and latency before committing to it.
+- Qwen3.5-2B as a comparison/fallback if credit estimates permit. Every deployed language model must remain at or below 4B.
+- SQLite for handbook search, trip inventory and notes; no external database or embedding service required.
+- A compact handbook drawn from reviewed, appropriately licensed sources. Preserve source identity and section references.
+- A small library of vetted ASCII diagrams, with optional bundled SVG illustrations. The model can select and explain them; precise instructional diagrams should not depend on improvising ASCII geometry.
+- Text interaction first. Voice is an optional extension after the trained model and offline demo work.
+
+Distil training and teacher evaluation happen online. The delivered assistant runs locally with no cloud fallback.
+
+## Local tools
+
+| Tool | Purpose |
+|---|---|
+| `search_handbook(query)` | Retrieve relevant excerpts with source and section identifiers. |
+| `get_trip_context()` | Read available gear, food, user-provided conditions and saved trip details. |
+| `update_trip_context(changes)` | Apply explicit user requests to inventory, checklists or notes; validate changes in code. |
+| `get_diagram(id)` | Return a known diagram and its accompanying instructions. |
+| `get_route_context()` | Return facts from an imported route, saved waypoints and an explicitly supplied position, when available. |
+
+Tool names and schemas are provisional until the training contract is frozen. Tool execution stays in application code, with validated arguments, bounded retries and an explicit tool-error path.
+
+Navigation calculations and route rendering use deterministic code. A saved trail is not evidence of current passability. The demo must label imported or simulated position data; do not assume the laptop has GPS. Missing position, weather or route data stays missing.
+
+## What we train
+
+Use Distil's `chat-completion` task for complete conversations containing tool calls, tool results and answers.
+
+Train shared behavior across the scout domains:
+
+1. Choose the relevant local source or tool.
+2. Use supplied facts and retrieved guidance accurately.
+3. Respect equipment, ingredient, time and other constraints through follow-ups.
+4. Ask for consequential missing information instead of inventing it.
+5. Give usable, concise steps and retrieve a diagram when it helps.
+6. Handle missing references and failed tools honestly.
+
+Knowledge can grow through the handbook without retraining for every new topic. Training teaches the model how to use that knowledge and context reliably.
+
+## Data and evaluation
+
+- Draft approximately 120 held-out conversations spanning all domains, ambiguous requests, changing constraints, absent information and tool failures.
+- Review 15–20 representative cases with the user before treating the scores as meaningful.
+- Establish teacher behavior, then freeze the system prompt, tool schemas, judge rubric and test set.
+- Follow the starter's teacher and judge configuration: `zai.glm-5.3-low-thinking`.
+- Validate a 128-row generation smoke before the first approximately 1,500 training conversations.
+- Train a 4B student; train the 2B comparison concurrently only within the confirmed credit cap.
+- If evaluation identifies a clear fixable weakness, add 300–700 targeted rows. Cap total training data at 3,000 rows and stop after two non-improving iterations or the deadline/budget limit.
+- Obtain dry-run price estimates before paid jobs. Leave credit room for evaluation and one targeted improvement rather than spending everything on the initial run.
+
+Compare the untrained base, trained student and teacher using the same information, tools and evaluation conditions. Record correct tool selection and arguments, successful end-to-end completion, grounding, constraint retention and appropriate clarification. Report these separately instead of hiding failures behind one average.
+
+Use executable checks for tool calls and state changes, and a reviewed rubric for prose. Teacher agreement alone is not proof of factual correctness. Include fresh demonstration prompts that were never training examples.
+
+After export, repeat a representative subset on the actual quantized laptop model. Measure response latency and peak memory, and test the full application with networking unavailable. The starter's simple exact-match scorer is insufficient for this multi-turn application.
+
+## Demo story
+
+Start with the laptop's network disconnected and a loaded trip pack.
+
+1. Ask for a meal using the recorded ingredients and cooking gear. Change one constraint in a follow-up and show the plan adapting.
+2. Ask for help with a camp setup or repair. Retrieve a relevant reference and diagram, adapting to the available equipment.
+3. Ask about the saved route back to camp. Show grounded route information when position is supplied, and an honest clarification when it is absent.
+
+Choose two of these for the two-minute submission video; keep the third for the live demonstration. Show measured base-versus-trained results and the actual deployed model size. Demonstration prompts illustrate the broader assistant.
+
+## Build order
+
+1. Inspect laptop chip/RAM, verify disk headroom, and establish the training budget. The starter estimates about 25 GB transient storage for a 4B conversion. Recheck before downloads and convert one model at a time.
+2. Finalize the tool contract, initial reference pack and evaluation rubric. Test a base model locally early to expose speed and deployment issues.
+3. Install the Distil CLI and its required skill when moving from planning into implementation. Follow its job and run-log workflow.
+4. Prepare and review the evaluation cases; run teacher checks, data generation and training.
+5. While training runs, implement local tools, state persistence, diagrams and the interface against the same contract.
+6. Export the first trained model as soon as it is ready. Run end-to-end evaluation before deciding whether another training iteration is useful.
+7. Freeze the working application Sunday morning. Reserve the final two hours before the reported Sunday 14:00 Berlin submission deadline for offline verification, README, video and submission.
+
+## Decisions and dependencies
+
+- Confirmed: laptop only; language model no larger than 4B.
+- Proposed: 4B primary, 2B comparison if affordable; text first; local browser UI; one shared model across domains.
+- Pending: authorized training budget, actual chip/RAM, reference-pack sources and final tool schemas.
+- Event eligibility: the previously reviewed event rules require four partner technologies. Distil is one. Confirm with organizers what counts before selecting the remaining integrations. Possible candidates are a pre-trip Tavily research/import step, Gemini comparative evaluation, and Gradium local voice if feasible. These are candidates, not verified eligibility or committed scope. Keep the offline runtime functional without any preparation-time cloud services.
+
+## Definition of done
+
+A trained model at or below 4B completes varied, multi-turn scout tasks on this laptop without network access; the application uses real local references and state; held-out results transparently compare base, trained and teacher behavior; and the public repository, setup instructions and demo video are ready for submission. Do not claim a training improvement unless the measurements establish it.
+
+Workflow source: [Distil Labs hackathon starter](https://github.com/distil-labs/hackathon/blob/main/hackathon.md).
