@@ -6,7 +6,7 @@ Status: planning draft. Laptop-only and a maximum 4B model are confirmed. Traini
 
 A practical scout companion that works without internet: explain a skill, help solve a problem, adapt instructions to available equipment, and keep track of the trip.
 
-The product spans cooking, camp setup, knots and repairs, packing and supplies, outdoor learning, and navigation using saved route data. A few demonstration scenarios show that breadth; they do not define the whole product.
+The product spans cooking, camp setup, knots and repairs, packing and supplies, outdoor learning, and safety: first aid, wildlife and what is safe to eat. Navigation is out of scope, because GPS and offline maps already work without internet. A few demonstration scenarios show that breadth; they do not define the whole product.
 
 The central interaction is a conversation with follow-ups, supported by a local handbook, diagrams, inventory and trip notes. The assistant should explain what to do next and why, and ask a short question when a missing detail changes the answer.
 
@@ -33,15 +33,12 @@ The draft contract lives in [`dataset/job_description.json`](dataset/job_descrip
 | `draw_scene(scene, variant?, items?, wind?)` | Render a labelled ASCII picture of a campsite layout, tent pitch, tarp shelter, fire lay, food triangle or food hang from vetted sprites; the model asks "Like this?" before giving steps. |
 | `get_trip_context()` | Read gear, food, checklist, notes, conditions and group size. |
 | `update_trip_context(action, category, item, quantity?)` | Apply one explicit user change; validate it in code. |
-| `get_route_context()` | Return the imported route, saved places and the position with its source (gps, imported, simulated), or null. |
-| `save_place(name)` | Save the current position under the user's name for it. |
-| `navigate_to(name)` | Distance, direction, walking time and a sun hint to a saved place, or an explicit error. |
 | `identify(kind, color?, shape?, size?, where?, smell?, other?)` | Match a described berry, fruit, mushroom, root, grass-like or leafy plant, or animal against the library; up to 3 candidates, each with two pictures (whole plant and close-up). |
 | `species_info(species_id)` | The checked entry: green / red / unknown list, warnings, lookalikes and on-screen checks. |
 | `first_aid(card_id)` | One of 23 checked first-aid cards, with urgency. |
 | `encounter(animal)` | What to do now for one of 12 animal situations. |
 
-A draft content library (12 species, scene drawings, sprites and diagrams: 51 ASCII pictures) is in [`content/`](content/README.md).
+A draft content library (12 species, scene drawings, sprites and diagrams: 49 ASCII pictures) is in [`content/`](content/README.md).
 
 ### Safety tools
 
@@ -49,11 +46,9 @@ Campers in trouble often have no signal, so the assistant also covers safety mom
 
 - **Edibility comes from the app, not the model.** The model may say "safe to eat" only when `species_info` returns `green`, and it always points to the on-screen identification checks. Mushrooms and anything with a dangerous lookalike are never green.
 - **Life-threatening situations come first.** The model calls `first_aid` at once, with no clarifying question first, and tells the user to get emergency help when the card's urgency is `call_for_help`.
-- **No facts from the model's own knowledge.** Medical, edibility and route facts only come from tool results.
+- **No facts from the model's own knowledge.** Medical and edibility facts only come from tool results.
 
 Tool names and schemas are provisional until the training contract is frozen. Tool execution stays in application code, with validated arguments, bounded retries and an explicit tool-error path.
-
-Navigation calculations and route rendering use deterministic code. A saved trail is not evidence of current passability. The demo must label imported or simulated position data; do not assume the laptop has GPS. Missing position, weather or route data stays missing.
 
 ## What we train
 
@@ -93,7 +88,7 @@ Start with the laptop's network disconnected and a loaded trip pack.
 
 1. Ask for a meal using the recorded ingredients and cooking gear. Change one constraint in a follow-up and show the plan adapting.
 2. Ask for help with a camp setup or repair. Retrieve a relevant reference and diagram, adapting to the available equipment.
-3. Ask about the saved route back to camp. Show grounded route information when position is supplied, and an honest clarification when it is absent.
+3. Describe berries found near camp. Show the two pictures of each match, the on-screen checks for the safe one, and the red-list warning for its deadly lookalike.
 
 Choose two of these for the two-minute submission video; keep the third for the live demonstration. Show measured base-versus-trained results and the actual deployed model size. Demonstration prompts illustrate the broader assistant.
 

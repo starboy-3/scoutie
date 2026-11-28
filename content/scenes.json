@@ -21,10 +21,5 @@
     "cooking_area": "ascii/sprites/cooking_area.txt",
     "food_storage": "ascii/sprites/food_storage.txt",
     "car": "ascii/sprites/car.txt"
-  },
-  "direction": {
-    "template": "ascii/direction/compass_template.txt",
-    "example": "ascii/direction/example_south_west.txt",
-    "notes": "Drawn by code after navigate_to: an arrow from the centre toward one of 8 directions, plus the name, distance, walking time and sun hint from the result."
   }
 }

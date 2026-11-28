@@ -1,7 +1,0 @@
-                     N
-                     │
-          W ─────────┼───────── E
-                     │
-                     S
-   {NAME} · {DISTANCE_KM} km · about {WALK_MINUTES} min
-   sun: {SUN_HINT}

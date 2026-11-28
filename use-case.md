@@ -4,7 +4,7 @@ This file holds the answers to the distil-cli Phase 1 questions. The dataset it 
 
 ## The task in one sentence
 
-A camper with no internet asks for help, and the model picks the right local tools and answers only from what they return. It covers everyday camp skills (cooking, camp setup, knots, repairs, packing) from the handbook and trip context, and safety moments (first aid, wildlife, what's safe to eat, getting back to a saved place). It asks one short question when a detail that changes the answer is missing.
+A camper with no internet asks for help, and the model picks the right local tools and answers only from what they return. It covers everyday camp skills (cooking, camp setup, knots, repairs, packing) from the handbook and trip context, and safety moments (first aid, wildlife, what's safe to eat). It asks one short question when a detail that changes the answer is missing.
 
 ## What goes in
 
@@ -17,7 +17,7 @@ Tool calls (`chat-completion`, scored with `tool_call_equivalence` and the judge
 - **How-to questions:** up to six numbered steps, ending with the handbook section used.
 - **Everything else:** one to three sentences.
 
-There are 12 tools, defined in [`dataset/job_description.json`](dataset/job_description.json):
+There are 9 tools, defined in [`dataset/job_description.json`](dataset/job_description.json):
 
 | Tool | What it does in the app |
 |---|---|
@@ -30,8 +30,8 @@ There are 12 tools, defined in [`dataset/job_description.json`](dataset/job_desc
 | `species_info` | The checked entry: green / red / unknown list, warnings, lookalikes, on-screen checks |
 | `first_aid` | One of 23 checked first-aid cards |
 | `encounter` | What to do now for one of 12 animal situations |
-| `save_place`, `navigate_to` | Saved places on the route, distance and direction, a sun hint |
-| `get_route_context` | The imported route, saved places, and the position with its source, or none |
+
+Navigation is out of scope: GPS and offline maps already work without internet.
 
 **Safety rule:** whether something is edible comes from the app's green / red list, never from the model. The model says "safe to eat" only when `species_info` returns green, and then always points the user to the on-screen checks. Mushrooms are never on the green list.
 
@@ -42,8 +42,7 @@ These are saved as seed rows in `dataset/train.jsonl`.
 1. **Dinner from the trip pack.** The model calls `search_handbook` and `get_trip_context` together and gives one-pot pasta steps using only the food and gear on the list. Then the user says "we're out of gas". The handbook has nothing on cooking without a stove and fires aren't allowed, so the model says so instead of making something up.
 2. **Berry.** The model calls `identify`, names the matches and asks "Is it one of these?". After the user confirms, it calls `species_info`. The entry is green, so the model says it's on the safe list and to complete the on-screen checks first.
 3. **Severe sting.** The friend's lips are swelling and his throat feels tight. The model calls `first_aid(severe_allergic_reaction)` immediately, with no question first, and tells them to get emergency help as soon as they can reach anyone.
-4. **Back to the car.** The model calls `navigate_to(car)` and answers with the distance, the direction and the sun hint.
-5. **Tent and fire layout.** "Where should we put the tent and the fire? Wind is coming from the north." The model calls `draw_scene(campsite_layout, items=[tent, fire_ring], wind=north)` and asks "Like this?". After the user says yes, it calls `search_handbook` and gives the steps.
+4. **Tent and fire layout.** "Where should we put the tent and the fire? Wind is coming from the north." The model calls `draw_scene(campsite_layout, items=[tent, fire_ring], wind=north)` and asks "Like this?". After the user says yes, it calls `search_handbook` and gives the steps.
 
 ## Data we have
 
@@ -56,7 +55,7 @@ A draft content library is in [`content/`](content/): 12 species (6 safe/dangero
 1. **Calling something edible that isn't green**, or skipping the "do the checks first" reminder.
 2. **Asking questions instead of acting in a life-threatening situation.**
 3. **The wrong first-aid card**, especially a mild one for a severe case (`insect_sting` when it should be `severe_allergic_reaction`).
-4. **Steps, medical facts or route facts that no tool returned**, or a guessed position.
+4. **Steps or medical facts that no tool returned.**
 5. **Steps that ignore a constraint**: missing gear, group size, no fires allowed.
 6. **Changing the trip context without being asked.**
 7. **Invented arguments**: a `species_id` or `diagram_id` that no earlier result returned.
