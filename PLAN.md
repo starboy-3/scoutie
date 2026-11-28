@@ -1,12 +1,16 @@
 # Offline scout companion — hackathon plan
 
-Status: planning draft. Laptop-only and a maximum 4B model are confirmed. Training budget is pending; no paid jobs have been launched.
+Status: dataset preparation in progress; model training has not started. Laptop-only and a maximum 4B model are confirmed. Total authorized budget is $200. The $19.20 initial pilot was rejected; a corrected $2.88 teacher preview is running. See `log.md` for live job and spending records.
+
+Current model scope (2026-11-28): direct practical how-to knowledge with generated text diagrams, running offline without tools or a handbook at inference. Navigation is removed from the training focus because offline maps address it. The active v4 preparation bundle is linked from `README.md`. The tool library and content design below are preserved as the teammate's application proposal; they are not requirements of the current model-training dataset.
 
 ## Product
 
 A practical scout companion that works without internet: explain a skill, help solve a problem, adapt instructions to available equipment, and keep track of the trip.
 
 The product spans cooking, camp setup, knots and repairs, packing and supplies, outdoor learning, and safety: first aid, wildlife and what is safe to eat. Navigation is out of scope, because GPS and offline maps already work without internet. A few demonstration scenarios show that breadth; they do not define the whole product.
+
+Scope clarification (2026-11-28): practical help also includes roadside problems such as damaged car tyres, bicycle and clothing repairs, and household disruptions such as power outages. The shared capability is explaining what to do with the available information and equipment, using illustrated text art where helpful. The initial [source catalog](research/source-catalog.json) records reference candidates and their reuse status; it is not an ingested training corpus.
 
 The central interaction is a conversation with follow-ups, supported by a local handbook, diagrams, inventory and trip notes. The assistant should explain what to do next and why, and ask a short question when a missing detail changes the answer.
 
@@ -17,7 +21,7 @@ The central interaction is a conversation with follow-ups, supported by a local 
 - Qwen3.5-2B as a comparison/fallback if credit estimates permit. Every deployed language model must remain at or below 4B.
 - SQLite for handbook search, trip inventory and notes; no external database or embedding service required.
 - A compact handbook drawn from reviewed, appropriately licensed sources. Preserve source identity and section references.
-- A small library of vetted ASCII diagrams, with optional bundled SVG illustrations. The model can select and explain them; precise instructional diagrams should not depend on improvising ASCII geometry.
+- ASCII generation is a core trained skill: the model draws and revises diagrams from supplied facts. A small vetted diagram library supports instructions requiring precise geometry. See the [teacher-generation specification](dataset/ASCII_GENERATION.md).
 - Text interaction first. Voice is an optional extension after the trained model and offline demo work.
 
 Distil training and teacher evaluation happen online. The delivered assistant runs locally with no cloud fallback.
@@ -60,12 +64,14 @@ Train shared behavior across the scout domains:
 2. Use supplied facts and retrieved guidance accurately.
 3. Respect equipment, ingredient, time and other constraints through follow-ups.
 4. Ask for consequential missing information instead of inventing it.
-5. Give usable, concise steps and retrieve a diagram when it helps.
+5. Give usable, concise steps and generate, explain or revise ASCII diagrams when helpful; retrieve reviewed diagrams when exact instructional geometry is needed.
 6. Handle missing references and failed tools honestly.
 
 Knowledge can grow through the handbook without retraining for every new topic. Training teaches the model how to use that knowledge and context reliably.
 
 ## Data and evaluation
+
+Primary judging objective clarified by the user: measure lift from the selected base model to its fine-tuned version. The teacher provides supervision; the base is the primary comparison. GB200 is the requested training hardware; confirm platform assignment or selection and capture run evidence before claiming its use. See [the model training plan](MODEL_PLAN.md).
 
 - Draft approximately 120 held-out conversations spanning all domains, ambiguous requests, changing constraints, absent information and tool failures.
 - Review 15–20 representative cases with the user before treating the scores as meaningful.
@@ -106,7 +112,7 @@ Choose two of these for the two-minute submission video; keep the third for the 
 
 - Confirmed: laptop only; language model no larger than 4B.
 - Proposed: 4B primary, 2B comparison if affordable; text first; local browser UI; one shared model across domains.
-- Pending: authorized training budget, actual chip/RAM, reference-pack sources and final tool schemas.
+- Pending: actual RAM, reference-pack sources and final tool schemas. Total budget is $200; adjust the proposed data volume to actual quotes while preserving funds for evaluation and training.
 - Event eligibility: the previously reviewed event rules require four partner technologies. Distil is one. Confirm with organizers what counts before selecting the remaining integrations. Possible candidates are a pre-trip Tavily research/import step, Gemini comparative evaluation, and Gradium local voice if feasible. These are candidates, not verified eligibility or committed scope. Keep the offline runtime functional without any preparation-time cloud services.
 
 ## Definition of done

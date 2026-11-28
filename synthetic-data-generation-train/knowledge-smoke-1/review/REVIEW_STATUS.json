@@ -1,0 +1,16 @@
+{
+  "dataset_id": "8f353f78-e918-41b1-be1b-3cb2dfa8ce9c",
+  "status": "not_approved_for_direct_training",
+  "conversations": 38,
+  "navigation_rows_to_exclude": [4, 8, 14, 28, 38],
+  "note": "Navigation row count is five from opening-prompt audit; use explicit row IDs. Mechanical formatting passes do not establish correctness.",
+  "findings": [
+    "Repeated A-frame, cone-fire, sedan-wheel and pole-splint questions",
+    "Shelter art frequently inverted or mixes side and end views",
+    "Several fastener diagrams disagree with their tightening order",
+    "Row 9 suggests driving on an underinflated spare",
+    "Row 32 allows a camping stove inside with open windows",
+    "Water explanations incorrectly claim sediment shields microbes from boiling heat"
+  ],
+  "training_started": false
+}

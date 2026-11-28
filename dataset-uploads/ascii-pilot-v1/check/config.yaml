@@ -1,0 +1,66 @@
+{
+  "base": {
+    "task": "chat-completion",
+    "student_model_name": "Qwen3.5-4B",
+    "teacher_model_name": "zai.glm-5.3-low-thinking",
+    "llm_num_parallel_requests": 32,
+    "enable_thinking": false,
+    "should_expand_dataset": true
+  },
+  "tuning": {
+    "num_train_epochs": 3,
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0002,
+    "max_completion_length": 2048
+  },
+  "evaluation": {
+    "llm_as_a_judge_model_name": "zai.glm-5.3-low-thinking"
+  },
+  "synthgen": {
+    "train_generation_target": 128,
+    "test_generation_target": 128,
+    "generation_iteration_size": 128,
+    "generation_in_single_call": 1,
+    "max_tool_calls_per_turn": 3,
+    "validation_instructions": "Re-derive each assistant answer from the actual preceding messages and tool results.\nReject a row if an object, relation, direction, connection, measurement or reference ID is\ninvented; tool arguments/results conflict; requested visual output is absent when facts\nsuffice; prose contradicts the diagram; a follow-up drops unchanged constraints; or a user\ndiagram's error remains in the corrected assistant diagram. Reject unsupported procedural\nclaims, medical/edibility/emergency/precise knot examples, real-manual citations without an\nactual supplied reference, or claims that synthetic fixtures are reviewed real-world advice.\nFor every assistant diagram require balanced fenced text blocks, printable ASCII and newline\nonly, spaces instead of tabs, no more than 24 lines and 64 columns. Check spatial relationships\nand arrow directions, not just the presence of labels. Allow multiple correct layouts.\nAccept appropriate clarification when a necessary fact is absent; do not require a diagram\nin intermediate tool-call turns or ordinary nonvisual answers. Accept otherwise.",
+    "mutators": [
+      {
+        "name": "behavior",
+        "values": [
+          "a request to generate a labelled ASCII diagram from explicit textual facts",
+          "a multi-turn request to revise an ASCII diagram after one constraint changes",
+          "a request to repair a flawed USER diagram using explicit correct textual facts",
+          "a diagram request missing a critical spatial fact, answered with clarification",
+          "ordinary scout conversation about supplied facts that needs no diagram"
+        ],
+        "target_distribution": [
+          4,
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "topic",
+        "values": [
+          "a fictional camp layout with specified relative object positions",
+          "packing compartments with supplied item groupings",
+          "an equipment or abstract assembly connection diagram with supplied connections",
+          "a cooking sequence diagram with every step supplied as text",
+          "a fictional route schematic with all connections supplied, not live navigation",
+          "an outdoor learning diagram explaining explicitly supplied facts"
+        ],
+        "target_distribution": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ]
+  }
+}

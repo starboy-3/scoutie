@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "rows": 0,
+  "source": "User's practical-knowledge and text-art scope plus reviewed factual notes; navigation removed at user's request",
+  "rejected_pilot_used": false,
+  "teammate_tool_dataset_modified": false,
+  "runtime": {
+    "offline": true,
+    "max_parameters_billion": 4,
+    "tools": [],
+    "fact_pack_in_system_prompt": false,
+    "target": "merged Qwen3.5-4B adapter -> GGUF Q4_K_M -> llama.cpp; must verify after training"
+  },
+  "sample_size_reason": "32-row corrected preview, batch size 16, to avoid repeating the rejected $19.20 pilot and preserve the $200 total cap",
+  "sha256": {
+    "job_description.json": "b2e372770a8e2bf28b1bbb8e6ed7462d72315512356472ff30ca3fd963021bf7",
+    "config.yaml": "39420ac500a3cea6b79c74df5575017e8c6aa514f0ed0c2da8408b9d6ecce9b8"
+  }
+}

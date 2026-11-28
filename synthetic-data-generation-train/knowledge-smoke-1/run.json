@@ -1,0 +1,10 @@
+{
+  "parent": "822253b5-1f89-47b7-86b4-2511d4d8c8ad",
+  "dataset": "8f353f78-e918-41b1-be1b-3cb2dfa8ce9c",
+  "price_usd": 2.88,
+  "target_conversations": 32,
+  "status": "JOB_SUCCESS",
+  "trained_model": null,
+  "returned_conversations": 38,
+  "review": "not approved for direct training"
+}

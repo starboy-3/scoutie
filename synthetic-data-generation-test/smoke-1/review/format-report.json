@@ -1,0 +1,927 @@
+{
+  "rows": 130,
+  "rows_with_assistant_diagrams": 130,
+  "assistant_diagrams": 253,
+  "format_error_rows": [
+    {
+      "row": 1,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 2,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 3,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 4,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 5,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 6,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 8: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 7,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 8,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 9: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 9,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 10,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 11,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 12,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 13,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 14,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 15,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 16,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 17,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 18,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 19,
+      "errors": [
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 21,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 22,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 23,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 5: diagram 1 line 13: disallowed characters ['○']",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 24,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 25,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 9: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 26,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 27,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 28,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 29,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 30,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 31,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 32,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 34,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 10: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 35,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 36,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 37,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 38,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 39,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 40,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1 line 3: disallowed characters ['║']"
+      ]
+    },
+    {
+      "row": 41,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 42,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 43,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 44,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 45,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 46,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 47,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 5: diagram 1 line 5: disallowed characters ['·']",
+        "message 5: diagram 1 line 10: disallowed characters ['·']",
+        "message 7: diagram fence must open with ```text",
+        "message 7: diagram 1 line 9: disallowed characters ['·']",
+        "message 7: diagram 1 line 10: disallowed characters ['·']"
+      ]
+    },
+    {
+      "row": 48,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 49,
+      "errors": [
+        "message 4: diagram 1 line 1: disallowed characters ['—']"
+      ]
+    },
+    {
+      "row": 50,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 5: diagram 1 line 10: disallowed characters ['↖']",
+        "message 7: diagram fence must open with ```text",
+        "message 7: diagram 1 line 4: disallowed characters ['↖']"
+      ]
+    },
+    {
+      "row": 51,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 52,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 53,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 54,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 55,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 56,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 57,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 58,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 59,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 19: disallowed characters ['═']",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1 line 23: disallowed characters ['═']"
+      ]
+    },
+    {
+      "row": 60,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 61,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 62,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 63,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 64,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 65,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 66,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 67,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 68,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 69,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram 1 line 7: disallowed characters ['○']",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 7: disallowed characters ['○']",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1 line 3: disallowed characters ['○']",
+        "message 6: diagram 1 line 6: disallowed characters ['▯']"
+      ]
+    },
+    {
+      "row": 70,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 71,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 72,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 73,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 74,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 75,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 76,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 77,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 78,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 79,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text",
+        "message 7: diagram 1 line 1: disallowed characters ['—']"
+      ]
+    },
+    {
+      "row": 80,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 81,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 82,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 83,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 84,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1: 50 lines exceeds 36"
+      ]
+    },
+    {
+      "row": 85,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram 1 line 14: disallowed characters ['▓']",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 86,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 87,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram 1 line 3: disallowed characters ['·']",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 3: disallowed characters ['·']"
+      ]
+    },
+    {
+      "row": 88,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 89,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 90,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 91,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 92,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 93,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 3: disallowed characters ['·']",
+        "message 4: diagram 1 line 13: disallowed characters ['·']",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1 line 3: disallowed characters ['·']",
+        "message 6: diagram 1 line 13: disallowed characters ['·']"
+      ]
+    },
+    {
+      "row": 94,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 95,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 4: disallowed characters ['—']"
+      ]
+    },
+    {
+      "row": 96,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 97,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 98,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 99,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 101,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 102,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 103,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 104,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 105,
+      "errors": [
+        "message 6: diagram fence must open with ```text",
+        "message 10: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 106,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 107,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 108,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 109,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 110,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 5: diagram 1 line 8: width 97 exceeds 96",
+        "message 5: diagram 1 line 9: width 100 exceeds 96",
+        "message 10: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 111,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 112,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 113,
+      "errors": [
+        "message 2: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 114,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 115,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 3: disallowed characters ['•']",
+        "message 4: diagram 1 line 4: disallowed characters ['•']",
+        "message 8: diagram fence must open with ```text",
+        "message 8: diagram 1 line 3: disallowed characters ['•']",
+        "message 8: diagram 1 line 4: disallowed characters ['•']",
+        "message 8: diagram 1 line 5: disallowed characters ['•']",
+        "message 8: diagram 1 line 18: disallowed characters ['•']"
+      ]
+    },
+    {
+      "row": 116,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 117,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 118,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 119,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 120,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 2: diagram 1 line 12: disallowed characters ['║']",
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 5: disallowed characters ['║']"
+      ]
+    },
+    {
+      "row": 121,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 122,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 123,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 124,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 125,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 126,
+      "errors": [
+        "message 5: diagram fence must open with ```text",
+        "message 7: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 127,
+      "errors": [
+        "message 2: diagram fence must open with ```text",
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 128,
+      "errors": [
+        "message 4: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 129,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 6: diagram fence must open with ```text"
+      ]
+    },
+    {
+      "row": 130,
+      "errors": [
+        "message 4: diagram fence must open with ```text",
+        "message 4: diagram 1 line 3: disallowed characters ['·']",
+        "message 4: diagram 1 line 7: disallowed characters ['·']",
+        "message 6: diagram fence must open with ```text",
+        "message 6: diagram 1 line 3: disallowed characters ['·']",
+        "message 6: diagram 1 line 8: disallowed characters ['·']"
+      ]
+    }
+  ],
+  "semantic_review": "required; not checked by this script"
+}

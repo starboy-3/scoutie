@@ -1,0 +1,6 @@
+{
+  "source": "dataset/job_description.json",
+  "source_sha256": "ce125b5afc24c5b46848aab48c2dab4223dd148c8b9ece0ad4e6f048ced0a0bc",
+  "data_rows_generated_locally": 0,
+  "purpose": "ASCII zero-shot pilot; synthetic fixtures, no validated factual reference pack"
+}

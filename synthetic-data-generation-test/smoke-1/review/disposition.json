@@ -1,0 +1,9 @@
+{
+  "dataset_id": "d250a24e-6e96-4230-922a-3f6234ae2544",
+  "reviewed_on": "2026-11-28",
+  "disposition": "rejected_for_project_training_and_benchmark",
+  "preserve_originals": true,
+  "reason": "Unrepresentative repetitive spatial-drawing tasks, invented procedural tool fixtures, and observed semantic diagram errors.",
+  "audit": "AUDIT.md",
+  "new_paid_jobs_authorized_by_audit": false
+}

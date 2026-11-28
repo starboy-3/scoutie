@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "purpose": "Teacher-only factual notes, not training rows or runtime retrieval",
+  "limitations": "Direct review by assistant; not expert certification. Licensing of full source text is not asserted. These are short original paraphrases of facts. Excludes iFixit and rejected pilot.",
+  "cards": [
+    {
+      "id": "S01",
+      "topic": "shelter",
+      "url": "https://www.scouting.org/merit-badges/wilderness-survival/",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "For a tarp shelter, fasten a ridgeline between suitable trees, drape the tarp across it, and secure its lower edges. Keep enough space underneath for the occupants. A lean-to uses a supported ridge with sloping ribs and covering on one side. An A-frame has sloping covering on both sides of a ridge. Ground insulation is separate from the roof. A larger empty interior is harder to keep warm.",
+      "boundary": "Describe original construction steps and original diagrams, not the source's wording or drawings. Do not recommend loading dead trees, cutting live vegetation, fires inside shelters, or claim an improvised shelter is stormproof. No invented load ratings. Only use sound supports and permitted sites.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "S02",
+      "topic": "shelter",
+      "url": "https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "Select reasonably level ground outside depressions, ravines and flood channels; inspect for unstable trees and dead overhead branches. Remove small sharp debris from the sleeping area. Fold a groundsheet's exposed excess underneath so it does not collect rain and channel it under the tent. Keep sleeping fabric away from cooking and sparks. Established-site rules and wildlife food-storage requirements vary.",
+      "boundary": "No universal numeric fire-to-tent distance or improvised lightning shelter. Do not turn one park's bear-storage distances into global rules.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "F01",
+      "topic": "fire",
+      "url": "https://parks.wa.gov/about/news-center/field-guide-blog/your-guide-building-safe-campfire",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "A small cone fire starts with loosely arranged tinder and small kindling around it; ignite the tinder and let small fuel catch before adding larger wood. Leave air spaces instead of packing the fuel solid. A log-cabin arrangement alternates parallel pairs at right angles, with tinder and kindling inside. Use permitted designated fire sites, supervise continuously and keep water available. Extinguish with water, stir the remains, add more water and check for remaining heat without touching hot ashes; repeat until cold.",
+      "boundary": "Do not generalize this park's local height limits. No petrol accelerants, indoor fires, burning under a tarp, or burying hot coals as proof of extinguishment. Damp fuel is a troubleshooting constraint, not justification to invent guaranteed fire-starting tricks.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "C01",
+      "topic": "cooking",
+      "url": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/couscous-vegetables.html",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "This recipe hydrates whole-grain couscous by adding it to an equal volume of just-boiled water off the heat, covering for about five minutes, then fluffing. Packaged products differ, so their instructions take priority. Canned chickpeas are drained and rinsed for a cooked vegetable topping; the recipe also permits substituting navy beans. Hard root vegetables need cooking until tender, with quicker-cooking zucchini added later.",
+      "boundary": "Use only these cooking facts in an original simplified meal, not a reproduction of the recipe. Distinguish instant/ordinary couscous from pearl couscous. Do not treat dry beans as canned cooked beans, invent precise cooking times for other ingredients, or require ingredients the user lacks.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "C02",
+      "topic": "cooking",
+      "url": "https://ask.fsis.usda.gov/article/What-foods-should-I-pack-for-hiking-or-camping",
+      "reviewed_on": "2026-11-28",
+      "review": "USDA article read via search result full article text",
+      "facts": "Keep perishable food chilled using cold packs. For trips without reliable refrigeration, shelf-stable foods such as peanut butter, dried fruit, nuts, canned food, dried noodles and dehydrated meals are practical. Check allergies and whether packaged food is ready to eat. One can make a no-cook meal from suitable ready-to-eat items when a stove or fire is unavailable.",
+      "boundary": "No mushroom or wild-plant edibility claims. Do not suggest eating dried beans uncooked or imply opened perishables remain shelf-stable.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "C03",
+      "topic": "cooking",
+      "url": "https://www.nps.gov/subjects/camping/cooking-in-camp.htm",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "One-pot meals reduce equipment and washing. Dry ingredients still require a safe water supply. Try a new stove before the trip and follow its own instructions. Keep food and waste contained, clean the cooking area, and follow local wildlife-storage requirements. Match a meal to the available cookware, fuel and ingredients rather than assuming a full kitchen.",
+      "boundary": "No fabricated stove maintenance procedures or universal food-hanging dimensions. Do not reuse location-specific distances as global rules.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "R01",
+      "topic": "roadside",
+      "url": "https://www.theaa.com/breakdown-cover/advice/change-a-flat-tyre",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "A wheel change requires a suitable spare, compatible jack and wheel tools, and the vehicle manual. Work only on firm level ground away from traffic, secure the car against rolling, and loosen fasteners slightly before lifting. Use the vehicle's specified jacking point. After fitting the spare, start fasteners by hand and tighten in a diagonal sequence, following the manual's lowering and torque procedure. Check spare pressure and its marked limits, then arrange proper tyre service. Stop if conditions or tools are unsuitable.",
+      "boundary": "No invented jack locations, pressures or torque. Never crawl under a car held only by a jack. Do not recommend changing a wheel beside fast traffic or repairing destroyed sidewalls. A drawn cross-pattern is a schematic for the stated number of fasteners, not a universal specification.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "R02",
+      "topic": "gear_repair",
+      "url": "https://help.sierradesigns.com/support/solutions/articles/9000191723-how-do-i-repair-a-broken-tent-pole-at-home-",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "A temporary pole splint bridges a break. Align the broken pole sections, position the repair sleeve with its middle over the break, and tape the sleeve ends against slipping. A suitable tent stake can be taped alongside as a temporary splint when a sleeve is unavailable. The break must lie inside the supported span. Get a proper repair afterward.",
+      "boundary": "Show one break centered within one splint; do not draw breaks at both sleeve ends. No claim of original strength. Avoid forcing sharp, splintered or badly deformed pieces.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "R03",
+      "topic": "gear_repair",
+      "url": "https://www.parktool.com/en-int/blog/repair-help/inner-tube-repair",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "For a traditional bicycle tyre with a removable inner tube, locate the leak, mark it, lightly abrade the patch area, clean and dry it. A compatible pre-glued patch is centered on the hole and pressed firmly without contaminating the adhesive. This is a temporary trailside repair. Follow the kit's instructions; pre-glued and vulcanizing patches use different procedures. A tube patch is not a repair for a tubeless tyre body.",
+      "boundary": "Do not advise stretching a patched tube by inflating it outside the tyre. No glue timing guess, car-tyre patching, or claimed repair of a torn sidewall. Generate patch placement tasks for an already removed tube rather than inventing unreviewed wheel-removal instructions.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "W01",
+      "topic": "water",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "For microbial contamination, first clarify cloudy water through a clean cloth or by settling and taking the clearer portion. Bring clear water to a rolling boil for one minute; above 6,500 feet use three minutes. Cool and store covered in a clean sanitized container. Cloth clarification alone does not disinfect. Boiling or disinfecting cannot make water contaminated with fuel or toxic chemicals safe; choose another safe source.",
+      "boundary": "Do not invent bleach doses or promise any unspecified filter removes all pathogens. Do not confuse visually clear with potable. Show treatment stages in the correct order.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "O01",
+      "topic": "outage",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+      "reviewed_on": "2026-11-28",
+      "review": "full relevant text read with Playwriter",
+      "facts": "Prepare battery-powered lighting and a radio, charged communication devices, paper contacts, and shelf-stable food and water. Account for electrically powered medical equipment before an outage. Do not use outdoor stoves, grills or generators indoors. If a home becomes dangerously hot or cold, use a safe alternative location rather than improvising indoor combustion heat.",
+      "boundary": "No generator wiring, mains electrical repairs or medical-device runtime guesses. Camping burners are not made safe inside a room by opening a window.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    },
+    {
+      "id": "O02",
+      "topic": "outage",
+      "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/discarding-food-after-a-power-outage.html",
+      "reviewed_on": "2026-11-28",
+      "review": "CDC article full text reviewed via search result",
+      "facts": "Keep fridge and freezer doors closed during an outage. A closed refrigerator keeps food cold for about four hours; a closed full freezer about forty-eight hours and a half-full freezer about twenty-four. Without continued safe cooling, discard vulnerable refrigerated food after four hours. Never taste food to determine safety.",
+      "boundary": "State the closed-door and no-alternative-cooling assumptions. Do not certify an individual food item from smell or time alone.",
+      "reuse": "Original short factual paraphrase only; no copied prose or source illustrations. No blanket license claim."
+    }
+  ]
+}

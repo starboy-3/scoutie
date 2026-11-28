@@ -1,0 +1,216 @@
+{
+  "researched_on": "2026-11-28",
+  "scope": "Practical offline assistance across outdoors, roadside problems, repairs, food, water and household disruption.",
+  "status": "Source discovery and short original summaries only. No full articles downloaded into the repo, no training rows produced from these sources, and no blanket reuse clearance.",
+  "suggested_example_structure": [
+    "situation",
+    "known equipment and constraints",
+    "source facts and applicability",
+    "appropriate action or stop condition",
+    "text-art diagram",
+    "short explanation",
+    "follow-up variation"
+  ],
+  "sources": [
+    {
+      "id": "nps_hiking",
+      "category": "Outdoor planning",
+      "title": "NPS: Hike Smart",
+      "url": "https://www.nps.gov/articles/hiking-safety.htm",
+      "summary": "Planning, equipment and personal limits for hikes.",
+      "proposed_dataset_uses": [
+        "packing layouts",
+        "trip preparation checklist"
+      ],
+      "reuse_status": "NPS-created content generally public domain unless otherwise indicated; check page-specific credits.",
+      "reuse_policy_url": "https://www.nps.gov/aboutus/disclaimer.htm"
+    },
+    {
+      "id": "aa_wheel",
+      "category": "Roadside problems",
+      "title": "The AA: How to change a tyre",
+      "url": "https://www.theaa.com/breakdown-cover/advice/change-a-flat-tyre",
+      "summary": "Tools, preparation and wheel-changing sequence; vehicle handbook supplies model-specific details.",
+      "proposed_dataset_uses": [
+        "wheel anatomy",
+        "tool layout",
+        "step panels tied to a supplied vehicle manual"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "adac_flat",
+      "category": "Roadside problems",
+      "title": "ADAC: Reifenpanne",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/reifenpanne/",
+      "summary": "German-context overview of flat-tyre situations and available assistance or equipment.",
+      "proposed_dataset_uses": [
+        "spare-versus-repair decision explanation",
+        "damage-location schematic"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "michelin_damage",
+      "category": "Roadside problems",
+      "title": "Michelin: Can my tire be repaired?",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/can-my-tire-be-repaired",
+      "summary": "Distinguishes damage locations and professional repair assessment.",
+      "proposed_dataset_uses": [
+        "tread versus sidewall cross-section",
+        "explain why repair options differ"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "park_tube",
+      "category": "Bicycle repairs",
+      "title": "Park Tool: Tire and Tube Removal and Installation",
+      "url": "https://www.parktool.com/en-us/blog/repair-help/tire-and-tube-removal-and-installation",
+      "summary": "Illustrated guide to tyre, inner tube, rim and valve handling.",
+      "proposed_dataset_uses": [
+        "tyre/rim/tube cutaway",
+        "valve identification",
+        "procedure panels"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "park_patch",
+      "category": "Bicycle repairs",
+      "title": "Park Tool: How to Patch a Tire and Tube",
+      "url": "https://www.parktool.com/en-int/blog/repair-help/inner-tube-repair",
+      "summary": "Tube puncture location and patching guidance; distinguishes relevant repair systems.",
+      "proposed_dataset_uses": [
+        "patch placement",
+        "puncture location",
+        "tool requirements"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "rei_tent",
+      "category": "Gear repairs",
+      "title": "REI: How to Repair a Tent",
+      "url": "https://www.rei.com/learn/expert-advice/tent-repair-how-to.html",
+      "summary": "Fabric and mesh patching, zipper issues, seams and pole repairs.",
+      "proposed_dataset_uses": [
+        "repair sleeve across a break",
+        "patch overlap",
+        "before/after repair"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "rei_compass",
+      "category": "Navigation learning",
+      "title": "REI: How to Use a Compass",
+      "url": "https://www.rei.com/learn/expert-advice/navigation-basics.html",
+      "summary": "Compass and map navigation instruction.",
+      "proposed_dataset_uses": [
+        "compass parts",
+        "map orientation",
+        "bearing explanation from supplied facts"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "cdc_water",
+      "category": "Water and hygiene",
+      "title": "CDC: How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "summary": "Emergency drinking-water options and limits of treatment methods.",
+      "proposed_dataset_uses": [
+        "treatment sequence",
+        "clean versus untreated container labels"
+      ],
+      "reuse_status": "Government reference; verify specific material credits and reuse policy before ingestion.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "usda_food",
+      "category": "Food and cooking",
+      "title": "USDA FSIS: What foods should I pack for hiking or camping?",
+      "url": "https://ask.fsis.usda.gov/article/What-foods-should-I-pack-for-hiking-or-camping",
+      "summary": "Food packing choices and keeping perishables cold.",
+      "proposed_dataset_uses": [
+        "cooler organization",
+        "meal planning with available equipment"
+      ],
+      "reuse_status": "Government reference; verify specific material credits and reuse policy before ingestion.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "bbk_outage",
+      "category": "Household disruption",
+      "title": "BBK: Electric power breakdown",
+      "url": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Electric-power-breakdown/electric-power-breakdown_node.html",
+      "summary": "German civil-protection guidance for disrupted household electricity.",
+      "proposed_dataset_uses": [
+        "household preparation layout",
+        "lighting and communications plan"
+      ],
+      "reuse_status": "Reference candidate; government publication is not automatically permission for training/republication.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "redcross_outage",
+      "category": "Household disruption",
+      "title": "American Red Cross: Power Outage Safety",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+      "summary": "Preparation, communication, household needs and actions during an outage.",
+      "proposed_dataset_uses": [
+        "preparedness kit",
+        "food-storage explanation",
+        "backup-power equipment layout"
+      ],
+      "reuse_status": "Reference candidate; training/republication permission not established.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "canada_stitches",
+      "category": "Clothing and fabric",
+      "title": "Canadian Conservation Institute: Stitches Used in Textile Conservation",
+      "url": "https://www.canada.ca/en/conservation-institute/services/videos/stitches-used-textile-conservation.html",
+      "summary": "Institutional explanation of hand stitching for textile conservation; assess applicability to ordinary repairs.",
+      "proposed_dataset_uses": [
+        "stitch path",
+        "fabric-layer cross-section"
+      ],
+      "reuse_status": "Reference candidate; verify reuse policy and suitability for field clothing repair.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "grog_knots",
+      "category": "Rope skills",
+      "title": "Animated Knots: Essential Knots",
+      "url": "https://www.animatedknots.com/essential-knots",
+      "summary": "Step-by-step visual knot instruction across use cases.",
+      "proposed_dataset_uses": [
+        "reviewed rope paths",
+        "numbered knot stages"
+      ],
+      "reuse_status": "Reference only pending permission; do not copy animations or assume generated knot geometry is correct.",
+      "reuse_policy_url": null
+    },
+    {
+      "id": "ifixit_sewing",
+      "category": "Clothing and fabric",
+      "title": "iFixit: Learn to Hand Sew",
+      "url": "https://www.ifixit.com/Wiki/Learn_to_Hand_Sew",
+      "summary": "Useful topic discovery for clothing repairs and stitches.",
+      "proposed_dataset_uses": [
+        "topic discovery only"
+      ],
+      "reuse_status": "EXCLUDE from model training without a separate license: publisher explicitly prohibits AI training in its terms, despite CC BY-NC-SA content license.",
+      "reuse_policy_url": "https://www.ifixit.com/Info/Licensing"
+    }
+  ]
+}

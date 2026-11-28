@@ -1,22 +1,29 @@
 # Scout Offline
 
-A general offline scout companion for cooking, camp setup, knots, repairs, packing, outdoor learning, first aid and identifying what is safe to eat.
+A general offline practical-skills companion that teaches shelter construction, cooking, fire, repairs, roadside tasks, water treatment and household disruptions with clear instructions and text diagrams.
+
+The broader application draft also includes packing, outdoor learning, first aid and species identification through local content tools. Those modules are preserved in `dataset/` and `content/`; the current knowledge-training pilot is focused on direct practical instruction.
 
 Built for the BIG BERLIN HACK Distil Labs challenge. The hackathon target is a laptop application powered by a language model no larger than 4B parameters.
 
 ## Status
 
-Planning and repository setup. The application, training pipeline and model are not implemented yet.
+Corrected teacher-data generation is in progress. The earlier layout-focused pilot was rejected. No model training has started and no trained weights exist. See [the run log](log.md) for current job IDs, review outcomes and the $200 budget ledger.
+
+The active preparation bundle is [practical-knowledge-v4](dataset-uploads/practical-knowledge-v4/job_description.json), supported by [12 factual reference cards](research/practical-fact-pack-v4.json). It teaches answers directly without tools or retrieval at inference. Navigation was removed from the training focus because offline maps already address it. The teammate's original tool-oriented draft remains in `dataset/` for reference.
 
 Read [the project plan](PLAN.md) for scope, architecture, training, evaluation and the demo.
+
+The [model training plan](MODEL_PLAN.md) details the student model, training examples, dataset construction and evaluation.
 
 ## Proposed architecture
 
 - A local browser interface and Python backend.
 - A Distil-trained Qwen3.5-4B model, exported to GGUF and served locally with llama.cpp.
-- An offline handbook with source references and vetted diagrams.
-- SQLite storage for trip context, equipment, food, checklists and notes.
-- Local tools for handbook search, trip updates, camp-setup pictures, species identification and first aid.
+- A monospace renderer for the model's generated diagrams.
+- A short system prompt and conversation history; the teacher-only reference pack is not supplied at inference.
+
+The teammate's application proposal additionally includes an offline handbook, SQLite trip state, and local tools for handbook search, trip updates, camp-setup pictures, species identification and first aid. These local extensions do not require cloud inference; they are not dependencies of the current tool-free knowledge pilot.
 
 Training takes place online through Distil Labs. The delivered application is intended to work without internet or a cloud fallback.
 
@@ -28,6 +35,6 @@ The training workflow follows the official [Distil Labs hackathon starter](https
 
 ## Evaluation
 
-Compare the untrained base model, trained student and teacher on the same held-out tasks. Measure tool use, grounded answers, constraint retention and multi-turn completion. Verify the exported model on the actual laptop with networking unavailable.
+Compare the untrained base model and trained student on the same held-out tasks, prompt and settings. Measure factual instruction quality, constraint retention, diagram correctness and multi-turn adaptation. Verify both equally quantized models on the actual laptop with networking unavailable. A teacher answer is supervision, not proof of correctness.
 
 Results will be published after measurement; no performance claims are made yet.

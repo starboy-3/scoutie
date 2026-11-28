@@ -1,0 +1,83 @@
+base:
+  llm_num_parallel_requests: 32
+  should_expand_dataset: true
+  student_model_name: Qwen3.5-4B
+  task: chat-completion
+  teacher_model_name: zai.glm-5.3-low-thinking
+evaluation:
+  llm_as_a_judge_model_name: zai.glm-5.3-low-thinking
+synthgen:
+  generation_in_single_call: 1
+  max_tool_calls_per_turn: 3
+  mutators:
+  - name: behavior
+    target_distribution:
+    - 0.2857142857142857
+    - 0.21428571428571427
+    - 0.07142857142857142
+    - 0.14285714285714285
+    - 0.14285714285714285
+    - 0.07142857142857142
+    - 0.07142857142857142
+    values:
+    - a request to illustrate a physical scene with recognizable text-art objects
+      and explanatory arrows using explicit facts
+    - a multi-turn request to revise a text-art scene after one constraint changes,
+      showing before and after
+    - a request to repair a flawed USER diagram using explicit correct textual facts
+    - a request to explain explicitly supplied steps with a sequence of text-art panels
+    - a request to draw a cutaway showing the explicitly supplied contents or layers
+      of an object
+    - a diagram request missing a critical spatial fact, answered with clarification
+    - ordinary scout conversation about supplied facts that needs no diagram
+  - name: topic
+    target_distribution:
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.1
+    - 0.2
+    - 0.1
+    values:
+    - a fictional camp layout with specified relative object positions
+    - packing compartments with supplied item groupings
+    - an equipment or abstract assembly connection diagram with supplied connections
+    - a cooking sequence diagram with every step supplied as text
+    - a fictional route schematic with all connections supplied, not live navigation
+    - an outdoor learning diagram explaining explicitly supplied facts
+  - name: character_style
+    target_distribution:
+    - 0.25
+    - 0.75
+    values:
+    - a conversation with an explicit request for ASCII-only graphics
+    - a conversation allowing ASCII objects with Unicode line and arrow annotations
+  test_generation_target: 128
+  train_generation_target: 128
+  validation_instructions: "Re-derive each assistant answer from the actual preceding\
+    \ messages and tool results.\nReject a row if an object, relation, direction,\
+    \ connection, measurement or reference ID is\ninvented; tool arguments/results\
+    \ conflict; requested visual output is absent when facts\nsuffice; prose contradicts\
+    \ the diagram; a follow-up drops unchanged constraints; or a user\ndiagram's error\
+    \ remains in the corrected assistant diagram. Reject unsupported procedural\n\
+    claims, medical/edibility/emergency/precise knot examples, real-manual citations\
+    \ without an\nactual supplied reference, or claims that synthetic fixtures are\
+    \ reviewed real-world advice.\nFor every assistant diagram require balanced fenced\
+    \ text blocks, printable ASCII plus only\nthe optional symbols \u2500\u2502\u250C\
+    \u2510\u2514\u2518\u251C\u2524\u252C\u2534\u253C\u2190\u2192\u2191\u2193\u2194\
+    \u2195\u25C4\u25BA\u25B2\u25BC\u2265\u2264\xB0, spaces instead of tabs, no more\n\
+    than 36 lines and 96 columns. Reject named-box substitutes when a physical scene\
+    \ illustration\nwas requested. Honor explicit ASCII-only requests. Check spatial\
+    \ relationships\nand arrow directions, not just the presence of labels. Allow\
+    \ multiple correct layouts.\nAccept appropriate clarification when a necessary\
+    \ fact is absent; do not require a diagram\nin intermediate tool-call turns or\
+    \ ordinary nonvisual answers. Accept otherwise."
+trace_processing:
+  teacher_model_name: zai.glm-5.3-low-thinking
+tuning:
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  rlvr_llm_as_a_judge_model_name: zai.glm-5.3-low-thinking
+  rlvr_reward_metric: llm-judge-reference-free
