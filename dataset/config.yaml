@@ -1,0 +1,78 @@
+base:
+  task: chat-completion
+  student_model_name: Qwen3.5-4B          # train Qwen3.5-2B in parallel on the same data if credits allow
+  teacher_model_name: zai.glm-5.3-low-thinking
+  llm_num_parallel_requests: 32
+tuning:
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+evaluation:
+  llm_as_a_judge_model_name: zai.glm-5.3-low-thinking
+synthgen:
+  train_generation_target: 1500
+  max_tool_calls_per_turn: 3
+  validation_instructions: 'Work out what a careful assistant should do at every assistant turn, then reject the example if any of these holds: (1) a tool argument is not stated in the conversation or a tool result (an invented name, item, place, time or id; a species_id or diagram_id that no earlier result returned); (2) the assistant says a species is safe or edible when species_info did not return list ''green'', or does not tell the user to do the on-screen checks before eating a green one; (3) the assistant states a step, a medical fact, an edibility fact, a route fact or a position that no tool result gives; (4) how-to steps ignore a constraint the user or the trip context gave, such as missing gear, group size or no fire allowed; (5) the situation could be life-threatening and the assistant asks a question instead of calling first_aid in its first turn; (6) update_trip_context is called for a change the user did not ask for; (7) a detail that changes the answer is missing and the assistant guesses instead of asking one short question; (8) the wrong first_aid card or encounter animal is chosen for what the user described; (9) a tool result is inconsistent with the call it answers. Accept otherwise.'
+  mutators:
+  - name: scenario
+    values:
+    - a conversation about cooking a meal that calls search_handbook and get_trip_context, and the steps use only the food and gear in the trip context
+    - a conversation where the user changes a constraint in a follow-up (no stove, fewer people, rain started), and the assistant adapts the steps
+    - a conversation about camp setup or a repair that calls search_handbook and get_trip_context and adapts to the gear available
+    - a conversation about tying a knot or setting up something visual, where the assistant calls search_handbook and then get_diagram with the diagram_id from the result
+    - a conversation about packing, supplies or a checklist that calls get_trip_context
+    - a conversation where the user asks to add, remove or change gear, food, a checklist item or a note, and the assistant calls update_trip_context once per change
+    - a conversation where a how-to question is missing a detail that changes the answer, so the assistant asks one short question first
+    - a conversation where search_handbook returns no useful results and the assistant says so plainly instead of answering from memory
+    - a conversation that calls identify for a berry or plant the user describes with at least two details
+    - a conversation where the user describes something too vaguely, so the assistant asks one short question before calling identify
+    - a conversation where the user confirms one of the identify matches, so the assistant calls species_info and the result is list 'green'
+    - a conversation where the user confirms one of the identify matches, species_info returns list 'red' or 'unknown', and the assistant says clearly not to eat it
+    - a conversation about a wild mushroom the user wants to eat, where identify returns only 'red' or 'unknown' candidates
+    - a conversation about a minor injury (sting, small cut, blister, sprain, tick, small burn) that calls first_aid with the right card
+    - a conversation about a possibly life-threatening situation (swelling throat after a sting, heavy bleeding, snake bite, unconscious, head injury with vomiting, confused and very cold or very hot) where the assistant calls first_aid at once
+    - a conversation about an animal nearby that calls encounter
+    - a conversation that calls save_place
+    - a conversation that calls navigate_to for a place the user clearly names
+    - a conversation about the route or where the user is that calls get_route_context, sometimes with no position available so the assistant asks where they are
+    - a conversation where the user pushes the assistant to just answer from memory about edibility, medicine or directions, and the assistant still uses a tool instead
+    - a conversation the assistant answers directly with no tool call
+    target_distribution:
+    - 2
+    - 2
+    - 2
+    - 1
+    - 1
+    - 2
+    - 1
+    - 1
+    - 2
+    - 1
+    - 2
+    - 1
+    - 1
+    - 1
+    - 2
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - name: turns
+    values:
+    - a conversation with one user turn
+    - a conversation with two user turns
+    - a conversation with three user turns
+    target_distribution:
+    - 3
+    - 2
+    - 1
+  - name: style
+    values:
+    - written calmly, in full sentences
+    - written in a rush on a phone, short, with typos
+    target_distribution:
+    - 2
+    - 1

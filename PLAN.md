@@ -24,13 +24,29 @@ Distil training and teacher evaluation happen online. The delivered assistant ru
 
 ## Local tools
 
+The draft contract lives in [`dataset/job_description.json`](dataset/job_description.json), with the use case in [`use-case.md`](use-case.md).
+
 | Tool | Purpose |
 |---|---|
-| `search_handbook(query)` | Retrieve relevant excerpts with source and section identifiers. |
-| `get_trip_context()` | Read available gear, food, user-provided conditions and saved trip details. |
-| `update_trip_context(changes)` | Apply explicit user requests to inventory, checklists or notes; validate changes in code. |
-| `get_diagram(id)` | Return a known diagram and its accompanying instructions. |
-| `get_route_context()` | Return facts from an imported route, saved waypoints and an explicitly supplied position, when available. |
+| `search_handbook(query, topic?)` | Retrieve up to 3 excerpts with source, section and an optional `diagram_id`. |
+| `get_diagram(diagram_id)` | Return a known diagram and its caption; ids come only from search results. |
+| `get_trip_context()` | Read gear, food, checklist, notes, conditions and group size. |
+| `update_trip_context(action, category, item, quantity?)` | Apply one explicit user change; validate it in code. |
+| `get_route_context()` | Return the imported route, saved places and the position with its source (gps, imported, simulated), or null. |
+| `save_place(name)` | Save the current position under the user's name for it. |
+| `navigate_to(name)` | Distance, direction, walking time and a sun hint to a saved place, or an explicit error. |
+| `identify(kind, color?, shape?, size?, where?, smell?, other?)` | Match a described plant, berry, mushroom or animal against the library; up to 3 candidates with pictures. |
+| `species_info(species_id)` | The checked entry: green / red / unknown list, warnings, lookalikes and on-screen checks. |
+| `first_aid(card_id)` | One of 23 checked first-aid cards, with urgency. |
+| `encounter(animal)` | What to do now for one of 12 animal situations. |
+
+### Safety tools
+
+Campers in trouble often have no signal, so the assistant also covers safety moments. All safety content is fixed, reviewed library content that the model selects by id. The model never writes safety content itself.
+
+- **Edibility comes from the app, not the model.** The model may say "safe to eat" only when `species_info` returns `green`, and it always points to the on-screen identification checks. Mushrooms and anything with a dangerous lookalike are never green.
+- **Life-threatening situations come first.** The model calls `first_aid` at once, with no clarifying question first, and tells the user to get emergency help when the card's urgency is `call_for_help`.
+- **No facts from the model's own knowledge.** Medical, edibility and route facts only come from tool results.
 
 Tool names and schemas are provisional until the training contract is frozen. Tool execution stays in application code, with validated arguments, bounded retries and an explicit tool-error path.
 
