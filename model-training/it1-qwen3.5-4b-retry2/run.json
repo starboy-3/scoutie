@@ -1,0 +1,14 @@
+{
+  "kind": "training-iteration-1-retry-2",
+  "dataset_id": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
+  "id": "5c38d22c-de58-4248-853e-50d9866958c1",
+  "replaces": "7a84607e-23a1-494d-8304-cbe2b9894e29",
+  "reserved_usd": 0.02,
+  "quoted_usd": 0.0136005,
+  "status": "JOB_NOT_STARTED",
+  "train_rows": 37,
+  "test_rows": 16,
+  "settings_changed": false,
+  "submitted_at": "2026-11-28T22:09:57.329146Z",
+  "dashboard": "https://app.distillabs.ai/slms/5c38d22c-de58-4248-853e-50d9866958c1"
+}

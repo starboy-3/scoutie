@@ -5,10 +5,14 @@
   "retries": "cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
   "reserved_usd": 0.02,
   "quoted_usd": 0.0136005,
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_STOPPED",
   "train_rows": 37,
   "test_rows": 16,
   "settings_changed": false,
   "submitted_at": "2026-11-28T19:25:49.006712Z",
-  "dashboard": "https://app.distillabs.ai/slms/7a84607e-23a1-494d-8304-cbe2b9894e29"
+  "dashboard": "https://app.distillabs.ai/slms/7a84607e-23a1-494d-8304-cbe2b9894e29",
+  "cancellation_requested": true,
+  "reason": "User requested replacement after prolonged GPU queue delay",
+  "training_start_revealed_after_cancellation": "2026-11-28T22:08:01Z",
+  "note": "Full logs revealed actual training start only after cancellation was confirmed; replaced per user resubmission request."
 }
