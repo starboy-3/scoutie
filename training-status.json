@@ -1,7 +1,7 @@
 {
   "model": "Qwen3.5-4B",
   "teacher": "zai.glm-5.3-low-thinking",
-  "training_started": false,
+  "training_started": true,
   "active_scope": "Offline practical instruction with text diagrams; navigation excluded",
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
@@ -108,37 +108,53 @@
       "replaces": "7a84607e-23a1-494d-8304-cbe2b9894e29",
       "reserved_usd": 0.02,
       "quoted_usd": 0.0136005,
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "train_rows": 37,
       "test_rows": 16,
       "settings_changed": false,
       "submitted_at": "2026-11-28T22:09:57.329146Z",
-      "dashboard": "https://app.distillabs.ai/slms/5c38d22c-de58-4248-853e-50d9866958c1"
+      "dashboard": "https://app.distillabs.ai/slms/5c38d22c-de58-4248-853e-50d9866958c1",
+      "training_started_at": "2026-11-28T22:19:17Z",
+      "finetuning_completed_at": "2026-11-28T22:29:33Z",
+      "train_runtime_seconds": 123.8974,
+      "expanded_train_rows": 38,
+      "expanded_test_rows": 20,
+      "managed_job_id": 1254
     }
   ],
   "metrics": {
-    "base": null,
-    "tuned": null,
-    "lift": null
+    "primary": "llm-as-a-judge-reference-free",
+    "base": 0.44,
+    "tuned": 0.68,
+    "lift": 0.24,
+    "relative_lift": 0.5454545454545454,
+    "evaluation_conversations": 16,
+    "evaluation_turns": 20,
+    "caveat": "Small synthetic development evaluation; judge and training noise not estimated; not a percentage of correct answers."
   },
   "hardware": {
     "requested": "GB200",
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Monitor replacement for verified training progress and scores, then export for laptop",
+  "next": "Free sufficient disk or use another export disk, convert downloaded adapter to GGUF, verify local inference; review procedural errors before another training iteration",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-28T22:09:52.609327+00:00",
-  "training_progress_verified": false,
-  "training_issue": {
-    "platform_status": "JOB_NOT_STARTED",
-    "error": null,
-    "action": "Replacement submitted after old run stopped. Old full logs revealed a training start only after cancellation."
+  "last_checked_at": "2026-11-28T22:50:56Z",
+  "training_progress_verified": true,
+  "training_issue": null,
+  "active_training_id": "5c38d22c-de58-4248-853e-50d9866958c1",
+  "training_complete": true,
+  "model_artifacts": {
+    "directory": "models/scout-it1",
+    "downloaded": true,
+    "extracted": true,
+    "gguf_ready": false,
+    "local_inference_verified": false
   },
-  "active_training_id": "5c38d22c-de58-4248-853e-50d9866958c1"
+  "local_export_blocker": "About 9 GiB available; standard 4B merge/conversion workflow needs about 25 GB free."
 }

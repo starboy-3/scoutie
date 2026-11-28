@@ -1,0 +1,30 @@
+{
+  "status": "JOB_SUCCESS",
+  "primary_metric": "llm-as-a-judge-reference-free",
+  "base": 0.44,
+  "tuned": 0.68,
+  "absolute_lift": 0.24,
+  "relative_lift_percent": 54.54545454545455,
+  "evaluation_conversations": 16,
+  "evaluation_turns": 20,
+  "training_conversations": 37,
+  "expanded_training_rows": 38,
+  "train_runtime_seconds": 123.8974,
+  "limitations": [
+    "Small synthetic development set; no independent benchmark or noise estimate",
+    "Judge score is graded quality, not fraction of correct answers",
+    "Tool-call score is uninformative because this task has no tools",
+    "No base per-row predictions available, so topic-specific lift cannot be established",
+    "High judge scores do not guarantee correct diagrams or procedures"
+  ],
+  "reviewed_failures": {
+    "1": "Even at judge 0.8, recommends flex-testing repaired pole and has incorrect splint geometry",
+    "4": "Reverses hard versus soft vegetable cooking order",
+    "10": "Invents 4\u20135-day full-freezer window",
+    "11": "Patch procedure fails to remove sanding dust and gives poor patch-size advice",
+    "14": "Invents unsupported no-cord ridge construction",
+    "16": "Filters through bandana after boiling, with faulty contamination explanation",
+    "19": "Incorrect tarp geometry and water-management advice"
+  },
+  "next": "Keep this first trained checkpoint; next training-data expansion should target procedural order, constraint changes, and physical diagram accuracy. Do not alter held-out evaluation prompts to improve reported score."
+}
