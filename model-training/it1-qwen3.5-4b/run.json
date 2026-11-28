@@ -4,9 +4,11 @@
   "id": "cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
   "reserved_usd": 0.02,
   "quoted_usd": 0.0136005,
-  "status": "JOB_RUNNING",
+  "status": "JOB_FAILURE",
   "train_rows": 37,
   "test_rows": 16,
   "submitted_at": "2026-11-28T17:13:39.519072Z",
-  "dashboard": "https://app.distillabs.ai/slms/cb13b7fd-37c5-4c8e-bf96-66b270c48f3b"
+  "dashboard": "https://app.distillabs.ai/slms/cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
+  "failure_reason": "Managed job 1022 did not start within 7200s; platform cancelled it after repeated SkyPilot API connectivity errors",
+  "refund_verified": false
 }

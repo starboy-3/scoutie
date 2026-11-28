@@ -1,12 +1,12 @@
 {
   "model": "Qwen3.5-4B",
   "teacher": "zai.glm-5.3-low-thinking",
-  "training_started": true,
+  "training_started": false,
   "active_scope": "Offline practical instruction with text diagrams; navigation excluded",
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 23.6,
+    "reserved_usd": 23.62,
     "platform_balance_last_seen_usd": 200,
     "posted_debits_verified": false
   },
@@ -75,11 +75,27 @@
       "id": "cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
       "reserved_usd": 0.02,
       "quoted_usd": 0.0136005,
-      "status": "JOB_RUNNING",
+      "status": "JOB_FAILURE",
       "train_rows": 37,
       "test_rows": 16,
       "submitted_at": "2026-11-28T17:13:39.519072Z",
-      "dashboard": "https://app.distillabs.ai/slms/cb13b7fd-37c5-4c8e-bf96-66b270c48f3b"
+      "dashboard": "https://app.distillabs.ai/slms/cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
+      "failure_reason": "Managed job 1022 did not start within 7200s; platform cancelled it after repeated SkyPilot API connectivity errors",
+      "refund_verified": false
+    },
+    {
+      "kind": "training-iteration-1-retry-1",
+      "dataset_id": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
+      "id": "7a84607e-23a1-494d-8304-cbe2b9894e29",
+      "retries": "cb13b7fd-37c5-4c8e-bf96-66b270c48f3b",
+      "reserved_usd": 0.02,
+      "quoted_usd": 0.0136005,
+      "status": "JOB_NOT_STARTED",
+      "train_rows": 37,
+      "test_rows": 16,
+      "settings_changed": false,
+      "submitted_at": "2026-11-28T19:25:49.006712Z",
+      "dashboard": "https://app.distillabs.ai/slms/7a84607e-23a1-494d-8304-cbe2b9894e29"
     }
   ],
   "metrics": {
@@ -91,11 +107,21 @@
     "requested": "GB200",
     "verified": false
   },
-  "next": "Monitor submitted training, compare base and tuned metrics, then export for offline laptop inference",
+  "next": "Monitor retry, verify training steps, collect base and tuned scores, export model",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
-  "training_submitted": true
+  "training_submitted": true,
+  "last_checked_at": "2026-11-28T19:25:47.004361+00:00",
+  "training_progress_verified": false,
+  "training_issue": {
+    "platform_status": "JOB_FAILURE",
+    "managed_job_id": 1022,
+    "error": "Managed job did not start within 7200s; automatic platform cancellation",
+    "metrics_available": false,
+    "action": "User requested retry; replacement submitted as 7a84607e-23a1-494d-8304-cbe2b9894e29"
+  },
+  "active_training_id": "7a84607e-23a1-494d-8304-cbe2b9894e29"
 }
