@@ -1,0 +1,8 @@
+ wind from {WIND} ───►
+                         [ TENT ]
+                        /        \
+              60 m+    /          \    60 m+
+                      /            \
+          [ COOKING ] ────────────── [ FOOD ]
+                          60 m+
+     cooking and food both downwind of the tent

@@ -1,0 +1,9 @@
+ wind from {WIND} ───►
+                        ___________
+                   _.-'`           `'-._
+               _.-'      dome tent      '-._
+    guy    _.-'    │                   │    '-._    guy
+    line_.-'       │                   │  door ►'-._line
+  ──\──────────────┴───────────────────┴────────────/──
+     \ stake 45°, top leans away     stake 45°     /
+       door faces away from the wind (downwind side)

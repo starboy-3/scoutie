@@ -17,15 +17,16 @@ Tool calls (`chat-completion`, scored with `tool_call_equivalence` and the judge
 - **How-to questions:** up to six numbered steps, ending with the handbook section used.
 - **Everything else:** one to three sentences.
 
-There are 11 tools, defined in [`dataset/job_description.json`](dataset/job_description.json):
+There are 12 tools, defined in [`dataset/job_description.json`](dataset/job_description.json):
 
 | Tool | What it does in the app |
 |---|---|
 | `search_handbook` | Returns up to 3 handbook excerpts with source, section and an optional `diagram_id` |
 | `get_diagram` | Shows a vetted diagram returned by a search |
+| `draw_scene` | Draws a labelled ASCII picture of a campsite layout, tent pitch, tarp shelter, fire lay or food storage, so the user can confirm it with "Like this?" before the steps |
 | `get_trip_context` | Gear, food, checklist, notes, conditions, group size |
 | `update_trip_context` | One explicit change the user asked for |
-| `identify` | Matches a described plant, berry, mushroom or animal, and shows up to 3 pictures |
+| `identify` | Matches a described berry, fruit, mushroom, root, grass-like plant, leafy plant or animal, and shows two pictures per candidate (whole plant + close-up) |
 | `species_info` | The checked entry: green / red / unknown list, warnings, lookalikes, on-screen checks |
 | `first_aid` | One of 23 checked first-aid cards |
 | `encounter` | What to do now for one of 12 animal situations |
@@ -42,12 +43,13 @@ These are saved as seed rows in `dataset/train.jsonl`.
 2. **Berry.** The model calls `identify`, names the matches and asks "Is it one of these?". After the user confirms, it calls `species_info`. The entry is green, so the model says it's on the safe list and to complete the on-screen checks first.
 3. **Severe sting.** The friend's lips are swelling and his throat feels tight. The model calls `first_aid(severe_allergic_reaction)` immediately, with no question first, and tells them to get emergency help as soon as they can reach anyone.
 4. **Back to the car.** The model calls `navigate_to(car)` and answers with the distance, the direction and the sun hint.
+5. **Tent and fire layout.** "Where should we put the tent and the fire? Wind is coming from the north." The model calls `draw_scene(campsite_layout, items=[tent, fire_ring], wind=north)` and asks "Like this?". After the user says yes, it calls `search_handbook` and gives the steps.
 
 ## Data we have
 
 None. The test set (about 120 conversations, per PLAN.md) is generated with the make-rows step from this file, the tools and the seed rows. Then the team reviews 15 to 20 of them before trusting any score.
 
-The handbook, the species library, the first-aid cards and the diagrams are app content, written from reviewed, appropriately licensed sources (see PLAN.md). They are not training data.
+A draft content library is in [`content/`](content/): 12 species (6 safe/dangerous pairs, 2 pictures each), the `draw_scene` drawings and sprites, and 8 repair and gear diagrams. The handbook, the species library, the first-aid cards and the diagrams are app content, written from reviewed, appropriately licensed sources (see PLAN.md). They are not training data.
 
 ## Costly mistakes, worst first
 

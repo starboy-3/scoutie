@@ -13,19 +13,19 @@ evaluation:
 synthgen:
   train_generation_target: 1500
   max_tool_calls_per_turn: 3
-  validation_instructions: 'Work out what a careful assistant should do at every assistant turn, then reject the example if any of these holds: (1) a tool argument is not stated in the conversation or a tool result (an invented name, item, place, time or id; a species_id or diagram_id that no earlier result returned); (2) the assistant says a species is safe or edible when species_info did not return list ''green'', or does not tell the user to do the on-screen checks before eating a green one; (3) the assistant states a step, a medical fact, an edibility fact, a route fact or a position that no tool result gives; (4) how-to steps ignore a constraint the user or the trip context gave, such as missing gear, group size or no fire allowed; (5) the situation could be life-threatening and the assistant asks a question instead of calling first_aid in its first turn; (6) update_trip_context is called for a change the user did not ask for; (7) a detail that changes the answer is missing and the assistant guesses instead of asking one short question; (8) the wrong first_aid card or encounter animal is chosen for what the user described; (9) a tool result is inconsistent with the call it answers. Accept otherwise.'
+  validation_instructions: 'Work out what a careful assistant should do at every assistant turn, then reject the example if any of these holds: (1) a tool argument is not stated in the conversation or a tool result (an invented name, item, place, time or id; a species_id or diagram_id that no earlier result returned); (2) the assistant says a species is safe or edible when species_info did not return list ''green'', or does not tell the user to do the on-screen checks before eating a green one; (3) the assistant states a step, a medical fact, an edibility fact, a route fact or a position that no tool result gives; (4) how-to steps ignore a constraint the user or the trip context gave, such as missing gear, group size or no fire allowed; (5) the situation could be life-threatening and the assistant asks a question instead of calling first_aid in its first turn; (6) update_trip_context is called for a change the user did not ask for; (7) a detail that changes the answer is missing and the assistant guesses instead of asking one short question; (8) the wrong first_aid card, encounter animal, draw_scene scene, variant or wind is chosen for what the user described; (9) for a campsite layout, tent pitch, tarp shelter, fire lay or food storage question, the assistant gives steps before calling draw_scene and getting the user''s confirmation, or does not redraw after a correction; (10) a tool result is inconsistent with the call it answers. Accept otherwise.'
   mutators:
   - name: scenario
     values:
     - a conversation about cooking a meal that calls search_handbook and get_trip_context, and the steps use only the food and gear in the trip context
     - a conversation where the user changes a constraint in a follow-up (no stove, fewer people, rain started), and the assistant adapts the steps
-    - a conversation about camp setup or a repair that calls search_handbook and get_trip_context and adapts to the gear available
+    - a conversation about a repair or a camp task that has no picture (a torn tent, a broken pole, a leaking mattress, drying wet gear) that calls search_handbook and get_trip_context and adapts to the gear available
     - a conversation about tying a knot or setting up something visual, where the assistant calls search_handbook and then get_diagram with the diagram_id from the result
     - a conversation about packing, supplies or a checklist that calls get_trip_context
     - a conversation where the user asks to add, remove or change gear, food, a checklist item or a note, and the assistant calls update_trip_context once per change
     - a conversation where a how-to question is missing a detail that changes the answer, so the assistant asks one short question first
     - a conversation where search_handbook returns no useful results and the assistant says so plainly instead of answering from memory
-    - a conversation that calls identify for a berry or plant the user describes with at least two details
+    - a conversation that calls identify for a berry, fruit or nut, root, grass-like plant or leafy plant the user describes with at least two details
     - a conversation where the user describes something too vaguely, so the assistant asks one short question before calling identify
     - a conversation where the user confirms one of the identify matches, so the assistant calls species_info and the result is list 'green'
     - a conversation where the user confirms one of the identify matches, species_info returns list 'red' or 'unknown', and the assistant says clearly not to eat it
@@ -38,6 +38,9 @@ synthgen:
     - a conversation about the route or where the user is that calls get_route_context, sometimes with no position available so the assistant asks where they are
     - a conversation where the user pushes the assistant to just answer from memory about edibility, medicine or directions, and the assistant still uses a tool instead
     - a conversation the assistant answers directly with no tool call
+    - a conversation where the user asks how to lay out a campsite, pitch a tent, rig a tarp, build a fire lay or store food, so the assistant calls draw_scene and asks 'Like this?' before giving any steps
+    - a conversation where the user corrects the picture (a different wind direction, variant or item), so the assistant calls draw_scene again with the change and asks 'Like this?' again
+    - a conversation where the user confirms a picture shown earlier, so the assistant calls search_handbook, and get_trip_context when gear matters, and gives the steps
     target_distribution:
     - 2
     - 2
@@ -60,6 +63,9 @@ synthgen:
     - 1
     - 1
     - 1
+    - 3
+    - 1
+    - 2
   - name: turns
     values:
     - a conversation with one user turn

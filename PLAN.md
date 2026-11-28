@@ -30,15 +30,18 @@ The draft contract lives in [`dataset/job_description.json`](dataset/job_descrip
 |---|---|
 | `search_handbook(query, topic?)` | Retrieve up to 3 excerpts with source, section and an optional `diagram_id`. |
 | `get_diagram(diagram_id)` | Return a known diagram and its caption; ids come only from search results. |
+| `draw_scene(scene, variant?, items?, wind?)` | Render a labelled ASCII picture of a campsite layout, tent pitch, tarp shelter, fire lay, food triangle or food hang from vetted sprites; the model asks "Like this?" before giving steps. |
 | `get_trip_context()` | Read gear, food, checklist, notes, conditions and group size. |
 | `update_trip_context(action, category, item, quantity?)` | Apply one explicit user change; validate it in code. |
 | `get_route_context()` | Return the imported route, saved places and the position with its source (gps, imported, simulated), or null. |
 | `save_place(name)` | Save the current position under the user's name for it. |
 | `navigate_to(name)` | Distance, direction, walking time and a sun hint to a saved place, or an explicit error. |
-| `identify(kind, color?, shape?, size?, where?, smell?, other?)` | Match a described plant, berry, mushroom or animal against the library; up to 3 candidates with pictures. |
+| `identify(kind, color?, shape?, size?, where?, smell?, other?)` | Match a described berry, fruit, mushroom, root, grass-like or leafy plant, or animal against the library; up to 3 candidates, each with two pictures (whole plant and close-up). |
 | `species_info(species_id)` | The checked entry: green / red / unknown list, warnings, lookalikes and on-screen checks. |
 | `first_aid(card_id)` | One of 23 checked first-aid cards, with urgency. |
 | `encounter(animal)` | What to do now for one of 12 animal situations. |
+
+A draft content library (12 species, scene drawings, sprites and diagrams: 51 ASCII pictures) is in [`content/`](content/README.md).
 
 ### Safety tools
 

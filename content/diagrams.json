@@ -1,0 +1,14 @@
+{
+  "status": "DRAFT: check every step against the handbook sources before the demo.",
+  "notes": "search_handbook returns these ids as diagram_id on matching handbook sections; get_diagram returns the file and caption.",
+  "diagrams": [
+    {"diagram_id": "repair_tent_pole_splint", "topic": "repairs", "file": "ascii/diagrams/repair_tent_pole_splint.txt", "caption": "Fix a broken tent pole with a splint sleeve, or a stake or stick taped along the break."},
+    {"diagram_id": "repair_tent_patch", "topic": "repairs", "file": "ascii/diagrams/repair_tent_patch.txt", "caption": "Patch a torn tent: clean, round the corners, overlap 2 cm, press firmly."},
+    {"diagram_id": "repair_sleeping_pad_patch", "topic": "repairs", "file": "ascii/diagrams/repair_sleeping_pad_patch.txt", "caption": "Find a sleeping pad leak with soapy water, then dry, clean and patch it."},
+    {"diagram_id": "tarp_tie_out_no_grommet", "topic": "camp_setup", "file": "ascii/diagrams/tarp_tie_out_no_grommet.txt", "caption": "Tie out a tarp without a grommet by wrapping a pebble in the edge."},
+    {"diagram_id": "guy_line_tensioner", "topic": "camp_setup", "file": "ascii/diagrams/guy_line_tensioner.txt", "caption": "Tighten a guy line by sliding the tensioner; keep lines in line with the seams."},
+    {"diagram_id": "rucksack_packing", "topic": "packing", "file": "ascii/diagrams/rucksack_packing.txt", "caption": "Pack heavy items close to your back, light ones at the top and bottom."},
+    {"diagram_id": "gravity_water_filter", "topic": "water", "file": "ascii/diagrams/gravity_water_filter.txt", "caption": "Gravity filter: dirty bag hung high, filter in the middle, clean bag below."},
+    {"diagram_id": "stove_windscreen", "topic": "cooking", "file": "ascii/diagrams/stove_windscreen.txt", "caption": "Windscreen around the stove with a gap; never wrap it around a gas canister."}
+  ]
+}

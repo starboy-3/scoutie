@@ -1,0 +1,10 @@
+        ┌──────────┐
+        │  LIGHT   │  rain jacket, snacks, map (top lid)
+        ├──────────┤
+   back │  HEAVY   │  food, water, stove: close to your
+   ═══► │  HEAVY   │  back, between the shoulder blades
+        ├──────────┤
+        │  MEDIUM  │  clothes, cook set
+        ├──────────┤
+        │  LIGHT   │  sleeping bag at the bottom
+        └──────────┘

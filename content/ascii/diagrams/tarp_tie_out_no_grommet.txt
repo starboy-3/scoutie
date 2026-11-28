@@ -1,0 +1,9 @@
+        tarp edge
+   ───────────────╮
+                  │   1. push a pebble into the tarp
+            ( ● ) │      from underneath
+             ╲ ╱  │   2. tie the cord tightly around
+              ║   │      the neck it makes
+              ║ cord
+              ║
+            ──╨──  stake

@@ -1,0 +1,149 @@
+{
+  "status": "DRAFT: every entry must be checked against a reliable regional field guide before the demo. Nothing here is verified yet.",
+  "species": [
+    {
+      "id": "bilberry",
+      "name": "Bilberry (wild blueberry)",
+      "kind": "berry",
+      "list": "green",
+      "features": {"color": "blue-black with a dusty bloom", "shape": "round single berries with a flat crown ring at the bottom", "size": "5-10 mm berries on a shrub under 60 cm", "where": "forest floor, heath, acid soil", "smell": "", "other": "purple flesh all the way through"},
+      "summary": "Low shrub with single blue-black berries; edible raw when ripe.",
+      "warning": "Deadly nightshade berries can look similar: check the plant height and the crown ring.",
+      "lookalikes": ["deadly_nightshade"],
+      "checks": ["The shrub is below knee height (under 60 cm)", "Berries grow one by one, not in clusters", "There is a flat crown ring at the bottom of the berry", "The flesh is purple all the way through", "There is NO green star behind the berry"],
+      "pictures": {"whole": "ascii/species/bilberry_whole.txt", "closeup": "ascii/species/bilberry_closeup.txt"}
+    },
+    {
+      "id": "deadly_nightshade",
+      "name": "Deadly nightshade",
+      "kind": "berry",
+      "list": "red",
+      "features": {"color": "shiny black berries, purple-brown bell flowers", "shape": "single round berry sitting on a green five-pointed star", "size": "cherry-sized berries on a plant up to 1.5 m", "where": "woodland edges, clearings, chalky soil", "smell": "", "other": "bell-shaped flowers"},
+      "summary": "Tall plant with shiny black berries on a green star; every part is poisonous.",
+      "warning": "Deadly. Never eat any part. If someone ate the berries, use the first-aid card for swallowing an unknown plant now.",
+      "lookalikes": ["bilberry"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/deadly_nightshade_whole.txt", "closeup": "ascii/species/deadly_nightshade_closeup.txt"}
+    },
+    {
+      "id": "chanterelle",
+      "name": "Chanterelle",
+      "kind": "mushroom",
+      "list": "unknown",
+      "features": {"color": "egg-yolk yellow to orange", "shape": "funnel-shaped cap with a wavy edge; blunt forked ridges under the cap", "size": "3-10 cm cap", "where": "on the ground in moss, under birch, beech, oak or conifers", "smell": "fruity, like apricots", "other": "ridges run down the stem instead of sharp gills"},
+      "summary": "A well-known edible mushroom, but it has poisonous lookalikes.",
+      "warning": "Mushrooms are never confirmed as safe on this app. The jack-o'-lantern and the false chanterelle look similar.",
+      "lookalikes": ["jack_o_lantern", "false_chanterelle"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/chanterelle_whole.txt", "closeup": "ascii/species/chanterelle_closeup.txt"}
+    },
+    {
+      "id": "death_cap",
+      "name": "Death cap",
+      "kind": "mushroom",
+      "list": "red",
+      "features": {"color": "olive-green to yellowish cap, white gills", "shape": "smooth cap, skirt-like ring on the stem, white sac at the base", "size": "5-15 cm cap", "where": "under oak, beech and other broadleaf trees", "smell": "sweetish when old", "other": "the sac at the base is often hidden in the soil"},
+      "summary": "The most dangerous mushroom; a small piece can kill.",
+      "warning": "Deadly. Symptoms can start many hours later, after the damage is done. If someone ate any wild mushroom, use the first-aid card for swallowing an unknown plant or mushroom now.",
+      "lookalikes": ["field_mushroom", "puffball_young"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/death_cap_whole.txt", "closeup": "ascii/species/death_cap_closeup.txt"}
+    },
+    {
+      "id": "burdock",
+      "name": "Burdock (first-year root)",
+      "kind": "root",
+      "list": "green",
+      "features": {"color": "dark green leaves, pale woolly undersides; brown root", "shape": "huge heart-shaped wavy leaves; long straight taproot", "size": "leaves up to 50 cm; root 30-60 cm", "where": "field edges, path sides, disturbed ground", "smell": "", "other": "last year's dry hooked burrs are often nearby"},
+      "summary": "The root of a first-year plant is edible cooked.",
+      "warning": "Young burdock leaves can be confused with foxglove or rhubarb leaves, which are poisonous. Eat the root only, cooked, and only from plants that pass every check.",
+      "lookalikes": ["foxglove", "rhubarb"],
+      "checks": ["The leaves are very large, heart-shaped and woolly pale underneath", "Dry hooked burrs from last year are on or near the plant", "The plant has no flower stalk yet (first year)", "The root is a long brown taproot, white inside"],
+      "pictures": {"whole": "ascii/species/burdock_whole.txt", "closeup": "ascii/species/burdock_closeup.txt"}
+    },
+    {
+      "id": "poison_hemlock",
+      "name": "Poison hemlock",
+      "kind": "root",
+      "list": "red",
+      "features": {"color": "green stem with purple blotches, white flowers", "shape": "white umbrella-shaped flower heads, lacy fern-like leaves, white parsnip-like root", "size": "1-2.5 m tall", "where": "ditches, riverbanks, field edges, waste ground", "smell": "musty, like mice, when crushed", "other": "smooth, hairless stem"},
+      "summary": "A carrot-family plant whose root looks like a parsnip or wild carrot; every part is deadly.",
+      "warning": "Deadly. Never eat any wild plant from the carrot family on this app's say-so: hemlock looks too similar.",
+      "lookalikes": ["wild_carrot", "wild_parsnip", "cow_parsley"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/poison_hemlock_whole.txt", "closeup": "ascii/species/poison_hemlock_closeup.txt"}
+    },
+    {
+      "id": "sweet_chestnut",
+      "name": "Sweet chestnut",
+      "kind": "fruit",
+      "list": "green",
+      "features": {"color": "green to brown spiky cases, brown nuts", "shape": "case covered in many long fine needles; 2-3 flat nuts with a pointed tip", "size": "cases 5-10 cm", "where": "under large trees with long saw-toothed leaves", "smell": "", "other": "long narrow leaves with saw-tooth edges"},
+      "summary": "Nuts are edible, best roasted or boiled.",
+      "warning": "Horse chestnuts (conkers) look similar and are poisonous: check the case and the nut tip.",
+      "lookalikes": ["horse_chestnut"],
+      "checks": ["The case is covered in MANY long, fine, sharp needles", "There are 2-3 nuts inside, flat on one side", "Each nut ends in a pointed tip or tassel", "The leaves are long and narrow with saw-tooth edges"],
+      "pictures": {"whole": "ascii/species/sweet_chestnut_whole.txt", "closeup": "ascii/species/sweet_chestnut_closeup.txt"}
+    },
+    {
+      "id": "horse_chestnut",
+      "name": "Horse chestnut (conker)",
+      "kind": "fruit",
+      "list": "red",
+      "features": {"color": "green case, shiny brown nut with a pale patch", "shape": "thick case with a few short blunt spikes; one round nut", "size": "cases 4-6 cm", "where": "parks, avenues, under big trees with hand-shaped leaves", "smell": "", "other": "leaves with 5-7 leaflets from one point"},
+      "summary": "Conkers look like sweet chestnuts but are poisonous.",
+      "warning": "Poisonous. Do not eat. If someone ate some, use the first-aid card for swallowing an unknown plant.",
+      "lookalikes": ["sweet_chestnut"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/horse_chestnut_whole.txt", "closeup": "ascii/species/horse_chestnut_closeup.txt"}
+    },
+    {
+      "id": "wild_chives",
+      "name": "Wild chives",
+      "kind": "grass",
+      "list": "green",
+      "features": {"color": "green leaves, purple pom-pom flowers", "shape": "thin, round, hollow tube-like leaves in clumps", "size": "20-40 cm", "where": "rocky ground, meadows, riverbanks", "smell": "strong onion smell when crushed", "other": "leaves are hollow like a straw"},
+      "summary": "Grass-like leaves that are edible raw.",
+      "warning": "Death camas looks grass-like too and is deadly. No onion smell means never eat it.",
+      "lookalikes": ["death_camas"],
+      "checks": ["The leaves are round and hollow, like a drinking straw", "A crushed leaf smells strongly of onion", "You washed your hands before the smell check, so the smell is not left over from another plant", "If it flowers, the flowers are purple pom-poms"],
+      "pictures": {"whole": "ascii/species/wild_chives_whole.txt", "closeup": "ascii/species/wild_chives_closeup.txt"}
+    },
+    {
+      "id": "death_camas",
+      "name": "Death camas",
+      "kind": "grass",
+      "list": "red",
+      "features": {"color": "green leaves, cream-white flowers", "shape": "flat, V-shaped grass-like leaves from a bulb; star flowers in a tight cluster", "size": "20-50 cm", "where": "meadows and open slopes (mainly North America)", "smell": "no onion smell", "other": "looks like a wild onion but does not smell like one"},
+      "summary": "A grass-like plant with an onion-like bulb; deadly.",
+      "warning": "Deadly. Any grass-like plant with a bulb and no onion smell must never be eaten.",
+      "lookalikes": ["wild_chives", "wild_onion"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/death_camas_whole.txt", "closeup": "ascii/species/death_camas_closeup.txt"}
+    },
+    {
+      "id": "wild_garlic",
+      "name": "Wild garlic (ramsons)",
+      "kind": "leafy_plant",
+      "list": "green",
+      "features": {"color": "bright green leaves, white star flowers", "shape": "broad, soft, pointed leaves, each on its own stalk from the ground; flowers in a ball", "size": "20-50 cm", "where": "carpets of plants in damp woods in spring", "smell": "strong garlic smell when crushed", "other": "one leaf per stalk"},
+      "summary": "Leaves are edible raw or cooked.",
+      "warning": "Lily of the valley and autumn crocus look similar and are deadly. The garlic smell check is essential.",
+      "lookalikes": ["lily_of_the_valley", "autumn_crocus"],
+      "checks": ["Each leaf grows on its own stalk straight from the ground", "A crushed leaf smells strongly of garlic", "You washed your hands before the smell check, so the smell is not left over from another leaf", "There are no hanging bell-shaped flowers"],
+      "pictures": {"whole": "ascii/species/wild_garlic_whole.txt", "closeup": "ascii/species/wild_garlic_closeup.txt"}
+    },
+    {
+      "id": "lily_of_the_valley",
+      "name": "Lily of the valley",
+      "kind": "leafy_plant",
+      "list": "red",
+      "features": {"color": "green leaves, small white bell flowers, red berries later", "shape": "two leaves wrapped around one stem; bells hanging on one side of the stalk", "size": "15-30 cm", "where": "woodland, often near wild garlic", "smell": "no garlic smell", "other": "leaves wrap around each other like a sheath"},
+      "summary": "Looks like wild garlic; every part is deadly.",
+      "warning": "Deadly. Never eat a leaf that does not smell of garlic. If someone ate some, use the first-aid card for swallowing an unknown plant.",
+      "lookalikes": ["wild_garlic"],
+      "checks": [],
+      "pictures": {"whole": "ascii/species/lily_of_the_valley_whole.txt", "closeup": "ascii/species/lily_of_the_valley_closeup.txt"}
+    }
+  ]
+}

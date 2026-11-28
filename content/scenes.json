@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT: every distance and rule shown in a picture must be checked against the handbook sources before the demo.",
+  "notes": "The wind always comes from the left of the picture. Replace {WIND} with the real direction. campsite_layout is composed at runtime from the sprites; campsite_layout_example.txt shows the target look.",
+  "scenes": [
+    {"scene": "tent_pitch", "variant": "dome", "file": "ascii/scenes/tent_pitch_dome.txt", "caption": "Dome tent with the door facing away from the wind and stakes at 45°."},
+    {"scene": "tent_pitch", "variant": "tunnel", "file": "ascii/scenes/tent_pitch_tunnel.txt", "caption": "Tunnel tent with the low end into the wind and the door downwind."},
+    {"scene": "tarp_shelter", "variant": "a_frame", "file": "ascii/scenes/tarp_shelter_a_frame.txt", "caption": "A-frame tarp over a ridgeline between two trees, staked on both sides."},
+    {"scene": "tarp_shelter", "variant": "tarp_lean_to", "file": "ascii/scenes/tarp_shelter_tarp_lean_to.txt", "caption": "Lean-to tarp with the low edge staked into the wind and the open side away from it."},
+    {"scene": "fire_lay", "variant": "teepee", "file": "ascii/scenes/fire_lay_teepee.txt", "caption": "Teepee fire lay: kindling leaned in a cone over the tinder, lit on the windward side."},
+    {"scene": "fire_lay", "variant": "log_cabin", "file": "ascii/scenes/fire_lay_log_cabin.txt", "caption": "Log cabin fire lay: crossed layers of sticks around kindling and tinder."},
+    {"scene": "fire_lay", "variant": "fire_lean_to", "file": "ascii/scenes/fire_lay_fire_lean_to.txt", "caption": "Lean-to fire lay: kindling leaned against a log that shields the tinder from the wind."},
+    {"scene": "food_triangle", "variant": null, "file": "ascii/scenes/food_triangle.txt", "caption": "Tent, cooking area and food at least 60 m apart, with cooking and food downwind."},
+    {"scene": "food_hang", "variant": null, "file": "ascii/scenes/food_hang.txt", "caption": "Food bag hung at least 4 m up and 2 m out from the trunk."},
+    {"scene": "campsite_layout", "variant": null, "file": "ascii/scenes/campsite_layout_example.txt", "caption": "Fire ring downwind of the tent, at least 3 m apart, camp at least 60 m from water."}
+  ],
+  "sprites": {
+    "tent": "ascii/sprites/tent.txt",
+    "fire_ring": "ascii/sprites/fire_ring.txt",
+    "tree": "ascii/sprites/tree.txt",
+    "water": "ascii/sprites/water.txt",
+    "cooking_area": "ascii/sprites/cooking_area.txt",
+    "food_storage": "ascii/sprites/food_storage.txt",
+    "car": "ascii/sprites/car.txt"
+  },
+  "direction": {
+    "template": "ascii/direction/compass_template.txt",
+    "example": "ascii/direction/example_south_west.txt",
+    "notes": "Drawn by code after navigate_to: an arrow from the centre toward one of 8 directions, plus the name, distance, walking time and sun hint from the result."
+  }
+}
