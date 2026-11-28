@@ -1,6 +1,6 @@
 # Scout model: training plan
 
-Current scope (2026-11-28): a tool-free offline practical tutor, maximum 4B parameters, with instructional text diagrams. Navigation is excluded at the user's request. The v3 preview was already queued when navigation was removed; its navigation rows must be excluded before use. The v4 configuration in `dataset-uploads/practical-knowledge-v4/` supersedes the earlier tool-oriented proposal below. No model-training job has been launched. See `log.md` for job status and spending.
+Current scope (2026-11-28): a tool-free offline practical tutor, maximum 4B parameters, with instructional text diagrams. Navigation is excluded at the user's request. The v3 preview was already queued when navigation was removed; its navigation rows must be excluded before use. The v4 configuration in `dataset-uploads/practical-knowledge-v4/` supersedes the earlier tool-oriented proposal below. No model-training job has been launched. See `training-status.json` for job status and spending.
 
 The v4 fact pack covers seven topic groups: shelter building, fire, cooking, car-wheel problems, tent-pole/bicycle-tube repairs, water, and household outages. Source facts guide the teacher only. Runtime needs the trained model, its short system prompt, and conversation history; it must work without internet, tools or injected reference passages.
 

@@ -8,9 +8,9 @@ Built for the BIG BERLIN HACK Distil Labs challenge. The hackathon target is a l
 
 ## Status
 
-Corrected teacher-data generation is in progress. The earlier layout-focused pilot was rejected. No model training has started and no trained weights exist. See [the run log](log.md) for current job IDs, review outcomes and the $200 budget ledger.
+Corrected teacher-data generation is in progress. The earlier layout-focused pilot was rejected. No model training has started and no trained weights exist. See [training status](training-status.json) for current job IDs, review outcomes and the $200 budget ledger.
 
-The active preparation bundle is [practical-knowledge-v4](dataset-uploads/practical-knowledge-v4/job_description.json), supported by [12 factual reference cards](research/practical-fact-pack-v4.json). It teaches answers directly without tools or retrieval at inference. Navigation was removed from the training focus because offline maps already address it. The teammate's original tool-oriented draft remains in `dataset/` for reference.
+The active preparation bundle is [practical-knowledge-v5](dataset-uploads/practical-knowledge-v5/job_description.json), supported by [12 factual reference cards](research/practical-fact-pack-v4.json). It teaches answers directly without tools or retrieval at inference. Navigation was removed from the training focus because offline maps already address it. The teammate's original tool-oriented draft remains in `dataset/` for reference.
 
 Read [the project plan](PLAN.md) for scope, architecture, training, evaluation and the demo.
 

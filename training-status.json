@@ -1,0 +1,88 @@
+{
+  "model": "Qwen3.5-4B",
+  "teacher": "zai.glm-5.3-low-thinking",
+  "training_started": false,
+  "active_scope": "Offline practical instruction with text diagrams; navigation excluded",
+  "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
+  "budget": {
+    "cap_usd": 200,
+    "reserved_usd": 23.58,
+    "platform_balance_last_seen_usd": 200,
+    "posted_debits_verified": false
+  },
+  "jobs": [
+    {
+      "kind": "root-v1",
+      "id": "bc9ef451-4eae-4b99-9b74-6a5f4753d25a",
+      "reserved_usd": 0,
+      "status": "superseded"
+    },
+    {
+      "kind": "root-v2",
+      "id": "23241562-0446-4cd5-91a2-106b50cf49e3",
+      "reserved_usd": 0,
+      "status": "superseded"
+    },
+    {
+      "kind": "rejected-pilot",
+      "id": "d250a24e-6e96-4230-922a-3f6234ae2544",
+      "reserved_usd": 19.2,
+      "status": "success; rejected",
+      "rows": 130
+    },
+    {
+      "kind": "root-v3",
+      "id": "822253b5-1f89-47b7-86b4-2511d4d8c8ad",
+      "reserved_usd": 0,
+      "status": "superseded"
+    },
+    {
+      "kind": "knowledge-preview",
+      "id": "8f353f78-e918-41b1-be1b-3cb2dfa8ce9c",
+      "reserved_usd": 2.88,
+      "status": "success; raw output not approved",
+      "rows": 38
+    },
+    {
+      "kind": "reviewed-root-v5",
+      "id": "45806733-7252-4b21-8e66-23940b0f7a0d",
+      "reserved_usd": 0,
+      "status": "success",
+      "rows": 8,
+      "inputs": "dataset-uploads/practical-knowledge-v5"
+    },
+    {
+      "kind": "train-data-v5",
+      "id": "bf07a8b7-b57a-4a00-af97-7ef7b91cecdf",
+      "reserved_usd": 1.2,
+      "status": "running",
+      "target_new_rows": 128,
+      "inputs": "synthetic-data-generation-train/knowledge-v5/input",
+      "generated_new_rows_last_seen": 71
+    },
+    {
+      "kind": "test-data-v5",
+      "id": "19418eda-8ac9-4b5d-ae42-84da1db9fdbb",
+      "reserved_usd": 0.3,
+      "status": "generation complete; packaging",
+      "target_new_rows": 32,
+      "inputs": "synthetic-data-generation-test/knowledge-v5/input",
+      "generated_new_rows_last_seen": 32
+    }
+  ],
+  "metrics": {
+    "base": null,
+    "tuned": null,
+    "lift": null
+  },
+  "hardware": {
+    "requested": "GB200",
+    "verified": false
+  },
+  "next": "Review generated v5 splits, remove overlaps/errors, upload training bundle, dry-run cost and submit training",
+  "user_preferences": {
+    "include_project_status_in_each_response": true,
+    "training_authorized": true,
+    "push_authorized": true
+  }
+}

@@ -1,6 +1,6 @@
 # Offline scout companion — hackathon plan
 
-Status: dataset preparation in progress; model training has not started. Laptop-only and a maximum 4B model are confirmed. Total authorized budget is $200. The $19.20 initial pilot was rejected; a corrected $2.88 teacher preview is running. See `log.md` for live job and spending records.
+Status: dataset preparation in progress; model training has not started. Laptop-only and a maximum 4B model are confirmed. Total authorized budget is $200. The $19.20 initial pilot was rejected; a corrected $2.88 teacher preview is running. See `training-status.json` for live job and spending records.
 
 Current model scope (2026-11-28): direct practical how-to knowledge with generated text diagrams, running offline without tools or a handbook at inference. Navigation is removed from the training focus because offline maps address it. The active v4 preparation bundle is linked from `README.md`. The tool library and content design below are preserved as the teammate's application proposal; they are not requirements of the current model-training dataset.
 
