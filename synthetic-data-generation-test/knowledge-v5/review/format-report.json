@@ -1,0 +1,7 @@
+{
+  "rows": 32,
+  "rows_with_assistant_diagrams": 24,
+  "assistant_diagrams": 33,
+  "format_error_rows": [],
+  "semantic_review": "required; not checked by this script"
+}

@@ -48,3 +48,6 @@ local-data/
 .DS_Store
 .idea/
 *.log
+
+# Raw teacher response includes internal reasoning; final answers are tracked separately.
+teacher-evaluation/kimi-pro-max/output/predictions.jsonl

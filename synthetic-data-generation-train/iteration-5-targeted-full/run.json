@@ -1,0 +1,9 @@
+{
+  "status": "not_submitted_coverage_gap",
+  "parent_dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "target_new_rows": 384,
+  "quoted_usd": 32.081472,
+  "reserved_usd": 0,
+  "condition": "Do not submit unless targeted-pilot independent and full-conversation review supports scaling these settings.",
+  "reason": "Pilot is dominated by long explicit inventories; fix input-shape coverage in new128-row smoke before large expansion. Existing reviewed pilot subset can still be used."
+}
