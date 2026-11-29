@@ -610,10 +610,10 @@
       "purpose": "Reconnect best4B to now-running local chat app after original session expired.",
       "id": "cf539c31-6659-434b-ba18-e869d282efb4",
       "submitted_at": "2026-11-29T10:27:14.226649Z",
-      "endpoint_status": "running",
+      "endpoint_status": "stopped",
       "endpoint_name": "scout-best-GvAUg7",
       "app_verified": true,
-      "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
+      "last_checked_at": "2026-11-29T12:39:04.881542+00:00"
     },
     {
       "kind": "training-iteration-5-4b",
@@ -940,7 +940,9 @@
     "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
     "mode": "Distil cloud",
     "verified": true,
-    "evidence": "deployment/scout-best/app-verification.json"
+    "evidence": "deployment/scout-best/app-verification.json",
+    "cloud_session_status": "stopped",
+    "cloud_session_checked_at": "2026-11-29T12:39:04.881542+00:00"
   },
   "security": {
     "provider": "Aikido",
