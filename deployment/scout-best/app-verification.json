@@ -1,0 +1,46 @@
+{
+  "verified_at": "2026-11-29T10:40:32.756226+00:00",
+  "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "deployment_id": "cf539c31-6659-434b-ba18-e869d282efb4",
+  "endpoint_name": "scout-best-GvAUg7",
+  "fallback_model": null,
+  "checks": {
+    "real_ui_reply": true,
+    "fenced_ascii_rendered": true,
+    "follow_up_context": true,
+    "browser_persistence": true,
+    "desktop_viewport": [
+      1240,
+      850
+    ],
+    "mobile_viewport": [
+      390,
+      844
+    ],
+    "copy": true,
+    "search": true,
+    "new_conversation": true,
+    "python_compile": true,
+    "javascript_syntax": true,
+    "request_contract": true
+  },
+  "traces": [
+    {
+      "id": "b3a210f13d0b9bb6",
+      "status": 200,
+      "source": "primary",
+      "latency": null
+    },
+    {
+      "id": "b4d080fa696aa994",
+      "status": 200,
+      "source": "primary",
+      "latency": null
+    }
+  ],
+  "limits": [
+    "Smoke checks establish inference and UI operation, not a new quality score.",
+    "Cloud session expires after six hours total or one hour idle.",
+    "Fully offline inference is not verified."
+  ]
+}

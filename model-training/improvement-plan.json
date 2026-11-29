@@ -14,14 +14,16 @@
     "Kimi teacher final answers fix factual mappings; score0.995 does not guarantee geometry or factual accuracy.",
     "Reviewed Kimi top-up improved4B score0.745 to0.850; within-run lift0.3475. High-altitude boiling, freezer mapping and tinder placement improved in actual answers.",
     "Shelter slice remains weak at0.55; some high-scored water and wheel answers contain contradictions. More reviewed targeted data is preferred over a random hyperparameter sweep.",
-    "Second pilot:187 turns blind-reviewed and158 conversations cross-reviewed; exclude15 conversations including ambiguous inventory, insufficient batch-capacity qualification, false foam claim and ASCII inconsistency."
+    "Second pilot:187 turns blind-reviewed and158 conversations cross-reviewed; exclude15 conversations including ambiguous inventory, insufficient batch-capacity qualification, false foam claim and ASCII inconsistency.",
+    "Iteration4 shelter slice0.55 to0.725, but outage0.9 to0.7 and pole repair0.9333 to0.85; repeat needed.",
+    "Iteration4 invented full-fridge48h, cord-free tarp attachments, and driving with unfinished torque; targeted pilot emphasizes consistency and resource constraints."
   ],
   "steps": [
-    "Append143 approved revised-pilot conversations to301-row best dataset, remove duplicate/evaluation overlap, preserve frozen test.",
-    "Train4B with unchanged3epochs,5e-5,seed6821; compare same frozen evaluation and audit final answers.",
-    "Complete2B comparison on301-row dataset; select by measured within-run lift and report quality separately.",
-    "Review new targeted128-row pilot before considering scale-up; generation emphasizes actual shelter geometry and inventory consistency.",
-    "Repeat a promising result or vary epochs only when residual errors and score uncertainty justify it."
+    "Audit iteration4 predictions and compare per-topic results; preserve best444-row data and frozen20-turn evaluation.",
+    "Independently review146 targeted-pilot turns, then whole conversations; filter/correct demonstrated defects before upload.",
+    "Append approved targeted rows to444-row dataset and train same4B settings.",
+    "Use seed7821 repeat to assess close0.85 to0.86 change and quality regressions.",
+    "If targeted pilot quality passes, submit384-row expansion priced32.081472 on best444-row parent; review before future training."
   ],
   "budget_policy": "No submission whose total reservations exceed200; full512 Kimi generation expected about47, actual dry-run quote required.",
   "evaluation_integrity": "Frozen test, task and judge; evaluation predictions never enter training. Scores are synthetic-development judge scores, not factual accuracy.",
@@ -43,8 +45,8 @@
     "config": "Same Qwen3.5-4B,5e-5,3epochs,seed6821; data only changes.",
     "budget": "Dry-run price and reservation required; do not submit until data is reviewed."
   },
-  "reserved_usd_current": 61.14,
-  "execution_status": "Iteration4-4B and2B submitted on444 reviewed conversations; iteration3-2B scored0.10 to0.3725 in logs; targeted128-row generation running.",
+  "reserved_usd_current": 61.29,
+  "execution_status": "Iteration4-4B verified0.43 to0.86;146 targeted pilot turns independently reviewing; seed7821 repeat submitted. Larger384-row generation priced32.081472, not submitted.",
   "selection_metric": "Within-run tuned score minus unmodified base score, per user competition clarification; report absolute and relative lift separately and retain factual/ASCII audit.",
   "student_comparison": {
     "candidate": "Qwen3.5-2B",

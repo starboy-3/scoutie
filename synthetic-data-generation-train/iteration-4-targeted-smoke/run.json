@@ -1,6 +1,6 @@
 {
   "kind": "iteration-4-targeted-data-smoke",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "parent_dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
   "target_new_rows": 128,
   "quoted_usd": 10.996176,
@@ -9,5 +9,12 @@
   "inputs": "synthetic-data-generation-train/iteration-4-targeted-smoke/input",
   "id": "739244ea-a97c-469e-8dde-162081688a25",
   "submitted_at": "2026-11-29T03:24:31.548842Z",
-  "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25"
+  "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25",
+  "latest_progress": "Generation complete in logs:128 new examples; publication pending",
+  "last_checked_at": "2026-11-29T03:50:41.908955+00:00",
+  "generation_completed_at": "2026-11-29T03:48:13Z",
+  "generated_new_rows_last_seen": 128,
+  "new_conversations": 128,
+  "new_assistant_turns": 146,
+  "review_status": "Three independent reviewers labeling blinded batches"
 }

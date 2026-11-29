@@ -1,0 +1,16 @@
+{
+  "student_model": "Qwen3.5-4B",
+  "slm_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "deployment_id": "cf539c31-6659-434b-ba18-e869d282efb4",
+  "endpoint_name": "scout-best-GvAUg7",
+  "base_url": "https://inference.distillabs.ai/v1",
+  "api_key_file": ".secrets/scout-demo.json",
+  "job_description_file": "deployment/scout-best/model/job_description.json",
+  "base_score": 0.43,
+  "tuned_score": 0.86,
+  "lift": 0.43,
+  "dashboard": "https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "fallback_model": null,
+  "deployment_created_at": "2026-11-29T10:27:14.226649Z",
+  "lifetime": "Up to 6 hours or 1 hour idle; no fallback configured."
+}

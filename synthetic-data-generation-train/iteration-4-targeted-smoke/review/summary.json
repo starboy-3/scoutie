@@ -1,0 +1,18 @@
+{
+  "new_conversations": 128,
+  "reviewed_assistant_turns": 146,
+  "comparison_counts": {
+    "agree": 140,
+    "debatable": 6
+  },
+  "whole_conversation_reviews": 128,
+  "retained": 125,
+  "excluded": 3,
+  "root_adjudication": {
+    "325": "Retain: whole raw carrot is not stated dirty; cleaning condition would be helpful but not an invented tool or false procedure.",
+    "350": "Retain: user explicitly mentions tape room, reasonably implying tape availability.",
+    "366": "Retain: ordinary1cup measure may include fractional markings; recipe quantity is an instruction, not a claim of measured precision.",
+    "425": "Retain: inventory is not expressly exhaustive; adding safe water is a necessary recipe ingredient, not a claim it already exists. Procedure correctly remeasures after cooking. Natural tasks need not enumerate every routine ingredient."
+  },
+  "decision": "Use125 reviewed conversations as top-up. Larger scaling deferred because106/128 initial user turns exceed65words (median81); next pilot changes input shape to brief natural questions."
+}

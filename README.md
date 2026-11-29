@@ -6,30 +6,37 @@ The broader application draft also includes packing, outdoor learning, first aid
 
 Built for the BIG BERLIN HACK Distil Labs challenge. The hackathon target is a laptop application powered by a language model no larger than 4B parameters.
 
-## Status
+## Run the chat app
 
-Corrected teacher-data generation is in progress. The earlier layout-focused pilot was rejected. No model training has started and no trained weights exist. See [training status](training-status.json) for current job IDs, review outcomes and the $200 budget ledger.
+The working demo uses a local iMessage-style interface and **our fine-tuned Qwen3.5-4B on Distil cloud**. It needs internet; fully offline inference has not been verified yet.
 
-The active preparation bundle is [practical-knowledge-v5](dataset-uploads/practical-knowledge-v5/job_description.json), supported by [12 factual reference cards](research/practical-fact-pack-v4.json). It teaches answers directly without tools or retrieval at inference. Navigation was removed from the training focus because offline maps already address it. The teammate's original tool-oriented draft remains in `dataset/` for reference.
+```sh
+python3 app/server.py
+```
 
-Read [the project plan](PLAN.md) for scope, architecture, training, evaluation and the demo.
+Open **http://127.0.0.1:8765**. Python 3.10+ and an authenticated `distil` CLI are required. The app supports multiple saved conversations, search, follow-up messages, copy, retry, and monospace diagrams. Chats are stored in the browser. Prompts and conversation history are sent to Distil for inference.
 
-The [model training plan](MODEL_PLAN.md) details the student model, training examples, dataset construction and evaluation.
+The current deployment configuration is [app.json](deployment/scout-best/app.json). Its linked inference key belongs in the ignored `.secrets/scout-demo.json` as `{"secret":"YOUR_LINKED_KEY"}`; never commit it. The exact training prompt is loaded from [job_description.json](deployment/scout-best/model/job_description.json). A teammate needs their own authorized linked key or a securely shared team key to run the app.
 
-## Proposed architecture
+Distil deployments last up to **six hours total or one idle hour**. The current session began at 11:27 CET on November 29, 2026. The app displays when the session ends. Renewing requires a new paid deployment and endpoint, linking the key, and updating `deployment_id` and `endpoint_name` in app.json. There is no fallback model: failed requests remain retryable rather than silently using a different model.
 
-- A local browser interface and Python backend.
-- A Distil-trained Qwen3.5-4B model, exported to GGUF and served locally with llama.cpp.
-- A monospace renderer for the model's generated diagrams.
-- A short system prompt and conversation history; the teacher-only reference pack is not supplied at inference.
+## Training status
 
-The teammate's application proposal additionally includes an offline handbook, SQLite trip state, and local tools for handbook search, trip updates, camp-setup pictures, species identification and first aid. These local extensions do not require cloud inference; they are not dependencies of the current tool-free knowledge pilot.
+Best measured absolute lift: **43 → 86 (+43 points)** on the unchanged 16-conversation / 20-turn synthetic development evaluation. These are judge scores, not factual accuracy. The selected model is [iteration 4](https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff), trained on 444 reviewed conversations. A seed repeat scored 46.25 → 76.75, so the maximum result is not a stability guarantee.
 
-Training takes place online through Distil Labs. The delivered application is intended to work without internet or a cloud fallback.
+Iteration 5 is running on 569 reviewed conversations. The [training status](training-status.json) records model IDs, evidence, review outcomes, and the **$82.18 reserved / $200 cap** ledger. Pending runs do not replace the demo model until evaluated.
 
-## Development
+The knowledge model teaches shelter construction, cooking, fire, repairs, roadside tasks, water treatment and household disruptions directly, without retrieval. Navigation is excluded. Teacher-generated training data is independently reviewed; the frozen evaluation is not copied into training.
 
-Setup and run commands will be added with the implementation. Keep credentials, downloaded weights, generated model artifacts and personal trip data out of Git.
+## Implementation
+
+- Python standard-library HTTP backend, bound to localhost.
+- Distil-hosted fine-tuned Qwen3.5-4B with the original training system prompt and sampling settings; thinking disabled.
+- Plain HTML/CSS/JavaScript interface, blue and gray message bubbles, and preserved text-diagram spacing.
+- API credentials stay server-side. Model text is rendered using text nodes, not HTML.
+- Model weights and LoRA adapter are downloaded locally for future offline deployment; a working local runtime is still pending.
+
+The teammate's original tool-oriented proposal remains in `dataset/` and `content/`. [PLAN.md](PLAN.md) and [MODEL_PLAN.md](MODEL_PLAN.md) describe the original offline target; this cloud demo is the currently verified runtime.
 
 The training workflow follows the official [Distil Labs hackathon starter](https://github.com/distil-labs/hackathon), which remains a separate reference repository. No starter code has been copied into this repository.
 
@@ -37,4 +44,4 @@ The training workflow follows the official [Distil Labs hackathon starter](https
 
 Compare the untrained base model and trained student on the same held-out tasks, prompt and settings. Measure factual instruction quality, constraint retention, diagram correctness and multi-turn adaptation. Verify both equally quantized models on the actual laptop with networking unavailable. A teacher answer is supervision, not proof of correctness.
 
-Results will be published after measurement; no performance claims are made yet.
+The current measured scores and their limitations are reported above and in training-status.json. Full offline evaluation remains pending.

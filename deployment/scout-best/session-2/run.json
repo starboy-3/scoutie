@@ -1,0 +1,14 @@
+{
+  "kind": "deploy-best-4b-session2",
+  "slm_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "status": "JOB_SUCCESS",
+  "quoted_usd": 5,
+  "reserved_usd": 5,
+  "purpose": "Reconnect best4B to now-running local chat app after original session expired.",
+  "id": "cf539c31-6659-434b-ba18-e869d282efb4",
+  "submitted_at": "2026-11-29T10:27:14.226649Z",
+  "endpoint_status": "running",
+  "endpoint_name": "scout-best-GvAUg7",
+  "fallback_model": null,
+  "api_key_name": "scout-demo"
+}

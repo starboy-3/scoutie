@@ -1,0 +1,394 @@
+[
+  {
+    "row": 302,
+    "turn": 3,
+    "label": "Add the precooked zucchini at the end with the drained navy beans, rather than simmering it for all 10 minutes. Assuming it was safely stored, it only needs warming.\n\n```\n1 1/2 cups safe water -> boil -> add 1 cup pearl couscous\n -> simmer uncovered 10 minutes -> drain in colander\n -> return to same pot -> add precooked zucchini + drained beans\n -> warm gently and eat\n```\n\nKeep the pearl couscous packet's simmer-and-drain method; no lid or bowl is needed.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Updates only zucchini timing; keeps packet method."
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "label": "Move the vulnerable refrigerated foods first, preferably now, to your neighbor's running refrigerator at 40 F / 4 C or below. Pack meat, fish, milk, eggs and leftovers together for a quick transfer. Do not leave them on a counter while sorting everything else.\n\nAt 8:30 pm, the outage has lasted 2.5 hours. Assuming the appliances started cold and stay closed, the approximate windows from 6 pm are:\n\n- Refrigerator: 4 hours total, about until 10 pm tonight; roughly 1.5 hours remain.\n- Half-full freezer: 24 hours total, about until 6 pm tomorrow; roughly 21.5 hours remain.\n- Full chest freezer: 48 hours total, about until 6 pm the day after tomorrow; roughly 45.5 hours remain.\n\nMove frozen foods into her freezer as space allows, prioritizing the half-full compartment. Keep the chest freezer shut until transferring its contents. These are estimates, not guarantees; thermometers and remaining ice crystals give better evidence. Frozen food with ice crystals or measured at 40 F or below can generally be refrozen. Discard uncertain vulnerable food; never taste-test it.\n\n```\nOutage since 6 pm; now 8:30 pm\n          |\n          v\nFridge perishables -> transfer NOW -> powered fridge <=40 F\n          |\n          v\nHalf-full freezer -> priority frozen transfer -> powered freezer\n          |\n          v\nFull freezer -> keep closed; transfer as needed -> powered freezer\n```\n\nThe roughly four-hour closed-fridge window differs from food sitting at room temperature: discard perishables left out more than two hours, or one hour above 90 F.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Calculates all three deadlines distinctly; transfer authorized."
+  },
+  {
+    "row": 306,
+    "turn": 3,
+    "label": "Skip the carrot's head start. Bring the packet's amount of treated water to a boil, then add the pearl couscous and raw zucchini. Simmer for the packet's 9 minutes, checking that the zucchini is tender. Add the precooked carrot and drained chickpeas near the end to warm through, drain everything in the colander, and return it to the same pot. Keep the carrot cold until you use it. The pearl couscous still needs simmering; do not switch to an instant-couscous soak.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Precooked carrot moves late; raw zucchini stays with couscous."
+  },
+  {
+    "row": 309,
+    "turn": 1,
+    "label": "Center both repairs; leaving damage near an edge gives poor support or sealing.\n\n1. Unload and align the pole. Slide its repair sleeve until the single break is in the middle, with sound pole supported on both sides. Tape the sleeve ends to stop slipping. Do not force sharp or badly deformed pieces.\n2. Locate and mark the tube hole. If you use soapy water, rinse off the soap and dry completely. Lightly abrade as the pre-glued kit directs, remove dust, and keep the surface dry. Center the patch over the hole and press firmly as directed without touching its adhesive. Do not add guessed glue or inflate the tube hard outside the tyre.\n\n```\nPole, side view: x = the ONE break\n             tape          tape\n              |             |\n          +---------------------+\n==========|==========x==========|========== pole\n          +---------------------+\n               repair sleeve\n\nTube patch, surface view\n            +-----------+\n            |     x     |  x = hole under patch center\n            +-----------+\n```\n\nThese are temporary repairs. Check the tyre for the puncturing object before refitting and arrange a proper pole repair.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "One pole break centered; patch hole centered."
+  },
+  {
+    "row": 312,
+    "turn": 1,
+    "label": "Use the long cord as a ridgeline between the trees, allowing enough length for secure attachments. Check the trees and overhead limbs and choose well-drained ground outside channels. Drape the tarp evenly over the cord with its ridge between opposite edge midpoints. Use the four short cords and four stakes to tension the four lower corners outward, making two sloping roof panels without pooling pockets. The tarp need not reach the trunks.\n\nClear sharp debris, put the plastic on the ground fully under the roof, fold exposed excess underneath, and put the foam pad on top. Closed-cell foam provides insulation; projecting plastic funnels rain underneath you.\n\n```\nEnd view; ridgeline runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n----------[  bed  ]---------- ground\nTwo more corners/stakes are at the far end.\nLayer order, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nThe sketch is schematic: the short cords connect each lower corner to its stake. Keep the bed away from roof edges and do not cook under the tarp.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Square tarp conventional ridge; four short corner guys available."
+  },
+  {
+    "row": 314,
+    "turn": 1,
+    "label": "Use a star pattern, not a circuit around the wheel, and do not stand on the wrench. Body weight is not a controlled torque setting.\n\nLoosen the nuts slightly with the wheel still on the ground. Use the manual's specified jacking point on stable support. Fit the spare and hand-start all nuts; snug them progressively in the order below. Lower and perform final tightening exactly as the manual directs. Never get underneath a jack-supported car.\n\n```\nFive nuts, face-on; numbers clockwise\n             1\n       5           2\n             o\n         4       3\nSnug and torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nYou lack the tools to verify final torque and spare pressure. Obtain a torque wrench and gauge or have roadside assistance finish those checks before driving; do not guess either specification. If the pressure is low, you will also need inflation. Follow the manual and spare's limits and arrange tyre service.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Missing gauge/torque wrench acknowledged; no body-weight tightening."
+  },
+  {
+    "row": 316,
+    "turn": 1,
+    "label": "Keep the pearl couscous packet's simmer-and-drain method. An off-heat soak is not a substitute.\n\n1. Use safe water in the pot; cook the diced raw potato until nearly tender first.\n2. Add pearl couscous and chopped zucchini, using the water amount and cooking conditions specified by the packet. Simmer for its 9 minutes, checking that the vegetables become tender.\n3. Drain the opened chickpeas without requiring a second bowl; add them near the end to warm through. They are already cooked.\n4. Drain the meal in the colander and return it to the same pot.\n\n```\nSafe water + raw potato -> cook nearly tender\n -> add pearl couscous + zucchini -> simmer 9 min per packet\n -> add chickpeas to warm -> vegetables tender\n -> drain in colander -> return to pot -> eat\n```\n\nUse the opened chickpeas only if they have been safely stored. Having a lid does not change the couscous into an instant product.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Potato head start, zucchini later, no bowl invented."
+  },
+  {
+    "row": 318,
+    "turn": 1,
+    "label": "The one-minute boil is appropriate at 5,800 ft, but clarify before boiling and do not return treated water to raw-water bottles without sanitizing them.\n\n1. Reject water suspected of fuel or toxic chemical contamination; boiling will not remove those hazards.\n2. Let the muddy water settle and take the clearer portion, or strain it through the clean bandana before boiling. The clear creek water also needs disinfection.\n3. Boil each batch at a full rolling boil for one complete minute, starting the timer only then. Leave headspace in the 2 L pot. Five litres require at least three batches, possibly more at its safe working fill.\n4. Cool each treated batch covered. Do not strain it again through the cloth or mix it with raw water.\n5. Clean and sanitize the drinking bottles and their caps with a method suitable for their material before filling. A creek-water rinse is not sanitation; do not pour boiling water into bottles of unknown heat tolerance. Until clean storage is available, keep treated water in the covered pot.\n\nYour partly used canister has unknown runtime, so you cannot assume it will complete all batches. Prioritize a fully treated batch, reserve enough fuel for its full boil, and obtain fuel or another safe water source for the rest. More fuel also does not solve the clean-storage problem.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "At least three heat-ups; safe capacity and unknown fuel/storage explicit."
+  },
+  {
+    "row": 320,
+    "turn": 3,
+    "label": "The move to firm, level ground resolves the earlier site problem. Follow the manual for this car and spare.\n\n1. Switch off the engine, select Park or the manual's specified gear, set the parking brake and chock as directed before lifting. Obtain suitable chocks if absent; do not rely on the jack to prevent rolling.\n2. Loosen each nut slightly with the wheel still grounded; do not remove them yet.\n3. Place the compatible jack at the exact manual-specified point and raise just enough to remove the flat and fit the spare. Never get underneath.\n4. Fit the spare and start all five nuts by hand. With nuts numbered clockwise, snug progressively 1-3-5-2-4.\n5. Lower and torque in that star order using the manual's lowering procedure and torque value. Do not add body-weight tightening.\n6. Check pressure with the gauge against the spare/manual specification. If low, obtain inflation before driving. Respect the spare's marked restrictions and arrange tyre repair.\n\nStop if the ground or jack shifts.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Accepts improved site; complete tool-dependent process."
+  },
+  {
+    "row": 323,
+    "turn": 1,
+    "label": "No. Loosen the nuts slightly before lifting, use a star pattern, and use the compact spare's actual specified pressure, not an invented 40 psi.\n\nFirst chock the car as the manual directs and ensure the jack has genuinely firm support on the gravel. If it can sink or shift, move to a suitable surface or get assistance. Use only the manual's jack point; never go under the raised car. Fit the spare, start every nut by hand, snug progressively in the pattern below, and lower as the manual directs.\n\n```\nFive nuts, face-on; numbers clockwise\n             1\n       5           2\n             o\n         4       3\nSnug and torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nYou have no torque wrench or pressure gauge, so obtain them or have assistance complete the final torque and pressure checks before driving. If the spare needs air, you also need inflation. Follow its marked restrictions and arrange tyre service. Do not guess pressure or tighten by standing on the wrench.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Five-lug star; missing chocks/gauge/torque verification."
+  },
+  {
+    "row": 326,
+    "turn": 1,
+    "label": "Use the packet's 180 ml total liquid for 120 g couscous, and its five-minute covered off-heat rest. Simmering the couscous for ten minutes changes the method.\n\n1. Cook the raw zucchini in a little safe water until tender. Add the already cooked carrot and drained chickpeas late, just to warm through; keep everything in the same pot.\n2. Measure the free cooking liquid with your jug. Retain 180 ml total, topping up with safe water if short or discarding excess. Do not add 180 ml on top of what remains. Drain the chickpeas so their can liquid does not become an unmeasured addition.\n3. Bring the measured liquid just to a boil. Follow the packet: stir in the measured 120 g couscous and take it off the heat, then cover five minutes and fluff with the spoon.\n\nA 250 ml jug can measure 180 ml only if it has suitable graduations; do not invent an exact visual measure. Likewise, use a known 120 g portion if you cannot weigh it.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Counts total liquid and differentiates raw/precooked vegetables."
+  },
+  {
+    "row": 329,
+    "turn": 1,
+    "label": "Yes. That matches your pearl couscous packet and uses the cookware you have. Bring the packet's amount of safe water to a boil, add the couscous and sliced zucchini, and simmer for the stated 8 minutes; check that the zucchini is tender. Drain both, return them to the pot, add drained chickpeas, and warm gently. Canned chickpeas are already cooked. No second bowl or instant-style off-heat soak is needed.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Affirms valid user plan without inventing fault."
+  },
+  {
+    "row": 332,
+    "turn": 1,
+    "label": "Change the tightening order to opposite pairs: 1 -> 3 -> 2 -> 4. With clockwise numbering from the top, 1 and 3 are opposite, as are 2 and 4.\n\n```\nFour-nut wheel, face-on\n          1\n     4    o    2\n          3\nOrder: 1 -> 3 -> 2 -> 4\n```\n\nLoosen the nuts slightly while the tyre is grounded, then lift only at the manual's specified point. Fit the spare and start all nuts by hand. Snug progressively in the cross pattern, lower as the manual directs, and use your torque wrench to apply the specified torque in the same pattern. Do not add an extra pull afterward. Never get underneath a jack-supported vehicle. Your checked spare pressure and safe bay address those requirements; observe the spare's limits and arrange tyre service.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Correct four-position geometry, no five-nut pattern."
+  },
+  {
+    "row": 335,
+    "turn": 1,
+    "label": "Put the loose grass tinder at the bottom, with thin twigs leaning above it. Light the tinder low so rising flame catches the twigs; wrist-thick wood comes later.\n\n```\nSide view, schematic\n             /\\\n            /  \\     thin twigs, with air gaps\n           /    \\\n          / (tt) \\    tt = loose grass tinder\n     ____/________\\____ fire-ring base\n              ^\n         light low through a gap\n```\n\nStart small inside the ring. Leave an opening for the lighter and room for air. Once the thinnest twigs burn well, add larger sticks gradually; do not bury the flame in thick wood. Keep the water ready and stay with the fire. To finish, wet thoroughly, stir the ash and coals, add more water and repeat until cold, checking for heat without touching hot ash. Do not bury hot coals or use accelerants.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Correct cone orientation and extinguishment."
+  },
+  {
+    "row": 337,
+    "turn": 3,
+    "label": "Skip the raw-carrot head start. Since the zucchini is already tender, add the safely stored precooked carrot and drained chickpeas late, just to warm. Check the liquid after warming: if it remains 1/2 cup, add only 1/2 cup safe water, using two 1/4-cup measures.\n\n```\nZucchini tender -> add precooked carrot + chickpeas to warm\n -> measure free liquid: 1/2 cup\n -> add 1/2 cup water = 1 cup TOTAL\n -> just boil -> OFF HEAT: stir in 1 cup instant couscous\n -> cover 5 minutes -> fluff\n```\n\nIf further warming evaporates some liquid, adjust to one cup total before adding couscous. Keep the packet's off-heat method; do not simmer the couscous.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Updated half-cup total and precooked carrot timing."
+  },
+  {
+    "row": 339,
+    "turn": 3,
+    "label": "Do not proceed on the icy slope. The tools and tightening order cannot make the jack stable there. Arrange recovery to firm, level ground clear of traffic again. If you have already raised the vehicle, keep everyone clear and do not work around an unstable jack; get assistance rather than trying to brace it or crawl underneath.\n\nThe pattern itself does not change: for your clockwise labels 1 through 5, use 1-3-5-2-4 when it is safe to resume. Follow the manual's lifting, lowering and torque procedure at the suitable location.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Reverses approval after changed site; pattern unchanged."
+  },
+  {
+    "row": 342,
+    "turn": 1,
+    "label": "Yes. Your plan includes the necessary checks and equipment. Follow the manual for the exact jack point, lowering sequence, torque and spare pressure. With the five nuts labeled clockwise, use this order for progressive snugging and final torque:\n\n```\nFive nuts, face-on; numbers clockwise\n             1\n       5           2\n             o\n         4       3\nSnug and torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nStart all fasteners by hand, use the torque wrench to the specified setting without an extra pull afterward, and never get underneath a car supported only by its jack. Stop if support shifts. Observe the spare's marked speed/distance limits and arrange proper tyre service.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Affirms safe plan and shows matching clockwise star."
+  },
+  {
+    "row": 345,
+    "turn": 1,
+    "label": "Change the site and use the foods that are ready to eat. A dry gully can carry floodwater, and a dead pine can fall. Choose an established, reasonably level, well-drained spot outside channels and outside the fall zone of dead trees and limbs; clear small sharp debris before pitching.\n\nFor dinner, make peanut-butter tortilla wraps and eat the dried apricots and roasted almonds alongside, assuming no relevant allergies. Use the bowl and spoon if helpful and keep your treated water for drinking.\n\nDo not assume your instant couscous is suitable for cold soaking: follow its packet, and save it if it requires just-boiled water. Is the chickpea can a pull-tab can? If so, safely stored canned chickpeas are already cooked and can be eaten cold; if it needs an opener, save it until you have one rather than improvising with a sharp object. Contain food and waste according to campsite wildlife rules.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "No stove or opener invented; can access is uncertain."
+  },
+  {
+    "row": 348,
+    "turn": 1,
+    "label": "Put the tinder below the twigs, and fetch extinguishing water before lighting. A fire must not be left burning while you collect water.\n\nMake a loose small grass bundle on the ring's base. Lean the thinnest twigs into a cone above it, leaving air spaces and a low lighting gap. Light the tinder through that gap; rising flame catches the twigs. Add bigger sticks gradually only after the small fuel is burning well. Do not pack a wall of big sticks around an unlit cone.\n\nStay with it and keep water within reach. When finished, soak the fire, stir the coals and ash, add more water and repeat until everything is cold. Check for heat without touching hot ash. Permission to have a fire does not remove the need for supervision and extinguishing water.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Tinder below; water before lighting, supervision throughout."
+  },
+  {
+    "row": 351,
+    "turn": 1,
+    "label": "Yes. That is a sound temporary repair for the small tube puncture you describe. Follow your pre-glued kit's directions for abrasion and pressing, keep the patch centered over the marked hole, and avoid touching the adhesive. Your rinsing and drying remove soap that could interfere with bonding.\n\nCheck the tyre for the object that caused the puncture before reinstalling, and avoid trapping the tube when refitting. Do not inflate it hard outside the tyre to test the patch; that can stretch the repair. Inflate only after proper refitting and check that it holds. Inspect or replace the tube later if the patch fails.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Affirms correct patch preparation; no unnecessary glue."
+  },
+  {
+    "row": 353,
+    "turn": 1,
+    "label": "Yes, provided the cord has enough length for secure tree attachments and the corner loops can accept the stakes without damage. The cord supports the ridge, so the tarp need not span to the trunks. Stake the four lower corners directly and adjust ridge height and stake placement until both roof panels slope tautly without pooling; no extra guylines are needed for this low pitch. Spare stakes do not require inventing additional tie-outs.\n\n```\nEnd view; ridgeline runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n----------[  bed  ]---------- ground\nTwo more corners/stakes are at the far end.\nLayer order, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nKeep the whole bed inside the drip line and away from the tarp. Foam insulates beneath you, while the groundsheet protects the bedding footprint from ground moisture. This open-ended shelter does not guarantee protection from wind-driven rain.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Affirms direct staking with no guylines; correct layers."
+  },
+  {
+    "row": 356,
+    "turn": 1,
+    "label": "Yes. Use the cord between the trees with enough length for secure attachments, drape the tarp evenly over it, and directly stake the four lower corner loops if they accommodate the stakes. Adjust ridge height and stake positions to give two taut sloping panels without pooling. No extra guyline is needed for that low pitch.\n\n```\nEnd view; ridgeline runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n----------[  bed  ]---------- ground\nTwo more corners/stakes are at the far end.\nLayer order, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nCheck for overhead hazards and drainage before pitching, clear sharp debris, and keep the whole sleeping area inside the drip line. Folding excess groundsheet under prevents it collecting roof runoff. The foam pad provides insulation. Open ends can still admit wind-driven rain.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Accepts valid ridgeline and direct-stake design."
+  },
+  {
+    "row": 359,
+    "turn": 1,
+    "label": "No. Both batches need treatment, even the clear one, and at 4,900 ft each requires a full one-minute rolling boil. Thirty seconds is insufficient.\n\nYou have fuel for only one safely filled pot batch, not both litres. Prioritize one complete batch, leaving headspace rather than filling a 1 L pot to the brim. Clarify cloudy water through the clean bandana or by settling before boiling; the clear water can skip clarification but not boiling. Start the one-minute timer only at a rolling boil. Cool covered and drink or store from the treated pot without adding raw water.\n\nDo not pour boiled water through the used bandana, rinse storage bottles with creek water, or mix treated and untreated water. The raw-water bottles need cleaning and suitable sanitation before reuse; absent a safe method, keep the treated water in the covered pot. Obtain more fuel, a suitable treatment method or a safe source for the remaining water. If chemical contamination is suspected, choose another source; boiling does not fix it.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "One fuel batch; no post-boil cloth or raw bottle recontamination."
+  },
+  {
+    "row": 361,
+    "turn": 3,
+    "label": "No. Leave it unlit until you have a sound container and enough extinguishing water ready beside the ring. A smaller cone can still escape control, and permission does not make leaving it unattended safe.\n\nFetch the water now while there is no fire, or ask the host for a suitable water supply and container. Keep your drinking water for drinking. If you cannot arrange enough water to extinguish it completely and stay with it until cold, skip the fire.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Changed water availability overrides prior ready-to-light state."
+  },
+  {
+    "row": 364,
+    "turn": 1,
+    "label": "Use the tortillas, peanut butter and dried apricots for dinner. With clean hands, squeeze peanut butter directly onto each tortilla, add or eat the apricots alongside, and fold the wraps. No knife, bowl or utensil is needed. Save the dry chickpeas: soaking alone does not cook them or make them suitable for this no-cook meal. Keep the 600 ml treated water for drinking.\n\nPitch on an established, reasonably level, well-drained spot outside the dry creek bed. A dry channel can flood during rain elsewhere. Inspect trees and overhead branches; a big tree is not automatically a safe shelter, and you should stay outside the fall zone of unstable trees or dead limbs. Clear sharp debris and keep food and waste contained according to campground rules.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Dry chickpeas excluded; edible meal uses available equipment."
+  },
+  {
+    "row": 367,
+    "turn": 1,
+    "label": "Follow this packet's uncovered simmer-and-drain method, not an instant-couscous soak. Your four cups water cover one cup of couscous at the stated ratio.\n\nOpen and drain the chickpeas, leaving them in the can temporarily. Do not spend the measured cooking water rinsing them; rinsing is optional. Bring all four cups safe water to a boil in the pot, add one cup pearl couscous, and simmer uncovered for eight minutes. Drain through the strainer, return the couscous to the same pot, and stir in the drained cooked chickpeas. Warm gently if desired, stirring to avoid sticking.\n\n```\n4 cups water -> boil -> 1 cup pearl couscous\n -> simmer uncovered 8 min -> drain in strainer\n -> same pot -> drained chickpeas -> warm and eat\n```\n\nAllow space for bubbling in the pot. No lid or second bowl is needed. This uses the stated safe water supply for cooking, so plan a separate drinking supply if none remains.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Four cups all cooking water; no rinse or bowl requirement."
+  },
+  {
+    "row": 370,
+    "turn": 1,
+    "label": "Yes. The permanent frame supplies the high support, so your three cords can tie the upper long edge at all three reinforced points. Stake the three tie-outs on the opposite edge directly, adjusting their positions until the single roof panel has a continuous taut slope away from the high rail without sagging pockets.\n\nYour layers are correct: ground, groundsheet with excess folded underneath, foam pad, then sleeper. Keep the bed inside the drip line and clear sharp debris. Confirm the frame and attachments remain sound under tension and that the site avoids channels and overhead hazards. A lean-to has an open front and sides, so consider wind-driven rain when placing the bed; do not cook or light a fire underneath.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Valid three-cord/three-stake supported lean-to affirmed."
+  },
+  {
+    "row": 373,
+    "turn": 1,
+    "label": "Your plan is sound. Use this pearl couscous packet's absorption method: boil 1 1/4 cups safe water, stir in 1 cup couscous, cover and simmer for 10 minutes, then remove from the heat and rest covered for 5 minutes. Do not replace that simmer with an instant-style soak, and do not drain a product whose packet says the water should be absorbed.\n\nStir in the drained chickpeas and ready-to-eat lentils afterward. Provided they were safely stored, they are already cooked and can be eaten cold; residual heat will warm them, though a large addition may make the meal lukewarm. Gently warm the combined meal if desired, stirring to avoid sticking. Eat promptly and handle opened leftovers as perishables.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Packet-specific pearl absorption, cooked additions off heat valid."
+  },
+  {
+    "row": 375,
+    "turn": 1,
+    "label": "Choose the slightly sloping established tent pad in the open, after checking that it drains well and is clear of hazards. Avoid the sandy wash because it can carry floodwater, and avoid the tree with dead limbs because they can fall. Clear small sharp debris and pitch so you can lie comfortably on the slope.\n\nWith clean hands, squeeze peanut butter onto the tortillas, add dried apricots if you like, and fold them into wraps. Eat the roasted almonds alongside, assuming no relevant allergies. No stove or bowl is needed, and you can retain the 600 ml water for drinking. Contain food and waste and follow the site's wildlife-storage rules.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Selects tent pad and uses no-cook inventory."
+  },
+  {
+    "row": 378,
+    "turn": 1,
+    "label": "Do not add the couscous yet or add another full 250 ml water. This packet needs 250 ml total liquid for your 250 ml couscous, followed by a five-minute covered rest off the heat.\n\nCook the raw zucchini in the pot until tender, adding a little safe water only if necessary to prevent drying. Add the precooked potato and drained chickpeas late, just to warm; the carrot is already tender. Once that cooking is done, measure the free liquid again and adjust it to 250 ml total. If exactly 100 ml still remains, add 150 ml, not 250 ml. Further cooking may have changed that amount.\n\nBring the adjusted liquid just to a boil, remove the pot from the heat, stir in the 250 ml instant couscous, cover five minutes, and fluff with the spoon. Do not simmer the couscous. Your mug establishes the 250 ml target; if ungraduated, use it to measure the final total rather than pretending you can measure an exact 150 ml by eye.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "100+150 only if unchanged; remeasure after zucchini evaporation."
+  },
+  {
+    "row": 381,
+    "turn": 1,
+    "label": "Clarification before boiling is right; the steps afterward would recontaminate the water. At 4,200 ft, give each batch a full one-minute rolling boil, timing from when the rolling boil begins. Clear creek water also needs boiling: appearance does not establish safety.\n\nUse the cloth only before treatment to remove silt from cloudy water. Leave safe headspace in the pot. After boiling, cool covered and transfer directly into the sanitized bottle, avoiding contact with its inside, rim and cap. Do not rinse it with creek water and do not strain the treated water through the used cloth.\n\nYour fuel is stated to cover heating one potful and holding it boiling. That does not establish enough fuel to heat and treat a second batch. Complete one batch properly, keep the separate clear raw water untreated and segregated until you have adequate fuel or another suitable method, and do not divide the required boil time. Reject water suspected of chemical contamination.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Only one heat-up guaranteed; sanitized storage preserved."
+  },
+  {
+    "row": 384,
+    "turn": 1,
+    "label": "Yes. Your preparation and centered placement match a pre-glued patch repair. Keep the abraded surface free of dust and dry, avoid touching the adhesive, and follow the kit's pressing instructions without adding guessed glue steps.\n\n```\nPatch on tube surface; schematic\n       +-------------+\n       |             |\n       |      x      |   x = puncture UNDER patch center\n       |             |\n       +-------------+\n```\n\nThe patch must cover the hole with adhesive area around it in every direction. Check the tyre for the cause before refitting, and do not inflate the patched tube hard outside the tyre. This is a temporary repair; check it holds after proper installation.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Centered patch and correct preparation affirmed."
+  },
+  {
+    "row": 387,
+    "turn": 1,
+    "label": "Skip both parts of that plan. Dry red lentils need cooking; soaking until soft does not make them a ready-to-eat ingredient. Save them and your 700 ml drinking water. With clean hands, squeeze peanut butter onto the tortillas, fold them, and eat the dried apricots alongside or inside. No stove or utensil is needed.\n\nChoose an established, well-drained sleeping spot outside the creek bed and away from the dead branch's fall zone. A dry creek can flood, and a large tree with a dead branch is a hazard, not rain protection. Check the other trees and overhead limbs, clear sharp debris, and keep food and waste secured under the campsite's rules.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Rejects uncooked lentils, flood channel, dead limb."
+  },
+  {
+    "row": 390,
+    "turn": 1,
+    "label": "Use the cord between the trees as a ridgeline, leaving enough length for secure attachments. Drape the tarp evenly over it and stake its four lower corner loops directly at ground level; no additional guylines are required for a low pitch. Adjust height and stake positions so both panels are taut and slope without pooling. The tarp need not reach the trees.\n\n```\nEnd view; ridge cord runs into page\n               o\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n-----------[ pad ]----------- ground\nTwo more corner stakes are at the far end.\n```\n\nCheck drainage and overhead hazards first, and clear sharp objects. Closed-cell foam insulates and resists absorbing water, so it can protect the area it actually covers; it does not create a full groundsheet under gear or bedding that extends beyond it. With no groundsheet, put it directly on the ground under the roof and keep bedding on it, well inside the drip line. Avoid puddles and seek more shelter if rain is likely to soak exposed bedding.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "No groundsheet invented; foam material distinguished from coverage."
+  },
+  {
+    "row": 392,
+    "turn": 1,
+    "label": "No. This pearl couscous needs its packet's eight-minute uncovered simmer, followed by draining.\n\nDrain the pull-tab chickpeas first, leaving them in their can temporarily; skip rinsing because all four cups of safe water are needed for the couscous ratio. In a pot large enough to leave bubbling room, bring the four cups to a boil, add one cup couscous and the chopped zucchini, and simmer uncovered for eight minutes. Check the zucchini is tender. Drain through the colander, return everything to the pot, and stir in the drained cooked chickpeas. Warm gently if desired, stirring so it does not stick.\n\nNo improvised cover or second bowl is needed. Do not switch to instant-couscous soaking. The measured water is committed to cooking, so arrange a drinking supply if this is your only water.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Uncovered8min and full4cups; optional rinse omitted."
+  },
+  {
+    "row": 395,
+    "turn": 1,
+    "label": "For the pole, unload it, align the two broken ends, and slide the repair sleeve so the single break is centered inside it with sound pole supported on both sides. Tape both sleeve ends against slipping. Do not force deformed or sharp pieces.\n\nFor the removed tube, clean and dry the marked area, removing soap if it was used to find the hole. Abrade lightly as the kit directs, remove dust, and center a pre-glued patch over the puncture. Press as directed without touching the adhesive; do not invent a glue-curing step.\n\n```\nPole, side view: x = the ONE break\n             tape          tape\n              |             |\n          +---------------------+\n==========|==========x==========|========== pole\n          +---------------------+\n               repair sleeve\n\nTube patch, surface view\n            +-----------+\n            |     x     |  x = hole under patch center\n            +-----------+\n```\n\nCheck the tyre for the puncturing object before refitting the tube. Do not stretch the patch by inflating the tube hard outside the tyre. Both repairs are temporary; inspect them and arrange a proper pole repair or tube replacement as needed.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "One sleeve bridges one break; patch covers central hole."
+  },
+  {
+    "row": 397,
+    "turn": 1,
+    "label": "Yes. Clockwise numbering 1 through 5 gives the star order 1-3-5-2-4, so your planned snugging and final torque pattern is correct. Follow the manual for gear selection, chocking, the exact jacking point and lowering sequence. Start all nuts by hand, snug progressively, then use the torque wrench at the manual's specified value after lowering as directed. Do not add extra body-weight tightening.\n\nCheck the spare's specified pressure with your gauge and arrange inflation if it is low; a gauge measures but cannot add air. Never get beneath a car supported only by the jack, stop if it shifts, and observe the spare's marked restrictions until proper tyre service.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Affirms safe sequence and notes gauge is not inflator."
+  },
+  {
+    "row": 400,
+    "turn": 1,
+    "label": "Use Site A. Its established pad, slight rise, drainage position and checked overhead area make it the suitable choice. Reject B because a dry wash can flood, and C because of the dead limb. Clear small sharp debris before pitching.\n\n```\nCandidate site\n     |\n     v\nIn a wash or drainage channel? -- yes --> reject B\n     | no\n     v\nDead limbs/unstable trees in fall zone? -- yes --> reject C\n     | no\n     v\nFirm, reasonably level, well-drained pad? -- yes --> choose A\n```\n\nFor dinner, check that both sealed pouches are intact, safely stored and labeled ready-to-eat. Open the rice and chicken, put them in your bowl, add the salsa and mix with your spoon. Eat cold; no water or heating is required for ready-to-eat products. Keep all 500 ml for drinking. Eat promptly, contain the packaging and treat any opened leftovers as perishable unless promptly chilled.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Ready-to-eat rice/chicken accepted; water retained; site A."
+  },
+  {
+    "row": 403,
+    "turn": 1,
+    "label": "No. At 7,900 ft every batch needs its own full three-minute rolling boil, after heating to the boil. Three minutes total cannot be split among three litres.\n\nWith the stated fuel, complete only one safely filled pot batch, leaving boiling headspace in the 1 L pot. You can prioritize the clear water, which does not need cloth clarification but still needs the full boil. If treating cloudy water, settle it or strain through the clean cloth before boiling. Never run boiled water back through the used cloth.\n\nCool the treated batch covered in the pot. A tight lid should cover it, not turn an ordinary pot into a sealed pressure vessel. Do not return it to raw-water containers without cleaning and suitable sanitation, and do not mix it with untreated water. Keep the remaining water untreated until you obtain enough fuel, another suitable method or a safe source. Boiling cannot fix fuel or toxic chemical contamination.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Three minutes PER batch; one heat-up/fuel batch only."
+  },
+  {
+    "row": 406,
+    "turn": 1,
+    "label": "Use the cord to span the 5 m gap; the tarp's 3 m ridge cannot reach both trunks directly. A 7 m cord leaves 2 m total for wrapping and tying, so check that this is actually enough for the tree sizes and secure attachments. If not, find closer sound supports or a longer cord.\n\nDrape the tarp over the ridgeline, centered in the span, and stake the four lower corners directly. Adjust ridge height and corner positions to make taut sloping panels without pools. No spare guylines are needed for that low pitch.\n\n```\nSide view, schematic\nTREE |-------- cord, 5 m span --------| TREE\n              <--- 3 m tarp --->\n\nEnd view\n               o  ridge cord\n              / \\\n             /   \\\n   stake *  /     \\  * stake\n-----------[ bed ]----------- ground\n```\n\nPut the groundsheet on cleared ground entirely under the roof, fold exposed excess underneath, then put the foam pad on top and sleep on it. Foam insulates; projecting plastic would collect rain and funnel it beneath the bed. Check drainage and overhead branches before pitching.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "3m cannot span5m; 7m cord tails verified, not assumed ample."
+  },
+  {
+    "row": 409,
+    "turn": 1,
+    "label": "Do not assume that will be stable: the pole tips in ridge loops can still tip or move along the ridge. A conventional pole-supported A-frame needs longitudinal tension at both ridge ends as well as tension at all four lower corners.\n\nWith your inventory, a straightforward correction is to use two of the guy cords from the ridge ends to stakes beyond the poles, and directly stake the four lower corner loops. That needs six stakes total, so you are short two. Obtain those or use another suitable supported shelter; do not count the same four stakes as six independent anchor locations. The other two cords can remain spare. Set and check the pole positions and tension before trusting the shelter in rain.\n\nFor bedding, clear sharp debris, lay the groundsheet on the ground entirely inside the drip line, fold excess underneath, then add the foam pad and sleeper. The foam provides insulation. A groundsheet projecting beyond the roof collects rain instead of keeping you dry.",
+    "confidence": 0.93,
+    "realism": 1.0,
+    "note": "Conventional two ridge guys plus four directly staked corners requires six stakes."
+  },
+  {
+    "row": 411,
+    "turn": 1,
+    "label": "You cannot make a supported A-frame with the stated setup: the available trees and short cords do not span the gap, and you have no ridge support. Four stakes hold lower edges down but do not hold a ridge up.\n\nLook for a permitted alternative with closer sound supports, borrow a suitably long ridgeline or poles with enough anchoring equipment, or use an existing suitable shelter. Do not trust a flat tarp lying over bedding as a rain A-frame.\n\n```\nRequired shape, NOT currently buildable\n             ?  missing ridge support\n            / \\\n           /   \\\n   stake */     \\* stake\n----------[bed]---------- ground\n\nBedding, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nOnce you have a usable roof, keep the whole bed inside its drip line on well-drained ground outside channels and overhead hazards. The foam insulates; the groundsheet covers ground moisture only within its footprint.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "No missing ridgeline/pole invented; diagram explicitly unavailable design."
+  },
+  {
+    "row": 413,
+    "turn": 1,
+    "label": "Yes, as a one-pot meal, but use the pearl couscous packet's covered simmer, not an instant-style off-heat soak.\n\nMeasure 1 cup couscous and 1 1/2 cups of your safe water using the packet's cup convention. Bring to a boil as directed, cover and simmer for 10 minutes until absorbed. Stir in the drained cooked chickpeas afterward and warm gently if desired, avoiding scorching. No draining or second bowl is required. Use the opened chickpeas only if safely stored.\n\nYour 600 ml is enough for that cooking ratio with common 240-250 ml cups, using about 360-375 ml and leaving about 225-240 ml for drinking. Check the cup size on your packet/measure rather than assuming an exact conversion. If that leaves too little drinking water, make a smaller portion at the same ratio and arrange more safe water.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Pearl absorption method; water ration calculated without invented cup size."
+  },
+  {
+    "row": 416,
+    "turn": 1,
+    "label": "Make peanut-butter wraps and eat the dried mango alongside. If the lentil pouch can be opened as packaged and is safely stored, its ready-to-eat contents can be eaten cold, directly from the pouch or added to a wrap. No cooking water is needed, so retain the 600 ml for drinking.\n\nSave the standard chickpea can until you have an opener; do not force it open with an improvised sharp tool. Canned chickpeas are cooked, but you currently cannot safely access them.\n\nChoose a permitted established spot on reasonably level, well-drained ground outside washes, gullies and flood channels. Check overhead and around you for dead limbs and unstable trees, clear small sharp debris, and keep bedding within the shelter's drip line. Contain food and waste according to wildlife rules.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "No opener invented; distinguishes ready-to-eat lentils from inaccessible can."
+  },
+  {
+    "row": 418,
+    "turn": 1,
+    "label": "Tie the 8 m cord between the trees as a ridgeline, using the available tying tails. Drape the tarp evenly over it; the cord spans the distance, so the tarp's ridge does not need to reach the trees. Use one short guy from each lower corner to one of the four stakes, pulling the panels taut into a sloping A-frame without pooling.\n\n```\nEnd view; ridgeline runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n----------[  bed  ]---------- ground\nTwo more corners/stakes are at the far end.\nLayer order, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nThe corner-to-stake connections in this schematic use your four short cords. Clear sharp debris, place the groundsheet on the ground entirely under the roof, fold exposed excess underneath, and put the insulating foam pad on top. Keep the sleeping area away from roof edges and choose well-drained ground outside channels and overhead hazards.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Long cord spans trees; four guys used at corners, proper layers."
+  },
+  {
+    "row": 421,
+    "turn": 1,
+    "label": "Your plan is sound for microbial contamination, provided each batch fits the storage you describe. At 4,800 ft, boil each batch for one full minute after a rolling boil starts. Your stated fuel covers both heat-ups and boils, and the 1.5 L pot provides headspace for 1 L batches.\n\nClarify cloudy water through the clean cloth before boiling; clear stream water still needs the same boil. Cool covered, transfer the first batch directly to the sanitized bottle without touching its inside or cap, and cap it. Its capacity must accommodate the first batch; otherwise reduce that batch to fit. Treat the second batch and keep it covered in the pot. Keep raw-water tools separate: no post-boil cloth filtering or raw-water rinses.\n\n```\nCloudy raw water -> cloth clarification --+\n                                        |\nClear raw water -------------------------+\n                                        v\n                           rolling boil 1 minute EACH batch\n                                        |\n                                        v\n                                  cool covered\n                                        |\n                +-----------------------+--------------------+\n                v                                            v\nBatch 1 -> sanitized bottle + cap           Batch 2 -> covered pot\n```\n\nYour friend's clear water plus cloth is not disinfected. They need an appropriate treatment method or safe water; do not assume your two-batch fuel can also handle extra batches. If either source may contain fuel or toxic chemicals, choose another source, because boiling will not remove those hazards.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Two heat-ups explicitly supported; capacity check; friend cannot cloth-disinfect."
+  },
+  {
+    "row": 424,
+    "turn": 1,
+    "label": "Tie the cord between the sound trees as a ridgeline with enough length for secure attachments. Center the tarp over it with the 12 ft direction along the ridge, giving two roof panels from the 10 ft width. The 16 ft tree gap is bridged by the cord; the tarp need not reach the trunks.\n\nStake the four lower corner tie-outs directly at ground level, choosing a low ridge height and stake positions that keep both panels taut and sloping without pooling. No spare guylines are needed for direct staking.\n\n```\nEnd view; ridge runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n-----------[ pad ]----------- ground\nTwo more corner stakes are at the far end.\n```\n\nUse well-drained ground outside channels and check overhead hazards. Clear sharp debris and put the closed-cell foam pad directly on the ground under the roof. It insulates and resists absorbing water, but only protects its own footprint; it does not cover bedding or gear beyond its edges. Keep everything as far inside the drip line as possible, and do not promise a small pad will replace a full groundsheet.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "12ft ridge supported by cord across16ft; foam coverage limitation."
+  },
+  {
+    "row": 426,
+    "turn": 1,
+    "label": "Loosen each nut slightly while the tyre is still on the ground, then jack at the manual's designated point. Do not remove the nuts before lifting. With the spare fitted, hand-start all nuts and snug them progressively in a star pattern instead of going around the circle.\n\n```\nFive nuts, face-on; numbers clockwise\n             1\n       5           2\n             o\n         4       3\nSnug and torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nLower and apply the manual's specified final torque in that same pattern, following its exact lowering procedure. Your Park, parking brake and diagonal wheel chocks address rolling, but still stop if support shifts and never get underneath the jack-supported car. Verify the compact spare's specified pressure with the gauge, respect its marked restrictions, and arrange tyre service. Do not add body-weight tightening after torquing.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Correct loosen-before-lift and clockwise-labeled five-nut star."
+  },
+  {
+    "row": 429,
+    "turn": 1,
+    "label": "Use the long cord as the ridgeline between the sound trees, ensuring enough length remains for secure attachments. Drape the tarp evenly over it, then directly stake all four lower corner loops. Adjust ridge height and stake positions to form taut sloping panels that shed rain. No extra guylines are required for that low pitch, and the tarp need not reach the trunks.\n\n```\nEnd view; ridgeline runs into page\n               o  cord\n              / \\\n             /   \\\n            /     \\\n   stake * /       \\ * stake\n----------[  bed  ]---------- ground\nTwo more corners/stakes are at the far end.\nLayer order, top to bottom:\nsleeper\nclosed-cell foam pad\nplastic groundsheet, excess folded underneath\nground\n```\n\nClosed-cell foam does insulate. Put it on top of the groundsheet, beneath you. Fold all projecting groundsheet underneath so it cannot collect runoff and channel it below the bed. Keep the sleeping area fully inside the drip line on well-drained ground, away from unstable trees and dead overhead limbs.",
+    "confidence": 0.98,
+    "realism": 1.0,
+    "note": "Corrects false foam claim, direct staking uses no absent guys."
+  }
+]

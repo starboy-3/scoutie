@@ -1,0 +1,8 @@
+{
+  "hypothesis": "Natural brief questions with genuinely missing facts improve conditional reasoning and prevent invented resources learned from overspecified synthetic checklists.",
+  "parent_dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "change": "Generation input shape; task/test/judge and student training remain fixed.",
+  "prior_pilot_first_user_word_median": 81.0,
+  "prior_pilot_over65words": 106,
+  "next": "Independent blind review before appending to best reviewed dataset; no replacement of old rows."
+}

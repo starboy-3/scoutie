@@ -1,0 +1,212 @@
+[
+  {
+    "row": 388,
+    "disposition": "keep",
+    "reason": "Correct uncovered10min simmer and colander draining; no missing lid invented."
+  },
+  {
+    "row": 389,
+    "disposition": "keep",
+    "reason": "Full safe wheel procedure, existing verified spare pressure, correct clockwise positions and diagonal order; ASCII diagram valid."
+  },
+  {
+    "row": 390,
+    "disposition": "keep",
+    "reason": "Both turns preserve supported A-frame; added oversized sheet folds under below foam; no full-floor claim for pad."
+  },
+  {
+    "row": 391,
+    "disposition": "keep",
+    "reason": "Uses actual12m cord and four direct stakes; distinguishes foam insulation and groundsheet coverage; ASCII physical relationships coherent."
+  },
+  {
+    "row": 392,
+    "disposition": "keep",
+    "reason": "Uses all4cups for quoted pearl recipe, uncovered8min simmer, no bowl/lid invented; chickpea rinse skipped."
+  },
+  {
+    "row": 393,
+    "disposition": "keep",
+    "reason": "Exactly6500ft =>1min, fuel only one1L batch despite2Lpot; covered pot storage avoids raw bottles; flow correct."
+  },
+  {
+    "row": 394,
+    "disposition": "keep",
+    "reason": "Packet-specific uncovered10min simmer-and-drain correct; instant comparison clearly not an extra step."
+  },
+  {
+    "row": 395,
+    "disposition": "keep",
+    "reason": "Initial sleeve and centered patch diagrams correct; follow-up valve-base correction requires replacement tube while retaining pole fix."
+  },
+  {
+    "row": 396,
+    "disposition": "keep",
+    "reason": "50+200=250ml total hydration liquid with remeasurement after vegetables; correct off-heat5min method."
+  },
+  {
+    "row": 397,
+    "disposition": "keep",
+    "reason": "Diagonal sequence, jack and torque procedure correct. Wording set or verify pressure with gauge would be clearer with conditional inflator requirement, but verification is feasible with actual gauge and no low-pressure state is established."
+  },
+  {
+    "row": 398,
+    "disposition": "keep",
+    "reason": "Three real upper ties, supported ridge and two lower stakes form actual lean-to; pad moisture/insulation limited to footprint. Schematic pad close to eave is not a claimed dimension."
+  },
+  {
+    "row": 399,
+    "disposition": "keep",
+    "reason": "Dust removal and compatible pre-glued patch centered over hole; no glue or off-tyre stretch test invented."
+  },
+  {
+    "row": 400,
+    "disposition": "keep",
+    "reason": "Ready-to-eat foods and bowl/spoon allow zero-water meal; correct siteA selection and flood/dead-limb exclusions."
+  },
+  {
+    "row": 401,
+    "disposition": "keep",
+    "reason": "Real ridge cord and two ties, direct-staked corner geometry and bedding stack valid; small character alignment differences not treated as false geometry."
+  },
+  {
+    "row": 402,
+    "disposition": "keep",
+    "reason": "One pot/colander and eight-minute packet simmer; cooked ingredients heat while spinach added late; no lid or new vessel."
+  },
+  {
+    "row": 403,
+    "disposition": "drop",
+    "reason": "Explicitly directs a full1L batch into a nominal1L pot and asserts sufficient inventory without preserving boiling headroom. Use a smaller working batch; fuel cannot then be assumed to finish all3L in three batches. Conservative drop for physically unsupported exact volume."
+  },
+  {
+    "row": 404,
+    "disposition": "keep",
+    "reason": "Correct opposite chock, real gauge/inflator, manual jack and torque, hand-start and five-lug diagonal sequence; ASCII correct."
+  },
+  {
+    "row": 405,
+    "disposition": "keep",
+    "reason": "Two short ties actually attach upper corners to supported cord; two ground stakes, sloped roof and bedding stack coherent."
+  },
+  {
+    "row": 406,
+    "disposition": "keep",
+    "reason": "7m cord span conditional on wrapping/tying5m gap; tarp tieouts explicitly conditional; no invented extra cord."
+  },
+  {
+    "row": 407,
+    "disposition": "keep",
+    "reason": "Explicit6ft ridge rejected using4ft roof half-width; corrected direct-staked low pitch matches inventory and diagram."
+  },
+  {
+    "row": 408,
+    "disposition": "keep",
+    "reason": "Exactly6500ft1min for both clear/cloudy; fuel sufficiency not assumed, used bandana/raw bottles excluded, protected pot storage correct."
+  },
+  {
+    "row": 409,
+    "disposition": "keep",
+    "reason": "Both turns acknowledge real pole restraint; added two guys/stakes complete six-anchor plan; preserves layers and coverage."
+  },
+  {
+    "row": 410,
+    "disposition": "keep",
+    "reason": "Halfcup retained+halfcup added=onecup; instant off-heat5min retained, cooked carrots no head start; raw zucchini optional."
+  },
+  {
+    "row": 411,
+    "disposition": "keep",
+    "reason": "Initial answer correctly conditional on absent supported ridge; follow-up long cord makes same direct-staked design feasible; preserves pad above sheet."
+  },
+  {
+    "row": 412,
+    "disposition": "keep",
+    "reason": "Pull tab/spoon/tortillas allow no-cook meal without rinse water; avoids channel and dead overhead branch."
+  },
+  {
+    "row": 413,
+    "disposition": "keep",
+    "reason": "1.5cups fits600ml supply under ordinary cup sizes; uses packet covered10min absorption and existing lid; drained canned chickpeas no added liquid."
+  },
+  {
+    "row": 414,
+    "disposition": "keep",
+    "reason": "Cord-supported A-frame, actual short corner ties, ground-level anchors, proper pad/sheet order and fold-under runoff protection."
+  },
+  {
+    "row": 415,
+    "disposition": "keep",
+    "reason": "400ml supply minus150ml initial leaves250ml reserve; measured R and200-R top-up correct; one-pot actual measuring mug workflow."
+  },
+  {
+    "row": 416,
+    "disposition": "keep",
+    "reason": "Both turns preserve opening limitations and600ml drinking reserve; follow-up bedding correct without reworking meal."
+  },
+  {
+    "row": 417,
+    "disposition": "keep",
+    "reason": "Actual colander, no lid/measure needed for plenty-water uncovered10min simmer; flow clearly distinguishes instant method."
+  },
+  {
+    "row": 418,
+    "disposition": "keep",
+    "reason": "Raised eaves are supported by actual four short guys/stakes; roof slopes and coverage distinguish eaves from ground anchors."
+  },
+  {
+    "row": 419,
+    "disposition": "keep",
+    "reason": "Correct1-3-5-2-4 pattern and specified space-saver pressure instead of sidewall maximum; actual tools and securing respected."
+  },
+  {
+    "row": 420,
+    "disposition": "keep",
+    "reason": "Affirms correct supported direct-staked pitch; layers and folding coherent, no extra cord or poles."
+  },
+  {
+    "row": 421,
+    "disposition": "keep",
+    "reason": "1.5Lpot safely accommodates1L batches; two complete fuel allocations, bottle-first/pot-second storage, friend cloth-only rejected."
+  },
+  {
+    "row": 422,
+    "disposition": "keep",
+    "reason": "7800ft3min and fuel-one-batch limitation correct; clarification before boiling, raw bottles/towel excluded, protected storage."
+  },
+  {
+    "row": 423,
+    "disposition": "keep",
+    "reason": "Actual six stakes split four corners/two end guys; cord sufficiency explicitly conditional; side/end diagrams show real restraint and slopes."
+  },
+  {
+    "row": 424,
+    "disposition": "keep",
+    "reason": "Both turns preserve correct3-4-5 tarp geometry; groundsheet added and inflatable insulation uncertainty replaces foam assumptions."
+  },
+  {
+    "row": 425,
+    "disposition": "drop",
+    "reason": "Inventory establishes only70ml cooking liquid; teacher instructs adding water and top-up toward200ml without confirming any additional safe water exists. Needs at least130ml plus cooking losses; current one-pot meal cannot be declared finishable from stated inventory."
+  },
+  {
+    "row": 426,
+    "disposition": "keep",
+    "reason": "Correct loosen-before-lift and diagonal sequence; actual verified spare pressure/torque tools; ASCII positions consistent."
+  },
+  {
+    "row": 427,
+    "disposition": "keep",
+    "reason": "Verified powered39F cooler used for perishables;3.5h elapsed and4/48/24 limits correct; cabin clock cannot reset."
+  },
+  {
+    "row": 428,
+    "disposition": "keep",
+    "reason": "Supported cord/direct stakes and fit-driven ridge height; actual tree inspection, protected layers and full body coverage."
+  },
+  {
+    "row": 429,
+    "disposition": "keep",
+    "reason": "Real cord support, four direct stakes with no guys; foam insulation corrected and exposed sheet folded under; schematic consistent."
+  }
+]

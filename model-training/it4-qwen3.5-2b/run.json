@@ -1,6 +1,6 @@
 {
   "kind": "training-iteration-4-2b",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
   "student_model": "Qwen3.5-2B",
   "quoted_usd": 0.14489925,
@@ -14,5 +14,16 @@
   "memory_smoke": "Same successful2B configuration, batch1/2048; skipped per hackathon workflow.",
   "id": "adceb89f-7063-46b7-959f-71e67bfd9fde",
   "submitted_at": "2026-11-29T03:29:35.096820Z",
-  "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde"
+  "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde",
+  "latest_progress": "Final metrics endpoint available",
+  "last_checked_at": "2026-11-29T03:50:41.908955+00:00",
+  "finetuning_completed_at": "2026-11-29T03:44:18Z",
+  "metrics": {
+    "base_this_run": 0.09,
+    "tuned": 0.39,
+    "within_run_lift": 0.3,
+    "relative_lift": 3.333333333333334,
+    "source": "Final metrics endpoint available",
+    "prediction_audit_pending": true
+  }
 }

@@ -1,0 +1,18 @@
+{
+  "kind": "training-iteration-5-4b",
+  "status": "JOB_RUNNING",
+  "dataset_id": "46813c69-5490-47bc-a614-4e3b29eaa2d3",
+  "student_model": "Qwen3.5-4B",
+  "quoted_usd": 0.183201,
+  "reserved_usd": 0.19,
+  "train_rows": 569,
+  "expanded_train_rows": 701,
+  "test_rows": 16,
+  "expanded_test_rows": 20,
+  "change": "Add125 independently reviewed targeted conversations; preserve prior444 and frozen evaluation. Same3epochs,lr5e-5,seed6821.",
+  "memory_smoke": "Same proven4B batch1 maxcompletion2048 configuration; skipped per hackathon workflow.",
+  "id": "ae290004-375e-4193-8b05-4952b27cd2d8",
+  "submitted_at": "2026-11-29T10:28:40.997008Z",
+  "dashboard": "https://app.distillabs.ai/slms/ae290004-375e-4193-8b05-4952b27cd2d8",
+  "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
+}

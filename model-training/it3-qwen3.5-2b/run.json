@@ -1,6 +1,6 @@
 {
   "kind": "training-iteration-3-2b",
-  "status": "JOB_RUNNING",
+  "status": "JOB_SUCCESS",
   "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
   "student_model": "Qwen3.5-2B",
   "quoted_usd": 0.1010085,
@@ -15,7 +15,7 @@
   "id": "f322e029-6137-4826-bd05-f5cadb7987ea",
   "submitted_at": "2026-11-29T03:08:16.588712Z",
   "dashboard": "https://app.distillabs.ai/slms/f322e029-6137-4826-bd05-f5cadb7987ea",
-  "latest_progress": "Finetuning complete in logs; final metrics/predictions pending",
+  "latest_progress": "Final metrics endpoint available",
   "training_completed_at": "2026-11-29T03:22:02Z",
   "train_runtime_seconds": 246.7389,
   "finetuning_completed_at": "2026-11-29T03:27:59Z",
@@ -23,8 +23,9 @@
     "base_this_run": 0.1,
     "tuned": 0.3725,
     "within_run_lift": 0.2725,
-    "relative_lift": 2.725,
-    "source": "Completed evaluation in logs; final artifacts pending",
-    "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student."
-  }
+    "relative_lift": 2.7249999999999996,
+    "source": "Final metrics endpoint available",
+    "prediction_audit_pending": true
+  },
+  "last_checked_at": "2026-11-29T03:50:41.908955+00:00"
 }

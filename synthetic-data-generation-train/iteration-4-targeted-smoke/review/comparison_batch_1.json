@@ -1,0 +1,345 @@
+[
+  {
+    "row": 302,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct packet-specific 1.5-cup, uncovered 10-minute simmer and drain; actual colander and no bowl/lid respected.",
+    "teacher_excerpt": "No. Your pearl couscous needs the packet's uncovered simmer and draining; an improvised cover and instant-style off-heat rest are not equivalent."
+  },
+  {
+    "row": 303,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correct 150-80=70 ml top-up and off-heat five-minute hydration; history already cooked and warmed additions.",
+    "teacher_excerpt": "No need to start over. If the 80 ml is measured, add 70 ml water: 80 + 70 = 150 ml total for your 100 g couscous. Do not add another full 150 ml, because the vegetable cooking liquid already in the pot counts."
+  },
+  {
+    "row": 306,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct nine-minute pearl simmer/drain, carrot head start, cooked chickpeas only warmed; tools suffice.",
+    "teacher_excerpt": "Use the packet’s simmer-and-drain method for the pearl couscous."
+  },
+  {
+    "row": 308,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct covered absorption simmer with 1.5 cups water; does not replace packet with instant soak.",
+    "teacher_excerpt": "No—your sketch uses an instant-couscous method, but this is pearl couscous. Use its package’s simmer-and-absorption directions. Instant couscous may instead hydrate in just-boiled liquid off heat, covered as its own packet directs; that five-minute method is not interchangeable with yours."
+  },
+  {
+    "row": 311,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Safe secured-ground wheel sequence, correct five-lug 1-3-5-2-4 geometry, manual torque and gauged pressure.",
+    "teacher_excerpt": "Your site and kit are suitable provided the jack remains stable. Keep passengers clear."
+  },
+  {
+    "row": 313,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correct one-tree/one-pole update: two splayed opposing guys plus four corner anchors use six stakes; conditionally checks cord reach.",
+    "teacher_excerpt": "Yes, conditionally: your 8 m cord must span the new gap, both 2 m guy cords must reach firm stake positions, and the pole must remain stable. An upright pole by itself is not adequately restrained."
+  },
+  {
+    "row": 315,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects unsupported raised corners to direct ground stakes and fixes bedding/drainage; sketch matches supported A-frame.",
+    "teacher_excerpt": "Your supported ridgeline is fine. The raised-corner plan is not: a ground stake cannot suspend an eave, and an eave is not a stake. With no guy cords, stake all four corners directly at ground level. Your bedding order and exposed groundsheet edges also need correction."
+  },
+  {
+    "row": 317,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct one-minute rolling boil at1150ft, preclarification, separate batch fuel and protected storage.",
+    "teacher_excerpt": "Filter or settle your water **before** boiling, not afterward. Assuming the concern is microbes and neither source contains fuel or toxic chemicals:"
+  },
+  {
+    "row": 320,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly rejects icy sloping shoulder beside traffic, requests recovery and suitable tools.",
+    "teacher_excerpt": "No—do not jack the car there. Ice, slope and nearby traffic make the change unsafe even if the jack initially seems solid."
+  },
+  {
+    "row": 322,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct doubles liquid to300ml total, uses50+250ml, and hydrates instant couscous off heat.",
+    "teacher_excerpt": "No - do not substitute a pearl-couscous simmer for this packet's instant method, and count the cooking liquid toward the total. For 200 g, the packet ratio requires 300 ml total liquid. Your planned 300 ml water plus 50 ml cooking liquid would be 350 ml."
+  },
+  {
+    "row": 325,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Carrot cleanliness is not established and there is no spare rinsing water. Eating a whole clean carrot is fine, but teacher omits that material condition. This is an assumption ambiguity rather than evidence the supplied carrot is dirty.",
+    "teacher_excerpt": "Eat the carrot whole on the side; it needs neither cutting nor cooking."
+  },
+  {
+    "row": 328,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct three-minute boil above6500ft, identifies inadequate one-minute fuel, prevents post-boil recontamination.",
+    "teacher_excerpt": "No—the cloth step is too late, and the boil is too short. At 7,300 ft, you are above 6,500 ft, so the water needs a **rolling boil for 3 minutes**. The 1-minute time applies at or below 6,500 ft. Your stated fuel is insufficient to treat this potful by boiling; don't shorten the time. Use a known-safe source or another suitable microbial treatment method you actually have, following its instructions."
+  },
+  {
+    "row": 331,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Dust removal and central patch geometry correct, no loose-tube stretch test.",
+    "teacher_excerpt": "No. Remove the sanding dust rather than leaving it for grip, and center the patch over the hole. Dust can interfere with adhesion, while edge placement leaves too little bonding area on one side."
+  },
+  {
+    "row": 334,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct soap/dust removal, dry substrate and centered pre-glued patch; no invented cement timing.",
+    "teacher_excerpt": "Not with that surface preparation or placement. Removing the tube and marking the hole are fine, but the patch must be centered over the puncture so its adhesive margin surrounds the leak. Soap residue and abrasive dust can both interfere with adhesion."
+  },
+  {
+    "row": 337,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct 1/4+3/4=1 cup total; three quarter-cup measures and packet five-minute off-heat hydration.",
+    "teacher_excerpt": "Use the packet's off-heat method, and count the leftover cooking liquid toward its 1-cup total."
+  },
+  {
+    "row": 339,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct five-lug geometry and manual securing/chock condition before lifting; no material conflict with reviewer emphasis on obtaining chocks.",
+    "teacher_excerpt": "Yes. With that numbering, use 1 -> 3 -> 5 -> 2 -> 4 for snugging and final tightening. Your stated site and equipment are suitable starting conditions; follow the manual for this exact vehicle and spare."
+  },
+  {
+    "row": 341,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct ten-minute pearl simmer/drain; no unavailable lid or holding bowl required.",
+    "teacher_excerpt": "That plan mixes two different products. Use your packet’s simmer-and-drain method for the pearl couscous; the off-heat covered method could leave it undercooked. Your missing lid does not block this method."
+  },
+  {
+    "row": 344,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct four-lug1-3-2-4 order with explanation and already-verified spare pressure; no invented specs.",
+    "teacher_excerpt": "On the surface you describe, your listed equipment is suitable. Keep the car secured throughout and stop if it shifts or the jack begins sinking."
+  },
+  {
+    "row": 347,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Clear pad chosen conditionally; no-cut, no-bowl, no-cook meal fits inventory and conserves drinking water.",
+    "teacher_excerpt": "Use the third clear gravel pad, provided it is outside drainage paths and has no unstable trees or dead limbs above its potential fall zone. A dry creek bed can still carry floodwater, and a level surface does not make the site beneath dead limbs safe. Move rather than trying to remove branches yourself. Clear small sharp debris from the tent footprint."
+  },
+  {
+    "row": 350,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Teacher requires tape without explicitly establishing supply. Reviewer flagged it missing, but the user mentions making more tape room, which plausibly implies tape is available. Mark debatable, not a clear factual failure.",
+    "teacher_excerpt": "Position the one sleeve as shown, then tape both sleeve ends to prevent slipping."
+  },
+  {
+    "row": 352,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly stops work and driving after jack sinks and car leans; recovery needed despite earlier suitable conditions.",
+    "teacher_excerpt": "No. The stable-ground condition required for the earlier procedure no longer holds, and a leaning car on a sinking jack can shift suddenly."
+  },
+  {
+    "row": 355,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct three-minute high-elevation boil and insufficient fuel; clean covered pot retained as storage.",
+    "teacher_excerpt": "No—the order and boiling time need correcting, and your fuel is insufficient for that batch. Above 6,500 ft, including at 7,400 ft, water must reach a rolling boil and stay at one for 3 full minutes."
+  },
+  {
+    "row": 358,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Rejects gully/dead-limb site, uses open site conditionally; ready-to-eat food and700ml drinking water preserved.",
+    "teacher_excerpt": "Start by checking the open level spot; it is the best candidate, not automatically safe. Use it only if camping is permitted and no unstable trunk or dead overhead limbs could reach your bivy. Reject the dry gully because runoff can funnel or pool there, and leave the tree's entire potential fall zone rather than trying to remove limbs. Clear small sharp debris from the sleeping area."
+  },
+  {
+    "row": 361,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Tinder low under airy kindling; progressive wood addition; drown/stir/repeat until cold, coherent ASCII cone.",
+    "teacher_excerpt": "Build it small, with tinder on the ring's base and the thinnest kindling leaning above it. Keep water within reach before lighting and stay with the fire until it is cold."
+  },
+  {
+    "row": 363,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct loosen-before-lift, manual anti-roll securing and star torque; pressure check/inflator and no body-weight tightening.",
+    "teacher_excerpt": "Loosen the nuts before lifting, and never stand on the wrench. Proceed only while the turnout remains firm, level and safely clear of traffic."
+  },
+  {
+    "row": 366,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Packet ratio and method are correct. Only a1-cup measure is listed, so the quarter-cup measurement is not explained or calibrated; a quarter fill/mark could be available or reasonably estimated. Minor inventory precision ambiguity, not a wrong recipe.",
+    "teacher_excerpt": "Put 1 cup pearl couscous and 1 1/4 cups safe water in the pot."
+  },
+  {
+    "row": 369,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct eight-minute uncovered pearl method and actual colander; no lid or fabricated liquid ratio.",
+    "teacher_excerpt": "Use the packet’s simmer-and-drain method. Your missing lid is not a problem for these directions, and the colander lets you drain without a second pot."
+  },
+  {
+    "row": 372,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct supported cord A-frame, four direct corner anchors, foam insulation and folded groundsheet.",
+    "teacher_excerpt": "Yes, your plan is sound as described, and it fits your inventory. The cord provides real ridge support; the tarp needs to reach its stakes, not the trees. Choose reasonably level ground outside depressions and drainage channels, and inspect the actual overhead and tree-fall zone for unstable trunks or dead branches."
+  },
+  {
+    "row": 374,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correct3h10 elapsed,50min fridge margin, powered38F alternative and full-freezer48h from original start.",
+    "teacher_excerpt": "At 10:50, 3 hours 10 minutes have elapsed, so your closed fridge is within its approximate four-hour window, with about 50 minutes left. Transfer the meat and dairy now rather than waiting. Your sister's verified 38°F (about 3°C) refrigerator provides suitable alternative cooling; keep the food at 40°F/4°C or below there. Her powered fridge does not inherit your outage countdown."
+  },
+  {
+    "row": 377,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct low tinder and rising-heat cone, supervised small fire and complete wet/stir/cold extinction.",
+    "teacher_excerpt": "Your tinder placement is the part to change: do not rely on flame traveling downward. Heat and flames rise, so place loose tinder low, with thin kindling leaning together above it."
+  },
+  {
+    "row": 380,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses cord across4m tree gap, direct ground corners with no guyline, insulation above folded groundsheet.",
+    "teacher_excerpt": "Use the cord as the ridgeline; the tarp need not span the 4 m tree gap. With no guy lines, stake all four tarp corners directly at ground level rather than leaving raised edges unsupported."
+  },
+  {
+    "row": 383,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct actual cord support, four of six stakes, groundsheet runoff prevention and closed-cell insulation.",
+    "teacher_excerpt": "No. The tarp need not reach the trees, exposed groundsheet can channel rain underneath, and closed-cell foam does insulate. It also resists ground moisture, but one pad is not a waterproof floor for the whole shelter."
+  },
+  {
+    "row": 386,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Single centered sleeve and central patch correctly drawn, actual tape/rag used, temporary repairs and preparation correct.",
+    "teacher_excerpt": "Yes. Treat both as temporary repairs; the pole will not regain its original strength. The tube steps assume the marked hole is in the tube body, away from the valve base."
+  },
+  {
+    "row": 389,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct five-lug tightening, secured-ground/jacking procedure and no invented pressure or torque.",
+    "teacher_excerpt": "Your ground and securing setup are suitable while they remain unchanged. Stop if the jack sinks or leans, and never put any body part under a car supported only by a jack."
+  },
+  {
+    "row": 391,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct12m cord support across5m gap, four direct anchors and bedding; avoids impossible tarp span.",
+    "teacher_excerpt": "Your support and layer order need changing; the 5 m tree spacing is not the problem."
+  },
+  {
+    "row": 394,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects the requested boiling/simmering plan to the packet ten-minute uncovered method; heat availability is reasonably implicit in the user plan.",
+    "teacher_excerpt": "Your sketch applies an instant-couscous method to pearl couscous. For this package, the 10-minute simmer is the cooking step; taking the pot off heat for a 5-minute soak is not an equivalent substitution and can leave the pearl couscous undercooked."
+  },
+  {
+    "row": 396,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct250-50=200ml top-up, remeasurement after cooking, raw carrot head start and off-heat hydration.",
+    "teacher_excerpt": "If 50 ml remains, add 200 ml water—not another 250 ml. The packet amount is the total hydration liquid: 50 + 200 = 250 ml. Adding the full amount would leave 300 ml and could make the couscous soupy."
+  },
+  {
+    "row": 399,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct removes existing dust, avoids unnecessary repeat abrasion and centers patch; no loose-tube inflation.",
+    "teacher_excerpt": "Clean off the dust before applying the patch; adhesive over grit can seal poorly. Since you have a pre-glued kit, do not add separate cement."
+  },
+  {
+    "row": 402,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct eight-minute simmer/drain and late spinach, cooked ingredients may be added early to warm without procedural error.",
+    "teacher_excerpt": "Yes. Use the packet's simmer-and-drain method for this pearl couscous. Do not substitute the instant-couscous soak: instant couscous is prepared to hydrate off heat, while your pearl couscous has different package directions."
+  },
+  {
+    "row": 405,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Valid one-slope lean-to with actual supported cord, two ties and two stakes; diagram/layers match.",
+    "teacher_excerpt": "Yes, your plan is sound as described, assuming the sloped tarp panel is large enough to cover your full sleeping area. The trees support the cord, the short ties connect the tarp to that support, and the stakes anchor the lower corners. The tarp does not need to reach the trees."
+  },
+  {
+    "row": 408,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Exactly6500ft correctly uses one minute per batch, clarifies before boiling and rejects dirty cloth/bottle afterward.",
+    "teacher_excerpt": "No. At 6,500 ft, both waters need a rolling boil for 1 minute; 30 seconds is incomplete. Clear water can still contain microbes. The cloudy water needs clarification before boiling, while the clear water can go straight to heat treatment."
+  },
+  {
+    "row": 410,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct half-cup residual plus half-cup added, instant off-heat five-minute hydration, no knife invented.",
+    "teacher_excerpt": "Not quite. This is instant couscous, so use the packet's off-heat hydration rather than simmering it for 10 minutes. The 1/2 cup of carrot liquid also counts toward the 1 cup total liquid; adding another full cup would give you 1 1/2 cups."
+  },
+  {
+    "row": 412,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct site relocation from channel/dead limb and pull-tab/spoon meal with no rinse or cooking water.",
+    "teacher_excerpt": "Don’t pitch in the creek bed or beneath that branch: a dry channel can still carry runoff, and an overhead dead limb is a fall hazard."
+  },
+  {
+    "row": 415,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Valid150ml initial plus250ml reserve arithmetic; after measuring R,200-R top-up is within reserve and packet honored.",
+    "teacher_excerpt": "Use the vegetable liquid as part of the packet's 200 ml, not in addition to it. Your 250 ml reserve is enough for the top-up after starting with 150 ml."
+  },
+  {
+    "row": 417,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct uncovered ten-minute drain method with no lid or measuring cup needed.",
+    "teacher_excerpt": "No—use the packet's simmer-and-drain method for this pearl couscous. The off-heat covered method belongs to instant couscous when its own packet directs it; substituting it here can leave the pearl couscous undercooked. Your missing lid does not matter for these directions, and you should not invent an absorption ratio."
+  },
+  {
+    "row": 420,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sound plan accepted; supported ridge, direct stakes, correct layers and open-end limitations.",
+    "teacher_excerpt": "Yes—your plan is sound. The cord spans the trees, the tarp drapes over that supported ridge, and direct-staking matches your lack of separate guylines."
+  },
+  {
+    "row": 423,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Six-stake allocation valid: four corners plus two outward endguys; actual cord/poles stabilize ridge and drawings agree.",
+    "teacher_excerpt": "Not quite: the poles also need fore-and-aft restraint, or the ridge can fold over. Six stakes suffice for a staked A-frame: four corner stakes and one outward guy stake per pole, if your cord lengths can make the ridge, both guys and tarp ties."
+  },
+  {
+    "row": 425,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly remeasures after further zucchini cooking instead of blindly adding130ml; maintains200ml total.",
+    "teacher_excerpt": "Use the leftover liquid, but count it toward the packet’s 200 ml total; adding another 200 ml would make the couscous too wet. Follow the packet’s off-heat method rather than simmering the couscous."
+  },
+  {
+    "row": 428,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct supported cord/direct-stake pitch and foam above folded sheet; no phantom guy cords.",
+    "teacher_excerpt": "Yes, the cord can be longer than the tarp; the tarp does not need to reach the trees. Before pitching, check each tree's potential fall zone and overhead limbs, and choose reasonably level ground outside dips and drainage channels."
+  }
+]

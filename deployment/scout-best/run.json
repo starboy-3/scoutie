@@ -1,0 +1,12 @@
+{
+  "kind": "deploy-best-4b",
+  "slm_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "status": "JOB_SUCCESS",
+  "quoted_usd": 5,
+  "reserved_usd": 5,
+  "purpose": "User-authorized working iMessage-style app using best absolute-lift student. Cloud deployment lifetime6h/1h idle; verify primary replies and stop app calls when unavailable.",
+  "id": "6292ed32-5636-4c41-9c6f-ded52f015b3e",
+  "submitted_at": "2026-11-29T04:04:43.396229Z",
+  "endpoint_status": "stopped",
+  "note": "Session expired during interrupted localhost approval; never connected to app. Original$5 retained in budget."
+}

@@ -1,0 +1,16 @@
+{
+  "conversation_topic_keyword_counts_not_semantic_audit": {
+    "cooking": 32,
+    "outage": 5,
+    "repair": 11,
+    "shelter": 39,
+    "roadside": 17,
+    "water": 16,
+    "mixed/other": 5,
+    "fire": 3
+  },
+  "new_conversations": 128,
+  "assistant_turns": 146,
+  "max_answer_characters": 1798,
+  "diagram_format_flags": []
+}

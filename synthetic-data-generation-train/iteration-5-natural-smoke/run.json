@@ -1,0 +1,13 @@
+{
+  "kind": "iteration-5-natural-data-smoke",
+  "status": "JOB_NOT_STARTED",
+  "parent_dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "target_new_rows": 128,
+  "quoted_usd": 10.693824,
+  "reserved_usd": 10.7,
+  "change": "Natural brief requests and consequential missing facts, with matched sufficient-inventory cases. Frozen task/test/judge.",
+  "inputs": "synthetic-data-generation-train/iteration-5-natural-smoke/input",
+  "id": "0db39bb2-24de-48ce-b0c6-38382d91d630",
+  "submitted_at": "2026-11-29T04:01:32.787163Z",
+  "dashboard": "https://app.distillabs.ai/datasets/0db39bb2-24de-48ce-b0c6-38382d91d630"
+}

@@ -3,11 +3,11 @@
   "teacher": "zai.glm-5.3-low-thinking",
   "training_started": true,
   "active_scope": "Offline practical instruction with text diagrams; navigation excluded",
-  "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
+  "runtime": "Verified local browser app with Distil cloud inference; fully offline inference not yet verified",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 61.14,
-    "platform_balance_last_seen_usd": 199.74761,
+    "reserved_usd": 82.18,
+    "platform_balance_last_seen_usd": 199.2557945,
     "posted_debits_verified": false,
     "cap_confirmed": "User reconfirmed200 hard cap"
   },
@@ -443,7 +443,7 @@
     },
     {
       "kind": "training-iteration-3-2b",
-      "status": "JOB_RUNNING",
+      "status": "JOB_SUCCESS",
       "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
       "student_model": "Qwen3.5-2B",
       "quoted_usd": 0.1010085,
@@ -458,7 +458,7 @@
       "id": "f322e029-6137-4826-bd05-f5cadb7987ea",
       "submitted_at": "2026-11-29T03:08:16.588712Z",
       "dashboard": "https://app.distillabs.ai/slms/f322e029-6137-4826-bd05-f5cadb7987ea",
-      "latest_progress": "Finetuning complete in logs; final metrics/predictions pending",
+      "latest_progress": "Final metrics endpoint available",
       "training_completed_at": "2026-11-29T03:22:02Z",
       "train_runtime_seconds": 246.7389,
       "finetuning_completed_at": "2026-11-29T03:27:59Z",
@@ -466,14 +466,15 @@
         "base_this_run": 0.1,
         "tuned": 0.3725,
         "within_run_lift": 0.2725,
-        "relative_lift": 2.725,
-        "source": "Completed evaluation in logs; final artifacts pending",
-        "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student."
-      }
+        "relative_lift": 2.7249999999999996,
+        "source": "Final metrics endpoint available",
+        "prediction_audit_pending": true
+      },
+      "last_checked_at": "2026-11-29T03:50:41.908955+00:00"
     },
     {
       "kind": "iteration-4-targeted-data-smoke",
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "parent_dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
       "target_new_rows": 128,
       "quoted_usd": 10.996176,
@@ -482,11 +483,18 @@
       "inputs": "synthetic-data-generation-train/iteration-4-targeted-smoke/input",
       "id": "739244ea-a97c-469e-8dde-162081688a25",
       "submitted_at": "2026-11-29T03:24:31.548842Z",
-      "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25"
+      "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25",
+      "latest_progress": "125 approved conversations added to iteration5",
+      "last_checked_at": "2026-11-29T03:50:41.908955+00:00",
+      "generation_completed_at": "2026-11-29T03:48:13Z",
+      "generated_new_rows_last_seen": 128,
+      "new_conversations": 128,
+      "new_assistant_turns": 146,
+      "review_status": "Three blind reviews and root adjudication complete; 125 retained, 3 excluded"
     },
     {
       "kind": "training-iteration-4-4b",
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
       "student_model": "Qwen3.5-4B",
       "quoted_usd": 0.14489925,
@@ -499,11 +507,23 @@
       "memory_smoke": "Same previously successful batch1/2048 nonthinking4B setup; memory smoke skipped per hackathon workflow.",
       "id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
       "submitted_at": "2026-11-29T03:28:23.092495Z",
-      "dashboard": "https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff"
+      "dashboard": "https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff",
+      "latest_progress": "Dashboard and final metrics confirmed; all20 predictions manually audited",
+      "last_checked_at": "2026-11-29T03:50:41.908955+00:00",
+      "finetuning_completed_at": "2026-11-29T03:48:30Z",
+      "metrics": {
+        "base_this_run": 0.43,
+        "tuned": 0.86,
+        "within_run_lift": 0.43,
+        "relative_lift": 1.0,
+        "source": "Final metrics endpoint and dashboard",
+        "prediction_audit_pending": false
+      },
+      "audit": "output/review-summary.json"
     },
     {
       "kind": "training-iteration-4-2b",
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
       "student_model": "Qwen3.5-2B",
       "quoted_usd": 0.14489925,
@@ -517,7 +537,101 @@
       "memory_smoke": "Same successful2B configuration, batch1/2048; skipped per hackathon workflow.",
       "id": "adceb89f-7063-46b7-959f-71e67bfd9fde",
       "submitted_at": "2026-11-29T03:29:35.096820Z",
-      "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde"
+      "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde",
+      "latest_progress": "Final metrics endpoint available",
+      "last_checked_at": "2026-11-29T03:50:41.908955+00:00",
+      "finetuning_completed_at": "2026-11-29T03:44:18Z",
+      "metrics": {
+        "base_this_run": 0.09,
+        "tuned": 0.39,
+        "within_run_lift": 0.3,
+        "relative_lift": 3.333333333333334,
+        "source": "Final metrics endpoint available",
+        "prediction_audit_pending": true
+      }
+    },
+    {
+      "kind": "it4-seed-7821",
+      "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+      "status": "JOB_SUCCESS",
+      "change": {
+        "random_seed": 7821
+      },
+      "quoted_usd": 0.14489925,
+      "reserved_usd": 0.15,
+      "train_rows": 444,
+      "expanded_train_rows": 558,
+      "test_rows": 16,
+      "expanded_test_rows": 20,
+      "purpose": "Estimate repeat variability for small tuned-score gain0.85 to0.86; keep all runs and compare factual/diagram errors, not only maximum lift.",
+      "id": "40814135-a154-4fbc-bc5c-d6e514bfd457",
+      "submitted_at": "2026-11-29T03:55:04.242867Z",
+      "dashboard": "https://app.distillabs.ai/slms/40814135-a154-4fbc-bc5c-d6e514bfd457",
+      "metrics": {
+        "base_this_run": 0.4625,
+        "tuned": 0.7675,
+        "within_run_lift": 0.305,
+        "source": "Final metrics endpoint"
+      },
+      "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
+    },
+    {
+      "kind": "iteration-5-natural-data-smoke",
+      "status": "JOB_SUCCESS",
+      "parent_dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+      "target_new_rows": 128,
+      "quoted_usd": 10.693824,
+      "reserved_usd": 10.7,
+      "change": "Natural brief requests and consequential missing facts, with matched sufficient-inventory cases. Frozen task/test/judge.",
+      "inputs": "synthetic-data-generation-train/iteration-5-natural-smoke/input",
+      "id": "0db39bb2-24de-48ce-b0c6-38382d91d630",
+      "submitted_at": "2026-11-29T04:01:32.787163Z",
+      "dashboard": "https://app.distillabs.ai/datasets/0db39bb2-24de-48ce-b0c6-38382d91d630",
+      "review_status": "Not downloaded or reviewed; not used in training"
+    },
+    {
+      "kind": "deploy-best-4b",
+      "slm_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+      "status": "JOB_SUCCESS",
+      "quoted_usd": 5,
+      "reserved_usd": 5,
+      "purpose": "User-authorized working iMessage-style app using best absolute-lift student. Cloud deployment lifetime6h/1h idle; verify primary replies and stop app calls when unavailable.",
+      "id": "6292ed32-5636-4c41-9c6f-ded52f015b3e",
+      "submitted_at": "2026-11-29T04:04:43.396229Z",
+      "endpoint_status": "stopped",
+      "note": "Session expired during interrupted localhost approval; never connected to app. Original$5 retained in budget."
+    },
+    {
+      "kind": "deploy-best-4b-session2",
+      "slm_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+      "status": "JOB_SUCCESS",
+      "quoted_usd": 5,
+      "reserved_usd": 5,
+      "purpose": "Reconnect best4B to now-running local chat app after original session expired.",
+      "id": "cf539c31-6659-434b-ba18-e869d282efb4",
+      "submitted_at": "2026-11-29T10:27:14.226649Z",
+      "endpoint_status": "running",
+      "endpoint_name": "scout-best-GvAUg7",
+      "app_verified": true,
+      "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
+    },
+    {
+      "kind": "training-iteration-5-4b",
+      "status": "JOB_RUNNING",
+      "dataset_id": "46813c69-5490-47bc-a614-4e3b29eaa2d3",
+      "student_model": "Qwen3.5-4B",
+      "quoted_usd": 0.183201,
+      "reserved_usd": 0.19,
+      "train_rows": 569,
+      "expanded_train_rows": 701,
+      "test_rows": 16,
+      "expanded_test_rows": 20,
+      "change": "Add125 independently reviewed targeted conversations; preserve prior444 and frozen evaluation. Same3epochs,lr5e-5,seed6821.",
+      "memory_smoke": "Same proven4B batch1 maxcompletion2048 configuration; skipped per hackathon workflow.",
+      "id": "ae290004-375e-4193-8b05-4952b27cd2d8",
+      "submitted_at": "2026-11-29T10:28:40.997008Z",
+      "dashboard": "https://app.distillabs.ai/slms/ae290004-375e-4193-8b05-4952b27cd2d8",
+      "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
     }
   ],
   "metrics": {
@@ -535,17 +649,17 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Retrieve final iteration3-2B artifacts; compare iteration4-4B and2B runs on444 reviewed conversations; review targeted generation before use.",
+  "next": "Use the working app; monitor iteration5 before replacing the current best model. Natural-prompt pilot awaits independent review.",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-29T03:29:49.834670+00:00",
+  "last_checked_at": "2026-11-29T10:40:32.756226+00:00",
   "training_progress_verified": true,
   "training_issue": null,
-  "active_training_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "active_training_id": "ae290004-375e-4193-8b05-4952b27cd2d8",
   "training_complete": false,
   "model_artifacts": {
     "directory": "models/scout-it1",
@@ -660,12 +774,12 @@
     }
   },
   "highest_reported_score": {
-    "model_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
-    "score": 0.85,
-    "run_base": 0.5025,
-    "run_lift": 0.3475,
-    "prediction_audit_pending": false,
-    "audit": "model-training/it3-qwen3.5-4b/output/review-summary.json"
+    "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+    "score": 0.86,
+    "run_base": 0.43,
+    "run_lift": 0.43,
+    "source": "Final metrics endpoint and dashboard",
+    "prediction_audit_pending": false
   },
   "experiments": [
     {
@@ -746,9 +860,7 @@
     }
   ],
   "active_training_ids": [
-    "f322e029-6137-4826-bd05-f5cadb7987ea",
-    "70b338e2-e978-47d0-925b-fcce6fcddcff",
-    "adceb89f-7063-46b7-959f-71e67bfd9fde"
+    "ae290004-375e-4193-8b05-4952b27cd2d8"
   ],
   "iteration_3": {
     "status": "JOB_SUCCESS",
@@ -793,23 +905,31 @@
   },
   "selection_metric": "Within-run absolute lift (tuned minus corresponding unmodified base), user competition priority",
   "highest_reported_lift": {
-    "base_this_run": 0.5025,
-    "tuned": 0.85,
-    "within_run_lift": 0.3475,
-    "relative_lift": 0.691542288557214,
-    "vs_previous_tuned": 0.105,
-    "vs_previous_max_lift": 0.075,
-    "source": "Final metrics endpoint",
-    "model_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb"
+    "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+    "base_this_run": 0.43,
+    "tuned": 0.86,
+    "within_run_lift": 0.43,
+    "relative_lift": 1.0,
+    "source": "Final metrics endpoint and dashboard",
+    "vs_previous_tuned": 0.01,
+    "vs_previous_max_lift": 0.0825,
+    "interpretation": "Most increase in measured within-run lift reflects lower base score this run; tuned score improved only0.01. Do not claim8.25-point tuned-quality gain."
   },
   "highest_reported_relative_lift": {
-    "base_this_run": 0.1,
-    "tuned": 0.3725,
-    "within_run_lift": 0.2725,
-    "relative_lift": 2.725,
-    "source": "Completed evaluation in logs; final artifacts pending",
-    "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student.",
-    "model_id": "f322e029-6137-4826-bd05-f5cadb7987ea",
-    "provisional": true
+    "model_id": "adceb89f-7063-46b7-959f-71e67bfd9fde",
+    "base_this_run": 0.09,
+    "tuned": 0.39,
+    "within_run_lift": 0.3,
+    "relative_lift": 3.3333333333333335,
+    "source": "Final metrics endpoint",
+    "prediction_audit_pending": true
+  },
+  "app": {
+    "url": "http://127.0.0.1:8765",
+    "start_command": "python3 app/server.py",
+    "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+    "mode": "Distil cloud",
+    "verified": true,
+    "evidence": "deployment/scout-best/app-verification.json"
   }
 }

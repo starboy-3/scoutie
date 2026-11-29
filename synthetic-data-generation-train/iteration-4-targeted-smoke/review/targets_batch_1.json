@@ -1,0 +1,573 @@
+[
+  {
+    "row": 302,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one pot with no lid, a stove, measuring cup, spoon, knife, can opener, and colander, but no bowl. My pearl couscous packet says: boil 1 1/2 cups water, add 1 cup couscous, simmer uncovered for 10 minutes, then drain. I also have canned navy beans and a raw zucchini. I was going to take the pot off the heat, cover it somehow for five minutes, and treat it like instant couscous. Will that work? Please give the corrected order as a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "No. Your pearl couscous needs the packet's uncovered simmer and draining; an improvised cover and instant-style off-heat rest are not equivalent.\n\n1. Open and drain the beans. Cut the zucchini into small pieces.\n2. Boil the measured 1 1/2 cups safe water. Stir in 1 cup pearl couscous and the zucchini, then simmer uncovered for 10 minutes as the packet directs. Check that the zucchini is tender before draining.\n3. Drain in the colander, return the couscous and zucchini to the same pot, and stir in the beans. The beans are already cooked; warm everything gently if you want a hotter meal.\n\n```\n1 1/2 cups water -> boil -> add 1 cup pearl couscous\n                                  |\n                                  v\n                  add zucchini; simmer uncovered 10 min\n                                  |\n                                  v\n                         drain in colander\n                                  |\n                                  v\n             same pot: add drained beans; warm through\n```\n\nInstant couscous may use just-boiled liquid off heat and a covered rest only when its own packet directs that. No bowl or lid is needed for this pearl-couscous method."
+  },
+  {
+    "row": 303,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "Outside on my camping stove, I want one pot of couscous. The instant packet says 100 g couscous plus 150 ml just-boiled water, off heat, covered for 5 minutes. I have that couscous, a lidded pot, 250 ml measuring jug, spoon, knife, can opener, canned chickpeas, a cooked potato, and raw carrot and zucchini. Can I use 300 ml water and boil everything for 10 minutes?"
+      },
+      {
+        "role": "assistant",
+        "content": "Use the packet's 150 ml total liquid and off-heat method; 300 ml plus a 10-minute boil is not the right treatment for this instant couscous.\n\nSimplest one-pot method:\n1. Open and drain the chickpeas. Slice the carrot and zucchini and dice the potato. All can be eaten without more cooking: canned chickpeas are already cooked, the potato is precooked, and raw carrot and zucchini will stay crunchy.\n2. Bring 150 ml water just to a boil in the pot. Turn off the stove, stir in the couscous, cover for 5 minutes, then fluff with the spoon and mix in the other ingredients.\n\nIf you want soft vegetables instead, simmer the carrot first and add the zucchini later because it softens faster. Add the potato and chickpeas near the end only to warm them. Before adding couscous, measure any cooking liquid left: it counts toward the same 150 ml total. Use your jug to check it, then add water or simmer uncovered to adjust. Bring that liquid just to a boil and follow step 2. Keep the camping stove outside."
+      },
+      {
+        "role": "user",
+        "content": "Update: I already cooked the carrot and zucchini in 200 ml water, then warmed the potato and chickpeas. Only 80 ml liquid remains with the vegetables, and I haven't added the couscous. Do I need to start over?"
+      }
+    ],
+    "teacher": "No need to start over. If the 80 ml is measured, add 70 ml water: 80 + 70 = 150 ml total for your 100 g couscous. Do not add another full 150 ml, because the vegetable cooking liquid already in the pot counts.\n\nBring the vegetables and liquid just to a boil, turn off the stove, stir in the couscous, and cover off heat for the packet's 5 minutes. Fluff with the spoon and serve; no further simmering is needed. The potato and chickpeas have already been warmed.\n\nIf 80 ml was only an estimate based on starting with 200 ml, measure what actually remains before calculating the top-up. The starting amount does not establish how much liquid remains after cooking."
+  },
+  {
+    "row": 306,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a camp stove, I have one pot, a colander, a knife and spoon, a pull-tab can of chickpeas, a raw carrot, a raw zucchini, and pearl couscous. The packet says to add it to boiling water, simmer for 9 minutes, then drain. I have plenty of treated water. How can I make this into a one-pot meal?"
+      }
+    ],
+    "teacher": "Use the packet’s simmer-and-drain method for the pearl couscous.\n\n1. Cut the carrot into small pieces and the zucchini into small bite-size pieces. Drain and rinse the chickpeas in the colander; they are already cooked.\n2. Bring treated water to a boil in the pot. Add the carrot and cook until it is nearly tender.\n3. Add the pearl couscous and zucchini. Maintain the packet’s simmer for its stated 9 minutes, checking that the vegetables are tender.\n4. Stir in the chickpeas near the end just to heat them through.\n5. Drain everything in the colander, then return it to the same pot to eat.\n\nDo not give the zucchini the carrot’s long head start; tender zucchini cooks faster than raw root pieces. Instant couscous is different: it uses the packet’s measured amount of just-boiled liquid off the heat, is covered as that packet directs, and is then fluffed. Do not substitute that off-heat method for your pearl couscous."
+  },
+  {
+    "row": 308,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "On my camp stove I have one lidded pot, a measuring cup, a spoon, safe water, a can opener, canned chickpeas, and pearl couscous. The package says: boil 1 1/2 cups water, stir in 1 cup couscous, cover, reduce heat, and simmer for 10 minutes or until the water is absorbed. My plan is `boil water -> add everything -> heat off -> cover 5 minutes -> fluff`, like instant couscous. Is that right? Please give me a simple ASCII flow sketch."
+      }
+    ],
+    "teacher": "No—your sketch uses an instant-couscous method, but this is pearl couscous. Use its package’s simmer-and-absorption directions. Instant couscous may instead hydrate in just-boiled liquid off heat, covered as its own packet directs; that five-minute method is not interchangeable with yours.\n\n1. Open and drain the chickpeas. They are already cooked, and rinsing is optional rather than necessary.\n2. Measure 1 1/2 cups safe water into your lidded pot and bring it to a boil.\n3. Stir in 1 cup pearl couscous. Cover, reduce the heat, and simmer for 10 minutes or until the water is absorbed, as your package directs.\n4. Remove the pot from the heat and fluff with your spoon. Fold in the chickpeas and warm them gently if desired; they need heating, not cooking. No second vessel is needed.\n\n```\nYOUR PLAN: boil -> add everything -> heat off -> wait 5 min\n           (instant-style; wrong for this pearl couscous)\n\nUSE THE PACKAGE:\n1 1/2 cups water -> boil\n                 -> stir in 1 cup PEARL couscous\n                 -> cover + reduce heat\n                 -> simmer 10 min / until absorbed\n                 -> fluff -> add drained chickpeas\n```"
+  },
+  {
+    "row": 311,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My automatic car has a flat right-rear tyre in a firm, level, dry gravel lay-by, well clear of traffic. I have the owner's manual, factory jack, lug wrench, two chocks, a compatible five-lug spare, torque wrench, pressure gauge and inflator. Can you walk me through the change and give me a simple ASCII sketch of the tightening order? Please don't invent torque or pressure numbers."
+      }
+    ],
+    "teacher": "Your site and kit are suitable provided the jack remains stable. Keep passengers clear.\n\n1. Switch off, select Park, apply the parking brake, and chock wheels as the manual directs.\n2. Gauge-check the spare and, if needed, inflate it to the manual's specified pressure. Read its marked use limits.\n3. Before lifting, loosen each nut slightly. Never stand on or strike the wrench.\n4. Use only the manual's jacking point for that corner. Raise just enough to remove the wheel; never put any body part beneath a jack-supported car.\n5. Fit the spare and hand-start every nut. Snug them in the sequence below, lower the car according to the manual, then torque in that sequence to its specified value. Stop when the torque wrench indicates; add no extra turns.\n\n```\nFace-on view; lug numbers increase clockwise:\n\n              1\n       5              2\n\n            (hub)\n\n       4              3\n\nSnug and torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nIf anything shifts or a required check cannot be completed, stop and get assistance. Otherwise observe the spare's limits and arrange proper tyre service."
+  },
+  {
+    "row": 313,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite, I have a 3 m x 2 m tarp, an 8 m cord, four 2 m guy cords, six stakes, a 2 m x 1.5 m plastic groundsheet, and a closed-cell foam pad. Two healthy trees are 4 m apart, with no dead branches overhead. My rain plan is to tie the tarp itself between the trees, put the groundsheet over the foam pad, and leave the sheet edges sticking out. Please give me a simple ASCII sketch."
+      },
+      {
+        "role": "assistant",
+        "content": "Use the 8 m cord as a supported ridgeline, and reverse the bedding order. The tarp does not need to reach the trees.\n\n1. Tie the cord between the two trees. Center the tarp's 3 m length along it, with the 2 m direction draped across the ridge.\n2. Adjust the ridge height so all four tarp corners can be staked directly at ground level. Use four stakes and tension both sloping panels so rain drains. The correct height depends on this tarp geometry, not a universal number.\n3. Center the sleeping area along the ridge. Fold the groundsheet to fit wholly inside the roof coverage, turning exposed excess underneath so it cannot catch rain.\n4. Layer bottom to top: ground, groundsheet, foam pad, sleeper. The closed-cell pad provides ground insulation and moisture resistance beneath you, but it is not a full-floor barrier.\n\n```text\nend view, schematic (not to scale)\n                  o  ridgeline\n                 / \\\n                /   \\\n               /     \\\n              /  you  \\\n             /  [pad]  \\\n            /  [sheet]  \\\n-----------*-------------*----------- ground\n         stake         stake\n```\n\nKeep the pad and sheet back from the eaves. The guy cords and remaining two stakes are not needed for this direct-staked version."
+      },
+      {
+        "role": "user",
+        "content": "One tree actually has a large dead limb over the area, so I've moved outside its potential fall zone. At the new spot I have just one sound tree, but I also have an adjustable trekking pole. Can I use two of the short cords and two stakes to replace the other tree? Please update the ASCII sketch."
+      }
+    ],
+    "teacher": "Yes, conditionally: your 8 m cord must span the new gap, both 2 m guy cords must reach firm stake positions, and the pole must remain stable. An upright pole by itself is not adequately restrained.\n\n1. Tie one ridgeline end to the sound tree and the other to the pole top.\n2. Attach both guy cords at the pole top. Run them to stakes splayed away from the tree, opposing the ridgeline's pull and resisting sideways movement. The sketch shows one; the second is splayed out of this side view.\n3. Use the other four stakes for the tarp corners. Keep the panels taut and draining, with the sleeping area inside the eaves.\n4. If the cord is too short, a guy slips, or the pole bends or cannot be tensioned, do not use this pitch; choose another sound support or site.\n\n```text\nside view, schematic; T=tree, P=pole, one of two guys shown\n\n  T                              P\n  |                              |\n  |=========== ridgeline ========|\\\n  |            tarp below        | \\\n  |                              |  \\\n  |                              |   \\\n__|______________________________|____*_______ ground\n```\n\nThe original end view and layer order still apply: ground -> groundsheet -> foam pad -> sleeper."
+  },
+  {
+    "row": 315,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My tarp's ridgeline cord is already tied securely between two sound trees. The tarp has four corner loops; I have four stakes but no guy cords. My plan is to hold all four corners slightly above ground with the stakes directly beneath them, then layer ground -> foam pad -> groundsheet -> me, leaving the sheet edges outside the tarp for drainage. Please correct only what's wrong and give a simple ASCII end-view sketch for one sleeper."
+      }
+    ],
+    "teacher": "Your supported ridgeline is fine. The raised-corner plan is not: a ground stake cannot suspend an eave, and an eave is not a stake. With no guy cords, stake all four corners directly at ground level. Your bedding order and exposed groundsheet edges also need correction.\n\n1. Check the actual tree fall zones and overhead limbs; move if anything unstable threatens the site. Choose level ground outside drainage paths and clear sharp debris.\n2. Drape the tarp over the ridgeline. Stake each corner loop directly at ground, adjusting the ridge as needed so both panels are taut, sloping and able to shed rain. Keep the whole sleeping area inside the eaves; there is no universal ridge height.\n3. Use ground -> groundsheet -> closed-cell foam pad -> you. Fold exposed groundsheet excess underneath, within the roof coverage, so it cannot catch rain and channel water underneath. The foam provides ground insulation and resists moisture, but pad-sized coverage is not a complete shelter floor.\n\n```text\nEnd view; not to scale. o = supported ridgeline\n                    o\n                   / \\\n                  /   \\\n                 /     \\\n                / sleep \\\n               /         \\\n______________*___________*______________ ground\n            stake       stake\n\nCorners are staked at ground level; no raised eaves or guy cords.\n```"
+  },
+  {
+    "row": 317,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "We're camped at 1,150 ft after heavy rain. I have cloudy creek water in a collection bucket, a heat-safe pot with a lid, enough stove fuel to bring one potful to a boil and sustain it, and a clean cloth. My partner collected clear water upstream but has no fuel, no heat-safe vessel, and only a cloth. Should I boil first and filter afterward? Can she just filter hers because it looks clear?"
+      }
+    ],
+    "teacher": "Filter or settle your water **before** boiling, not afterward. Assuming the concern is microbes and neither source contains fuel or toxic chemicals:\n\n1. Let the cloudy water settle and take the clearer portion, or pour it through the clean cloth into the pot. This removes sediment; it does not disinfect the water.\n2. Bring it to a rolling boil, then start timing. At 1,150 ft, maintain that rolling boil for **1 full minute**—the rule at or below 6,500 ft.\n3. Remove it from the heat and let it cool covered, protected from dirty hands, utensils and splashes. Keep it in the lidded pot or transfer it to a sanitized, covered container. Do not pass it through the cloth again or rinse a storage container with raw creek water; either can recontaminate it.\n\nYour partner’s clear water can still contain pathogens. Cloth filtration alone is incomplete treatment. Without fuel or a heat-safe vessel, she cannot boil it and needs a known-safe source or a suitable disinfection method used as directed. Your stated fuel supply covers your potful, not automatically another batch. Boiling also cannot make chemically contaminated water safe."
+  },
+  {
+    "row": 320,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My front tyre is flat on an icy, sloping shoulder, with fast traffic close by. I have the spare and jack—can I change it if I'm quick?"
+      }
+    ],
+    "teacher": "No—do not jack the car there. Ice, slope and nearby traffic make the change unsafe even if the jack initially seems solid.\n\nMove yourself and any passengers to a safe place clear of traffic. Do not crawl under the car or try to brace it with stones or wood. Arrange professional recovery or roadside assistance to move it to firm, level ground away from traffic.\n\nA complete change also requires a suitable spare, compatible jack and wheel tools, and the vehicle manual. Final tightening requires the manual's torque specification and a torque wrench; spare pressure must be checked with a gauge against the manual or spare markings. If those requirements cannot be met, the wheel change remains unfinished rather than something to improvise."
+  },
+  {
+    "row": 322,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My instant couscous packet says 100 g couscous plus 150 ml just-boiled water, off heat, covered for 5 minutes. I have 200 g couscous, raw green-bean pieces, cooked potato chunks, drained canned chickpeas, one large lidded pot, a marked 250 ml jug, a spoon and an outdoor stove. I plan to simmer everything together for 12 minutes, as I would with pearl couscous. After cooking the vegetables, I'll measure out 50 ml cooking liquid and use it in addition to 300 ml fresh water. Please correct my plan and draw a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "No - do not substitute a pearl-couscous simmer for this packet's instant method, and count the cooking liquid toward the total. For 200 g, the packet ratio requires 300 ml total liquid. Your planned 300 ml water plus 50 ml cooking liquid would be 350 ml.\n\n1. Cook the raw green-bean pieces in the pot until tender. Add the cooked potato and chickpeas near the end to warm; both are already cooked. They may go in earlier, but need no additional cooking.\n2. After cooking the vegetables, measure out 50 ml cooking liquid with the jug and return that amount to the pot. Add 250 ml fresh water, making 300 ml total. If you leave more cooking liquid in the pot, reduce the fresh water accordingly.\n3. Bring the liquid just to a boil. Remove the pot from the heat, stir in the couscous, and cover with its lid for 5 minutes. Do not keep simmering.\n4. Fluff with your spoon and serve.\n\n```\nCook green beans -> warm potato and chickpeas\n                   |\n                   v\n50 ml cooking liquid + 250 ml water = 300 ml total\n                   |\n                   v\nJust boil -> OFF HEAT -> stir in 200 g couscous\n                   |\n                   v\n           Lid on 5 min -> fluff\n```"
+  },
+  {
+    "row": 325,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove is out of fuel at a campground, so I need a no-cook dinner and help choosing where to sleep. I have two tortillas, a pull-tab can of chickpeas, peanut butter, one whole carrot, a bowl, a spoon, and 500 ml of safe drinking water, with no water to spare for rinsing. Site A is an established level tent pad in an open area; Site B is a dry gully under a tree with several dead limbs. What should I do, and can you include a simple ASCII flow diagram?"
+      }
+    ],
+    "teacher": "Use Site A only after checking that no unstable trees or dead overhead branches threaten the pad. Reject Site B: a dry gully can carry runoff, and the dead limbs create an overhead hazard. If Site A's safety is uncertain, find another established site rather than using the gully. Follow the campground's food-storage rules.\n\nFor dinner:\n1. Drain the chickpeas into a suitable disposal location, then put them in your bowl. They are already cooked; rinsing is optional, so keep your limited water for drinking.\n2. Mash them with the spoon and mix in peanut butter to make a thick spread.\n3. Spoon the mixture into the tortillas and roll them up. Eat the carrot whole on the side; it needs neither cutting nor cooking.\n4. Use the opened chickpeas for this meal rather than treating unrefrigerated leftovers as shelf-stable.\n\n```text\nSITE B: dry gully + dead limbs -> reject\nSITE A: level pad -> check drainage and overhead fall zones\n                  -> use only if clear\n\nDINNER: drain chickpeas -> mash with peanut butter -> fill tortillas\n        carrot -> eat whole       500 ml water -> keep for drinking\n```"
+  },
+  {
+    "row": 328,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,300 ft. My lake water is cloudy, and I have a lidded metal pot, a clean cloth, and only enough fuel to bring one potful to a boil and hold a rolling boil for 1 minute. I planned to boil first, then filter through the cloth into a bottle rinsed in the lake. Can you check my plan and give me a simple ASCII flow?\n\n```\ncloudy water -> boil 1 minute -> cloth filter -> lake-rinsed bottle\n```"
+      }
+    ],
+    "teacher": "No—the cloth step is too late, and the boil is too short. At 7,300 ft, you are above 6,500 ft, so the water needs a **rolling boil for 3 minutes**. The 1-minute time applies at or below 6,500 ft. Your stated fuel is insufficient to treat this potful by boiling; don't shorten the time. Use a known-safe source or another suitable microbial treatment method you actually have, following its instructions.\n\nIf you obtain enough fuel to heat the potful and sustain the full boil:\n\n1. Settle the water and take the clearer portion, or filter it through the clean cloth **before** boiling. This clarifies but does not disinfect; clear water can still contain microbes.\n2. Boil the clarified water at a rolling boil for 3 minutes.\n3. Remove it from the heat and cool it with the lid on, protected from splashes, hands, and raw water.\n4. Keep it covered in that pot, or transfer it to a clean, sanitized, covered container. A lake-rinsed bottle is not sanitized, and cloth-filtering after boiling can recontaminate the water.\n\n```\ncloudy water -> settle or cloth-filter -> rolling boil 3 min\n             -> cool with lid on -> protected, covered storage\n```\n\nYour lidded pot can remain the storage vessel, so no extra bottle is needed."
+  },
+  {
+    "row": 331,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My bicycle inner tube is already removed, and I've marked the puncture. My pre-glued patch kit includes sandpaper and a clean rag. I plan to roughen the rubber, leave the sanding dust on for extra grip, and place the hole right at the patch's edge so I can still see it. Is that correct? Please show a simple ASCII sketch of the right placement."
+      }
+    ],
+    "teacher": "No. Remove the sanding dust rather than leaving it for grip, and center the patch over the hole. Dust can interfere with adhesion, while edge placement leaves too little bonding area on one side.\n\n1. Lightly abrade the area around the marked hole, following your kit's instructions.\n2. Wipe away all rubber dust with the clean rag. The surface should be clean and dry; do not touch it again with dirty fingers.\n3. Position the pre-glued patch without touching its adhesive, placing the puncture at its center.\n4. Press firmly across the entire patch, working from the center outward, using the method and duration specified by your kit.\n\n```text\nTop view of the removed tube (schematic, not to scale)\n\n   ============================================  tube\n              .---------------.\n              |       o       |  o = puncture\n              '---------------'\n                    patch\n   ============================================\n```\n\nThe hole and patch share the same midpoint. This is a temporary trailside repair; do not inflate the loose tube to stretch or test it."
+  },
+  {
+    "row": 334,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The inner tube is already off my bike, and I’ve marked the puncture. I washed the spot with soapy water, roughened it, and plan to leave the sanding dust for extra grip. For my pre-glued patch, I also want the hole near the edge so I can still see it:\n\n```\n+-------------+\n|           o |\n+-------------+\no = puncture\n```\n\nWill that work?"
+      }
+    ],
+    "teacher": "Not with that surface preparation or placement. Removing the tube and marking the hole are fine, but the patch must be centered over the puncture so its adhesive margin surrounds the leak. Soap residue and abrasive dust can both interfere with adhesion.\n\n1. Rinse away all soap residue and let the rubber dry; simply letting soap dry on it is not cleaning.\n2. If further abrasion is needed, lightly roughen the area only as your kit directs.\n3. Remove all sanding dust, then keep the prepared surface clean and dry.\n4. Without touching the adhesive, center the pre-glued patch over the marked hole and press it firmly according to the kit’s instructions.\n\n```\n+-------------------+\n|                   |\n|         o         |\n|                   |\n+-------------------+\no = puncture, centered under the patch\n```\n\nYou do not need to see the hole after marking it. Pre-glued and vulcanizing patches use different procedures, so follow your pre-glued kit rather than adding glue or guessing a drying time."
+  },
+  {
+    "row": 337,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm cooking outside on my camp stove. I have one lidded pot, a spoon, 1-cup and 1/4-cup measures, safe drinking water, instant couscous, raw carrot pieces, raw zucchini pieces, and an opened, drained can of chickpeas. The packet says to combine 1 cup couscous with 1 cup just-boiled water off the heat, cover for 5 minutes, then fluff. After cooking the vegetables, exactly 1/4 cup cooking liquid remains. Can you give me an ordered one-pot method and a simple ASCII flow diagram?"
+      }
+    ],
+    "teacher": "Use the packet's off-heat method, and count the leftover cooking liquid toward its 1-cup total.\n\n1. Simmer the raw carrot pieces until nearly tender. Add the raw zucchini and cook until both are tender. Stir in the chickpeas near the end; canned chickpeas are already cooked and only need warming.\n2. You have 1/4 cup liquid remaining, so add 3/4 cup safe water—three 1/4-cup measures. Thus 1/4 + 3/4 = 1 cup total; do not add another full cup.\n3. Bring the liquid just to a boil. Remove the pot from the heat, stir in 1 cup couscous, and cover with the pot's lid for 5 minutes. Fluff gently with the spoon; do not simmer the couscous.\n\n```\nASCII flow: one pot\nraw carrot --> nearly tender --> add raw zucchini --> both tender\n     --> add chickpeas to warm\n     --> 1/4 cup leftover liquid + 3/4 cup water = 1 cup total\n     --> just boil --> OFF HEAT: stir in couscous\n     --> lid on 5 minutes --> fluff with spoon\n```\n\nEverything stays in the same pot, so no holding bowl is needed."
+  },
+  {
+    "row": 339,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm in a firm, level gravel turnout, well clear of traffic. The parking brake is on and the car is in Park. The front-left tire is flat; I have the compatible spare, owner's manual, proper jack and wheel wrench, a torque wrench, and a pressure gauge. It's a five-lug wheel. If I number the nuts clockwise from the top as 1 through 5, can you give me the safe change sequence and a simple ASCII sketch of the tightening pattern?"
+      }
+    ],
+    "teacher": "Yes. With that numbering, use 1 -> 3 -> 5 -> 2 -> 4 for snugging and final tightening. Your stated site and equipment are suitable starting conditions; follow the manual for this exact vehicle and spare.\n\n1. Keep everyone clear of traffic. Follow the manual for securing the car and any required chocks. Never get under a car supported only by a jack.\n2. With the wheel still on the ground, loosen each fastener slightly, but do not remove them.\n3. Use only the manual's jacking point. Lift enough to fit the spare, remove the wheel, fit the spare, and start every fastener by hand.\n4. Snug in the drawn order, lower as the manual directs, then torque in that same order to its specification. Do not add extra turns or use body weight.\n5. Use your gauge and the manual or placard to verify spare pressure. Observe the spare's marked limits and arrange proper tire service. Stop if the car shifts or its support becomes unstable.\n\n```\nFive-lug wheel, face-on (schematic)\n\n               1\n         5  .-----.  2\n           /       \\\n          |    o    |\n           \\       /\n         4  '-----'  3\n\nNumber clockwise: 1, 2, 3, 4, 5\nTighten:          1 -> 3 -> 5 -> 2 -> 4\n```"
+  },
+  {
+    "row": 341,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My pearl couscous packet says: “Add to boiling water, simmer for 10 minutes, then drain.” I have one pot, a stove, a colander, a spoon, a pull-tab can of chickpeas, and chopped zucchini, but no lid. I was going to treat it like instant couscous: add just-boiled water, take it off the heat, cover for five minutes, and fluff. Can you correct my plan and show a simple ASCII flow diagram?"
+      }
+    ],
+    "teacher": "That plan mixes two different products. Use your packet’s simmer-and-drain method for the pearl couscous; the off-heat covered method could leave it undercooked. Your missing lid does not block this method.\n\n1. Bring potable water to a boil in the pot, using the packet’s water quantity if it specifies one. Add the pearl couscous and simmer for 10 minutes.\n2. Add the chopped zucchini during the latter part of the simmer so it becomes tender. Add the drained chickpeas near the end to heat through; they are already cooked.\n3. Drain everything through the colander, return it to the same pot, stir, and serve. No second holding vessel is needed.\n\n```\nboil potable water\n       |\n       v\nadd pearl couscous -> simmer 10 minutes\n                           |\n              add zucchini latter part of simmer\n              add drained chickpeas near the end\n                           |\n                           v\n                 drain in the colander\n                           |\n                           v\n              return to same pot -> stir/serve\n```\n\nInstant couscous instead uses measured just-boiled liquid off the heat and is covered as its own packet directs. Do not transfer that method or invent a liquid ratio for this pearl couscous."
+  },
+  {
+    "row": 344,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on a dry, firm, level paved turnout well away from traffic. My sedan has a flat front tire, a sound compact spare already at the manual's specified pressure, and I have the manual, correct jack, lug wrench, torque wrench, pressure gauge, and two chocks. It's a four-lug wheel. Can you walk me through the change and give me a simple ASCII sketch of the tightening order? Also, why not just tighten around the circle?"
+      }
+    ],
+    "teacher": "On the surface you describe, your listed equipment is suitable. Keep the car secured throughout and stop if it shifts or the jack begins sinking.\n\n1. Switch off the engine, set the parking brake, secure the transmission as the manual directs, and chock the wheels according to its instructions.\n2. With the flat tire still on the ground, loosen each fastener slightly; do not remove them yet.\n3. Place the jack only at the manual's specified jacking point and raise the car enough to fit the inflated spare. Never put any part of your body beneath a car supported only by the jack.\n4. Remove the fasteners and wheel, fit the spare, and start every fastener by hand.\n5. Snug the fasteners in the diagonal order below. Lower the car using the manual's procedure, then use your torque wrench to tighten them to the manual's specification in that same order. Do not guess, use body weight, or add extra turns afterward.\n\n```\nLug positions, clockwise       Snug and final-torque order\n(viewed face-on)\n\n        1                      1 -> 3 -> 2 -> 4\n     4     2\n        3\n```\n\nThe alternating pattern seats the wheel evenly against the hub; working around the circle can leave it cocked to one side. Respect the compact spare's marked speed and distance limits, and arrange proper tire service promptly."
+  },
+  {
+    "row": 347,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove just failed at a campground, so dinner has to be no-cook. I have two flour tortillas, a squeeze pouch of peanut butter, a banana, a small can of chickpeas, a manual can opener, and 1 litre of safe drinking water, but no bowl or washing water. One level campsite is in a dry shallow creek bed; another is a gravel pad beneath a tree with several dead limbs. There’s also a clear gravel pad farther away. What can I eat, and where should I set up?"
+      }
+    ],
+    "teacher": "Use the third clear gravel pad, provided it is outside drainage paths and has no unstable trees or dead limbs above its potential fall zone. A dry creek bed can still carry floodwater, and a level surface does not make the site beneath dead limbs safe. Move rather than trying to remove branches yourself. Clear small sharp debris from the tent footprint.\n\nFor dinner:\n\n1. Reserve your drinking water; this meal needs no cooking water.\n2. Squeeze peanut butter onto one tortilla. Peel the banana and break it into pieces by hand, then fold or roll the tortilla.\n3. Open and drain the chickpeas. They are already cooked. Rinsing is optional and is not worth using drinking water unless you have some to spare.\n4. Add the chickpeas to the second tortilla with clean hands, or eat them by hand. No bowl or cutting tool is needed; keep your fingers clear of the sharp can lid.\n5. Eat the opened chickpeas now rather than treating the open can as shelf-stable. Contain food and waste according to campground rules and clean up crumbs.\n\nIf the third pad also has drainage or overhead hazards, ask campground staff for another established site instead of settling for the first two."
+  },
+  {
+    "row": 350,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a bike-camping stop, my tent pole has one clean break and I have its repair sleeve; my removed inner tube has one marked hole and a pre-glued patch kit with abrasive. I planned to put the break at the sleeve's end for more tape room, then flex-test it. For the tube, I planned to leave the sanding dust in place and put the hole near the patch edge so the center stays free for a future patch. Please correct those two placements with one simple ASCII sketch."
+      }
+    ],
+    "teacher": "Keep the sleeve-and-patch approach, but change both placements: center the sleeve over the pole break and center the tube hole under the patch. Sanding dust is contamination, not extra grip, and flex-testing could disturb the pole repair.\n\n```text\nPole, side view (not to scale)\n------[=====X=====]------\nX = break, centered in the one sleeve\n\nPatch, top view (not to scale)\n+---------------+\n|               |\n|       o       |\n|               |\n+---------------+\no = hole, centered in the patch\n```\n\n1. **Pole:** Unload the pole and align the sections without forcing them. Position the one sleeve as shown, then tape both sleeve ends to prevent slipping. Treat this as a temporary repair; it does not restore original strength, so do not flex-test it.\n2. **Tube:** With the tube already removed and the hole marked, lightly abrade the area as your kit directs. Remove all the dust, leaving the surface clean and dry.\n3. **Patch:** Without touching the adhesive, center the pre-glued patch over the hole and press it firmly according to the kit. Follow the kit's instructions before refitting. Do not inflate the patched tube outside the tyre to test it; this is a temporary trailside repair."
+  },
+  {
+    "row": 352,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a flat rear tyre on a dry, firm, level gravel turnout, well clear of traffic. I have the vehicle manual, compatible jack, wheel wrench, torque wrench, pressure gauge, chocks and a serviceable full-size spare. The wheel has five nuts, which I've numbered 1 through 5 clockwise while facing it. How should I change it?"
+      },
+      {
+        "role": "assistant",
+        "content": "Proceed only while the turnout remains firm and level and you can stay clear of traffic. Your numbering gives the five-nut diagonal order 1 -> 3 -> 5 -> 2 -> 4.\n\n1. Switch off, apply the parking brake, select Park or the gear recommended by the manual, keep passengers clear, and position the chocks as the manual directs.\n2. With the tyre still on the ground, loosen each nut slightly with the wheel wrench; do not remove them yet.\n3. Place the jack only at the manual's jacking point for that corner. Raise the car just enough to remove the flat and fit the spare. Never put any part of your body under a car supported only by a jack.\n4. Remove the nuts and flat wheel, fit the spare, and hand-start every nut. Snug them in the order 1 -> 3 -> 5 -> 2 -> 4.\n5. Lower the car following the manual, then use the torque wrench to tighten to its specified torque in that same order. Do not bounce on the wrench, add extra turns or lubricate the threads.\n6. Before driving, check the spare with your gauge against the manual or vehicle placard pressure, observe its marked limits, and stow the loose wheel and tools. Arrange proper tyre service afterward."
+      },
+      {
+        "role": "user",
+        "content": "The spare is on and all five nuts are hand-started, but a downpour has softened the turnout. The jack base is sinking and the car is starting to lean. Can I torque the nuts quickly and drive off before it gets worse?"
+      }
+    ],
+    "teacher": "No. The stable-ground condition required for the earlier procedure no longer holds, and a leaning car on a sinking jack can shift suddenly.\n\n- Keep everyone out of the car and clear of both its possible fall path and traffic. Do not crawl underneath or reach into the fall zone.\n- Do not try to beat the movement by tightening the nuts, standing on the wrench, or packing stones or wood beneath a leaning jack.\n- Arrange professional roadside recovery. Explain that the car is leaning on its jack and the spare is fitted but the nuts are only hand-started.\n\nAfter the car has been recovered onto firm, level ground and secured, the setup must be reassessed before work resumes. The fastening task is unfinished: final tightening still requires the manual's procedure, the sequence 1 -> 3 -> 5 -> 2 -> 4 and its specified torque. The spare's pressure and operating limits also still need checking. None of those checks makes driving away from the current unstable setup safe."
+  },
+  {
+    "row": 355,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,400 ft and only have cloudy creek water. I have a lidded metal pot, a clean bandana, a creek-rinsed bottle, and a stove. My plan is to boil one potful for 1 minute, then strain it through the bandana into the bottle. The fuel is enough to heat the pot and hold a boil for about a minute. Is that okay?"
+      }
+    ],
+    "teacher": "No—the order and boiling time need correcting, and your fuel is insufficient for that batch. Above 6,500 ft, including at 7,400 ft, water must reach a rolling boil and stay at one for 3 full minutes.\n\n1. Clarify before boiling: let the creek water settle and take the clearer portion, or strain it through the clean bandana. This removes sediment; it does not disinfect. Even water that looks clear still needs microbial treatment.\n2. If you obtain enough fuel to heat that potful and sustain the full 3-minute rolling boil, boil it then. With your present fuel, do not substitute a 1-minute boil; use another safe source or an actual treatment method effective against microbes.\n3. Cool the treated water in the covered pot, protected from splashes and dust, and keep it covered. You can leave it in that pot or transfer it to a sanitized, covered container.\n\nDo not strain the boiled water through the bandana or fill the creek-rinsed bottle. Either can recontaminate it; rinsing with raw creek water is not sanitizing."
+  },
+  {
+    "row": 358,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a walk-in campground with my bivy, no stove, and 700 ml of treated water left. Food: two tortillas, peanut butter, dried apricots, a pull-tab can of chickpeas, and a spoon. There are some level spots: one in a shallow dry gully, another under a big tree with dead limbs, and one on open level ground with small twigs. How do I pick a spot and make a filling no-cook dinner without using up my drinking water? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Start by checking the open level spot; it is the best candidate, not automatically safe. Use it only if camping is permitted and no unstable trunk or dead overhead limbs could reach your bivy. Reject the dry gully because runoff can funnel or pool there, and leave the tree's entire potential fall zone rather than trying to remove limbs. Clear small sharp debris from the sleeping area.\n\n```text\nSITE CHECK (schematic)\ngully/depression? --yes--> choose another spot\n       |no\n       v\ndead limbs/unstable tree able to reach site? --yes--> move on\n       |no\n       v\ncheck rules -> clear small debris -> set up bivy\n       |\n       v\nDINNER: filled tortillas + chickpeas -> contain food waste\n```\n\nSpread peanut butter on the tortillas with your spoon and add apricots. Open the can and eat the chickpeas with the spoon, either separately or spooned onto a tortilla. They are already cooked, so no stove or heating is needed. Skip rinsing and keep all 700 ml for drinking. Do not pour chickpea liquid or scraps beside the bivy; keep waste contained and pack it out as required. Follow local wildlife food-storage rules. Without suitable refrigeration, do not treat opened leftover chickpeas as shelf-stable."
+  },
+  {
+    "row": 361,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a campsite where the host confirmed wood fires are allowed this evening. There's a cold metal fire ring, and I have dry tinder, thin twigs, thicker dry sticks, a lighter, and a full bucket of water. Can you show me a simple ASCII-only sketch of a cone fire and explain how to put it out?"
+      }
+    ],
+    "teacher": "Build it small, with tinder on the ring's base and the thinnest kindling leaning above it. Keep water within reach before lighting and stay with the fire until it is cold.\n\n```\nSide view; not to scale\n          /\\\n         /  \\       thin kindling leaning together\n        /      \\\n       /        \\     leave air gaps; no large wood yet\n ------/  (tt)   \\--- cold ring base; tt = loose tinder, light low\n```\n\n1. Place a small, loose tinder bundle on the cold base. Lean thin dry kindling around and above it, leaving a lighting gap and air spaces. Do not pack the cone or put tinder on top.\n2. Light the tinder low through the gap. Let the thin kindling catch before adding slightly thicker sticks. Add larger wood only after the smaller fuel is burning, a little at a time, without letting flames spread outside the ring.\n3. Do not use petrol or other accelerants. Supervise continuously and never leave the fire burning while you fetch water.\n4. When finished, stop adding fuel. Drown the fire with water, stir the coals and ash with a stick, add more water, and repeat until everything is cold. Check for remaining heat without touching hot ash. Burying coals does not prove they are extinguished."
+  },
+  {
+    "row": 363,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on a firm, level gravel turnout, completely off a quiet road, with a flat right-front tyre. I have the manual, compatible jack, lug wrench, torque wrench, pressure gauge, 12 V inflator and compact spare. The wheel has five nuts. Should I jack first, then loosen them, and tighten around the circle by standing on the wrench?"
+      }
+    ],
+    "teacher": "Loosen the nuts before lifting, and never stand on the wrench. Proceed only while the turnout remains firm, level and safely clear of traffic.\n\n1. Switch off, apply the parking brake and secure the car against rolling as the manual directs. Turn on the hazard lights and keep passengers away from the work area.\n2. With the wheel still on the ground, loosen each nut slightly; do not remove them yet.\n3. Place the jack only at the manual's specified point for that corner. Raise the car just enough to fit the inflated spare. Never put any part of your body beneath a car supported only by a jack. Stop if the car shifts, the jack leans or the surface gives way.\n4. Remove the nuts and wheel, fit the spare, then start every nut by hand to avoid cross-threading.\n5. Choose any nut as 1 and number the others clockwise 2 through 5. Snug them in the order 1 -> 3 -> 5 -> 2 -> 4, rather than around the circle.\n6. Follow the manual's lowering procedure, then use the torque wrench to its specified torque, repeating that sequence. Add no extra turns.\n7. Check and adjust the spare to the manual's specified pressure. Observe its marked speed and distance limits, and arrange proper tyre service."
+  },
+  {
+    "row": 366,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have an outdoor stove with fuel, one 2-litre pot with a tight-fitting lid, a 1-cup measure, a spoon, a can opener, safe water, a can of chickpeas, and a sealed pouch of shelf-stable vinaigrette. My pearl couscous packet says: 'Combine 1 cup couscous and 1 1/4 cups water. Bring to a boil, cover, reduce heat and simmer 10 minutes. Remove from heat and stand covered 5 minutes.' Can I make dinner entirely in the pot, or should I treat pearl couscous like instant and just soak it? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Use the packet's absorption method, not an instant-couscous soak. Pearl couscous needs the stated simmer. Assuming your fuel is sufficient for heat-up and the full simmer, your equipment is enough.\n\n1. Put 1 cup pearl couscous and 1 1/4 cups safe water in the pot. Bring it to a boil on the stove outdoors.\n2. Cover, reduce the heat, and simmer for 10 minutes as directed.\n3. Remove the pot from the heat and leave it covered for 5 minutes. Meanwhile, open and drain the chickpeas; rinsing is optional.\n4. Fluff the couscous with your spoon, then mix in the chickpeas and vinaigrette. Canned chickpeas are already cooked, so they can be added at the end without another simmer.\n\n```\n1 cup pearl couscous + 1 1/4 cups safe water\n                     |\n                     v\n                   Boil\n                     |\n                     v\n          Cover, simmer 10 minutes\n                     |\n                     v\n       Off heat, stand covered 5 minutes\n                     |\n                     v\n     Fluff; add drained chickpeas + dressing\n```\n\nFor comparison, instant couscous uses its own packet's measured just-boiled liquid, an off-heat covered rest, and then fluffing. That shortcut does not replace this pearl couscous packet's simmer."
+  },
+  {
+    "row": 369,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m cooking outside on a camp stove with fuel. I have one pot with no lid, a spoon, a colander, safe water, pearl couscous, and an opened, drained can of chickpeas. The couscous packet says: “cook like pasta in plenty of boiling water; simmer uncovered for 8 minutes; drain.” How do I make a simple one-pot meal, and why can’t I just cover it with boiling water like instant couscous? Please include a simple ASCII flow sketch."
+      }
+    ],
+    "teacher": "Use the packet’s simmer-and-drain method. Your missing lid is not a problem for these directions, and the colander lets you drain without a second pot.\n\n1. Bring plenty of safe water to a boil in the pot, following the packet’s pasta-style method.\n2. Stir in the pearl couscous and simmer it uncovered for 8 minutes. Stir occasionally to prevent sticking.\n3. Add the chickpeas near the end so they warm through; they are already cooked, so they do not need the full simmer.\n4. Drain everything through the colander, then return it to the same pot off the heat. Stir and serve.\n\n```ascii\nPlenty of safe water --> boil --> stir in pearl couscous\n                                      |\n                                      v\n                       simmer uncovered, 8 min total\n                       (chickpeas go in near the end)\n                                      |\n                                      v\n                            drain in colander\n                                      |\n                                      v\n                       same pot, off heat --> stir\n```\n\nInstant couscous is a different product: it is commonly hydrated with measured just-boiled liquid off the heat, covered as its own packet directs, then fluffed. Pearl couscous is larger and needs this packet’s simmering and draining; using the instant method could leave it undercooked. No water ratio or lid is needed for the method you quoted."
+  },
+  {
+    "row": 372,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a permitted campsite with two sound trees. I have a rectangular tarp, one cord long enough to span the trees and tie off, four stakes, a groundsheet, and a closed-cell foam pad; no extra guyline. My plan is to tie the cord between the trees as a ridgeline, drape the tarp over it, stake the four lower corners directly at ground level, and tension the panels so rain runs off. I'll fold any groundsheet sticking past the roof back underneath, then put the foam pad on top and sleep on that. Is this sound? Please give a simple ASCII end-view sketch."
+      }
+    ],
+    "teacher": "Yes, your plan is sound as described, and it fits your inventory. The cord provides real ridge support; the tarp needs to reach its stakes, not the trees. Choose reasonably level ground outside depressions and drainage channels, and inspect the actual overhead and tree-fall zone for unstable trunks or dead branches.\n\n```text\nEND VIEW - not to scale; trees are beyond the ridge ends\n                    o  ridgeline cord, tied to both trees\n                   / \\\n                  /   \\\n                 /     \\\n                / [bed] \\\n               /         \\\n              *           *\n==============^===========^============== ground\n           stake         stake\n```\n\nKeep the pad, groundsheet, and sleeping position entirely between the eaves. Adjust ridge height and stake positions so both tarp halves reach the stakes with taut, sloping panels; there is no universal ridge height independent of tarp width. Rain can drip at the eaves, so no groundsheet edge should project beyond the roof footprint.\n\nYour layer order is correct: ground, groundsheet, closed-cell foam pad, sleeper. Fold exposed groundsheet excess underneath. The foam provides ground insulation and resists moisture, but pad-sized coverage is not a complete shelter floor. Keep the directly staked design; raised eaves would require actual guys and anchors that you do not have."
+  },
+  {
+    "row": 374,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "Our power cut started at 7:40 this morning. The fridge and freezer were cold beforehand and we've kept both doors shut. The freezer is about half full. My sister across the street still has power and offered shelf space in her fridge. When do I need to move the meat and dairy?"
+      },
+      {
+        "role": "assistant",
+        "content": "The closed-fridge window ends at about 11:40; the half-full freezer guideline runs to about 7:40 tomorrow. What time is it now? Both windows count from the 7:40 outage start, so without the current time I cannot say what remains or certify the food as safe to keep after moving it.\n\n- Fridge: A closed, initially cold, unpowered fridge keeps food cold for about 4 hours without alternative cooling. Move vulnerable meat and dairy promptly if your sister's refrigerator is running and holding food at 40°F/4°C or below. Her working fridge does not have your four-hour outage countdown.\n- Freezer: A closed half-full freezer has a guideline of about 24 hours; a full one has about 48 hours.\n\nIf it is already past 11:40 and the refrigerated food had no safe alternative cooling, discard vulnerable perishables rather than recooling them. Feeling cold or smelling normal cannot prove that food with an excessive or unknown warm period is safe."
+      },
+      {
+        "role": "user",
+        "content": "It's 10:50. I opened the freezer for the first time and found it's packed full, not half full. My sister's fridge is powered and reads 38°F. Our fridge meat and dairy have been shut in since 7:40."
+      }
+    ],
+    "teacher": "At 10:50, 3 hours 10 minutes have elapsed, so your closed fridge is within its approximate four-hour window, with about 50 minutes left. Transfer the meat and dairy now rather than waiting. Your sister's verified 38°F (about 3°C) refrigerator provides suitable alternative cooling; keep the food at 40°F/4°C or below there. Her powered fridge does not inherit your outage countdown.\n\nBecause your freezer is actually full, its revised guideline is about 48 hours from the 7:40 outage start, not 24 hours, provided you close it promptly and keep it closed. That correction changes only the freezer guidance; it does not extend the refrigerator window.\n\nIf freezer items later thaw, remaining ice crystals or a measured temperature of 40°F/4°C or below can support refreezing. Do not use taste, odor, or simply making the food cold again as proof that it is safe."
+  },
+  {
+    "row": 377,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a currently permitted outdoor fire site, I have a lighter, dry tinder, thin kindling, a few larger sticks, and a bucket of water. My plan is to put the tinder on top of the kindling cone so the flames burn downward into it. Is that right? Please show a simple ASCII sketch of the correct layout and explain how to put it out."
+      }
+    ],
+    "teacher": "Your tinder placement is the part to change: do not rely on flame traveling downward. Heat and flames rise, so place loose tinder low, with thin kindling leaning together above it.\n\n```\nInitial cone, side view (not to scale)\n\n             /\\\n            /  \\\n           / /\\ \\      thin kindling leaning together\n          / /  \\ \\\n         / / tt \\ \\    tt = loose tinder at the bottom\n________/_/_tt___\\_\\________ ground\n             ^\n             | light the low tinder here\n```\n\n1. Before lighting, have enough water at the site to drown and stir the whole fire. Never leave the fire unattended to fetch more.\n2. Light the tinder with your lighter. Leave air gaps rather than packing the cone solid.\n3. Let the thin kindling catch. Add your larger sticks gradually only after the smaller fuel is burning; do not smother it.\n4. Stay with the fire. To extinguish it, stop adding fuel, drown it with water, and stir the remains. Add more water and repeat until everything is cold. Check for remaining heat without touching hot ash. A wet-looking surface or buried coals does not prove the fire is out."
+  },
+  {
+    "row": 380,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite with rain expected, I have a 3 m square tarp, 10 m of cord, four stakes, no guy lines, a groundsheet and a closed-cell foam pad. Two healthy trees are about 4 m apart. How can I pitch a shelter, and does the pad go above or below the groundsheet?"
+      }
+    ],
+    "teacher": "Use the cord as the ridgeline; the tarp need not span the 4 m tree gap. With no guy lines, stake all four tarp corners directly at ground level rather than leaving raised edges unsupported.\n\n1. Choose level ground outside hollows and drainage channels. Check both trees’ potential fall zones and overhead limbs, then clear sharp debris.\n2. Assuming the cord reaches securely around both trunks, tie it taut between them. Center the tarp over it with equal fabric on each side.\n3. Set the ridge height so you and the pad fit without pushing against the tarp. Pull both panels into taut, continuous slopes and stake their corners at ground level. Remove sagging pockets so runoff reaches the drip edges.\n4. Place the groundsheet wholly inside those edges and fold exposed excess underneath. Put the foam pad on top, then sleep on the pad: ground → groundsheet → foam pad → you. The sheet provides moisture protection over its coverage; the foam adds insulation and moisture resistance but is not a full shelter floor.\n\n```text\nEnd view, not to scale\n              ridgeline between trees\n                        /\\\n                       /  \\\n                      /    \\\n                     /sleep \\\n                    / area   \\\n___________________o__________o___________________ ground\n                   ^          ^\n             tarp corners, staked directly\n```\n\nOpen ends can still admit wind-driven rain; this is not a stormproof shelter."
+  },
+  {
+    "row": 383,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Rain is expected at my permitted campsite. I have a rectangular tarp with corner loops, enough cord to tie between two sound trees, six stakes, a plastic groundsheet, and a closed-cell foam pad, but no separate guy lines. The trees are farther apart than the tarp. My plan is to skip the cord, tie the tarp's upper corners straight to the trunks, let the plastic stick out to catch runoff, and put the foam underneath everything because foam doesn't insulate. Is that sound?"
+      }
+    ],
+    "teacher": "No. The tarp need not reach the trees, exposed groundsheet can channel rain underneath, and closed-cell foam does insulate. It also resists ground moisture, but one pad is not a waterproof floor for the whole shelter.\n\n1. Choose level ground outside depressions and drainage channels, where your stakes can hold. Check the trees' potential fall zones and look overhead for unstable limbs.\n2. Tie the cord taut between the trees as a ridgeline. Drape the tarp over it, centered, leaving enough room for you and making both panels taut and sloping for runoff. The cord spans the tree gap; the tarp covers your sleeping area.\n3. With no separate guys, use a direct-staked A-frame: secure the four lower corners at ground level with four stakes. Keep you, the pad, and the sheet entirely inside the eaves. Raised eaves would require actual guys and anchors.\n4. Lay the groundsheet first and fold every exposed edge underneath, within the roof coverage. Layer bottom-to-top: ground, groundsheet, foam pad, you.\n\n```\nEND VIEW - schematic, not to scale\n                    o  cord-supported ridge\n                   / \\\n                  /   \\\n                 /     \\\n                / sleep \\\n               /  area   \\\n______________*___________*______________ ground\n            stake       stake\n```\n\nCheck that runoff cannot land on exposed plastic and flow beneath you."
+  },
+  {
+    "row": 386,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "A gust cracked one tent-pole segment, and my bike's removable inner tube picked up a puncture on the ride in. The pole is unloaded, the tube is off the wheel, and I've marked the hole. I have the pole's repair sleeve, cloth tape, a pre-glued patch kit with its abrasive pad, and a clean dry rag. Can you explain both temporary repairs with a simple ASCII sketch showing where the sleeve and patch go?"
+      }
+    ],
+    "teacher": "Yes. Treat both as temporary repairs; the pole will not regain its original strength. The tube steps assume the marked hole is in the tube body, away from the valve base.\n\n**Pole**\n1. Keep it unloaded. Gently align the broken sections; stop if sharp, splintered, or deformed pieces will not sit straight.\n2. Position the single sleeve with its midpoint directly over the break. Tape both sleeve ends to the pole so they cannot slip. Do not flex-test it or count on it for a guaranteed trip duration; arrange a proper replacement.\n\n**Tube**\n1. Lightly abrade an area larger than the patch, following the kit's instructions.\n2. Remove all abrasive dust with the clean, dry rag, and ensure the area is dry. Avoid touching the prepared surface or patch adhesive.\n3. Center one pre-glued patch over the hole and press firmly as the kit directs. Do not inflate the loose tube to stretch-test it. A tube patch will not repair a valve-base leak or torn tire sidewall.\n\n```text\nPole, side view (not to scale)\n      T                 T\n------[========X========]------\nT: tape at sleeve ends; X: break at sleeve midpoint\n\nPatch, top view\n+-------------+\n|      o      |\n+-------------+\no: hole centered beneath patch\n```"
+  },
+  {
+    "row": 389,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve pulled onto a firm, level paved turnout well away from traffic after my front-left tyre went flat. The transmission is in Park, the parking brake is set, and the car is chocked against rolling. I have the vehicle manual, factory jack, lug wrench, compatible compact spare, torque wrench and pressure gauge; the spare currently matches its specified pressure. It’s a five-lug wheel. How do I change it safely, and can you give me a simple ASCII sketch of the tightening sequence?"
+      }
+    ],
+    "teacher": "Your ground and securing setup are suitable while they remain unchanged. Stop if the jack sinks or leans, and never put any body part under a car supported only by a jack.\n\n1. Use the manual to identify the correct jacking point, wheel-nut torque and compact-spare restrictions; do not substitute guessed values.\n2. With the flat tyre on the ground, loosen each nut slightly - just break it free. Leave the nuts in place, and do not stand or bounce on the wrench.\n3. Jack only at the specified point and raise the car enough to fit the inflated spare. Remove the nuts and flat wheel.\n4. Fit the spare and start all five nuts by hand. Snug them in the order below, lower the car as the manual directs, then use the torque wrench to reach the manual's specified torque in the same order.\n5. Verify the spare's pressure with your gauge. If it is low and you have no inflator, do not drive on it. Follow its marked speed and distance limits, then arrange proper tyre service.\n\nThe staggered order helps seat the wheel evenly.\n\n```text\n                 1\n           5  .-------.  2\n             (         )\n             (    o    )\n             (         )\n           4  '-------'  3\n\n      Facing the wheel; lug positions are schematic.\n      Clockwise numbers: 1 -> 2 -> 3 -> 4 -> 5\n      Tightening order:  1 -> 3 -> 5 -> 2 -> 4\n```"
+  },
+  {
+    "row": 391,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite, I have a 3 m square tarp, 12 m of cord, four stakes, a groundsheet, and a closed-cell foam pad, but no guy lines. Two sound trees are 5 m apart. My rain plan is to tie opposite tarp corners straight to the trunks, skip the cord, prop the other edges up, and put the foam pad under a groundsheet with its extra edges spread out. I think the foam is only a cushion. Please correct this and give me a simple ASCII sketch."
+      }
+    ],
+    "teacher": "Your support and layer order need changing; the 5 m tree spacing is not the problem.\n\n1. Tie the 12 m cord between the trees as a ridgeline. Center the 3 m tarp across it; the tarp does not need to reach either trunk. Tying opposite corners directly to the trunks would not create a supported horizontal ridge.\n2. Stake all four lower corners directly at ground level, pulling both roof panels taut so rain drains. Without guy lines, do not raise the eaves: raised eaves need actual guys and anchors. Set the ridge height to suit this geometry, not a universal number.\n3. Keep yourself, pad, and groundsheet entirely inside the eaves. Fold exposed groundsheet excess underneath, within the roof coverage, so it cannot collect rain.\n\n```text\n          end view; not to scale\n                 o  <- tarp on cord ridgeline\n                / \\\n               /   \\\n              /     \\\n             /       \\\n------------*---------*------------  ground\n            ^         ^\n          stake     stake\n\ninside, bottom to top:\nground -> groundsheet -> closed-cell foam pad -> you\n```\n\nThe foam pad goes above the groundsheet and does provide ground insulation. Closed-cell foam also resists moisture, but pad-sized coverage is not a complete waterproof shelter floor. Before setup, check for poor drainage and dead overhead branches."
+  },
+  {
+    "row": 394,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a colander, and pearl couscous. The package says: 'Add to boiling water; simmer uncovered for 10 minutes; drain.' To save fuel, my plan is to copy instant couscous: add just-boiled water, remove from heat, cover for 5 minutes, then fluff. My sketch is `boil -> off heat -> covered 5 min -> fluff`. Please correct it and give me a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Your sketch applies an instant-couscous method to pearl couscous. For this package, the 10-minute simmer is the cooking step; taking the pot off heat for a 5-minute soak is not an equivalent substitution and can leave the pearl couscous undercooked.\n\n1. Bring water to a boil in your pot.\n2. Add the pearl couscous and return the water to a simmer.\n3. Keep the heat on and simmer uncovered for 10 minutes, as the package directs. The lid stays off.\n4. Drain the couscous in your colander, then serve.\n\n```text\nPEARL COUSCOUS - YOUR PACKET\nboil water -> add couscous -> simmer uncovered 10 min -> drain\n                              keep heat on\n\nINSTANT COUSCOUS - CONTRAST ONLY\njust-boiled liquid -> off heat -> cover as its packet directs -> fluff\n```\n\nThe instant branch is not an additional step for your pearl couscous. Follow the pearl package through simmering and draining; no second pot or holding bowl is needed."
+  },
+  {
+    "row": 396,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At my picnic table I have an outdoor stove, one lidded pot, a measuring cup, a spoon, a can opener, and safe water. My instant couscous packet says to use 250 ml just-boiled water off the heat, cover for 5 minutes, then fluff. I want to use chopped raw carrot, chopped zucchini, and canned chickpeas. If 50 ml of vegetable cooking liquid remains after I cook them, how much water should I add, and in what order should everything go into the pot?"
+      }
+    ],
+    "teacher": "If 50 ml remains, add 200 ml water—not another 250 ml. The packet amount is the total hydration liquid: 50 + 200 = 250 ml. Adding the full amount would leave 300 ml and could make the couscous soupy.\n\n1. Open and drain the chickpeas. Cook the carrot in safe water in your pot until it is nearly tender.\n2. Add the zucchini later because it becomes tender faster. Add the chickpeas near the end to heat through; they are already cooked, so adding them earlier is also acceptable.\n3. When the vegetables are tender, confirm the remaining liquid. Your 200 ml addition assumes the 50 ml is measured. If the measured remainder differs, subtract it from 250 ml to determine the water to add.\n4. Add that water and bring all the liquid back to a boil. This ensures the entire measured amount is just-boiled, as the packet requires.\n5. Remove the pot from the heat, stir in the instant couscous, cover with its lid, and leave it for 5 minutes. Do not continue simmering it.\n6. Fluff gently with your spoon and serve. Everything can stay in the same pot; no second holding vessel is needed."
+  },
+  {
+    "row": 399,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a bikepacking stop, I’ve already removed the inner tube and found one small puncture well away from the valve. The tyre sidewall isn’t torn. I have a pencil, a clean dry rag, and a pre-glued patch kit with abrasive paper. I roughened around the hole, but there’s still dust on the tube. What should I do next, and where exactly should the patch sit? Please include a simple ASCII sketch."
+      }
+    ],
+    "teacher": "Clean off the dust before applying the patch; adhesive over grit can seal poorly. Since you have a pre-glued kit, do not add separate cement.\n\n1. Mark the puncture with the pencil if it is not already marked. You have already abraded the area, so do not keep roughening it unnecessarily.\n2. Wipe away all abrasive dust with the clean, dry rag. Let the tube dry, and avoid touching the prepared surface.\n3. Peel the backing as your kit directs without touching the adhesive. Center the patch over the hole—not beside it or with the hole near an edge.\n4. Press the patch firmly using the method and duration in the kit instructions, keeping it flat. Do not inflate the loose tube to stretch-test it.\n\n```\nTop view of patch on removed tube (schematic)\n\n      +---------------+\n      |               |\n      |       o       |  o = puncture\n      |               |\n      +---------------+\n            patch\n```\n\nThis is a temporary trailside tube repair. A valve-base leak or torn tyre sidewall would not be fixed by placing a patch nearby."
+  },
+  {
+    "row": 402,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm cooking outside on my camp stove. I have one pot, a colander, a spoon, a can opener, safe water, pearl couscous, a can of chickpeas, cooked potato chunks, and washed baby spinach. The couscous packet says: 'Add to boiling water, simmer uncovered for 8 minutes, then drain.' Can I make a one-pot meal, and why shouldn't I use the covered off-heat soak I use for instant couscous? Please include a simple ASCII flow sketch."
+      }
+    ],
+    "teacher": "Yes. Use the packet's simmer-and-drain method for this pearl couscous. Do not substitute the instant-couscous soak: instant couscous is prepared to hydrate off heat, while your pearl couscous has different package directions.\n\n1. Open and drain the chickpeas; rinse them only if you have spare safe water. Bring safe water to a boil in the pot.\n2. Add the pearl couscous and simmer uncovered for the packet's 8 minutes. Stir in the chickpeas and potato early in that simmer so they heat through; both are already cooked.\n3. Near the end, add the spinach and stir until it wilts.\n4. Drain everything in the colander, return it to the same pot, and stir before serving. No lid or second holding vessel is needed.\n\n```text\nboil safe water\n      |\n      v\nadd pearl couscous\n      |\n      v\nsimmer uncovered for 8 minutes\n  + chickpeas and cooked potato early\n  + spinach near the end\n      |\n      v\ndrain in colander\n      |\n      v\nreturn to same pot -> stir -> serve\n```"
+  },
+  {
+    "row": 405,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For a solo overnight, I have a rectangular tarp with corner loops, one long cord, two short tie cords, two stakes, a groundsheet, and a closed-cell foam pad. Two sound trees are available. My plan is to stretch the long cord between them, tie the tarp's two upper corners to that supported cord with the short ties, and stake the two lower corners directly at ground level to make one taut slope. I'll keep my groundsheet, pad, and body inside the roof footprint, fold exposed sheet edges underneath, and sleep on top of the pad. Is anything wrong with that? Please give me a simple ASCII side-view sketch so I can check the support and layer order."
+      }
+    ],
+    "teacher": "Yes, your plan is sound as described, assuming the sloped tarp panel is large enough to cover your full sleeping area. The trees support the cord, the short ties connect the tarp to that support, and the stakes anchor the lower corners. The tarp does not need to reach the trees.\n\n1. Choose level ground outside depressions or flood channels; check the trees' potential fall zones and look overhead for dead limbs.\n2. Tension the cord, attach both upper corners, and stake the lower corners directly as planned. Keep the panel taut and sloping so rain drains toward its low edge. Stay within that footprint; the open sides can still admit wind-driven rain.\n3. Your layer order is correct: ground, groundsheet, closed-cell foam pad, then you. Fold exposed sheet edges under within the roof coverage. The pad provides ground insulation and resists moisture, but its pad-sized coverage is not a complete shelter floor.\n\n```text\nSIDE VIEW (not to scale; trees are outside this view)\n\n    o  upper corner, short-tied to supported ridgeline\n     \\\n      \\\n       \\\n        \\\n    [you]\\\n    [====]\\\n    _______\\\n------------*------------------------- ground\n            lower corner tied directly to stake\n\n[====] = closed-cell foam pad; _______ = groundsheet\n```"
+  },
+  {
+    "row": 408,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 6,500 ft. One creek bottle is cloudy after rain; the other looks clear. I have a heat-safe lidded pot, a stove with fuel, and a bandana I've already used to strain sediment. My plan: boil the clear water for 30 seconds, boil the cloudy water for 1 minute, then pour both through the bandana into the creek bottles after rinsing them. Is that a complete treatment plan?"
+      }
+    ],
+    "teacher": "No. At 6,500 ft, both waters need a rolling boil for 1 minute; 30 seconds is incomplete. Clear water can still contain microbes. The cloudy water needs clarification before boiling, while the clear water can go straight to heat treatment.\n\n```text\ncloudy: settle and take clearer portion --+\nclear:  no clarification needed ----------+\n                                          v\n                                   rolling boil, 1 min\n                                          v\n                                     cool, covered\n                                          v\n                       clean, sanitized, covered storage\n```\n\nTreat one potful at a time, timing the minute only after a rolling boil begins. Your equipment supports boiling, but the inventory given does not establish that the fuel will cover every batch, including heat-up.\n\nDo not pour boiled water through the used bandana; that can recontaminate it. Keep the water covered while cooling and add nothing untreated. Rinsing the raw-creek bottles does not sanitize them, so do not return treated water to them on that basis. The clean lidded treatment pot can remain covered for cooling and protected storage, so an extra bottle is not required. If fuel runs out before a batch completes treatment, use an actual treatment method or another safe source rather than shortening the boil."
+  },
+  {
+    "row": 410,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My camp dinner plan is: I have a pot with a fitted lid, a measuring cup with a 1/2-cup mark, a spoon, an outdoor stove, and an opened can of chickpeas. The instant couscous packet says 1 cup couscous, 1 cup just-boiled water, off heat, covered for 5 minutes. I already warmed some precooked carrot chunks in the pot, and 1/2 cup of their liquid is still there. I plan to add another full cup of water, simmer the couscous for 10 minutes, then add the chickpeas and raw zucchini ribbons. Is that right? Please give a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Not quite. This is instant couscous, so use the packet's off-heat hydration rather than simmering it for 10 minutes. The 1/2 cup of carrot liquid also counts toward the 1 cup total liquid; adding another full cup would give you 1 1/2 cups.\n\n1. Leave the warmed carrots and their 1/2 cup liquid in the pot. Measure and add only 1/2 cup water.\n2. Bring that liquid just to a boil, then remove the pot from the heat.\n3. Stir in 1 cup couscous. Cover with the pot's own lid for 5 minutes, as your packet directs.\n4. Fluff with your spoon. The chickpeas are already cooked: add them before covering if you want them warmed, or afterward. Add the zucchini ribbons afterward if you want them raw and crisp. The precooked carrots needed only warming, not a raw-carrot head start.\n\n```\nsame pot: 1/2 c carrot liquid + 1/2 c water = 1 c total\n                           |\n                           v\n                   heat just to boiling\n                           |\n                           v\n               OFF HEAT: stir in 1 c couscous\n                           |\n                           v\n                    cover for 5 minutes\n                           |\n                           v\n             fluff; add chickpeas and zucchini\n```\n\nThis preserves the packet's total liquid ratio and uses only your stated pot, lid, measure, and spoon."
+  },
+  {
+    "row": 412,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My camp stove has failed, and I’d rather not use my drinking water for cooking. For one dinner I have a pull-tab can of chickpeas, two tortillas, a seasoning packet, peanut butter, dried apricots, a spoon, and 1.5 litres of drinking water; no knife, bowl, or can opener beyond the pull tab. I have no food allergies. The flat spot I found is in a dry creek bed, and there’s a large dead branch over part of it. Where should I pitch instead, and how can I make dinner?"
+      }
+    ],
+    "teacher": "Don’t pitch in the creek bed or beneath that branch: a dry channel can still carry runoff, and an overhead dead limb is a fall hazard.\n\n1. Choose an established, permitted site on reasonably level ground outside depressions, ravines, and flood channels.\n2. Inspect for unstable trees and dead overhead branches throughout the area they could reach if they fell; an upright-looking trunk alone does not establish safety. Move on rather than trying to remove the limb yourself.\n3. Clear small sharp debris from the sleeping area without cutting vegetation.\n\nFor dinner, open the pull-tab can and carefully hold the lid against the chickpeas while draining the liquid. They are already cooked, so spoon them directly into the tortillas and add seasoning; no heating, bowl, knife, or rinse water is needed. Have the dried apricots with spoonfuls of peanut butter afterward. This preserves your 1.5 litres for drinking rather than cooking or rinsing.\n\nPrepare only what you’ll eat now—opened canned food is no longer shelf-stable. Contain food scraps and waste, clean the eating area, and follow the site’s wildlife food-storage rules."
+  },
+  {
+    "row": 415,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at camp with one lidded pot, a stove, a 250 ml measuring mug, a fork, a knife, and 400 ml drinking water. My instant couscous packet says: 100 g couscous, 200 ml just-boiled water, off heat, covered for 5 minutes, then fluff. I also have a raw zucchini, chopped cooked potato, canned chickpeas, and a can opener. How can I make this in one pot while using the vegetable cooking liquid? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Use the vegetable liquid as part of the packet's 200 ml, not in addition to it. Your 250 ml reserve is enough for the top-up after starting with 150 ml.\n\n1. With the stove outdoors, put the sliced zucchini and 150 ml water in the pot. Simmer until tender. Add the cooked potato and drained chickpeas near the end; both are already cooked, so they only need warming.\n2. Hold the food back with the fork, pour the remaining liquid into the measuring mug, and read the amount. Call it R ml, then pour it back.\n3. Add 200 - R ml fresh water. For example, if 60 ml remains, add 140 ml: 60 + 140 = 200 ml total. Do not add another full 200 ml.\n4. Bring the food and liquid just to a boil. Turn off the heat, stir in the couscous, cover with the lid, and leave it for the packet's 5 minutes. Do not simmer it. Fluff with the fork and eat.\n\n```text\n150 ml water + zucchini -> simmer tender\ncooked potato + chickpeas -> warm through\n                             |\n                             v\n                  measure leftover liquid: R ml\n                             |\n                  add (200 - R) ml water\n                             |\n                  200 ml total -> just to a boil\n                             |\n                  OFF HEAT -> add couscous\n                             |\n                  cover 5 min -> fluff with fork\n```"
+  },
+  {
+    "row": 417,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At my campsite I have one pot, a spoon, a colander, a can opener, safe water and enough stove fuel, but no lid or measuring cup. My pearl couscous packet says: 'Add to plenty of boiling water, simmer uncovered for 10 minutes, stirring occasionally, then drain.' I also have canned chickpeas. Can I instead use the instant-couscous trick of adding boiling water, covering it off the heat, and fluffing? Please give me a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "No—use the packet's simmer-and-drain method for this pearl couscous. The off-heat covered method belongs to instant couscous when its own packet directs it; substituting it here can leave the pearl couscous undercooked. Your missing lid does not matter for these directions, and you should not invent an absorption ratio.\n\n1. Open and drain the chickpeas; they are already cooked. Rinsing is optional, but use some of your safe water if you do.\n2. Bring the water to a boil in the pot. Add the pearl couscous and simmer it uncovered for 10 minutes, stirring occasionally with the spoon.\n3. Add the drained chickpeas near the end so they warm through.\n4. Drain everything in the colander and serve. Keep the stove outdoors and attend it while cooking.\n\n```text\nboil safe water --> add pearl couscous\n                          |\n                          v\n              simmer uncovered for 10 min\n              stir occasionally\n              add drained chickpeas near the end\n                          |\n                          v\n                  drain --> serve\n\nDifferent product - instant couscous:\nmeasured just-boiled liquid --> off heat\n      --> cover as its packet directs --> fluff\n```\n\nDo not switch to that last method unless you are actually cooking instant couscous."
+  },
+  {
+    "row": 420,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I've chosen a level, well-drained established site and checked both trees and overhead for hazards. I have a rectangular tarp, a long cord, four stakes, a groundsheet and a closed-cell foam pad, but no separate guylines. My plan is to tie the cord between the trees, drape the tarp over it, stake the four lower corners straight to the ground, fold excess groundsheet under, and put the pad on top. Rain is expected. Is this sound, and can you give me a simple ASCII end-view sketch plus the bedding layer order?"
+      }
+    ],
+    "teacher": "Yes—your plan is sound. The cord spans the trees, the tarp drapes over that supported ridge, and direct-staking matches your lack of separate guylines.\n\n1. Clear sharp debris from the sleeping area.\n2. Tie and tension the ridgeline, center the tarp over it, then stake all four lower corners directly at ground level. Adjust the setup so both panels are taut and sloping, with the entire sleeping area inside the eaves.\n3. Lay the groundsheet inside that footprint and fold exposed excess underneath. Put the foam pad on top. Closed-cell foam provides ground insulation and can resist moisture beneath you, but pad-sized coverage is not a complete shelter floor.\n\n```\nEnd view; supported ridgeline runs between the trees:\n\n               o\n              / \\\n             /   \\\n            /     \\\n           /       \\\n===========X=======X========== ground\n\nKeep the sleep area between the X marks. In this end view,\neach X represents the near and far corners on that side.\n\nLayer stack, top to bottom:\n\n  sleeper\n  ----------------  closed-cell foam pad\n  ----------------  groundsheet\n==================  ground\n```\n\nDo not raise the eaves without suitable guys and anchors. The sloping roof sheds rain, but the open ends remain exposed to wind-driven rain."
+  },
+  {
+    "row": 423,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a treeless, permitted campsite with light rain forecast, I have a rectangular tarp with tie-out loops, two trekking poles, several lengths of cord, six stakes, a plastic groundsheet and a closed-cell foam pad. Can I make an A-frame just by standing the poles up and staking the four tarp corners? Please include a simple ASCII sketch and show where the pad and groundsheet go."
+      }
+    ],
+    "teacher": "Not quite: the poles also need fore-and-aft restraint, or the ridge can fold over. Six stakes suffice for a staked A-frame: four corner stakes and one outward guy stake per pole, if your cord lengths can make the ridge, both guys and tarp ties.\n\n1. Use permitted, level, draining ground; check overhead hazards and clear sharp debris.\n2. Place a pole at each ridge end. Set height from tarp width and sleeping space, not a fixed number: both panels must slope tautly to ground-level corners without pooling.\n3. Tie cord between the pole tips. Guy each pole outward along the ridge direction to its own stake, in opposite directions, and tension the ridge.\n4. Center the tarp, tie it against sliding, and stake its four corners directly outward. Keep the sleeping area and groundsheet entirely inside the eaves so roof drips miss them.\n5. Layers bottom-to-top: ground, groundsheet, foam pad, sleeper. Fold exposed sheet excess underneath within roof coverage. Closed-cell foam insulates and resists moisture, but only under itself; it is not a full floor.\n\nIf cord runs short, do not skip the guys; use a sound fixed anchor if available or change pitch.\n\n```\nSide view, tarp omitted; * = guy stake\n       o-------------o  ridge cord\n      /|             |\\\n     / |             | \\\n    /  |             |  \\\n___*___|_____________|___*___ ground\n\nEnd view; * = staked corner, two of four visible\n        o ridge\n       / \\\n      /   \\\n     /     \\\n    / sleep \\\n___*_________*___ ground\n\nBottom to top: ground -> groundsheet -> foam pad -> sleeper\n```"
+  },
+  {
+    "row": 425,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My camp stove is set up outside. The instant couscous packet says to combine 150 g couscous with 200 ml just-boiled water off the heat, cover for 5 minutes, then fluff. I have one pot with a tight lid, a 250 ml measuring cup, and a spoon. After cooking raw carrot chunks until tender, the pot still holds the carrots and exactly 70 ml of safe cooking liquid. I also have thin raw zucchini slices, drained canned chickpeas, and precooked potato pieces. How do I finish everything in that pot without making the couscous soupy? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher": "Use the leftover liquid, but count it toward the packet’s 200 ml total; adding another 200 ml would make the couscous too wet. Follow the packet’s off-heat method rather than simmering the couscous.\n\n1. Cook the raw zucchini with the already-tender carrots until tender, adding measured water only if needed to prevent sticking. Add the precooked potato and drained chickpeas near the end: the potato only needs warming, and canned chickpeas are already cooked.\n2. Carefully hold back the solids with the lid and pour the liquid into the measuring cup. Note the amount, return it to the pot, and add water to reach 200 ml total. If exactly 70 ml remained, you would add 130 ml; after more cooking, measure instead of assuming.\n3. Bring the liquid just to a boil. Remove the pot from heat, stir in 150 g couscous, cover for 5 minutes, then fluff with the spoon.\n\n```text\ncook zucchini -> warm potato + chickpeas\n       |\n       v\nmeasure liquid -> top up to 200 ml TOTAL\n       |\n       v\njust boil -> OFF HEAT -> add 150 g couscous\n                            |\n                            v\n                      lid on 5 min -> fluff\n```\n\nThe measuring cup temporarily holds the liquid, so no second food vessel is needed."
+  },
+  {
+    "row": 428,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a permitted campsite with a rectangular tarp that has corner loops, one long cord, four stakes, a groundsheet, and a closed-cell foam pad. There are two trees I could use. The cord is much longer than the tarp, and I thought the foam pad went under the groundsheet. How do I pitch a simple A-frame that will actually shelter my sleeping spot from rain? Please include a simple ASCII sketch."
+      }
+    ],
+    "teacher": "Yes, the cord can be longer than the tarp; the tarp does not need to reach the trees. Before pitching, check each tree's potential fall zone and overhead limbs, and choose reasonably level ground outside dips and drainage channels.\n\n1. Tie the cord between the trees as a taut ridgeline. Set its height for your tarp's width: both panels must slope and drain while leaving enough room below. There is no universal ridge height.\n2. Drape the tarp over the cord. Pull each panel taut and stake its two lower corners directly at ground level, using your four stakes. Keep the entire sleeping area inside the eaves; wind-driven rain can still enter.\n3. Clear sharp debris. Lay the groundsheet on the ground, folding exposed excess underneath and keeping it inside the roof coverage. Put the foam pad on top, then sleep on the pad. Closed-cell foam provides ground insulation and resists moisture, but pad-sized coverage is not a complete waterproof floor.\n\n```text\nEnd view; cord runs between trees beyond this view\n\n                 o  ridgeline\n                / \\\n               /   \\\n              /     \\\n             / sleep \\\n            /         \\\n___________/___________\\___________ ground\n           ^           ^\n         stake       stake\n\nLayer stack, bottom to top:\nground -> groundsheet -> closed-cell foam pad -> sleeper\n```\n\nIf the panels cannot be made taut or the stakes will not hold, this is not yet a secure rain pitch."
+  }
+]

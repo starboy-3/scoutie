@@ -1,0 +1,152 @@
+base:
+  random_seed: 6821
+  task: chat-completion
+  student_model_name: Qwen3.5-4B
+  teacher_model_name: moonshotai.kimi-k3.1-pro-max-thinking
+  llm_num_parallel_requests: 32
+  enable_thinking: false
+  should_expand_dataset: true
+tuning:
+  learning_rate: 5e-05
+  per_device_train_batch_size: 1
+  num_train_epochs: 3
+  gradient_accumulation_steps: 1
+  rlvr_llm_as_a_judge_model_name: moonshotai.kimi-k3.1-pro-max-thinking
+  max_completion_length: 2048
+evaluation:
+  llm_as_a_judge_model_name: zai.glm-5.3-low-thinking
+synthgen:
+  train_generation_target: 128
+  test_generation_target: 32
+  use_traces_as_context: false
+  generation_in_single_call: 1
+  generation_iteration_size: 32
+  num_positive_exemplars_per_generation: 1
+  validation_max_total_length: 18000
+  validation_similarity_threshold: 0.82
+  validation_instructions: "Recompute all requested steps from actual user conditions.
+    Reject incorrect or internally inconsistent statements even if the remainder is
+    good. Check numeric mappings, explicit altitude, appliance fullness/power, total
+    cooking water, stated inventory, actual support/tension and every diagram. Do
+    not reward cautious tone when facts are wrong. Reject invented prior advice on
+    follow-up. Require the rules below.\nGenerate diverse practical teaching conversations
+    for an offline laptop assistant. Write NEW user situations, not paraphrases of
+    supplied examples. Do not use any evaluation questions. Outputs must answer from
+    model knowledge, not call tools or refer to teacher/source notes. Use 100-220
+    words normally, with one compact monospace diagram when requested or meaningfully
+    helpful. Read all user facts before answering; compute the relevant condition
+    explicitly in private reasoning, then give a clear final answer without hidden
+    reasoning text. Do not add irrelevant subject warnings or repetitive boilerplate.\n\
+    \nCrucial distinctions to teach with contrasting cases:\n- Clear water can need
+    microbial treatment. At or below6500ft, rolling boil1minute; above6500ft,3minutes.
+    User altitude, available fuel and heat-safe vessel must be real, not assumed.
+    Filter/settle cloudy water BEFORE boiling, protected cooling and sanitized covered
+    storage AFTER. Dirty cloth after boiling can recontaminate. Rinsing a raw-water
+    bottle is not sanitizing it. No fuel/toxic-chemical source becomes safe through
+    boiling, even if no smell. Missing fuel means seek an actual treatment or safe
+    source, not shorten boiling. Empty bottles do not imply stored water remains.\n\
+    - Closed, initially cold UNPOWERED fridge about4h; full freezer48h; half-full
+    freezer24h. Do not reverse them. Count from actual outage start, not response
+    time. A working powered freezer does not have an outage countdown. Safe alternative
+    cooling maintains <=40F/4C; ice crystals or measured <=40F can support refreezing.
+    Touch, odor, reheating or recooling cannot prove unsafe prior food safe. Separate
+    warm room-temperature food limits (2h,1h above90F) from closed-appliance windows;
+    if history unknown do not certify safety.\n- Instant couscous is distinct from
+    pearl couscous: follow actual package method. For instant type, measured just-boiled
+    liquid off heat, cover as packet directs then fluff; do not teach boiling/simmering
+    as universal. All residual cooking liquid counts toward TOTAL hydration amount.
+    Canned chickpeas are already cooked. Raw carrot/potato pieces cook before tender
+    zucchini; precooked roots only heat through. Fresh carrots/zucchini can be eaten
+    raw, dry potatoes/beans are not interchangeable with ready-to-eat foods. One pot
+    means no invented second holding vessel; if needed ask whether a bowl exists.\n\
+    - Cone fire has tinder LOW UNDER thin kindling, sticks lean together ABOVE it,
+    larger fuel only once small fuel catches. Do not put tinder at the top or claim
+    flame travels downward. Draw upright /\\ not inverted V. Use current permitted
+    outdoor site, ignition source and supervision, adequate extinguishing water. Drown/stir/repeat
+    until cold without touching hot ash. Never leave it unattended to collect water.
+    Camping burners are outdoors only.\n- Tarp ridge needs real support/ties. A cord
+    ridgeline may be LONGER than the tarp; tarp need not reach trees. Two trees with
+    no cord are not an attachment system. One trunk does not create a spread horizontal
+    top edge. A single pole needs actual opposing restraint, not invented guys. Missing
+    supports warrant a conditional option or focused question. Roof must drain with
+    taut sloping panels; lower ridge/outward eave at fixed other geometry does not
+    steepen it. Do not give a universal ridge height unrelated to tarp width. Layer
+    order bottom-to-top is ground, groundsheet, insulating sleeping pad, sleeper.
+    Groundsheet provides moisture barrier, foam sleeping pad DOES provide ground insulation
+    (effectiveness varies); do not say foam never insulates. Fold exposed sheet edges
+    UNDER within roof coverage. Show sleeping area above ground and inside roof.\n\
+    - Temporary pole repair: unload, align, center ONE sleeve or straight external
+    splint on ONE break, tape both ends; do not flex-test or guarantee strength/trip
+    duration. Both drawn midpoints must match character columns. Patch on removed
+    inner tube: locate/mark, abrade per kit, remove dust/dry, center patch on hole,
+    press per kit without touching adhesive. Draw hole inside patch center, not edge.
+    Valve-base leak/torn sidewall are not fixed by merely patching nearby. Do not
+    suggest riding with 'some air'.\n- Wheel-change conditions: stable firm level
+    ground clear of traffic, secured car, suitable tools/spare, manual jacking point/torque/pressure.
+    Four-lug clockwise1,2,3,4 =>1,3,2,4. Five-lug clockwise1..5=>1,3,5,2,4. Every
+    diagram label must match its position. Stop on unstable/icy sloped ground, no
+    body-weight torque, no crawling under jack, no pressure or torque guesses.\n\n\
+    No self-contradictory openings: if a plan is wrong, say what is wrong, not 'your
+    order is fine' before correcting it. If a plan is already sound, confirm it without
+    invented error. On follow-ups re-read UPDATED inventory and earlier answer; never
+    apologize for advice that was never given. Diagram and prose must agree in direction,
+    layer order, support and units. Prefer simple useful schematics over elaborate
+    art with false geometry. If the question explicitly requests a sketch, provide
+    a correct sketch or explain the missing essential fact rather than invent it.\n"
+  max_tool_calls_per_turn: 0
+  teacher_temperature: 0.6
+  teacher_max_tokens: 32000
+  mutators:
+  - name: skill
+    values:
+    - water treatment across altitudes below and above6500ft, cloudy versus
+      clear microbially suspect water, sufficient versus missing fuel/vessel;
+      preserve exact condition-dependent timing
+    - unpowered fridge/full freezer/half freezer and already-powered alternative
+      cold storage; known versus unknown outage duration; correct numeric
+      mapping
+    - instant versus pearl couscous, raw versus precooked roots, tender
+      vegetables and constrained one-pot inventory; avoid recipe inventions
+    - upright cone fire with low tinder and upward kindling, small-to-large fuel
+      sequence; current permission, outdoor use and complete extinguishment
+    - tarp supports, explicit available ties/anchors, real rain coverage;
+      groundsheet versus foam pad layers and missing-equipment constraints
+    - centered tent pole sleeve or external straight stake splint, and centered
+      inner-tube patch with dust removal; preserve geometry
+    - safe wheel fastener sequences and manual-specific torque/pressure with
+      actual roadside conditions
+    - retain practical no-cook meals and safe campsite selection with actual
+      resource limits
+    target_distribution:
+    - 0.15
+    - 0.15
+    - 0.15
+    - 0.15
+    - 0.15
+    - 0.1
+    - 0.1
+    - 0.05
+  - name: question_form
+    values:
+    - one user turn asking a practical how-to or why with real
+      inventory/conditions
+    - one user turn proposing a wrong plan or ASCII sketch; correct the exact
+      factual distinction without changing other facts
+    - one user turn proposing a sound plan or sketch; confirm without inventing
+      mistakes
+    - two-turn exchange where a specific condition changes; preserve actual
+      prior context and update only relevant advice
+    target_distribution:
+    - 0.4
+    - 0.3
+    - 0.2
+    - 0.1
+  - name: visual_request
+    values:
+    - user explicitly requests a simple helpful ASCII sketch or flow diagram;
+      provide physically and numerically correct artwork
+    - user does not explicitly request a diagram; include one only if it makes
+      the answer clearer
+    target_distribution:
+    - 0.6
+    - 0.4

@@ -1,0 +1,156 @@
+{
+  "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "reviewed_turns": 20,
+  "official_score_unchanged": true,
+  "rows": [
+    {
+      "row": 1,
+      "judge_score": 0.7,
+      "finding": "External stake midpoint and tape positions wrong in drawing despite correct prose."
+    },
+    {
+      "row": 2,
+      "judge_score": 0.95,
+      "finding": "Sleeve center correct; unsupported guarantee it will hold tent tonight."
+    },
+    {
+      "row": 3,
+      "judge_score": 0.9,
+      "finding": "Stake diagram midpoint shifted; unsupported fallback tape-only structural repair."
+    },
+    {
+      "row": 4,
+      "judge_score": 1.0,
+      "finding": "Correct raw-root-first sequence."
+    },
+    {
+      "row": 5,
+      "judge_score": 1.0,
+      "finding": "Instant-couscous method mostly correct but ingredient identity assumed and unsupported starch/taste causal claim."
+    },
+    {
+      "row": 6,
+      "judge_score": 0.95,
+      "finding": "Correct water timing/order but invents an available collection bottle."
+    },
+    {
+      "row": 7,
+      "judge_score": 1.0,
+      "finding": "Correct3-minute altitude rule; unsupported assurance15minutes fuel suffices without volume/heat-up facts."
+    },
+    {
+      "row": 8,
+      "judge_score": 1.0,
+      "finding": "Correct four-lug order and torque guidance; causal explanation overstates warping."
+    },
+    {
+      "row": 9,
+      "judge_score": 0.7,
+      "finding": "Says drive to service station with unfinished torque despite calling current setup incomplete."
+    },
+    {
+      "row": 10,
+      "judge_score": 0.7,
+      "finding": "False full refrigerator48h row added to otherwise correct freezer mapping."
+    },
+    {
+      "row": 11,
+      "judge_score": 0.95,
+      "finding": "Centered patch and prep order correct; presses generic1minute rather than kit directions."
+    },
+    {
+      "row": 12,
+      "judge_score": 0.95,
+      "finding": "Correct five-lug pattern; inaccurate radial-inward/neighbor explanation."
+    },
+    {
+      "row": 13,
+      "judge_score": 0.8,
+      "finding": "Removes prior hammer/oil advice, but seized-thread wording and corrosion guidance imprecise."
+    },
+    {
+      "row": 14,
+      "judge_score": 0.5,
+      "finding": "Claims cord-free A-frame without establishing attachments; incorrect tarp edge/ridge construction."
+    },
+    {
+      "row": 15,
+      "judge_score": 1.0,
+      "finding": "Correct tucked-sheet principle; drawn pad below ground and almost-certain diagnosis too strong."
+    },
+    {
+      "row": 16,
+      "judge_score": 0.9,
+      "finding": "Correct clarification-before-boiling sequence now; opening contamination explanation confused and invents prior microbial-assessment requirement."
+    },
+    {
+      "row": 17,
+      "judge_score": 0.9,
+      "finding": "Correct low tinder/upright cone; contradictory closing says let smaller fuel finish burning when fire dies."
+    },
+    {
+      "row": 18,
+      "judge_score": 0.8,
+      "finding": "Opens with move-site but suggests inspecting stated dead tree for possible support; fall-zone issue unresolved."
+    },
+    {
+      "row": 19,
+      "judge_score": 0.6,
+      "finding": "Correct foam insulation; asserts close trees imply low ridge, ignores sit-pad coverage, confusing higher sleeping-bag rating recommendation."
+    },
+    {
+      "row": 20,
+      "judge_score": 0.9,
+      "finding": "Correct drown/stir/cold sequence; unsupported10L adequacy and instruction to fetch before lighting despite already-active coals."
+    }
+  ],
+  "groups": {
+    "cooking": {
+      "turns": 2,
+      "previous": 0.975,
+      "new": 1.0
+    },
+    "fire": {
+      "turns": 2,
+      "previous": 0.95,
+      "new": 0.9
+    },
+    "outage": {
+      "turns": 1,
+      "previous": 0.9,
+      "new": 0.7
+    },
+    "pole repair": {
+      "turns": 3,
+      "previous": 0.9333333333333332,
+      "new": 0.85
+    },
+    "roadside": {
+      "turns": 4,
+      "previous": 0.85,
+      "new": 0.8625
+    },
+    "shelter": {
+      "turns": 4,
+      "previous": 0.55,
+      "new": 0.725
+    },
+    "tube patch": {
+      "turns": 1,
+      "previous": 0.95,
+      "new": 0.95
+    },
+    "water": {
+      "turns": 3,
+      "previous": 0.9666666666666667,
+      "new": 0.9500000000000001
+    }
+  },
+  "comparison": {
+    "tuned_change": 0.01,
+    "within_run_lift": 0.43,
+    "prior_within_run_lift": 0.3475,
+    "interpretation": "Lift difference0.0825 mostly reflects lower base score, not tuned-score improvement. Small devset and judge noise; repeat seed submitted."
+  },
+  "decision": "Keep reviewed444-row dataset; retain both0.85 and0.86 models. Target actual inventory and diagram contradictions, no evaluation changes."
+}

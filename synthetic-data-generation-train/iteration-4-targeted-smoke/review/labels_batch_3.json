@@ -1,0 +1,386 @@
+[
+  {
+    "row": 303,
+    "turn": 1,
+    "label": "Use the packet's 150 ml for 100 g instant couscous, off heat and covered for 5 minutes. Doubling the liquid and boiling it for 10 minutes is not the same method. Cook chopped carrot first in safe water until nearly tender; add zucchini later until tender. The potato and canned chickpeas are already cooked and only need warming. Before hydrating the couscous, let the cooking liquid cool enough for your jug to handle safely, then use it to ensure exactly 150 ml of liquid remains, retaining the vegetables in the pot with the spoon; top up with safe water if needed, or carefully remove excess. Drain the chickpeas separately from their can. Bring the measured liquid back to a boil, remove the pot from heat, stir in the couscous, cover 5 minutes, then fluff. Avoid crowding the pot; use only as much topping as fits safely.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 305,
+    "turn": 1,
+    "label": "Yes. That is a sound temporary splint: unloaded pole, gently aligned pieces, one break centered inside a sleeve that overlaps sound pole on both sides, and both sleeve ends taped against sliding. Do not force sharp or deformed pieces or flex-test the repair. It does not restore original strength; replace the damaged section properly.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "label": "Use the pearl-couscous instructions: 1 cup couscous with 1 1/4 cups safe water; boil the water, add couscous, cover and simmer 10 minutes, then stand covered off heat 5 minutes. Five minutes of off-heat soaking is the instant-couscous method and does not replace this simmer. Drain the already-cooked chickpeas from the pull-tab can and stir them in at the end; warm through if desired. Do not add their can liquid on top of the specified cooking water. If fuel is inadequate, eat the chickpeas as a no-cook meal and save the dry pearl couscous.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "label": "Use your guy lines to stabilize the pole; the ridge pulls toward the tree and cannot hold a free pole upright by itself. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the ridge from the tree to the protected pole top, drape the tarp over it and set the pole low enough for direct-staked corners. Use one guy from the pole top to a stake beyond it, away from the tree along the ridge direction, and two more to lateral anchors so the pole cannot fall sideways. Four tarp stakes plus three guy stakes uses seven of your eight stakes. Keep pole tips from puncturing fabric and adjust all tension together. The 8 m cord must include the actual span and secure attachments; shorten the tree-to-pole distance if necessary. Bottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 313,
+    "turn": 1,
+    "label": "Use the 8 m cord between the trees; a 3 m tarp cannot span the 4 m gap directly. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Drape its 3 m length along the cord. Across the 2 m width, each roof panel is 1 m long, so use a ridge below 1 m if the corners are directly staked. For example, an ideal 0.6 m ridge gives 0.8 m horizontal reach each side, or 1.6 m between eaves. Adjust for loops and actual tension. Four stakes secure the corners; extra guys and stakes are not necessary for this low pitch. Fit the 2 x 1.5 m sheet under the roof, with the 2 m side along the ridge; fold any exposed margins under. Keep your body entirely covered.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "2 m cross width yields 1 m roof slopes; 0.6/0.8/1 geometry consistent."
+  },
+  {
+    "row": 314,
+    "turn": 3,
+    "label": "No. Feeling hard cannot establish spare pressure. You can now torque the nuts to the manual's setting in the 1 -> 3 -> 5 -> 2 -> 4 pattern, but pressure remains unverified until you obtain a gauge. If low, you also need an inflator. Arrange those or assistance before driving rather than guessing. Even once pressure and fitting are correct, follow the spare's marked limits; do not assume normal speed or distance is permitted.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 316,
+    "turn": 3,
+    "label": "The cooked potato no longer needs a head start. Bring safe water to a boil, add the pearl couscous and simmer for the packet's 9 minutes; add zucchini later so it becomes tender, and the cooked potato and drained chickpeas near the end to heat through. Keep the packet's simmer-and-drain method; do not invent an absorption ratio or use a five-minute soak. Without the colander, you can carefully drain through a narrow lid gap only if the lid can be held securely, the gap retains the couscous, and you can handle the hot pot safely. Keep steam and hot water away from hands and body. If that is not feasible, obtain a strainer or postpone this dish; do not improvise a risky pour.\n\n```text\nsafe water -> boil -> pearl couscous, simmer 9 min\n                     + zucchini later\n                     + cooked potato/chickpeas, heat through\n             -> safely drain using secure lid, if feasible\n```\n",
+    "confidence": 0.96,
+    "realism": "realistic",
+    "note": "Lid draining conditional on real handling ability; no invented strainer."
+  },
+  {
+    "row": 319,
+    "turn": 1,
+    "label": "No; follow this pearl-couscous packet. Measure 1 1/4 cups safe water per cup of couscous, bring the water to a boil, add the couscous, reduce heat, cover and simmer for 10 minutes, then remove from heat and stand covered for 5 minutes. Do not drain this absorption recipe. Open and drain the cooked chickpeas with your strainer, add after the couscous is cooked and warm through if desired. Their can liquid should not be added on top of the measured recipe water.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 321,
+    "turn": 1,
+    "label": "Use the packet's simmer-and-drain method, not an instant soak. Boil safe water in the pot, add pearl couscous, and simmer 8 minutes. Drain into the colander, then return couscous to the same pot. Open and drain the chickpeas from their can, stir them in with a little oil, and gently heat through, stirring to avoid sticking. No second bowl or lid is needed for this method. Handle the hot draining water carefully.\n\n```text\npot + safe water -> boil -> add pearl couscous\n  -> simmer 8 min -> drain in colander -> return to same pot\n  -> add drained cooked chickpeas + oil -> heat through\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 324,
+    "turn": 1,
+    "label": "Do not split the fuel into two shortened treatments. At 7,300 ft each batch needs a full 3 minutes at a rolling boil, timed after that boil begins. You can finish at most one safe working potful, which may be less than 1 litre because the pot needs headroom. Treat the already-clear portion first; if using cloudy water, clarify through the clean cloth or by settling and taking the clearer water before boiling. Clarity alone is not safety. Cool covered in the pot and transfer only to the sanitized capped bottle if it is still sanitary; a bottle that now contains raw water is not sanitary merely because it was sanitized earlier. Otherwise retain the treated batch in the covered pot. Do not use the raw-water bottle or cloth-filter afterward. Keep the remainder marked untreated until more fuel or another effective treatment is available. This addresses germs, not fuel or toxic chemicals.\n\n```text\none working potful -> clarify first if cloudy\n -> rolling boil 3 min -> cool covered\n -> clean sanitized capped bottle (or keep covered in pot)\nremaining raw water -> untreated; do not drink\n```\n",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Headroom and bottle contamination ambiguity explicitly retained."
+  },
+  {
+    "row": 327,
+    "turn": 1,
+    "label": "Use the cord for a supported ridge and pitch two slopes, not a flat rain-catching roof. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the long cord securely between the sound trees, then drape the tarp centered over it with two sloping panels. The cord spans the trees; the tarp need not reach them. Lower the ridge enough for all four corner loops to stake directly at ground level. Tension both sides so water drains without pooling; keep your whole body and bedding inside the eaves and back from the open ends. Fasten the attached ridge ties to the cord to prevent sliding; no extra rope is needed.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers. You have no sleeping bag; this pitch does not by itself establish enough warmth for the night.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 330,
+    "turn": 1,
+    "label": "You can fit the spare on this suitable site, but cannot confirm it is ready to drive with the missing pressure and torque tools. Set Park or the specified gear, parking brake and engine off, keep occupants clear, and chock the front-left wheel fore and aft. Slightly loosen the nuts with the tyre grounded; jack only at the manual's point, never get underneath, remove the wheel, fit the spare and hand-start all nuts. Snug them diagonally in order 1 -> 3 -> 5 -> 2 -> 4 using your clockwise numbering. Follow the manual's lowering procedure. Obtain a torque wrench for final specified torque and a gauge to check the spare's specified pressure; an inflator is needed if it is low. Hand feel or standing on the wrench cannot verify these. Arrange equipment or assistance before driving; once verified, observe compact-spare speed and distance limits and get the damaged tyre serviced.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 333,
+    "turn": 1,
+    "label": "Yes. A supported ridgeline, two taut sloping panels and four directly staked corners make a workable A-frame without extra guylines. Your layer order is right: ground, plastic groundsheet, closed-cell foam pad, then you. The foam supplies ground insulation; the sheet supplies broader moisture coverage. Fold excess underneath and keep all bedding and your body within the roof coverage. Check overhead hazards and drainage, clear sharp debris, and choose a ridge height that actually lets the corners reach ground. The open ends can admit wind-driven rain, and warmth still depends on the pad, clothing and conditions.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 336,
+    "turn": 1,
+    "label": "Move vulnerable refrigerated foods first while they are still cold: meat, milk, eggs and leftovers into your neighbor's powered fridge. Use the cooler with cold packs for transport and confirm food stays at 40 F or below. It is 2 hours into the outage; the closed refrigerator's approximate 4-hour window ends at noon, leaving about 2 hours, so act now instead of waiting. The closed full chest freezer has about 48 hours total, until 8 a.m. two days after the outage began; the half-full upright has about 24 hours, until 8 a.m. tomorrow. These are estimates, not guarantees for individual food. Leave freezers closed; prioritize the half-full one for transfer to your neighbor's freezer if the outage continues. Foods with ice crystals or measured at 40 F or below can generally be refrozen. Discard uncertain perishables and never taste-test.\n\n```text\nfridge perishables -> cooler + ice packs -> powered fridge <=40 F\nhalf-full freezer  -> keep closed; next transfer priority\nfull freezer       -> keep closed; longer buffer\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 338,
+    "turn": 1,
+    "label": "The tarp cannot reach trees 16 ft apart; the 25 ft cord is the support, provided enough remains for secure tree attachments. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Run the 10 ft tarp length along the cord and drape its 8 ft width across it. Each slope is 4 ft long: an ideal ridge 2 ft high gives about 3.46 ft horizontal reach per side. Stake the four corners directly, adjusting height and tension for the real tie-outs. Sleep lengthwise along the 10 ft ridge, keeping head and feet back from the open ends; crosswise lying risks touching slopes or protruding.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 340,
+    "turn": 1,
+    "label": "Do not stand on the wrench: that cannot establish the specified torque and risks slipping or overloading fasteners. Secure the car in Park (or the manual's gear for a manual transmission), engine off, parking brake set, with occupants clear. Chock the wheel diagonally opposite the flat against movement in either direction. Check the spare's pressure against the vehicle/manual specification, not its sidewall maximum; inflate if needed. Slightly loosen each wheel nut while the wheel remains on the ground. Use only the manual's jack point and lift just enough to remove the wheel; keep your body out from underneath. Remove the nuts and wheel, fit the compatible spare, and start all nuts by hand. Snug them in the diagonal five-lug order 1 -> 3 -> 5 -> 2 -> 4, numbered clockwise from the top. Follow the manual's lowering sequence and use the torque wrench at its specified setting, in that same order. Do not stand or jump on the wrench or add an extra pull afterward. Follow the spare's marked speed/distance restrictions and arrange proper tyre service.\n\n```text\nFive lug positions, clockwise from top:\n             1\n       5           2\n            (o)\n         4       3\nTighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n You have a pressure gauge but no inflator listed. If the spare is low, obtain an inflator or assistance before driving.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 343,
+    "turn": 1,
+    "label": "Yes, reuse the vegetable cooking liquid, but measure it: the packet needs exactly 200 ml for 150 g couscous, not whatever is left. Cook carrot pieces first in some of your safe water; add zucchini later and cook until tender. Drain the already-cooked chickpeas from their can and add them to warm. Stay within the 1-litre pot's safe capacity, allowing room for hydrated couscous. With heat off, carefully measure liquid into the heat-safe 250 ml cup while retaining solids in the pot with the spoon or secure lid, if you can handle this without burns. Adjust to 200 ml using reserved safe water, or remove excess. Return the 200 ml liquid to the vegetables and bring it to a boil. Remove from heat, stir in 150 g couscous, cover 5 minutes and fluff. Do not add extra can liquid. The 500 ml supply must cover cooking losses and any drinking need; avoid wasting it on rinsing.\n\n```text\ncarrot + safe water -> cook -> zucchini -> tender vegetables\n -> add drained chickpeas; warm\n -> measure/adjust cooking liquid to 200 ml\n -> reboil -> OFF HEAT + 150 g instant couscous\n -> lid on 5 min -> fluff\n```\n",
+    "confidence": 0.96,
+    "realism": "realistic",
+    "note": "200 ml measured with actual 250 ml cup; one pot retained."
+  },
+  {
+    "row": 346,
+    "turn": 1,
+    "label": "Yes, if the rail is actually sound, secure and positioned so you can anchor the upper edge at two separated points. Site permission alone and a solid appearance do not establish strength. Use the two cords through the two upper corner loops to separate rail attachment points, keeping the upper edge tensioned; stake the two lower corners directly to ground so the 3 m depth forms a taut slope. Choose rail height and ground reach that fit that 3 m slope; it cannot rise 3 m and also reach outward. Keep the sleeper wholly under the tarp and inspect drainage and overhead hazards. With only corner support, keep the pitch modest and check sag and water pooling; if the rail or attachments are unsuitable, you lack a dependable support. The closed-cell pad insulates and resists moisture under its own footprint. Ground -> pad -> sleeper is a workable limited setup, but the pad is not a full waterproof floor or a substitute for groundsheet coverage.",
+    "confidence": 0.96,
+    "realism": "realistic",
+    "note": "Rail soundness conditional; two actual cords support two upper corners."
+  },
+  {
+    "row": 349,
+    "turn": 1,
+    "label": "The 3 m upper edge cannot bridge trees 4 m apart, and a 2 m-deep tarp cannot span a 2 m rise plus a 1 m horizontal run: that would need about 2.24 m. Use the 9 m cord as support between the trees, at a lower height. Before securing the cord to the trees, thread it through several upper-edge perimeter loops. This gives the upper edge actual attachment to the cord without inventing extra ties. Spread the loops along the line, tension the upper edge and check that it cannot bunch or pool water. Stake the two lower corners directly on the ground. A 1 m ridge height leaves about 1.73 m horizontal reach with the 2 m roof depth.\n\n```text\nSide view across slope, not to scale\n o  upper loops supported on cord, 1 m high\n |\\\n | \\\n |  \\  2 m tarp slope\n |   \\\n |____*---------------- ground\n   about 1.73 m run\n```\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.94,
+    "realism": "realistic",
+    "note": "One cord can thread loops; no invented short ties or cutting tool."
+  },
+  {
+    "row": 352,
+    "turn": 1,
+    "label": "Secure the car in Park (or the manual's gear for a manual transmission), engine off, parking brake set, with occupants clear. Chock the wheel diagonally opposite the flat against movement in either direction. Check the spare's pressure against the vehicle/manual specification, not its sidewall maximum; inflate if needed. Slightly loosen each wheel nut while the wheel remains on the ground. Use only the manual's jack point and lift just enough to remove the wheel; keep your body out from underneath. Remove the nuts and wheel, fit the compatible spare, and start all nuts by hand. Snug them in the diagonal five-lug order 1 -> 3 -> 5 -> 2 -> 4, numbered clockwise from the top. Follow the manual's lowering sequence and use the torque wrench at its specified setting, in that same order. Do not stand or jump on the wrench or add an extra pull afterward. Follow the spare's marked speed/distance restrictions and arrange proper tyre service. Since no inflator is listed, get one or assistance if the spare is below its specified pressure. A full-size spare still needs verified pressure, specified nut torque, and any applicable restrictions.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 354,
+    "turn": 1,
+    "label": "Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the long cord securely between the sound trees, then drape the tarp centered over it with two sloping panels. The cord spans the trees; the tarp need not reach them. Lower the ridge enough for all four corner loops to stake directly at ground level. Tension both sides so water drains without pooling; keep your whole body and bedding inside the eaves and back from the open ends.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers. Ground insulation does not itself guarantee adequate warmth, and open ends can admit driven rain.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 357,
+    "turn": 1,
+    "label": "Yes, assuming no relevant food allergy and the packets are intact, in date and ready to eat. Peanut-butter tortillas, tuna from its pouch and dried apricots need no stove, can opener or cooking water. Preserve drinking water and make sure the amount is adequate for conditions. Eat opened tuna promptly; do not treat leftovers as shelf-stable without refrigeration. Your site and bedding plans are sound: stay outside drainage and potential tree-fall hazards, clear sharp debris, layer groundsheet then foam pad then you, and keep any sheet inside roof coverage. Use the food locker as the site directs. The foam gives insulation but your clothing and bedding still need to suit the night.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 360,
+    "turn": 1,
+    "label": "Keep all 750 ml of treated water for drinking. Make peanut-butter tortillas and eat the apricots, assuming no allergy. Do not spend half your water rinsing chickpeas or plan on the can as a mixing vessel before you know you can open it. If it has an intact pull tab, the cooked chickpeas can be eaten directly with your spoon without rinsing; if it is a standard sealed can, set it aside until you have an opener. Open only what you can eat promptly without refrigeration. Leave the gravel bar: a dry creek bend is still a flood channel. Choose permitted, reasonably level ground outside the wash and other drainage, check unstable trees and dead overhead limbs, and clear small sharp debris.\n\n```text\nPB + tortillas + apricots -> no-cook meal\nchickpea can -> pull tab? -> yes: open, eat without rinsing\n                         -> no: save unopened\n750 ml treated water -> drinking reserve\ncreek gravel bar -> leave -> site outside flood/drainage channel\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 362,
+    "turn": 1,
+    "label": "Put the loose dry grass tinder underneath small kindling, and light it near its base through an air opening. Stay with the fire; have the water bucket beside you before lighting. In the permitted ring, loosely lean pencil-thin twigs into a small cone over the tinder, leaving air gaps. When they catch, add thumb-thick sticks gradually, then larger split wood only as the small fire can ignite it. Do not begin with logs enclosing and smothering the grass.\n\n```text\nSide view inside existing fire ring\n            /\\\n           /  \\  small kindling, loose cone\n          / () \\\n         / (()) \\  grass tinder low inside\n________/___^____\\________\n            |\n       light through opening at base\n```\nKeep it small, supervised and clear of shelter fabric. To finish, add water, stir the remains, add more water and check for heat without touching hot ash; repeat until cold. Do not bury hot coals as proof of extinguishment.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 365,
+    "turn": 1,
+    "label": "Yes, this can work with the pole properly guyed and the real cord lengths fitting the span. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Secure the ridge cord from the tree to the pole top; place the pole close enough that the 8 m cord allows secure attachments. Drape the 3 m tarp length along the ridge. Its 2.5 m width makes each panel 1.25 m, so lower the ridge below that for corners staked directly at ground level. Guy the pole top away from the tree along the ridge direction, and use the other two guys to resist sideways movement. The tree/ridge pull and three guys together restrain the pole; keep tips from puncturing the tarp. Four corner stakes plus three pole-guy stakes uses all seven. Adjust the guy anchors to the 2 m lines, allowing length for attachments, and test stability gently without loading the roof. Bottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 368,
+    "turn": 1,
+    "label": "Move refrigerated meat, dairy, eggs and leftovers into your neighbor's 38 F fridge now. The outage has lasted 3 hours 30 minutes; the closed fridge's approximate four-hour window ends at 10:20 a.m., leaving about 30 minutes. Transfer promptly with minimal time warm. The initially cold, closed full chest freezer has about 48 hours total, until 6:20 a.m. two days after the start, leaving roughly 44.5 hours; the half-full upright has about 24 hours total, until 6:20 a.m. tomorrow, leaving roughly 20.5 hours. Keep both closed. These are estimated cold-retention windows, not guarantees; the half-full freezer needs attention first if the outage persists. A powered fridge can keep thawing food cold but cannot preserve it frozen. Food still containing ice crystals or measured at 40 F or below can generally be refrozen. Discard uncertain perishables; never taste to decide.\n\n```text\nfridge perishables -> move NOW -> neighbor fridge, 38 F\nhalf-full freezer  -> keep closed -> about 24 h total\nfull freezer       -> keep closed -> about 48 h total\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 371,
+    "turn": 1,
+    "label": "Use a supported A-frame, and keep your feet under the roof. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the long cord securely between the sound trees, then drape the tarp centered over it with two sloping panels. The cord spans the trees; the tarp need not reach them. Lower the ridge enough for all four corner loops to stake directly at ground level. Tension both sides so water drains without pooling; keep your whole body and bedding inside the eaves and back from the open ends.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 374,
+    "turn": 1,
+    "label": "Move the meat and dairy from the refrigerator to your sister's powered fridge now, while they remain cold, and aim to complete transfer before about 11:40 a.m. That is four hours after the 7:40 outage, assuming the fridge started cold and stayed closed. Confirm the destination is at 40 F or below; use cold transport if available. Do not wait for the four-hour limit if space is ready. Keep the half-full freezer shut; its approximate window is 24 hours from the outage, until 7:40 a.m. tomorrow. Those times are estimates, not proof any particular food is safe. If the fridge window has already passed without continued safe cooling, discard vulnerable refrigerated foods; never taste-test. Frozen food with ice crystals or measured at 40 F or below can generally be refrozen.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 376,
+    "turn": 1,
+    "label": "The poles need outward end guys; ridge tension alone pulls them toward one another. Use four stakes for the tarp corners and two for your two 8 ft end guys. Run the 12 ft tarp length along the ridge between the two 3 ft poles, attaching the 16 ft ridge cord securely if its usable length permits. Attach one guy at each pole/ridge connection and stake it beyond that end, away from the other pole. Use the corner loops directly at ground level to tension both roof sides. The 10 ft width gives two 5 ft panels: at a 3 ft ridge, each reaches about 4 ft outward, giving an 8 ft ground width. Keep the 2 x 6 ft pad and your whole body lengthwise within that footprint and back from the ends. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris.\n\n```text\nLongitudinal view: roof sides omitted\n        pole top          pole top\n           o----------------o  ridge, 12 ft\n          /|                |\\\n  end guy/ | 3 ft       3 ft | \\end guy\n--------*--|----------------|--*-------- ground\n       end stake          end stake\n\nEnd view: far pair of corner stakes hidden\n             o  3 ft ridge\n            /|\\\n      5 ft / | \\ 5 ft\n          /  |  \\\n---------*---+---*--------- ground\n            4+4 ft\n\nLayers, top to bottom:\nsleeper\n2 x 6 ft closed-cell foam pad\ncleared ground\n```\nThe pad insulates and resists moisture only under its own area. Without a groundsheet you have no full moisture floor. The open ends remain exposed to driven rain; this setup does not guarantee warmth or storm protection.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "3-4-5 panel geometry, four corners plus two end-guy stakes."
+  },
+  {
+    "row": 379,
+    "turn": 1,
+    "label": "Yes. Your cord supports the ridge, the four stakes secure the corners directly, and your sheet and foam supply different kinds of ground protection. Check drainage and overhead hazards, clear sharp debris, adjust ridge height so the corners reach ground, and keep the roof slopes taut. Keep yourself back from the open ends and fold any sheet excess underneath.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\n```text\nLayer stack, top to bottom:\nquilt over sleeper\nsleeper\nclosed-cell foam pad\ngroundsheet\ncleared ground\n```\nThe pad insulates only where it covers; the quilt and other clothing still need to suit the temperature. Open ends can admit wind-driven rain.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 382,
+    "turn": 1,
+    "label": "Yes, provided the sleeve overlaps sound pole on both sides. Unload the pole, align the pieces gently, center the sleeve over the one break, and tape both sleeve ends to the pole against sliding. Do not force jagged or distorted ends, bend-test it, or assume original strength. Replace the broken section properly afterward.\n\n```text\nSide view, sleeve shown transparent:\n          tape             tape\n           |                |\n-----------[=======X=======]-----------\n                   ^\n             one pole break\n           centered inside sleeve\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "One break only; sleeve spans sound material on both sides."
+  },
+  {
+    "row": 385,
+    "turn": 1,
+    "label": "Use the 25 ft cord to bridge the 16 ft tree spacing, allowing enough for secure attachments; the 10 ft tarp ridge does not need to reach the trunks. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Drape the 10 ft length along the cord, with the 8 ft width across it. Each roof half is 4 ft long; choose a ridge below 4 ft so the corners reach ground with useful horizontal spread. Direct-stake all four corner loops and keep the roof taut.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers. Keep your whole sleeping area inside the roof footprint.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 388,
+    "turn": 1,
+    "label": "No. This pearl product requires cooking, and its uncovered method already matches your lidless pot. Bring treated water to a boil, add the couscous, simmer uncovered for the packet's 10 minutes, then drain in the colander and return to the pot. Use the packet's water quantity if specified; this is a boil-and-drain recipe, so do not substitute an instant-couscous absorption ratio or a five-minute off-heat soak. Pour hot water carefully away from your hands and body.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 390,
+    "turn": 3,
+    "label": "Fold the extra groundsheet width underneath so every edge sits inside the tarp's covered footprint. Exposed plastic catches rain and runoff and can funnel it beneath you; it does not help drain the shelter. The roof pitch stays the same. Layer ground -> groundsheet -> closed-cell foam pad -> sleeper, with all bedding and your body under the roof and away from open ends.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 393,
+    "turn": 1,
+    "label": "You can finish only one one-litre batch with the stated fuel, even though the pot holds two litres. At exactly 6,500 ft the rolling-boil time is 1 minute; 3 minutes applies above 6,500 ft. Start with the clear litre to avoid an unnecessary clarification step, or clarify the cloudy litre through the clean cloth or by settling first. Clear appearance alone does not make creek water safe. Bring the selected litre to a rolling boil and time the full minute from that point. Cool it covered and retain it in the clean treated pot with its clean lid; avoid dirty hands, cloth or utensils contacting it. Both creek-rinsed bottles remain raw-water containers, so do not pour the treated water back into them. No cloth filtering afterward: it could recontaminate the batch. Keep the other litre untreated until fuel or another effective method is available. Boiling does not remove toxic chemical contamination.\n\n```text\nchoose ONE litre -> cloudy? clarify BEFORE boiling\n -> rolling boil 1 minute at exactly 6,500 ft\n -> cool covered -> keep protected in lidded pot\nother litre -> raw; do not drink\ncreek-rinsed bottles -> not safe treated-water storage\n```\n",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Exactly 6500 => 1 min; pot size does not expand fuel budget."
+  },
+  {
+    "row": 395,
+    "turn": 3,
+    "label": "The tube plan changes: a leak where the valve stem joins the tube is not the ordinary flat patch area described earlier. Do not patch the old mark or assume a pre-glued patch will seal the valve base. Replace the inner tube with a compatible one; if you lack a spare or cannot reinflate it, the bicycle repair is not complete. Keep the existing pole plan: unload, gently align the single break, center the repair sleeve across it, and tape both sleeve ends against movement. It remains temporary, with proper replacement afterward.\n\n```text\nPole: -----[=======X=======]-----\n                     X = one break within sleeve\nTube: valve-base leak -> replace tube\n```",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 398,
+    "turn": 1,
+    "label": "Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the ridgeline between the two trees, allowing enough cord for secure attachments. Use your three short ties through the matching upper-edge loops to attach the tarp at separated points on that line. The tarp upper edge can be shorter than the tree spacing. Keep it tensioned against bunching, then slope the fabric down to its two lower corners and stake those directly at ground level. Choose ridge height and horizontal reach that fit the actual tarp depth; keep the panel taut and all of your body underneath.\n\n```text\nSide view across slope, schematic\n o  upper loop tied to supported ridgeline\n  \\\n   \\ tarp roof\n    \\\n     \\\nsleep \\\n[pad]  \\\n--------*-------------- ground\n        lower corner staked directly\n```\nThe trees support the ridge out of this side view. Layer ground -> closed-cell foam pad -> sleeper. The pad insulates and resists moisture beneath its own footprint; it is not a full waterproof floor and does not replace a groundsheet's broader coverage. Open sides remain vulnerable to driven rain.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 401,
+    "turn": 1,
+    "label": "Yes. The 15 m cord spans the roughly 4 m tree gap; the 3 m tarp need not reach either trunk. Check the trees and site for hazards and drainage, tie the ridge securely, drape the tarp centered over it, and use the two short ties at the ridge-end midpoint loops to prevent sliding. Stake the four lower corners directly at ground level. Across a 3 m width each panel is 1.5 m, so use a ridge below that height with useful ground width. Keep both slopes taut and your body inside their coverage. Put the groundsheet on cleared ground, the foam pad above it, and yourself above the pad. Fold exposed sheet margins under; the foam insulates while the sheet protects the broader sleeping area from moisture.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 404,
+    "turn": 1,
+    "label": "Secure the car in Park (or the manual's gear for a manual transmission), engine off, parking brake set, with occupants clear. Chock the wheel diagonally opposite the flat against movement in either direction. Check the spare's pressure against the vehicle/manual specification, not its sidewall maximum; inflate if needed. Slightly loosen each wheel nut while the wheel remains on the ground. Use only the manual's jack point and lift just enough to remove the wheel; keep your body out from underneath. Remove the nuts and wheel, fit the compatible spare, and start all nuts by hand. Snug them in the diagonal five-lug order 1 -> 3 -> 5 -> 2 -> 4, numbered clockwise from the top. Follow the manual's lowering sequence and use the torque wrench at its specified setting, in that same order. Do not stand or jump on the wrench or add an extra pull afterward. Follow the spare's marked speed/distance restrictions and arrange proper tyre service. For your front-left flat, the diagonally opposite wheel is rear-right; chock it fore and aft.\n\n```text\nFive lug positions, clockwise from top:\n             1\n       5           2\n            (o)\n         4       3\nTighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 407,
+    "turn": 1,
+    "label": "Use your 30 ft cord between the trees, with enough length for secure attachments; the tarp itself cannot span 14 ft. A 6 ft ridge is impossible with corners at ground level: each panel is only 4 ft if the 8 ft dimension crosses the ridge, or 5 ft if the 10 ft dimension crosses it. Run 10 ft along the ridge and 8 ft across. For example, a 2 ft ridge with 4 ft panels gives about 3.46 ft horizontal reach each side. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Drape the tarp centered over the cord, stake all four corners directly, and tension the slopes to drain. No poles or extra guys are required for this low pitch.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers. Keep your whole body lengthwise under the roof and back from the open ends. With no sleeping bag listed, roof coverage and foam alone do not establish enough warmth for the night.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "6 ft > both possible half-widths; lowered geometry valid."
+  },
+  {
+    "row": 409,
+    "turn": 3,
+    "label": "You now have six guys and six stakes, enough for the described pitch. Put a pole at each ridge-end loop, keeping the tips from damaging the tarp. Run one new guy from each pole/ridge connection outward along the ridge direction to its own stake beyond that end. These oppose the pull between the poles. Use the other four guys and stakes at the four corners, pulling outward to tension both sloping panels and restrain sideways movement. Adjust ridge height and all six guys together until the poles stand securely and rain cannot pool. Keep your whole sleeping area within the roof coverage and away from open ends. Layer ground -> groundsheet -> closed-cell foam pad -> sleeper; fold sheet excess underneath so it cannot catch runoff. Use the level, well-drained, overhead-safe site checks already discussed.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 411,
+    "turn": 3,
+    "label": "With the long cord, the two trees can now support the ridge. Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the long cord securely between the sound trees, then drape the tarp centered over it with two sloping panels. The cord spans the trees; the tarp need not reach them. Lower the ridge enough for all four corner loops to stake directly at ground level. Tension both sides so water drains without pooling; keep your whole body and bedding inside the eaves and back from the open ends. The four short guys are unnecessary for this direct-staked low pitch.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 414,
+    "turn": 1,
+    "label": "Use reasonably level ground outside hollows and drainage channels, check unstable trees and dead overhead limbs, and clear sharp debris. Tie the long cord securely between the sound trees, then drape the tarp centered over it with two sloping panels. The cord spans the trees; the tarp need not reach them. Lower the ridge enough for all four corner loops to stake directly at ground level. Tension both sides so water drains without pooling; keep your whole body and bedding inside the eaves and back from the open ends. With the low direct-staked pitch, the short corner ties can remain unused, or secure loops to adjacent stakes if needed without lifting the corners.\n\n```text\nEnd view; not to scale; two far corners hidden\n             o  ridgeline cord\n            / \\\n           /   \\\n          /     \\\n         / sleep \\\n--------*---------*-------- ground\n        directly staked corners\n```\n\nBottom to top: ground -> groundsheet -> closed-cell foam pad -> sleeper. Fold sheet excess underneath so it stays inside the eaves. The sheet provides broad moisture coverage; the foam provides insulation only where it covers.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 416,
+    "turn": 3,
+    "label": "Reverse that bedding order and tuck the sheet in: ground -> groundsheet -> closed-cell foam pad -> you. Fold excess groundsheet underneath so it stays inside the tarp eaves; exposed edges catch rain and funnel it below the bed. The foam insulates only where it covers, while the sheet provides broader moisture protection. Your new spot addresses the drainage problem; still check unstable trees and overhead dead limbs and clear sharp debris before laying the sheet.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 419,
+    "turn": 1,
+    "label": "Use 1 -> 3 -> 5 -> 2 -> 4 with your clockwise numbering, not adjacent nuts in sequence. Inflate to the vehicle/manual specification for the space-saver, not simply the maximum molded into its sidewall. Secure the car in Park (or the manual's gear for a manual transmission), engine off, parking brake set, with occupants clear. Chock the wheel diagonally opposite the flat against movement in either direction. Check the spare's pressure against the vehicle/manual specification, not its sidewall maximum; inflate if needed. Slightly loosen each wheel nut while the wheel remains on the ground. Use only the manual's jack point and lift just enough to remove the wheel; keep your body out from underneath. Remove the nuts and wheel, fit the compatible spare, and start all nuts by hand. Snug them in the diagonal five-lug order 1 -> 3 -> 5 -> 2 -> 4, numbered clockwise from the top. Follow the manual's lowering sequence and use the torque wrench at its specified setting, in that same order. Do not stand or jump on the wrench or add an extra pull afterward. Follow the spare's marked speed/distance restrictions and arrange proper tyre service. For this front-right flat, chock the rear-left wheel fore and aft.\n\n```text\nFive lug positions, clockwise from top:\n             1\n       5           2\n            (o)\n         4       3\nTighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 422,
+    "turn": 1,
+    "label": "Change the order and treat just one full batch. At 7,800 ft you need a rolling boil for 3 minutes after it begins, not 1 minute. Clarify the cloudy water through the clean cloth first, or settle it and take the clearer portion. Then boil one safe working potful for the full 3 minutes using your available fuel. Cool it covered and keep it protected in the clean lidded pot. Do not filter through the towel afterward, cool uncovered, or return it to the creek-rinsed bottle: each can recontaminate it. A raw-water rinse does not sanitize a bottle. Leave the other potful untreated until you can fully treat it; splitting the fuel does not safely finish both. This procedure treats microbes, not fuel or toxic chemical pollution.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  },
+  {
+    "row": 424,
+    "turn": 3,
+    "label": "Keep the roof geometry, but change the floor layers and the pad label. The 3 ft ridge with 5 ft slopes and roughly 4 ft horizontal reach per side is still consistent with your 10 ft tarp width. Put the clean plastic sheet on cleared ground, the inflatable pad on top, then yourself. Fold sheet edges underneath within the eaves. An inflatable pad is not automatically well insulated: its insulation depends on its construction or R-value, which you have not given. The sheet adds moisture coverage and some protection from sharp debris, but does not make an uninsulated air mattress warm.\n\n```text\nEnd view; not to scale\n             o  ridge, 3 ft\n            / \\\n           /   \\\n          /     \\\n         /sleep  \\\n        /[air pad]\\\n-------*-----------*------- ground\n       plastic sheet inside eaves\n\nTop to bottom:\nsleeper\ninflatable pad (insulation unknown)\nplastic groundsheet\ncleared ground\n```\nKeep your body and bedding back from the open ends, and avoid sharp objects that could puncture the inflatable pad.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Pad type correction prevents assuming foam insulation."
+  },
+  {
+    "row": 427,
+    "turn": 1,
+    "label": "Use the 39 F powered cooler for the milk and cooked chicken now, rather than drinks. It supplies verified continued cooling at or below 40 F; moving them into an unpowered freezer is not an equally dependable substitute and opens that freezer. The outage has lasted 3.5 hours. Your closed refrigerator's approximate 4-hour window ends at 11:30 a.m., leaving about 30 minutes. The closed full upright freezer has about 48 hours total, until 7:30 a.m. two days after the outage started, leaving about 44.5 hours. The half-full chest freezer has about 24 hours total, until 7:30 a.m. tomorrow, leaving about 20.5 hours. Fullness, not upright versus chest labeling, determines those stated windows. Keep freezers closed and monitor actual food temperatures when needed; ice crystals or a measured 40 F or below support refreezing. Discard vulnerable refrigerated foods after the window without continued safe cooling; never taste-test. You cannot restart an unknown cabin fridge's four-hour clock on arrival. Establish its outage and temperature history; if safety is uncertain, discard vulnerable foods rather than treating them as newly chilled.",
+    "confidence": 0.98,
+    "realism": "realistic",
+    "note": "Clear constraints; practical scenario."
+  }
+]

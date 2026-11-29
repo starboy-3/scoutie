@@ -1,0 +1,25 @@
+{
+  "kind": "it4-seed-7821",
+  "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "status": "JOB_SUCCESS",
+  "change": {
+    "random_seed": 7821
+  },
+  "quoted_usd": 0.14489925,
+  "reserved_usd": 0.15,
+  "train_rows": 444,
+  "expanded_train_rows": 558,
+  "test_rows": 16,
+  "expanded_test_rows": 20,
+  "purpose": "Estimate repeat variability for small tuned-score gain0.85 to0.86; keep all runs and compare factual/diagram errors, not only maximum lift.",
+  "id": "40814135-a154-4fbc-bc5c-d6e514bfd457",
+  "submitted_at": "2026-11-29T03:55:04.242867Z",
+  "dashboard": "https://app.distillabs.ai/slms/40814135-a154-4fbc-bc5c-d6e514bfd457",
+  "last_checked_at": "2026-11-29T10:40:32.756226+00:00",
+  "metrics": {
+    "base_this_run": 0.4625,
+    "tuned": 0.7675,
+    "within_run_lift": 0.305,
+    "source": "Final metrics endpoint"
+  }
+}
