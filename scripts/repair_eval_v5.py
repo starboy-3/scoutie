@@ -9,13 +9,15 @@ KEEP = [1, 3, 7, 8, 10, 13, 14, 18, 19, 20, 22, 24, 26, 29, 31, 32]
 
 
 def replace(text, old, new):
-    assert old in text, old
+    if old not in text:
+        raise ValueError(f"Expected correction target not found: {old!r}")
     return text.replace(old, new)
 
 
 def art(text, new):
     text, n = re.subn(r"```[^\n]*\n.*?```", lambda _: "```text\n" + new.strip() + "\n```", text, flags=re.S)
-    assert n == 1
+    if n != 1:
+        raise ValueError(f"Expected exactly one diagram, found {n}")
     return text
 
 

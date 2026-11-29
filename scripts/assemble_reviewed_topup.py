@@ -2,13 +2,14 @@
 
 Review IDs are one-based row numbers in --generated. Local answer repairs must already
 be present there; their own provenance is retained separately by the review workflow.
+The review must bind the reviewed bytes via reviewed_input_sha256.generated.
 """
 import argparse
 import hashlib
 import json
 import shutil
 from pathlib import Path
-from assemble_training_bundle import canonical, overlap, prompt, read_rows
+from assemble_training_bundle import canonical, overlap, prompt, read_rows, read_reviewed_rows
 
 
 def main():
@@ -18,8 +19,10 @@ def main():
     args = parser.parse_args()
     parent = read_rows(args.parent / 'train.jsonl')
     test = read_rows(args.parent / 'test.jsonl')
-    generated = read_rows(args.generated)
-    review = json.loads(args.review.read_text())
+    review_bytes = args.review.read_bytes()
+    review = json.loads(review_bytes)
+    verified, digests = read_reviewed_rows({"generated": args.generated}, review)
+    generated = verified["generated"]
     allowed = set(review['train_keep'])
     if not allowed or any(type(i) is not int or not 1 <= i <= len(generated) for i in allowed):
         raise ValueError('Review must name valid one-based source rows')
@@ -71,8 +74,8 @@ def main():
     result = {'parent': str(args.parent), 'parent_train_rows': len(parent), 'train_rows': len(kept),
               'added_rows': len(kept) - len(parent), 'test_rows': len(test),
               'frozen_test_sha256': hashlib.sha256((args.output / 'test.jsonl').read_bytes()).hexdigest(),
-              'source': str(args.generated), 'source_sha256': hashlib.sha256(args.generated.read_bytes()).hexdigest(),
-              'review': str(args.review), 'review_sha256': hashlib.sha256(args.review.read_bytes()).hexdigest(),
+              'source': str(args.generated), 'source_sha256': digests[str(args.generated)],
+              'review': str(args.review), 'review_sha256': hashlib.sha256(review_bytes).hexdigest(),
               'lineage': lineage}
     (args.output / 'provenance.json').write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps({k: v for k, v in result.items() if k != 'lineage'}, indent=2))

@@ -13,13 +13,15 @@ SOURCE = ROOT / "synthetic-data-generation-train/knowledge-smoke-1/output/new/tr
 
 
 def replace(text, old, new):
-    assert old in text, old
+    if old not in text:
+        raise ValueError(f"Expected correction target not found: {old!r}")
     return text.replace(old, new)
 
 
 def diagram(text, new):
     result, count = re.subn(r"```[^\n]*\n.*?```", lambda _: "```text\n" + new.strip("\n") + "\n```", text, flags=re.S)
-    assert count == 1
+    if count != 1:
+        raise ValueError(f"Expected exactly one diagram, found {count}")
     return result
 
 
@@ -30,7 +32,8 @@ def main():
     for number in selected:
         row = json.loads(json.dumps(originals[number - 1]))
         row["messages"] = [m for m in row["messages"] if m["role"] != "system"]
-        assert len(row["messages"]) == 2
+        if len(row["messages"]) != 2:
+            raise ValueError(f"Seed row {number} must contain exactly two non-system messages")
         original = text = row["messages"][1]["content"]
         if number == 7:
             text = replace(text, "at about waist-to-chest height", "low enough for the tarp's lower edges to reach their anchors, with enough room to lie underneath")

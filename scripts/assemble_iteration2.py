@@ -1,11 +1,11 @@
 """Add approved teacher output while preserving prior training and frozen evaluation bytes."""
 import argparse,hashlib,json,shutil
 from pathlib import Path
-from assemble_training_bundle import canonical,overlap,prompt,read_rows
+from assemble_training_bundle import canonical,overlap,prompt,read_rows,read_reviewed_rows
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--generated',type=Path,required=True);p.add_argument('--review',type=Path,required=True);p.add_argument('--metadata',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
- previous=Path('dataset-uploads/training-iteration-1');kept=read_rows(previous/'train.jsonl');test=read_rows(previous/'test.jsonl');new=read_rows(a.generated);review=json.loads(a.review.read_text());allowed=set(review['train_keep']);lineage=[]
+ previous=Path('dataset-uploads/training-iteration-1');kept=read_rows(previous/'train.jsonl');test=read_rows(previous/'test.jsonl');review_bytes=a.review.read_bytes();review=json.loads(review_bytes);verified,digests=read_reviewed_rows({'generated':a.generated},review);new=verified['generated'];allowed=set(review['train_keep']);lineage=[]
  if not all(type(i) is int and 1<=i<=len(new) for i in allowed):raise ValueError('Invalid reviewed row IDs')
  parent_inputs={prompt(r) for r in kept}
  for i,raw in enumerate(new,1):
@@ -31,6 +31,6 @@ def main():
  for name in ['config.yaml','job_description.json']:shutil.copy2(a.metadata/name,a.output/name)
  shutil.copy2(previous/'test.jsonl',a.output/'test.jsonl')
  (a.output/'train.jsonl').write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in kept))
- result={'parent_train_rows':37,'train_rows':len(kept),'added_rows':len(kept)-37,'test_rows':len(test),'frozen_test_sha256':hashlib.sha256((a.output/'test.jsonl').read_bytes()).hexdigest(),'source':str(a.generated),'source_sha256':hashlib.sha256(a.generated.read_bytes()).hexdigest(),'review':str(a.review),'lineage':lineage}
+ result={'parent_train_rows':37,'train_rows':len(kept),'added_rows':len(kept)-37,'test_rows':len(test),'frozen_test_sha256':hashlib.sha256((a.output/'test.jsonl').read_bytes()).hexdigest(),'source':str(a.generated),'source_sha256':digests[str(a.generated)],'review_sha256':hashlib.sha256(review_bytes).hexdigest(),'review':str(a.review),'lineage':lineage}
  (a.output/'provenance.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:v for k,v in result.items() if k!='lineage'},indent=2))
 if __name__=='__main__':main()
