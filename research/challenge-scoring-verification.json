@@ -1,0 +1,14 @@
+{
+  "reviewed_on": "2026-11-29",
+  "via": "Playwriter expanded Distil challenge",
+  "url": "https://hackathons.techeurope.io/dashboard/hackathons/big-berlin-hack-350-builders-from-all-over-europe?tab=competition&discord=connected",
+  "facts": {
+    "technical_execution_weight": 0.4,
+    "technical_execution_includes": "Working demo and measured improvement over base on held-out examples",
+    "real_world_usefulness_weight": 0.3,
+    "creativity_weight": 0.3,
+    "requires": "Train with Distil and use model in demo; show base comparison; small model for laptop/phone",
+    "teacher_requirement_observed": "No named required teacher in published expanded challenge"
+  },
+  "interpretation": "Local hackathon guide v1.0 says GLM is the only weekend teacher; current platform accepted Kimi generation and evaluation. User authorized stronger improvement experiments. Keep GLM as frozen scoring judge; treat Kimi as teacher-quality experiment, not an evaluation-rule change. No assumption of additional staff approval."
+}

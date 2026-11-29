@@ -1,0 +1,17 @@
+{
+  "score": 0.995,
+  "reference_judge_score": 0.9775,
+  "evaluation_conversations": 16,
+  "evaluation_turns": 20,
+  "reviewed_rows": [
+    5,
+    7,
+    10,
+    14,
+    17,
+    19
+  ],
+  "findings": "Teacher correctly distinguishes instant/pearl couscous, uses3-minute boil at8000ft, maps full freezer48h and half24h, and puts tinder below kindling. Some shelter/fire diagrams remain geometrically weak despite high judge scores; independently review generated diagrams before training.",
+  "limits": "One teacher run, small synthetic development test, lenient judge.0.995 is not99.5percent factual accuracy.",
+  "target_use": "Provisional teacher reference point; not a guaranteed ceiling. Evaluation predictions never enter generation/training."
+}

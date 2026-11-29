@@ -1,0 +1,10 @@
+{
+  "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "target_new_rows": 128,
+  "purpose": "Verify review-derived inventory and diagram fixes plus explicit balanced condition coverage before47-dollar scaling. Interim training uses corrected first Kimi batch.",
+  "review_thresholds": {
+    "max_clear_error_fraction": 0.05,
+    "max_undecidable_fraction": 0.05
+  },
+  "frozen_task_judge_test": true
+}

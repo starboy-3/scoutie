@@ -1,7 +1,7 @@
 {
   "kind": "it2-lr-2e-5",
   "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "change": {
     "learning_rate": 2e-05
   },
@@ -11,5 +11,16 @@
   "test_rows": 16,
   "id": "50624025-0c0f-49bf-98fd-86c475b44ef2",
   "submitted_at": "2026-11-29T02:02:56.140956Z",
-  "dashboard": "https://app.distillabs.ai/slms/50624025-0c0f-49bf-98fd-86c475b44ef2"
+  "dashboard": "https://app.distillabs.ai/slms/50624025-0c0f-49bf-98fd-86c475b44ef2",
+  "latest_progress": "Training and evaluation complete",
+  "training_started_at": "2026-11-29T02:20:39Z",
+  "finetuning_completed_at": "2026-11-29T02:38:06Z",
+  "metrics": {
+    "base_this_run": 0.4275,
+    "tuned": 0.685,
+    "within_run_lift": 0.2575,
+    "vs_best_tuned": -0.06,
+    "source": "Final metrics endpoint",
+    "decision": "Do not promote; lower learning rate reduced score. Retain5e-5 for data iteration."
+  }
 }

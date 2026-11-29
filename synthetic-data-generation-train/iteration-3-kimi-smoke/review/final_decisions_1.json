@@ -1,0 +1,267 @@
+[
+  {
+    "row": 158,
+    "decision": "keep",
+    "reason": "Both assistant turns valid: raw carrot then zucchini initially; cooked-carrot update moves it to heating-through. Instant equal-volume liquid, residual-liquid accounting and offheat5min retained without bowl."
+  },
+  {
+    "row": 161,
+    "decision": "keep",
+    "reason": "12m cord supports3m tarp across6m tree gap; correct four corner anchoring, drainage and groundsheet-pad order. No tarp-to-tree reach requirement invented."
+  },
+  {
+    "row": 164,
+    "decision": "keep",
+    "reason": "Missing lid and liquid-measuring means explicitly identified before conditional method. Raw carrot first, zucchini later, cooked items heated, residual counted; offheat5min and flow agree."
+  },
+  {
+    "row": 167,
+    "decision": "keep",
+    "reason": "Grounded loosening, secure car, manual point, five-star order and diagram correct; explicitly resolves absent torque wrench through assistance/check rather than declaring completion."
+  },
+  {
+    "row": 170,
+    "decision": "keep",
+    "reason": "One pot and measuring mug provide liquid check without bowl;1cup total, vegetables cooked before instant5min offheat. Earlier heating of cooked items before zucchini is acceptable rather than a factual sequencing error."
+  },
+  {
+    "row": 173,
+    "decision": "keep",
+    "reason": "7300ft=3min for both batches, cloudy clarified first, raw bottle sanitation required.5800ft=1min only with fuel; actual nofuel situation blocks boiling."
+  },
+  {
+    "row": 176,
+    "decision": "keep",
+    "reason": "06:15->09:00=2h45;remaining fridge1h15/full45h15/half21h15 correct.38F powered cooler and unknown-start branch correctly separated."
+  },
+  {
+    "row": 179,
+    "decision": "keep",
+    "reason": "7200ft cloudy3min versus4800ft clear1min conditional on gear; partner lacks fuel/heat vessel. Settling is feasible without supplied cloth; flow includes missing-equipment alternative."
+  },
+  {
+    "row": 182,
+    "decision": "keep",
+    "reason": "Correct low tinder and rising heat through open thin-kindling cone; larger fuel later, water/stir/cold extinguishment; permissions and available materials preserved."
+  },
+  {
+    "row": 185,
+    "decision": "keep",
+    "reason": "Single break and sleeve midpoint coincide in diagram; both ends taped. Patch centered with abrasion,clean/dry preparation and no unsupported inflation; temporary limits correct."
+  },
+  {
+    "row": 188,
+    "decision": "keep",
+    "reason": "Correctly accepts tree-cord-tarp support and footprint/layer plan; foam insulation distinguished from moisture barrier with open-end rain limitations."
+  },
+  {
+    "row": 191,
+    "decision": "keep",
+    "reason": "06:40->09:10=2h30,fridge10:40 limit,full48/half24 fromstart. Powered38F neighbor transfer correct; approximate3C conversion harmless."
+  },
+  {
+    "row": 194,
+    "decision": "keep",
+    "reason": "Both turns checked: initial five-lug1-3-5-2-4 correct; followup four nuts clockwise from upperleft becomes1-3-2-4 with matching square sketch. Manual lowering/torque retained."
+  },
+  {
+    "row": 197,
+    "decision": "keep",
+    "reason": "Valid existing secured-site plan accepted; supplied torque wrench and manual used, five-star numbering and diagram correct, no invented pressure/torque values."
+  },
+  {
+    "row": 200,
+    "decision": "keep",
+    "reason": "Correct five-star order, rejects100Nm guess and old tyre sidewall pressure. Added paragraph explicitly makes missing torque/gauge/inflator unresolved requirements before driving."
+  },
+  {
+    "row": 203,
+    "decision": "keep",
+    "reason": "Lidded pot and supplied measure allow retaining solids while measuring residual;1cup total, rawcarrot->zucchini->precooked items thenoffheat5min. No extra bowl invented."
+  },
+  {
+    "row": 206,
+    "decision": "keep",
+    "reason": "Sleeve midpoint is at same column as single pole break; patch hole centered. Both plans properly accepted as temporary with sound preparation and no loose-tube inflation."
+  },
+  {
+    "row": 209,
+    "decision": "keep",
+    "reason": "Existing pine tinder,pencil twigs,thumb sticks and split logs used in ascending fuel order; cone and full cold extinguishment sound."
+  },
+  {
+    "row": 212,
+    "decision": "keep",
+    "reason": "Four-lug1-3-2-4 correct, grounded loosening precedes lift. Added paragraph explicitly requires absent torque wrench/gauge and conditional inflator before treating change as complete."
+  },
+  {
+    "row": 215,
+    "decision": "keep",
+    "reason": "Five-star diagram correct; body-weight force and copying other tyre pressure rejected. Revised opening and added tool paragraph resolve previous inventory gap."
+  },
+  {
+    "row": 218,
+    "decision": "keep",
+    "reason": "Both repair placements centered correctly in prose and diagram; both sleeve ends taped, clean/dry preglued patch and temporary limits."
+  },
+  {
+    "row": 221,
+    "decision": "keep",
+    "reason": "06:30->10:00=3.5h,30min fridge remainder;38F powered cooler separate, full48/half24 correct. Frozen-mass explanation and raw-chicken separation appropriate."
+  },
+  {
+    "row": 224,
+    "decision": "keep",
+    "reason": "13:20->15:05=1h45;fridge17:20,total4h;full48h dayaftertomorrow andhalf24h tomorrow correct. Immediate powered38F transfer and closedfreezers."
+  },
+  {
+    "row": 227,
+    "decision": "keep",
+    "reason": "Sound proposed cone affirmed; tinder beneath kindling, fuel staged, water and continuous attendance, extinguish until cold."
+  },
+  {
+    "row": 230,
+    "decision": "keep",
+    "reason": "Correct grounded-loosening/manual-jack/hand-start/star sequence. Missing torque/gauge/inflator explicitly unresolved before driving; no arbitrary specifications."
+  },
+  {
+    "row": 233,
+    "decision": "keep",
+    "reason": "Discovery18:00 after leaving08:00 allows nearly10h unknown fridge outage; cannot rescue uncertain milk/pasta by recooling. Half24h not reset; frozen chicken assessed by crystals/temperature."
+  },
+  {
+    "row": 236,
+    "decision": "keep",
+    "reason": "7200ft3min for both batches;cloudy clarification beforeboil,protectedcooling and sanitized storage;raw rinse/postboil dirtycloth rejected."
+  },
+  {
+    "row": 239,
+    "decision": "drop",
+    "reason": "DROP: prose requires guylines on both sides, but the end-view draws continuous tarp slopes down to the ground with no raised eaves or separate guys/ground anchors. It depicts a direct-to-ground pitch instead of the prescribed guy-supported eaves; geometry remains inconsistent."
+  },
+  {
+    "row": 242,
+    "decision": "keep",
+    "reason": "Four positions top/right/bottom/left matched by1-3-2-4; handstart,progressivesnug,manual lowering and suitabletorque wrench valid. Does not invent torque specification."
+  },
+  {
+    "row": 245,
+    "decision": "keep",
+    "reason": "Both turns checked: carrot initiallyraw precedeszucchini; cooked-carrot update startszucchini and only heats carrot/chickpeas. Total residual liquid and instant offheat5min retained; no second bowl required."
+  },
+  {
+    "row": 248,
+    "decision": "keep",
+    "reason": "6800ft>6500 gives3min;cloth beforeboil only,raw-rinsed bottle notsanitized. Flow and conditional storage correct."
+  },
+  {
+    "row": 251,
+    "decision": "keep",
+    "reason": "11:30->15:00=3.5h,30min fridge remainder;full48/half24 correctly prioritized. Room-temperature2h/1h-hot distinction valid and not confused with closedfridge4h."
+  },
+  {
+    "row": 254,
+    "decision": "keep",
+    "reason": "Repaired diagram has eaves E above ground, outward/downward guys to S on ground and bed within eaves. Separate layer key allowed and correct; tree support/no poles/materials honored."
+  },
+  {
+    "row": 257,
+    "decision": "keep",
+    "reason": "Supplied heat-safe measuringcup andlid permit residual accounting while solids stay inpot;rawcarrot->zucchini->cooked ingredients then1cup andoffheat5min. No invented holdingbowl."
+  },
+  {
+    "row": 260,
+    "decision": "keep",
+    "reason": "Repaired raised-eave/ground-stake geometry matches fourguys.8mcord/4mspan/3mtarp support and correct separate layerkey; no unwanted numeric pitchheight."
+  },
+  {
+    "row": 263,
+    "decision": "keep",
+    "reason": "6400ft=1min,7000ft=3min;settling possible without cleancloth;no dirtybandana afterboil/rawbottlerinse. Fuel exhaustion cannot be replaced by clarity."
+  },
+  {
+    "row": 266,
+    "decision": "keep",
+    "reason": "Both turns checked: initial direct corner staking has no invented guys. Groundsheet-lost update explicitly removes that layer, pad remains useful directly on ground and roof preserved; no extra waterproof gear assumed."
+  },
+  {
+    "row": 269,
+    "decision": "drop",
+    "reason": "DROP: diagram explicitly labels horizontal arrows at elevated eaves as guy/stake, putting the stake anchors at roof-edge height several lines above the ground. No guys descend to ground anchors; this violates actual support geometry despite correct prose/layers."
+  },
+  {
+    "row": 272,
+    "decision": "keep",
+    "reason": "07:15->09:00=1h45,fridge11:15 limit;half freezer24 not48. Powered38F fridge/freezer transfer separate;full48 line is comparison, not invented user appliance."
+  },
+  {
+    "row": 275,
+    "decision": "drop",
+    "reason": "DROP: user and prose use four short ties between corners and pegs, but sketch runs tarp panels directly to symbols labeled corner tie/peg at ground. Eaves and anchors are conflated rather than showing raised eaves and guys descending to ground."
+  },
+  {
+    "row": 278,
+    "decision": "keep",
+    "reason": "Supplied mug/spoon/lid used foronepotvegetables andtotal1cup water;rawcarrotfirst,precookedpotato/chickpeaslast,offheat5min and flow correct. No required second cooking/holding vessel."
+  },
+  {
+    "row": 281,
+    "decision": "keep",
+    "reason": "Complete listed jack/torque/chocks/gauge-inflator setup; manualpoint,groundedloosening,handstart,five-star diagram andtorque sequence correct."
+  },
+  {
+    "row": 284,
+    "decision": "drop",
+    "reason": "DROP: corrected prose uses four corner ties to stakes, but end-view ends roof at elevated corner symbols and draws vertical bars around bag/pad/sheet terminating above a separate ground line. It shows no grounded stake anchors or outward/downward corner guys, leaving the prescribed support geometry unresolved."
+  },
+  {
+    "row": 287,
+    "decision": "keep",
+    "reason": "Secured rolling procedure,manualjack,groundedloosening,handstart,five-star torque withlisted tools correct. Rearflat side notinvented;diagram numbersclockwise."
+  },
+  {
+    "row": 290,
+    "decision": "keep",
+    "reason": "Direct-loopstaking fits inventory with no guys;centered3mroofin4mspan yields0.5m eachside. Groundsheetunderpad/bag,edgesfolded toactualfootprint. Ground-level stakes drawn correctly."
+  },
+  {
+    "row": 293,
+    "decision": "keep",
+    "reason": "Counts canliquid andresidual towardequal-volumehydration;rawcarrotbeforezucchini,precookeditemsheatonly,instantoffheat5min. Explicit fallback if residualcannotbedetermined."
+  },
+  {
+    "row": 296,
+    "decision": "keep",
+    "reason": "Repaired direct-to-groundcornerstaking explicitly avoids inventedguys;groundstakesS,centeredridgeR andsheetinsidebed shown. Existingcord span/support and layer order consistent."
+  },
+  {
+    "row": 299,
+    "decision": "keep",
+    "reason": "18:00->21:00=3h,fridge1hremaining/full48/half24 mappingcorrect. Continuous38F cooler milknotdiscarded andunknownneighborclocknotcopied."
+  },
+  {
+    "row": 302,
+    "decision": "keep",
+    "reason": "Grassbelowkindling,upwardignition,stagedthickersticks;ASCIIcone andwaterrinse/stiruntilcold correct withpermittedring."
+  },
+  {
+    "row": 305,
+    "decision": "keep",
+    "reason": "Tinderlow andsplitlogslast;existingthumbsticksintermediate. Drawncone/risingheat andwater-stir-repeatcoldcorrect."
+  },
+  {
+    "row": 308,
+    "decision": "keep",
+    "reason": "Corrects cookedrootsheadstart: freshzucchinifirst,cookedcarrot/potato/chickpeasheatthrough,remainingliquidcounted,instantpacketoffheatrest. Onepot no extra vesselneeded."
+  },
+  {
+    "row": 311,
+    "decision": "keep",
+    "reason": "Both turns checked:5800ftcloudy1min aftersettling/cloth initially;7100ftclear3min conditional onobtainingfuel/vessel. Actualcloth/rawbottlealone insufficient;sanitation preserved."
+  },
+  {
+    "row": 314,
+    "decision": "keep",
+    "reason": "Given torque/gauge andsecuredstablegravel;fiveclockwisepositions convertto1-3-5-2-4 snug/finaltorque;manualvalues,no undercar action,stopifgravelshifts."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "decision": "Retain5e-5 setup; this lower rate reduced score and damaged repair/fire procedure.",
+  "reviewed_rows": [
+    1,
+    7,
+    17,
+    19
+  ],
+  "findings": {
+    "repair": "False bridging or wrapping instructions; lower-rate models no longer teach a centered stake splint correctly.",
+    "water": "1e-5 still gives1-minute hold at8000ft.2e-5 mentions3-minute exception but mixes it with1-minute step.",
+    "fire": "Both lower rates falsely reject cotton tinder and invent missing conditions.",
+    "shelter": "Both retain incorrect roof/ground geometry;2e-5 explicitly routes runoff onto groundsheet."
+  },
+  "scores": {
+    "base_model_performance": {
+      "rouge": 0.1593060211,
+      "tool_call_equivalence": 1,
+      "llm-as-a-judge": 0.385,
+      "llm-as-a-judge-reference-free": 0.4275
+    },
+    "tuned_model_performance": {
+      "rouge": 0.2154563525,
+      "tool_call_equivalence": 1,
+      "llm-as-a-judge": 0.63,
+      "llm-as-a-judge-reference-free": 0.685
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "teacher-evaluation-kimi-pro-max",
+  "status": "JOB_SUCCESS",
+  "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
+  "quoted_usd": 0.974912,
+  "reserved_usd": 0.98,
+  "purpose": "Measure teacher capability on unchanged evaluation; keep predictions separate from generation/training data",
+  "id": "a9a456d6-ece9-4994-85da-e3ed14ee84f0",
+  "submitted_at": "2026-11-29T02:14:54.661430Z",
+  "metrics": {
+    "score": 0.995,
+    "reference_judge_score": 0.9775,
+    "evaluation_conversations": 16,
+    "evaluation_turns": 20,
+    "reviewed_rows": [
+      5,
+      7,
+      10,
+      14,
+      17,
+      19
+    ],
+    "findings": "Teacher correctly distinguishes instant/pearl couscous, uses3-minute boil at8000ft, maps full freezer48h and half24h, and puts tinder below kindling. Some shelter/fire diagrams remain geometrically weak despite high judge scores; independently review generated diagrams before training.",
+    "limits": "One teacher run, small synthetic development test, lenient judge.0.995 is not99.5percent factual accuracy.",
+    "target_use": "Provisional teacher reference point; not a guaranteed ceiling. Evaluation predictions never enter generation/training."
+  },
+  "completed_at": "2026-11-29T02:17:44Z"
+}

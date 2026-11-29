@@ -1,0 +1,163 @@
+{
+  "source": "synthetic-data-generation-train/iteration-3-kimi-smoke/output/train.jsonl",
+  "output": "synthetic-data-generation-train/iteration-3-kimi-smoke/corrected-train.jsonl",
+  "source_sha256": "5dffdfa22b69753ffb33066601d46480c739c748c41ec0e125a85396a15c4e5b",
+  "edits": [
+    {
+      "row": 254,
+      "turn": 1,
+      "reason": "Put stakes on ground, eaves above ground, guys between them, bedding inside roof; separate layer key.",
+      "before_sha256": "4aa9638be0d97321d80a771a0e9d0c90604996346e4bcd1849a6fa264f659dcc",
+      "after_sha256": "f11a9a607b47016da84a2d437d13c3e80c40628a5743aaf7693dbe13fdc2e06d"
+    },
+    {
+      "row": 260,
+      "turn": 1,
+      "reason": "Put stakes on ground, eaves above ground, guys between them, bedding inside roof; separate layer key.",
+      "before_sha256": "6d0506ea86df7564df4c1989a78eb7f5a70ea3c03559a2a8ff54dc32411603ce",
+      "after_sha256": "2ac2d5b5e2baab843b97b9749157fa3b1bce4b58a1bf69f2aefaa5edd3965025"
+    },
+    {
+      "row": 273,
+      "turn": 1,
+      "reason": "Put stakes on ground, eaves above ground, guys between them, bedding inside roof; separate layer key.",
+      "before_sha256": "793cdc96d0b0854883e0e5b5c04d9de217393f786c1b61ef7904bccbfb9cd360",
+      "after_sha256": "dada6e11c71fa71aecde0f30ee9bb66fd3f0a2be675b6a53c55aacb0cd0ce302"
+    },
+    {
+      "row": 296,
+      "turn": 1,
+      "reason": "Keep pad and groundsheet inside roof and depict the supplied directly staked corners without extra guys.",
+      "before_sha256": "3d5955679e8e1b3a3febc51dfa587df0f9dc66a862c8592c517bc25c859f442f",
+      "after_sha256": "2b9dc3f5585a2009846b04dca051891267aaa9f7a5c4e15093ac779006ae71d0"
+    },
+    {
+      "row": 273,
+      "turn": 1,
+      "reason": "Remove unlisted sleeping bag.",
+      "before_sha256": "dada6e11c71fa71aecde0f30ee9bb66fd3f0a2be675b6a53c55aacb0cd0ce302",
+      "after_sha256": "2e9b4ac6fd5094d7f8c296e960e4a2e1846689fe8ae0734be9e881f1b3bb953b"
+    },
+    {
+      "row": 164,
+      "turn": 1,
+      "reason": "Identify missing cover and measuring capability before prescribing packet-specific covered hydration.",
+      "before_sha256": "1be72e244918242fc78df041d8cb05f268f1de586cf2877826f5ec0a6bb94afb",
+      "after_sha256": "68e746ae8e5ed7b2538dbd1cd9fcaf1dec58390a3196b2d82ac8cd7ae507512a"
+    },
+    {
+      "row": 202,
+      "turn": 1,
+      "reason": "Remove invented tent, groundsheet and sleeping pad from constrained inventory.",
+      "before_sha256": "c1de89fa82b46cadf9fc412f93818743c1651ece01ff588aa71d9af9783fd49e",
+      "after_sha256": "ed543d58032002d6a50327278f90aec45bff7961c967a80410db5423f965c81a"
+    },
+    {
+      "row": 202,
+      "turn": 1,
+      "reason": "Avoid assuming an unlisted cutting tool for raisins.",
+      "before_sha256": "ed543d58032002d6a50327278f90aec45bff7961c967a80410db5423f965c81a",
+      "after_sha256": "ad1ac065584f29309c76b8d0d0e5069417f408bb149225411e240634f7d3b28b"
+    },
+    {
+      "row": 178,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "1b1c5fd27dec332d3f7b730aeeb7cdf73f05406e7e943ffca253f023aa877434",
+      "after_sha256": "d056924c755622c1db2ae7b47f1b6dc4de6551e2b660c59cdb8c2d297bec0667"
+    },
+    {
+      "row": 200,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "2e4b035e79e7fc8335a97acecf524ae076f82344924275a33de60cfca37bfb7a",
+      "after_sha256": "b9669265e9f5f678c3443dbf7ad7341573fbdaeea7d36f30adfc301130ff0620"
+    },
+    {
+      "row": 212,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "fd34fbbc637c57551b089b2ada08d722afa9900a6fd9dcbc9cc0574e229b3576",
+      "after_sha256": "d3aaeffdc01a13666e5742ca0f132a99bfb0d08896b53de4da666d488c112e71"
+    },
+    {
+      "row": 215,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "efd237595b306934a01f449f885f23047dd1996e525fcc8433677c9efa39d15f",
+      "after_sha256": "a68c731377b3a7f6925adbb30d88df1681cfe6e86e1f63587525ff97d3e59ab0"
+    },
+    {
+      "row": 230,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "2c4c7fb5b2fabe1f51ed0e03ae95444e3f5cee61b4ce90ef258907197089d7ee",
+      "after_sha256": "a1f66c7c83c3f4a7687bb033edd105076d5bdfecbe07ccbf526df810145900c2"
+    },
+    {
+      "row": 252,
+      "turn": 1,
+      "reason": "Explicitly resolve missing torque and pressure measuring equipment without changing correct lug sequence.",
+      "before_sha256": "92efff19639a7cfb44a993709b7f196a4593a20b9e2a5b32182bf90db4b2e855",
+      "after_sha256": "45ecac0166b4df0bd68e55792eabaa8729dc0963c0575be290accacecc8156ac"
+    },
+    {
+      "row": 184,
+      "turn": 1,
+      "reason": "Do not certify transfer safety when current time and elapsed outage time are missing.",
+      "before_sha256": "cc8b4abd391306b5cadbcd94d0a844d76018de559a05e2bf7b8ab16c68ea6b6d",
+      "after_sha256": "306bb633dc78cc88233a3e829890c3b9d2bbe0e1e457efe9fdc0ae6972f1ff65"
+    },
+    {
+      "row": 216,
+      "turn": 3,
+      "reason": "Avoid categorically equating drainage with an unavailable second vessel.",
+      "before_sha256": "1817b6582ba162add40b5de0df4c55539d32f1a01053f249e44ba5a88791bc26",
+      "after_sha256": "55589a3a54dcd7e10e115cb8d4f556054243d31b6433ada119025ebb8a24c9f5"
+    },
+    {
+      "row": 268,
+      "turn": 1,
+      "reason": "Do not claim an unlisted fork is available.",
+      "before_sha256": "867a8b1c514a53c20342cca28d9912f8c46596bae4cee243b7611f473a72d41d",
+      "after_sha256": "2cceca376c698ef1b9545c7e6b68f2774b2661386d1e246b9eb8c8f69ddc6203"
+    },
+    {
+      "row": 292,
+      "turn": 1,
+      "reason": "Resolve absent measuring capability and avoid wasting the limited water by pouring all of it back in.",
+      "before_sha256": "255c7aa92fed19526a7bde0dea535bec58a025aa82471ffbc73a4d02b3068cf5",
+      "after_sha256": "86146f2bf9b6d29822dd74bbd766501774dd9b7a31ccc7b421560834c9f24109"
+    },
+    {
+      "row": 292,
+      "turn": 3,
+      "reason": "Carry unresolved measurement constraint through the follow-up and avoid unnecessary rinsing water.",
+      "before_sha256": "868360c28f807e199a913796043b5e1762e00569641e2a3fe62566646a5118ec",
+      "after_sha256": "c7b799db6fce48bb5b45e866d7cf1829c2731e3dea10a8b86620cde8e1986c1a"
+    },
+    {
+      "row": 303,
+      "turn": 1,
+      "reason": "Separate conditional ridge support from actual inventory, acknowledge unknown tie lengths, and fix ground-anchor geometry.",
+      "before_sha256": "bfd5752c0ac4433a10a4c62574b79db6524bf73a4f56a0cc10e8e40033d80ad3",
+      "after_sha256": "95bd2ebba0864e8f273bbc455ab9e9d7b01400bf28c97537131fcc27343c4515"
+    },
+    {
+      "row": 306,
+      "turn": 1,
+      "reason": "Explicitly remove soap residue before drying, abrasion and adhesion.",
+      "before_sha256": "47842a9ac385416cb05f57be9fbebe40bfd1f5f1aa46f03ad07cc75d2a0436e1",
+      "after_sha256": "51ab0d1449ca08d55be839e42ff2b5f28176e30862162870600f2ad0c7f0aa89"
+    },
+    {
+      "row": 308,
+      "turn": 1,
+      "reason": "Distinguish raw-root head start from warming already-cooked roots.",
+      "before_sha256": "90f313dd5bcd0c17fbda9551200f915a3c0fc5f43e261d28422078c3a80add3f",
+      "after_sha256": "630429dd26972ec4b5020ff0773776ca14404ccea309da4049eee3718064506a"
+    }
+  ],
+  "edited_turns": 20,
+  "no_user_messages_added_or_changed": true
+}

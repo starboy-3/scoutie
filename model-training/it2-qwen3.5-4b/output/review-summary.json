@@ -78,5 +78,32 @@
       "new": 0.7
     }
   },
-  "caveat": "16 synthetic development conversations/20 turns; no training-noise estimate yet."
+  "caveat": "16 synthetic development conversations/20 turns; no training-noise estimate yet.",
+  "sampling_reference": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+    "reviewed_via": "Playwriter2026-11-29",
+    "finding": "Official non-thinking general-task recommendation is temperature0.7,top_p0.8,top_k20; current client matches these. Official card also lists presence_penalty1.5; current platform client does not expose that in saved call. No evaluation settings changed."
+  },
+  "additional_audit_findings": [
+    {
+      "row": 4,
+      "issue": "Core raw-root order correct, but explanatory sentence incorrectly says waiting for roots to soften before adding zucchini would overcook zucchini"
+    },
+    {
+      "row": 12,
+      "issue": "Five-lug diagram positions do not form the claimed pentagon/star sequence"
+    },
+    {
+      "row": 13,
+      "issue": "Invented reverse loosening order and unsound reassurance about stuck threads"
+    },
+    {
+      "row": 15,
+      "issue": "Groundsheet diagram labels pad as groundsheet and does not show layers clearly"
+    },
+    {
+      "row": 20,
+      "issue": "Unrequested burial step and opening falsely states the available water container need not be used"
+    }
+  ]
 }

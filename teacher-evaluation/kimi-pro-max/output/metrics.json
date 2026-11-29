@@ -1,0 +1,8 @@
+{
+  "teacher_performance": {
+    "rouge": 0.2157861167,
+    "tool_call_equivalence": 1,
+    "llm-as-a-judge": 0.9775,
+    "llm-as-a-judge-reference-free": 0.995
+  }
+}

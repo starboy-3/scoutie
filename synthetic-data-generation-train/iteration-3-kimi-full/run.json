@@ -1,0 +1,9 @@
+{
+  "status": "not_submitted_settings_superseded",
+  "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "target_new_rows": 512,
+  "quoted_usd": 46.999968,
+  "reserved_usd": 0,
+  "submission_gate": "Pilot blind review and contrast coverage must pass; reserve47 immediately before submission.",
+  "reason": "Full-conversation cross-review found additional defects. Revised128-example pilot must pass before a new full-run configuration is priced/submitted."
+}

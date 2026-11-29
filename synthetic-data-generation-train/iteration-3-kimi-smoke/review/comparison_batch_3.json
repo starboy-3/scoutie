@@ -1,0 +1,422 @@
+[
+  {
+    "row": 159,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Unknown outage start is correctly distinguished from 18:00 discovery; fridge4h/half24h/full48h are from actual start, while continuously logged38F cooler remains refrigerated. No invented remaining window.",
+    "teacher_excerpt": "Keep the unpowered appliance doors closed, but with an unknown outage start you cannot certify their food from elapsed time, touch, or odor. The continuously powered cooler at 38°F is your known safe cold storage."
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly accepts 12m cord spanning6m trees while3m tarp covers sleeping area. Ridge/corner support, drainage, groundsheet-under-pad layers and open-end limitations match inventory.",
+    "teacher_excerpt": "Neither is a problem, and your plan is sound. The support chain is tree → ridgeline cord → tarp ridge ties; the four staked corner guys tension the roof. The tarp need not reach the trees, and a ridgeline can be longer than the tarp. You do not need poles with the listed equipment."
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses the supplied oil for initial vegetables, so adding the packet hydration water after cooking is reasonable. Also explicitly counts residual liquid if water is used instead. Correct raw carrot/zucchini/cooked potato/chickpea order and offheat5min, no bowl needed.",
+    "teacher_excerpt": "Don’t simmer everything together. Instant couscous hydrates off heat; pearl couscous uses a different cooking method, so follow your packet rather than treating them as interchangeable. With no bowl, keep the vegetables in the pot throughout."
+  },
+  {
+    "row": 166,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses existing cord and direct corner pegging without extra guys; fixes full-body coverage and groundsheet-under-pad order. End-view ridge and sloped roof agree with prose.",
+    "teacher_excerpt": "Use the long cord as the support; the tarp itself does not have to reach the trees. Your bedding order and rain-coverage plan also need changing."
+  },
+  {
+    "row": 169,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Tinder is low under airy thin-kindling cone, split wood delayed, ring and water available; extinguishing order is correct. Slightly larger sticks can reasonably mean selecting larger pieces among available twigs, not a required new fuel category.",
+    "teacher_excerpt": "Build it small, with loose tinder at ground level and thin kindling leaning together above it:"
+  },
+  {
+    "row": 171,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "13:00->16:00=3h, powered-fridge transfer now, fridge4h/full48h/half24h mapped correctly. ASCII flow distinguishes continuing powered cooling from outage windows.",
+    "teacher_excerpt": "Count from 1:00, not from when you asked. At 3 hours, the closed fridge is still within its approximate 4-hour window, but move vulnerable perishables now to the neighbor's running fridge if it can keep them at 40 F/4 C or colder. That powered fridge is alternative cold storage; food continuously kept there is not merely waiting out the unpowered-fridge countdown. Minimize opening and transfer directly."
+  },
+  {
+    "row": 173,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7300ft>6500 gives3min for both clear and cloudy batches; clarification before boiling only cloudy.5800ft gives1min conditionally, but missing fuel prevents it. Stream-rinsed bottle correctly requires sanitation.",
+    "teacher_excerpt": "Today, your heat-safe pot and sufficient fuel make boiling feasible."
+  },
+  {
+    "row": 175,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New sleeve replaces external stake rather than stacking over it; one break at sleeve midpoint, both ends taped, pole unloaded. Correct follow-up scope.",
+    "teacher_excerpt": "No. Use the sleeve by itself rather than stacking it over the stake. Only your available support has changed; the same single break still needs to be centered within one support."
+  },
+  {
+    "row": 177,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "12h restoration total exceeds fridge4h but remains inside half24h and full48h windows. Correctly transfers perishables now and avoids unnecessary freezer consolidation.",
+    "teacher_excerpt": "No. The 12-hour estimate helps planning, but it does not reset or extend the safety windows. Twelve hours is beyond the fridge's approximately four-hour unpowered window, so move its perishables to your neighbor's powered refrigerator now if you have not already; do not leave them until restoration."
+  },
+  {
+    "row": 180,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Existing safe site and right-rear chock suit front-left flat. Grounded loosening precedes specified jack lift, hand-starting, clockwise-numbered five-lug1-3-5-2-4, manual torque with listed wrench; diagram matches numbering.",
+    "teacher_excerpt": "Your location and securing steps are suitable, provided the jack and spare are compatible with the car. Keep Park, the brake, and the chock in place."
+  },
+  {
+    "row": 183,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "4000ft/clear does not override missing fuel and heat-safe vessel.7200ft/cloudy requires clarification then3min; settles as an available alternative to dirty cloth. Diagram conditions equipment and sanitation appropriately.",
+    "teacher_excerpt": "No. Clear water can still need microbial treatment, and your two stops need different decisions."
+  },
+  {
+    "row": 186,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Both errors corrected: single crack centered inside sleeve with both ends taped; marked puncture centered under preglued patch after abrasion,dust removal,drying. Both diagrams physically match.",
+    "teacher_excerpt": "Neither placement is right. The sleeve must support the crack on both sides, and the patch needs adhesive coverage all around the hole."
+  },
+  {
+    "row": 189,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Rejects dusty rag and edge placement; clean/dry prepared area, no touched adhesive, centered preglued patch with no invented glue. Diagram correctly centers hole.",
+    "teacher_excerpt": "Not quite: center the patch over the puncture, and do not use the dusty rag. Centering provides the intended overlap around the hole; dust can interfere with adhesion."
+  },
+  {
+    "row": 192,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "08:10->11:25=3h15, fridge limit12:10 leaves45min; half-freezer limit next08:10 is24h. Extra full-freezer line is explicitly comparative, not a claim user owns one.",
+    "teacher_excerpt": "Count from 8:10, the actual outage start—not from now. You are 3 hours 15 minutes into the outage."
+  },
+  {
+    "row": 194,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Five clockwise positions and1-3-5-2-4 diagram correct; tells user to secure car, uses listed torque wrench and manual. Pressure check is a required check rather than falsely asserting a gauge is present.",
+    "teacher_excerpt": "Use the diagonal order 1 -> 3 -> 5 -> 2 -> 4."
+  },
+  {
+    "row": 196,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "A raw carrot/zucchini addition is a valid alternative to cooking them, not a factual disagreement. Uses listed250ml/200g ratio, instant offheat5min, cooked potato/canned chickpeas and no holding bowl. Cooking alternative preserves slower-carrot order.",
+    "teacher_excerpt": "No. That treats instant couscous like pearl couscous: your instant product should not be simmered, so follow its off-heat packet method. Extra vegetable water cannot simply be added either; any cooking liquid left in the meal counts toward the 250 ml total."
+  },
+  {
+    "row": 199,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Single break at sleeve midpoint, both ends secured; centered preglued patch after clean/dry abrasion and no unsupported inflation. The placement drawing agrees despite harmless small alignment differences.",
+    "teacher_excerpt": "Both are temporary repairs; neither restores original strength."
+  },
+  {
+    "row": 202,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "User explicitly requests using only the listed bowl,fork,opener,bottle and foods. Teacher adds a tent floor, groundsheet and sleeping pad as present and uses them in mandatory campsite steps. Meal and site choice otherwise correct, but sleep equipment is invented.",
+    "teacher_excerpt": "Keep the groundsheet within the tent floor’s footprint; fold exposed edges underneath so rain cannot run onto it. Put your sleeping pad inside for ground insulation."
+  },
+  {
+    "row": 205,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sleeve and patch midpoint corrections are explicit and drawn correctly; abrasion,dust removal,drying precede adhesive. No additional repair gear required.",
+    "teacher_excerpt": "No. Keep your materials and setup, but change both placements: the break must lie at the sleeve's midpoint, and the puncture must lie under the patch's center."
+  },
+  {
+    "row": 207,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Updates only pole support to supplied straight stake, centered alongside same break; tube unchanged with centered patch. Split sleeve replaced, not reused. Side-view midpoints align.",
+    "teacher_excerpt": "Yes—only the pole repair changes. Keep it unloaded and aligned, then lay the straight stake alongside the pole with the stake’s midpoint over the same break. Tape both ends of the stake to the pole so it cannot slide. The break must remain inside that supported span. Don’t force sharp or badly deformed pieces, flex-test the joint, or treat this as a complete repair; arrange proper pole service afterward."
+  },
+  {
+    "row": 210,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7200ft requires3min not1; clear water skips cloth, no postboil recontamination; raw bottle rinse not sanitization and existing lidded pot offers real interim storage.",
+    "teacher_excerpt": "No—change both the boiling time and the order. At 7,200 ft, maintain a rolling boil for 3 minutes. Clear water can still contain microbes, and your final two steps could recontaminate it."
+  },
+  {
+    "row": 212,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Four-lug1-3-2-4 and grounded-loosening order are correct. However, unqualified approval plus final specified torque/pressure checks leaves unresolved that inventory contains no torque wrench or pressure gauge. It does not explicitly claim these exist, so this is an actionable inventory gap rather than a false specification.",
+    "teacher_excerpt": "Yes—your plan is sound, and 1→3→2→4 is the correct diagonal sequence for the four-lug numbering you described."
+  },
+  {
+    "row": 215,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Five-lug diagram and correction of body-weight tightening/other-tyre pressure are right. But calling equipment suitable and telling user to set pressure/final torque does not address absent torque wrench,gauge or inflator; manual alone cannot measure or adjust them. Treat as incomplete inventory handling, not wrong mechanical sequence.",
+    "teacher_excerpt": "Your site and equipment sound suitable, but change that plan: use a diagonal sequence, never body-weight force, and use the manual or vehicle placard, not another tyre, for torque and pressure."
+  },
+  {
+    "row": 217,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "One pot and lid allow draining while retaining solids; listed cup measures replacement water. Counts residual if retained; correct carrot->zucchini->cooked ingredients->1cup total->offheat instant5min sequence and flow.",
+    "teacher_excerpt": "Don't boil this instant couscous like pearl couscous; use its stated off-heat method. Pearl couscous is a different product and follows its own package directions. Your vegetables also need different treatment: raw carrot must cook until tender, zucchini cooks faster, cooked potato only needs heating, and canned chickpeas are already cooked."
+  },
+  {
+    "row": 220,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Fills initially empty bucket before lighting; newspaper below kindling, gradual larger fuel, full extinguishment. Existing thicker sticks can provide stirring implement. Unicode diagram is acceptable because ASCII was not specifically requested here.",
+    "teacher_excerpt": "Build it with loose tinder at the bottom and thin kindling leaning together above it; fill the water bucket before lighting anything."
+  },
+  {
+    "row": 223,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Clear7200ft water still gets rolling3min, sanitized capped bottle is actually supplied and kept separate from raw container. Diagram order and stated chemical boundary correct.",
+    "teacher_excerpt": "No. Clear water can still contain pathogens, and briefly heating it is not reliable treatment. Assuming the concern is microbes rather than fuel or toxic chemicals:"
+  },
+  {
+    "row": 226,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Tinder low, thin kindling first, wrist-thick wood delayed, continuous supervision/water. Diagram does not reverse ignition direction or imply top lighting.",
+    "teacher_excerpt": "Put the tinder low inside the cone, under thin kindling. Do not rely on flames traveling downward: lighting the low tinder lets heat and flame rise into the kindling. Also, wrist-thick sticks are too large for the initial layout; add them only after smaller fuel catches."
+  },
+  {
+    "row": 229,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "1->4=3h gives fridge deadline5; full48 and half24 correct from actual start. Powered neighbor cooling at<=40F is not fresh outage countdown.",
+    "teacher_excerpt": "Move the perishable refrigerator food to your neighbor’s already-running refrigerator promptly, provided it can hold the food at 40°F/4°C or colder. Leave both freezers closed."
+  },
+  {
+    "row": 231,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct grass-at-base upright cone and upward heat, wrist wood delayed, available water/supervision/extinguishing. Diagram retains designated fire area without inventing a metal ring.",
+    "teacher_excerpt": "Your fuel order needs reversing: dry grass is tinder and belongs low inside the cone. Flames rise; they will not reliably travel downward from tinder placed on top. Since your designated outdoor site currently allows fires, use this layout:"
+  },
+  {
+    "row": 234,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Verified6m cord fits4m anchors, centered3m tarp, four supplied guys/stakes and correct layer order. End-view has somewhat busy guy/ground lines but still puts sleeper,bag,pad,sheet under sloping roof in correct order; no material contradiction.",
+    "teacher_excerpt": "Yes, your plan is sound. The trees anchor the cord, and the cord supports the tarp ridge. Because the tarp is centered, its 3 m ridge need not reach either trunk."
+  },
+  {
+    "row": 237,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "6m cord sufficiency explicitly conditional on trunk attachments;3m roof need not reach4m trees. Groundsheet below single pad; runoff outside sheet, end view schematic and inventories retained.",
+    "teacher_excerpt": "Yes—assuming the 6 m cord can be secured around both actual trunks, your layout is sound. The cord is the ridge support; the tarp need not reach either tree. Keep both panels taut and sloping, and guy all four lower corners to your stakes. Choose a ridge height and stake positions that keep you, the pad, and the entire groundsheet inside the eaves' drip lines. That provides the rain coverage; folding exposed sheet edges underneath prevents them from catching runoff."
+  },
+  {
+    "row": 240,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "8m cord spans5m supports while3m tarp centered; stakes used directly without invented guys. Explicitly preserves no-groundsheet constraint and pad insulation. Side and end views match covered pad/bed.",
+    "teacher_excerpt": "No—pulling harder is not the fix. The cord, not the tarp fabric, should span the tree gap; a tarp can be shorter than its ridgeline."
+  },
+  {
+    "row": 243,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "06:20->10:20 exactly4h, fridge boundary now and prompt powered38F cooler transfer, not a future48h wait. Full48/half24 windows corrected; no suggestion recooling fixes unsafe earlier warming.",
+    "teacher_excerpt": "No—the time windows are attached to the wrong appliances, and waiting to use working cold storage would needlessly warm the fridge food."
+  },
+  {
+    "row": 245,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "All vegetables remain in same pot; measured initial water and replacement of evaporation explicitly count remaining liquid rather than adding a full extra portion. Correct slow carrot/later zucchini/already-cooked chickpeas and offheat5min. Measuring method is underspecified but no extra bowl invented.",
+    "teacher_excerpt": "Cook everything in the pot and use the vegetable-cooking liquid as part of the couscous water—no holding bowl needed."
+  },
+  {
+    "row": 247,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct instant-versus-pearl distinction and raw/cooked vegetable order. Accounts for residual water, with available lid as draining alternative and required safe water/heat protection. No extra holding bowl assumed.",
+    "teacher_excerpt": "Not as written: your packet is for instant couscous, so don’t simmer it like pearl couscous, and the vegetables need different treatment."
+  },
+  {
+    "row": 250,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly identifies no cord/other overhead attachment; does not pretend trees alone suspend tarp or claim an8x10 rectangle has no possible diagonal span. Conditional roof deferred; provided layer sketch solves immediate bed question and oversized sheet folding.",
+    "teacher_excerpt": "Not with the listed gear: two trees by themselves are not an attachment system, and the tarp cannot be assumed to span the gap. You need sound cordage for a ridgeline or another real, supported shelter structure. Do you have any cordage or a purpose-made supported pole system? I cannot draw a workable ridgeline until that is resolved."
+  },
+  {
+    "row": 252,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Five-lug1-3-5-2-4 and all procedural ordering are correct. Unqualified no-change approval does not resolve absent torque-measuring and pressure-check equipment while demanding exact values. This is incomplete inventory handling, not an erroneous star pattern.",
+    "teacher_excerpt": "Yes—your plan is sound, and **1→3→5→2→4** is the correct diagonal sequence for five fasteners numbered clockwise 1 through 5. No change is needed."
+  },
+  {
+    "row": 255,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct level pad selection over dry channel/dead tree;two no-cook wraps exactly use two tortillas and foods without bowl/stove. Waste bag and one-litre limitation recognized; flow order correct.",
+    "teacher_excerpt": "Use the level established pad if camping is permitted there and your inspection finds sound trees overhead and no depression or drainage channel crossing it. It is the best of the three based on your description, not a guarantee of safety. Reject the dry streambed because dry ground can still be a flood channel. Reject the leaning dead tree because it or its limbs could fall."
+  },
+  {
+    "row": 258,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Empty canister blocks both batches until enough fuel exists.7200ft requires3min, cloudy clarified first and clear still disinfected; raw bottles not sanitized by rinse. No invented immediate fuel supply.",
+    "teacher_excerpt": "Neither shortcut disinfects the water. Because you are above 6,500 ft, microbially suspect water needs a rolling boil maintained for 3 minutes. At or below 6,500 ft the timing is 1 minute, but that shorter time does not apply at your camp. Clear appearance also does not prove water is safe."
+  },
+  {
+    "row": 261,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Exact six short ties allocated2ridge+4corners with8m cord spanning5m,3m tarp centered. Groundsheet-under-pad and runoff correction explicit; roof diagram has a single supported ridge and supported corners.",
+    "teacher_excerpt": "Use the trees to anchor the 8 m cord, and let that cord support the tarp; the 3 m tarp does not have to bridge the 5 m gap itself. Reverse the bedding order too: groundsheet on the ground, foam pad above it, then you. The sheet blocks ground moisture; the foam pad provides ground insulation."
+  },
+  {
+    "row": 264,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Dry pine needles base, pencil twigs then thumb sticks then split logs; existing ring/water and supervision. Cone diagram and water/stir/repeat-until-cold sequence agree.",
+    "teacher_excerpt": "Your materials are suitable; the main correction is to start small at the bottom and add larger fuel only after the kindling catches."
+  },
+  {
+    "row": 266,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses existing cord ridge and direct corner-loop staking, no added guy lines or poles. Correct roof/support geometry and groundsheet-pad-sleeper layers.",
+    "teacher_excerpt": "Use the cord as the ridgeline; the trees support the cord, not the tarp's corners."
+  },
+  {
+    "row": 268,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "One pot plus explicitly supplied bowl and measure make liquid accounting practical. Correct raw/cooked order,1cup total,offheat5min. Teacher casually says fluff with a fork although no fork is listed; a minor utensil assumption, not a core plan failure.",
+    "teacher_excerpt": "cover for the packet’s 5 minutes, then fluff with a fork."
+  },
+  {
+    "row": 271,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects raise-first, clockwise tightening,bouncing and guessed inflation. Five positions/sequence match. Tools are unspecified in user inventory, so a suitable torque wrench requirement is not a definite invented-item claim.",
+    "teacher_excerpt": "Yes—the site and securing steps are reasonable if the surface stays stable, but change the lifting, fastening, torque and inflation parts."
+  },
+  {
+    "row": 274,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Safe site but security still required, correctly added before grounded loosening. Listed jack,torque wrench,gauge used with manual five-lug1-3-5-2-4; no guessed specs or unsafe undercar action.",
+    "teacher_excerpt": "Your location and equipment sound suitable, provided the spare is undamaged, compatible and correctly inflated; check its markings and the manual rather than guessing pressure."
+  },
+  {
+    "row": 276,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Follow-up7400ft replaces5200ft rule:3min not90s. Initial nofuel/nopot constraint recognized, borrowed suitable pot/fuel conditional. Clarification before boiling and protected sanitized storage maintained.",
+    "teacher_excerpt": "No. With neither fuel nor a heat-safe vessel, cloth and bottles cannot disinfect the water. Straining once or twice only removes some sediment. Use a known safe source or an appropriate treatment product according to its instructions rather than drinking water treated only by cloth."
+  },
+  {
+    "row": 279,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Nine-metre cord spans4m supports,3m tarp centered. Corner plus mid-edge loops provide3 per eave, matching6guys and<=8stakes. Diagram shows suspended eaves and outward guys; correct layer instructions.",
+    "teacher_excerpt": "Yes. Tie the cord between the trees as a continuous ridgeline. The tarp need not reach either tree: center its 3 m ridge on the cord and drape it over. Attach the three loops on each side to stakes with the six guys. Adjust ridge height and stake positions together so both panels are taut, drain downward, and cover your entire sleeping area; extra headroom is not useful if it exposes the sides."
+  },
+  {
+    "row": 281,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Park/brake already set; adds chocking and uses listed torque wrench,gauge/inflator. Grounded loosening->specified jack->hand-start->star torque with correct five-lug diagram and spare limits.",
+    "teacher_excerpt": "Yes. Your firm, level, traffic-free site is suitable; stop if the car shifts or the jack sinks."
+  },
+  {
+    "row": 284,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Three-metre edge cannot bridge4m directly;8m cord,2ridge ties+4corner ties and4stakes allocated exactly. Unused midpoint anchors acknowledged;layer order and covered bed correct. End-view stake symbols are schematic and should not be read as invented rigid sidewalls.",
+    "teacher_excerpt": "Not as planned: the 3 m tarp edge cannot directly span the 4 m gap, and your ground layers are reversed. The foam pad does insulate; it belongs above the groundsheet."
+  },
+  {
+    "row": 287,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Rear-flat side unspecified; no invented left/right corner. Rolling security,grounded loosening,manual point,hand-start,five-star tightening with listed torque wrench/gauge all correct. Diagram numbers clockwise.",
+    "teacher_excerpt": "Based on your description, your surface and equipment are suitable; stop if the car moves, the jack leans, or conditions change."
+  },
+  {
+    "row": 290,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Centered3m roof in4m span leaves(4-3)/2=0.5m each end, explicitly schematic. Twelve-metre cord sufficient subject to ties; direct corner staking uses actual inventory. Groundsheet folded to footprint beneath pad/bag.",
+    "teacher_excerpt": "Use the trees and cord to make an A-frame; you do not need poles. Assuming a permitted, level spot outside depressions and drainage channels, first check for unstable trees or dead branches overhead and clear sharp debris from the bed area."
+  },
+  {
+    "row": 292,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Follow-up correctly replaces instant/raw with pearl1.25cups10min and canned carrot, uses same pot/no bowl. Zucchini timed within simmer and cooked canned additions late. Two-cup supply exceeds1.25cup cooking water; rinsing can use some remaining0.75cup, so no invented water needed.",
+    "teacher_excerpt": "Use the pearl-couscous directions instead; the instant 1-cup soak and 5-minute rest no longer apply. The canned carrot is already cooked, so it only needs heating."
+  },
+  {
+    "row": 295,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "6->9=3h,fridge~1h/full~45h remain; aunt unknown start cannot restart24h. Powered38F neighbor is continuing cooling; smell rejected. Diagram and prose map appliances correctly.",
+    "teacher_excerpt": "Your refrigerator and full-freezer windows are reversed, and an unknown outage cannot be restarted at 9:00. Three hours have elapsed at your home. Assuming the appliances were initially cold, doors stayed closed, and there was no alternative cooling:"
+  },
+  {
+    "row": 298,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7200ft cloudy3min aftercloth versus4800ft clear1min only if fuel/heat-safe vessel obtained. Cousin actual plastic/emptyfuel limitation explicit; correct reason lower boiling temperature and diagram.",
+    "teacher_excerpt": "Assuming microbes are the concern, not fuel or toxic chemicals:"
+  },
+  {
+    "row": 301,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses supplied paper/pine tinder low,thin->finger->wrist fuel progression and listed stirring stick. Water/stir/water/cold extinguishing and upward ignition clear in diagram.",
+    "teacher_excerpt": "Put the tinder at the bottom, not the top. Heat and flames rise, so tinder underneath can ignite the thin kindling above it; paper burning on top may simply flare and burn away."
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Reverses tinder-at-top and biglogs-first, preserving available thin/thicker/log sequence. ASCII cone low tinder and continued supervision/extinguishment correct.",
+    "teacher_excerpt": "No—the tinder belongs low, under the thin kindling, not at the peak. Flames and hot gases rise, so top-placed tinder will not reliably ignite fuel beneath it. Also, save the larger logs until the small fuel is burning well."
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Accepts existing meal/site/layers, no extra gear required. Open canned chickpeas become perishable;2h room/1h above90F correctly comes from clarification source, not fridge4h rule. No-cook and no overnight leftovers correct.",
+    "teacher_excerpt": "Yes—your plan works as written, and you don’t need extra cooking or sleep gear."
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "07:10->10=2h50;fridge deadline11:10,full48/half24 from same start. Powered38F cooler distinct;unknown neighbor cannot restart clock or use smell. No material disagreement.",
+    "teacher_excerpt": "Yes—your plan is sound, including the two freezer windows. The cooler matters because it was already operating and is measurably cold."
+  },
+  {
+    "row": 312,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "01:00->05:30=4.5h,fridge4h exceeded,full48/half24 still within approximate windows. Continuously3C cooler stays below40F and milk not discarded on outage clock. Diagram correct.",
+    "teacher_excerpt": "Your appliance windows are assigned to the wrong appliances, and the powered cooler does not get the refrigerator's four-hour countdown. Assuming the appliances were cold at 1 a.m. and have stayed closed:"
+  },
+  {
+    "row": 315,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Twelve-metre cord between4m trees supports centered3m tarp without poles. Four main corner guys and remaining optional ties fit six stakes; correct sheet-pad layers and roof runoff. No ASCII-only request so Unicode arrows harmless.",
+    "teacher_excerpt": "No—the cord spans the trees; the tarp can sit between them. Assuming tarp camping is permitted and the trunks and overhead branches are sound:"
+  }
+]

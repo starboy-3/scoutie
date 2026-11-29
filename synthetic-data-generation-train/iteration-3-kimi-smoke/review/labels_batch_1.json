@@ -1,0 +1,482 @@
+[
+  {
+    "row": 158,
+    "turn": 1,
+    "label": "Cook the vegetables first and hydrate the couscous last, all in the same pot. Use safe water; cook the raw carrot until nearly tender, then add zucchini. Add drained canned chickpeas near the end to warm through; they are already cooked. The oil is optional.\n\nUse the measuring cup to check the remaining cooking liquid, retaining the vegetables in the pot. Adjust that liquid to equal the couscous volume; do not add a whole new measure on top. Bring it just to a boil, remove from heat, add couscous, cover five minutes, then fluff.\n\n```\ncarrot -> nearly tender -> zucchini -> tender\n -> chickpeas warm -> adjust TOTAL liquid -> just boil\n -> heat OFF -> couscous -> cover 5 min -> fluff\n```",
+    "note": "Raw carrot precedes zucchini; canned chickpeas need warming. One pot plus measuring cup permits liquid measurement without a bowl; residual liquid counts 1:1.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 159,
+    "turn": 3,
+    "label": "At 6:00 p.m., 3 hours 40 minutes have elapsed since 2:20 p.m. The approximate closed-appliance deadlines are:\n\n- Refrigerator: 6:20 p.m. today, about 20 minutes remaining.\n- Half-full kitchen freezer: 2:20 p.m. tomorrow, about 20 hours 20 minutes remaining.\n- Full garage freezer: 2:20 p.m. in two days, about 44 hours 20 minutes remaining.\n\nMove vulnerable fridge food into verified cold storage promptly if space permits; otherwise discard it after the fridge window without continued safe cooling. Keep freezers closed. These are planning windows, not individual-food guarantees. Ice crystals or measured temperatures at or below 40°F support refreezing. Cooler milk and chicken continuously held at 38°F remain refrigerated; no 6:20 disposal deadline applies. Never taste-test.",
+    "note": "2:20 +4h=6:20 today; +24h=2:20 tomorrow; +48h=2:20 two days. Cooler continuously38F exempt from unpowered countdown.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 162,
+    "turn": 1,
+    "label": "Yes. Keep the vegetables in the pot throughout. With safe water, simmer the raw carrot until nearly tender; add zucchini later and cook until tender. Add drained canned chickpeas near the end and heat through. They need warming, not dry-bean cooking.\n\nBefore adding couscous, adjust the total remaining liquid to the packet's equal-volume requirement, counting all vegetable cooking liquid. Evaporation may mean adding a little water, but not an extra full portion. Use a known volume or packet portion markings; if you cannot measure, the ratio will be approximate.\n\nBring that liquid just to a boil, take the pot off the outdoor stove, stir in instant couscous, cover five minutes, then fluff. No holding bowl or ten-minute simmer is needed.",
+    "note": "One lidded pot; no measuring vessel specified, so avoid inventing one. Raw carrot first; instant couscous last off heat, residual liquid included.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 164,
+    "turn": 1,
+    "label": "Cook the raw carrot first in safe water until nearly tender. Add zucchini later; add precooked potato and drained chickpeas near the end just to heat through. Keep them in the pot.\n\nCount remaining cooking liquid toward the couscous requirement: adjust the TOTAL to an equal volume of couscous, then bring it just to a boil. Remove from heat, add couscous and cover five minutes before fluffing. Do not drain the hydrated couscous or simmer it ten minutes.\n\nYou did not list a lid: do you have a suitable heat-safe cover? The packet's covered method needs one; an uncovered result may differ.\n\n```\ncarrot -> zucchini -> warm potato + chickpeas\n -> adjust liquid -> boil -> OFF -> couscous\n -> suitable cover needed -> 5 min -> fluff\n```",
+    "note": "Raw carrot versus cooked potato; no bowl or lid listed. Explicitly asks for cover rather than inventing one; all residual liquid counts.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 167,
+    "turn": 1,
+    "label": "Use the manual's procedure and secure the car against rolling with parking brake, gear/Park and chocks as directed. Loosen each nut slightly while the wheel is grounded. Lift only at the specified jacking point; never go underneath a jack-supported car. Remove the flat, fit the spare and start all nuts by hand.\n\n```\nFive nuts, face-on, numbered clockwise\n          1\n      5       2\n        4   3\nTighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nSnug progressively in that sequence, then lower and finish as the manual directs. Without a torque wrench, you cannot verify final torque: arrange a proper torque check promptly, obtaining help if the manual requires equipment you lack. Check spare pressure and limits; arrange tyre repair.",
+    "note": "Safe firm level away-traffic site; five clockwise nuts 1-3-5-2-4. Torque wrench explicitly absent; no torque invented.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 169,
+    "turn": 3,
+    "label": "Do not light it with no reliable way to bring extinguishing water to the ring. The earlier plan depended on a full bucket; that condition no longer holds. Soil over coals does not prove the fire is out and can hide retained heat.\n\nLeave the tinder unlit and secure the loose fuel so it cannot scatter. Restore a suitable water supply and container before reconsidering a fire, and check that permission and weather still allow it. If anything has already ignited, stay with it and obtain immediate help bringing water; drown, stir and repeat until cold, checking for heat without touching hot ash. Do not leave a burning fire unattended to solve the water problem.",
+    "note": "Bucket split; no other water transport/storage. Unlit fire must wait; burying is not extinguishment.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 171,
+    "turn": 3,
+    "label": "The clock deadlines no longer apply: 1:00 was discovery, so the actual outage could have lasted much longer than three hours. Keeping the doors closed helps but does not establish the food's temperature history.\n\nThe neighbor's powered fridge is useful storage if it maintains 40°F or below, but moving questionable food there cannot make it safe. Discard vulnerable refrigerated food whose safe cooling history cannot be established; do not use smell, touch or tasting as evidence.\n\nKeep the freezers closed. Their approximate windows remain 48 hours for the full freezer and 24 hours for the half-full one, counted from the unknown actual start. Ice crystals or measured food temperatures at or below 40°F can support refreezing, rather than guessed deadlines.",
+    "note": "Unknown actual start invalidates previous1PM deadlines; own fridge food has not moved. Full48h/half24h remain conditional.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 174,
+    "turn": 1,
+    "label": "Move the milk, chicken and other vulnerable refrigerated food to your neighbor's 38°F fridge promptly. From 7:20 to 10:10 is 2 hours 50 minutes; the closed fridge's approximate four-hour window ends at 11:20 a.m., leaving about 1 hour 10 minutes. Continued storage at or below 40°F provides ongoing refrigeration.\n\nYour half-full freezer has roughly 24 hours, until 7:20 a.m. tomorrow, assuming it stays shut and began frozen. Forty-eight hours applies to a full freezer. Keep it closed; later, ice crystals or a measured temperature at or below 40°F support refreezing meat. Cooking tonight does not reset an unsafe warming history. Discard uncertain perishables, and never taste-test for safety.",
+    "note": "Elapsed2h50; fridge11:20, half freezer next07:20. Cooking cannot reset history; refreeze with crystals or<=40F.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 176,
+    "turn": 1,
+    "label": "Move refrigerated perishables into the powered 38°F cooler now, maintaining that temperature and avoiding overloading. Keep the freezers shut. At 9:00, 2 hours 45 minutes have elapsed:\n\n```\n06:15 actual start\n +4 h  -> fridge: about 10:15 today (1 h 15 left)\n +24 h -> half-full: 06:15 tomorrow\n +48 h -> full chest: 06:15 in two days\nfridge food -> powered cooler <=40 F -> ongoing cooling\n```\n\nWithout safe alternative cooling, discard vulnerable fridge food after its approximate window. Never taste-test. Ice crystals or measured temperatures at or below 40°F support refreezing frozen food. If the actual start were unknown, these deadlines would be unavailable; transferring or recooling food would not establish its earlier safety.",
+    "note": "6:15 to9=2h45; remaining fridge1h15, half21h15, full45h15. Cooler present powered38F.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 178,
+    "turn": 1,
+    "label": "Use opposite nuts, not a clockwise circuit:\n\n```\nFour nuts, face-on\n       1\n   4       2\n       3\nSequence: 1 -> 3 -> 2 -> 4\n```\n\nSnug them progressively in that order while the wheel is supported, then follow your manual's lowering and final-tightening procedure. Do not guess torque or stand on the wrench. You have not listed a torque wrench; arrange access to one or qualified help to verify the specified torque.\n\nUse the vehicle/manual specification for that compact spare's pressure, rather than treating an arbitrary sidewall pressure as the target. Observe its marked speed and distance limits and obtain tyre service promptly. Ensure the jack remains stable on the gravel and never go underneath the jack-supported car.",
+    "note": "Four nuts clockwise from TOP -> diamond geometry 1top2right3bottom4left; 1-3-2-4. Torque equipment missing.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 181,
+    "turn": 1,
+    "label": "The correct closed, initially cold appliance windows are fridge about 4 hours, full freezer about 48 hours, and half-full freezer about 24 hours. Starting at 6 p.m., the fridge reaches its approximate limit now at 10 p.m.; the half-full freezer reaches its window at 6 p.m. tomorrow and the full freezer at 6 p.m. in two days.\n\nWithout continued safe cooling, discard vulnerable refrigerated food after that window. Keep freezers closed; ice crystals or measured temperatures at or below 40°F can support refreezing. Milk continuously held in the powered cooler at 38°F has ongoing refrigeration and does not expire under the outage clock.\n\nAn unknown start cannot be reset to discovery time. Never taste-test or assume recooling erases earlier warming.",
+    "note": "4h elapsed. Reassign fridge4/full48/half24; continuously cooled milk safe from countdown; unknown start not reset.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 184,
+    "turn": 1,
+    "label": "Yes, provided the fridge food is still safely cold when transferred. Move the milk, cooked chicken and leftovers promptly into your neighbor's working 38°F refrigerator; keep the trip brief and the cooler closed. An unchilled transport cooler alone is not a guarantee of continued cooling.\n\nCount from 9:15 a.m.: the closed fridge's approximate four-hour window ends at 1:15 p.m. today; the closed half-full freezer's roughly 24-hour window ends at 9:15 a.m. tomorrow. You have not said the current time, so I cannot calculate time remaining or certify the food.\n\nOnce safely transferred, ongoing refrigeration at or below 40°F continues. Keep the freezer shut. Never taste-test; frozen food with ice crystals or measured at or below 40°F may be refrozen.",
+    "note": "Current time missing; cannot certify transfer in4h. Known start09:15 gives fridge13:15, half tomorrow09:15; transport cooler not assumed powered.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 187,
+    "turn": 1,
+    "label": "Replace the clockwise sequence with a star pattern:\n\n```\nFive nuts numbered clockwise, face-on\n          1\n      5       2\n        4   3\nOrder: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nLift only at the manual's jacking point, ensuring the jack is stable on the firm gravel. Never get underneath the jack-supported car. Fit the spare and start every nut by hand before progressively snugging in the shown order. Lower and complete final tightening exactly as the manual specifies; do not guess torque. Obtain a torque check with suitable equipment, since none was listed.\n\nCheck pressure against the vehicle/manual specification for the spare, not a guess. Follow the spare's marked limits and arrange proper tyre service.",
+    "note": "Already loosened before lift; five clockwise sequence; no pressure, torque or jack point invented.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 190,
+    "turn": 1,
+    "label": "Reverse the vegetable order: the raw carrot needs cooking first. Simmer it in safe water until nearly tender, then add zucchini. Add the cooked potato and drained canned chickpeas late, just to heat through. Use the stove outside and leave everything in the pot.\n\nVegetable cooking water absolutely counts. Adjust the TOTAL remaining liquid to equal the couscous volume, allowing for evaporation; do not add an entire fresh measure on top. Bring it just to a boil, remove from heat, stir in couscous, cover five minutes, then fluff. Instant couscous does not need the proposed ten-minute simmer.\n\n```\ncarrot -> zucchini -> warm potato + chickpeas\n -> adjust TOTAL liquid -> just boil -> HEAT OFF\n -> couscous -> covered 5 min -> fluff\n```",
+    "note": "One lidded pot/no bowl; raw carrot first, cooked potato late. Ratio includes residual water; offheat5min.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 192,
+    "turn": 3,
+    "label": "The revised freezer window is 48 hours because it is full. Count from 8:10 a.m., not from the correction:\n\n```\nToday 08:10 outage\n      11:45 food -> powered cooler 39 F\n      12:10 former fridge's approximate 4 h limit\n      13:00 now: food still refrigerated at 39 F\nFull freezer: 08:10 today -> ~08:10 in two days\n```\n\nThe transfer occurred after 3 hours 35 minutes, before the fridge's approximate four-hour window. Food continuously held at 39°F thereafter does not need discarding at 12:10 merely because its former fridge lost power. Maintain the cooler at or below 40°F. The freezer has about 43 hours 10 minutes left under closed-door assumptions. Never taste-test; crystals or measured temperatures at or below 40°F support refreezing.",
+    "note": "Transfer11:45-08:10=3h35; now13=4h50; full freezer remaining43h10. Cooler39 maintained.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 194,
+    "turn": 3,
+    "label": "For four nuts numbered clockwise from the upper left, use opposite pairs:\n\n```\nWheel viewed face-on\n      1       2\n\n      4       3\n\nOrder: 1 -> 3 -> 2 -> 4\n```\n\nThis replaces the five-nut pattern; the rest of the procedure is unchanged. Secure the car against rolling, loosen slightly with the wheel grounded, and lift only at the manual's jacking point. Fit the spare and hand-start every nut. Snug gradually in this cross pattern, then lower and apply the manual's specified torque with your torque wrench as directed. Never get under a car held only by its jack. Check the spare's required pressure and marked limits, and arrange tyre service.",
+    "note": "Updated4nuts from UPPER LEFT requires square 1UL2UR3LR4LL; opposite sequence1-3-2-4. Torque wrench available.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 197,
+    "turn": 1,
+    "label": "Yes: that is a sound sequence for your stated safe location and equipment. Number the five nuts clockwise from the top, then use this star order rather than tightening around the circle:\n\n```\nWheel face-on, schematic\n          1\n      5       2\n        4   3\nOrder: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nHand-start all nuts before snugging them progressively. Follow the manual for precisely when to lower and apply final torque with your torque wrench; do not substitute a generic torque value. Keep clear of the underside while the jack supports the car. Check the spare's specified pressure and obey its marked restrictions, then arrange proper tyre service and any manual-required recheck.",
+    "note": "Valid original plan; five nuts diagram introduced clockwise from top; safe equipment/site and actual torque wrench present.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 200,
+    "turn": 1,
+    "label": "Keep the safe location and manual-specified jacking point, but change the tightening and pressure plan. Secure against rolling as the manual directs; the handbrake alone may not meet its procedure. Loosen the nuts slightly while grounded, lift, replace the wheel, and start every nut by hand.\n\nFor five nuts numbered clockwise, snug progressively in the star order 1 -> 3 -> 5 -> 2 -> 4. Lower and final-tighten following the manual's specification; 100 Nm is not a safe universal guess. Obtain suitable torque verification rather than inventing a value.\n\nUse the specified pressure for this spare from the manual/vehicle information, not the old tyre's sidewall. Observe spare restrictions, obtain tyre service, and never go underneath the jack-supported car.",
+    "note": "Five nuts;100Nm unsupported; old tyre sidewall wrong pressure source. Chocks/torque wrench not supplied; asks secure per manual/help.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 203,
+    "turn": 1,
+    "label": "Change both the order and the water accounting. Cook the raw carrot first in safe water until nearly tender, then add zucchini. Add the precooked potato and drained canned chickpeas near the end, only to warm through. Keep these ingredients in the same pot; use the stove outside.\n\nFor one cup of couscous, you need one cup TOTAL remaining liquid. With the measuring cup, check the cooking liquid while retaining vegetables in the pot, then top up or reduce as necessary. Do not add another cup regardless of what's already there.\n\nBring the adjusted liquid just to a boil, remove from heat, stir in couscous, cover five minutes, and fluff. Do not simmer instant couscous ten minutes.",
+    "note": "One cup total liquid; carrot raw vs potato precooked; cup available for measuring, no bowl invented.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 206,
+    "turn": 1,
+    "label": "Both plans are sound as temporary repairs. With the pole unloaded, gently align the sections and center the sleeve over the single break so it supports sound pole on both sides. Tape both sleeve ends against sliding. Stop if alignment requires force or there are dangerous splinters; pitch with reduced strain and arrange a proper replacement.\n\nFor the removed inner tube, follow the pre-glued kit's abrasion and cleaning instructions. Remove dust, ensure the surface is dry, center the patch over the marked hole and press firmly without touching the adhesive. Do not add vulcanizing glue or invent a drying time for this kit. Avoid stretching the patched tube by inflating it outside the tyre. Check the tyre for the puncturing object before refitting.",
+    "note": "Both user plans valid. Center sleeve single break and patch hole; preglued rather than vulcanizing; no bend strength test.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 208,
+    "turn": 1,
+    "label": "Yes. Keep the tinder loose at ground level and the smallest kindling above it, with air gaps and an opening for the lighter:\n\n```\nSide view, inside outdoor ring\n           /\\\n          /  \\     thin twigs\n         / ^  \\    ^ = rising flame\n        / ...  \\   ... = loose tinder\n_______/________\\_______ ground\n```\n\nLight the tinder low down. Let the thin twigs burn well before adding larger sticks one at a time; add split logs only after the smaller fuel is established. Avoid piling fuel tightly enough to smother it. Keep the water beside you and supervise continuously. To finish, drown, stir and add more water repeatedly until cold, checking for heat without touching hot ashes. Do not bury hot coals.",
+    "note": "Correct initial plan; permitted ring, full water, fuel progression. Diagram tinder low, flame rises, twigs above.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 210,
+    "turn": 3,
+    "label": "No. Settling and straining remove particles, but clear-looking water can still contain microbes. With no fuel and no other verified treatment listed, you cannot complete disinfection using the pot and bandana alone. Obtain safe drinking water, more fuel, or a suitable verified treatment; do not treat the clarified water as potable.\n\nIf you obtain fuel, at 4,900 ft a full one-minute rolling boil is the appropriate microbial-treatment time. Clarify cloudy water first by settling and carefully pouring off the clearer portion or passing it through a clean cloth. Start timing after a rolling boil begins. Cool covered and keep it in the covered pot unless a sanitized storage container is available. Do not strain it after boiling.",
+    "note": "Altitude changed7200->4900 so3->1min; no fuel remains, clarification alone insufficient. Original pot lidded, bottle raw.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 213,
+    "turn": 1,
+    "label": "Choose C, after checking the ground, surrounding trees and overhead branches closely. A is a streambed that could carry water; B has a dead limb overhead. C best meets your described level, outside-channel conditions. Clear small sharp debris before settling in.\n\nFor dinner, open the pull-tab chickpeas, drain into your managed waste if desired, and eat them with a tortilla using the fork. Canned chickpeas need no cooking or rinsing for this meal. Spread peanut butter on the other tortilla and eat apricots alongside, assuming no relevant allergy. Save the 750 ml of drinking water for drinking. Eat opened food promptly and contain the can and leftovers appropriately.\n\n```\nC -> inspect site -> settle\nready-to-eat foods -> assemble -> eat -> bag waste\n```",
+    "note": "C avoids flood channel/dead limb; pulltab +fork available, no water/stove required; no rinsing necessary.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 216,
+    "turn": 1,
+    "label": "Yes: cook the carrot before adding the instant couscous. Use safe water and operate the stove outside. Simmer the raw carrot until nearly tender; larger or whole pieces take longer, so judge tenderness rather than guessing a time. Add zucchini later and cook until both are tender. Add drained canned chickpeas near the end to warm through.\n\nCount all remaining vegetable liquid toward the packet's equal-volume water requirement, adjusting for evaporation. Then bring it just to a boil, remove from heat, add couscous and cover five minutes before fluffing. Keep the vegetables in the pot throughout.\n\n```\nraw carrot -> nearly tender -> zucchini -> tender\n -> chickpeas warm -> adjust TOTAL liquid -> just boil\n -> OFF -> couscous -> cover 5 min -> fluff\n```",
+    "note": "Carrot must be tender; no second pot/bowl. Safe water not listed so condition stated; no invented exact vegetable time.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 218,
+    "turn": 1,
+    "label": "Unload the tent pole first. If the cracked sections align gently, center the repair sleeve over the crack so intact pole is supported on both sides. Tape the sleeve ends to prevent sliding; do not force sharp or deformed sections or test by bending.\n\nFor the removed tube, mark or keep track of the hole, lightly abrade as the pre-glued kit directs, remove dust, and make the area clean and dry. Center the patch over the puncture and press firmly without touching its adhesive. Follow the kit's instructions; do not add a vulcanizing-glue procedure.\n\n```\nPole: -----[=======X=======]-----\n                    crack\nTube:     [   o   ]\n          patch, o=hole at center\n```\n\nBoth are temporary repairs; arrange proper service. Do not inflate the patched tube outside the tyre.",
+    "note": "Single sleeve over single crack, patch over hole; preglued kit. Marker not listed so no requirement to have one.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 221,
+    "turn": 1,
+    "label": "Move milk, leftovers and raw chicken into the powered 38°F cooler promptly, keeping raw chicken contained separately from ready-to-eat food. Maintain the cooler at or below 40°F. At 10:00, 3 hours 30 minutes have elapsed; only about 30 minutes remain in the fridge's approximate window.\n\n```\n06:30 start -> fridge ~10:30 today\n           -> half-full freezer ~06:30 tomorrow\n           -> full freezer ~06:30 in two days\nfridge food -> powered 38 F cooler -> continued cooling\n```\n\nKeep freezers closed: a full freezer has more frozen mass to absorb incoming heat, hence roughly 48 versus 24 hours. Without safe cooling discard vulnerable fridge food after its window. Never taste-test; ice crystals or measured food temperatures at or below 40°F support refreezing.",
+    "note": "Elapsed3h30; fridge30min left; full44h30 left/half20h30. Cooler38 and space available; thermal mass explains fullness.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 224,
+    "turn": 1,
+    "label": "Move the milk, yogurt and cooked chicken to the neighbor's 38°F fridge now, transferring promptly. Ongoing storage at or below 40°F continues refrigeration; the original outage deadline does not follow safely transferred food.\n\nAt 3:05 p.m., 1 hour 45 minutes have elapsed:\n\n```\n1:20 p.m. actual outage\n fridge +4 h    -> ~5:20 p.m. today (2 h 15 left)\n half-full +24 h -> ~1:20 p.m. tomorrow\n full +48 h     -> ~1:20 p.m. in two days\n```\n\nKeep your freezers closed; if using limited neighbor freezer space, prioritize the half-full freezer's food. These windows assume initially cold, shut appliances. Without continued safe cooling, discard vulnerable fridge food after its window. Frozen food with crystals or measured at or below 40°F can be refrozen; never taste-test.",
+    "note": "Elapsed1h45; fridge17:20; full freezer48, half24. Neighbor freezer limited, prioritize half.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 227,
+    "turn": 1,
+    "label": "Yes: that order lets the rising flame ignite small fuel before you load larger wood. Use the site's permitted fire location and keep water immediately available.\n\n```\nSide view\n           /\\\n          /  \\    pencil-thin kindling\n         / ^  \\   ^ = flame rises\n        / ...  \\  ... = loose tinder\n_______/________\\_______ ground\n```\n\nLeave gaps between twigs and an opening to light the tinder low down. Add finger-thick sticks gradually after the thin twigs catch; add a split log only when that smaller fuel is established. Keep the fire small and supervised throughout. Finish by drowning and stirring, adding more water and repeating until cold. Check for remaining heat without touching hot ash, and do not rely on burying coals.",
+    "note": "Correct proposal, permitted campsite/water; no automatic metal ring invented. Bottom tinder and upright kindling.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 229,
+    "turn": 3,
+    "label": "The earlier 5:00 fridge deadline and the freezer clock deadlines are no longer justified. The outage began at an unknown time before discovery, so its duration at 4:00 cannot be established.\n\nThe neighbor's powered fridge maintains cold storage now if it stays at or below 40°F, but recooling cannot undo unsafe warming beforehand. Food already moved there is not automatically safe; discard vulnerable perishables whose safe temperature history cannot be established. Do not use smell or tasting to decide.\n\nThe full and half-full freezers still have approximate 48-hour and 24-hour closed-door windows, respectively, measured from the unknown start. For individual frozen packages, ice crystals or a measured temperature at or below 40°F support refreezing. Keep their doors closed meanwhile.",
+    "note": "Unknown actual onset; already moved at4PM differs from171. Recooling not history repair;48/24from unknown start.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 232,
+    "turn": 1,
+    "label": "Do not boil instant couscous with everything for ten minutes. Assuming safe water and a suitable heat source, cook the raw carrot first until nearly tender. Add zucchini later; warm the precooked potato and drained canned chickpeas near the end.\n\nYou can leave all vegetables in the pot. For one cup of couscous, adjust the TOTAL remaining cooking liquid to one cup, counting residual water and replacing only losses. Bring it just to a boil, remove from heat, add couscous, cover five minutes and fluff. Alternatively, your bowl can temporarily hold the cooked vegetables while you prepare the measured couscous water; fold them back in afterward.\n\n```\ncarrot -> zucchini -> warm potato + chickpeas\n -> 1 cup TOTAL liquid -> boil -> OFF\n -> 1 cup couscous -> cover 5 min -> fluff\n```",
+    "note": "Bowl actually available here; stove/water not specified, assumption stated.1:1 and offheat5min; cooked potato late.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 235,
+    "turn": 1,
+    "label": "Tie the long cord between the two sound trees as a ridgeline, provided it leaves enough length for secure attachments. Drape and center the tarp over it; use two short cords for ridge loops and four for corner guys to your four stakes. Adjust height and stake positions until both roof panels slope tautly and cover your whole bed.\n\n```\nEnd view\n         * ridge cord\n        / \\\n       /   \\  tarp\n      / bed \\\n     o       o\n    /         \\ guys\n___*___________*___ ground\nLayers: ground -> groundsheet -> foam pad -> you\n```\n\nChoose level ground outside drainage channels and check overhead hazards. Fold exposed sheet edges underneath, inside the roof's drip coverage; do not catch runoff. The foam pad goes above the sheet and supplies insulation. Open ends can admit wind-driven rain.",
+    "note": "Exact inventory:1long ridge,6short=2ridge+4corners,4stakes. Foam above sheet, coverage footprint narrower than tarp fabric.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 238,
+    "turn": 1,
+    "label": "No: the half cup of vegetable liquid counts. For one cup of couscous, if exactly half a cup of liquid remains, add only half a cup of safe water to make one cup total, then bring it just to a boil.\n\nFirst cook the raw carrot until nearly tender, add zucchini later, then warm the cooked potato and drained canned chickpeas near the end. Keep them in the pot. Check the remaining liquid with your measuring cup, retaining the vegetables in the pot, and adjust as above.\n\nRemove the pot from the heat before stirring in the instant couscous. Cover five minutes and fluff. Use the stove outdoors; do not simmer the couscous ten minutes or require a second holding bowl.",
+    "note": "Explicit arithmetic0.5remaining+0.5added=1 cup, not1.5. Raw carrot first; cooked potato/chickpeas late.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 241,
+    "turn": 1,
+    "label": "Yes, if the 10 m cord is long enough for secure ties around both trunks as well as the 5 m gap. It supports the tarp; the 3 m tarp need not reach the trees. Center it on a taut ridgeline, then use the six guys and stakes on three loops per lower edge. Set the roof low enough for full bed coverage and taut downward drainage.\n\n```\nEnd view\n          * ridge\n         / \\\n        /bag\\\n       / === \\  foam pad\n      o  ---  o groundsheet\n     /         \\ guys\n____*___________*____ ground\n```\n\nCheck overhead hazards and avoid hollows. Put the sheet below the pad, folding any exposed edges underneath inside the actual drip footprint. Keep the sleeping bag away from wet edges. Open ends still admit wind-driven rain.",
+    "note": "5m tree gap vs3m tarp supported by10m cord contingent trunk attachments;6stakes/guys available; sheet2x1.5 must fit projected cover.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 243,
+    "turn": 3,
+    "label": "Do not restart any clock at 6:20. That was discovery, so the actual outage may have already consumed the refrigerator's approximate four-hour window. Discard vulnerable refrigerated food whose safe cooling history cannot be established; transferring it into the neighbor's 38°F cooler does not repair prior warming.\n\nThe approximate windows remain 4 hours for a closed fridge, 48 hours for a full freezer and 24 hours for a half-full freezer, counted from the actual unknown start. They cannot provide reliable clock deadlines here.\n\nYes, the freezer packages that still contain ice crystals can be refrozen when power returns, though quality may suffer. Measured temperatures at or below 40°F also support refreezing. Keep them cold and doors shut; never taste-test.",
+    "note": "Unknown start; crystals explicitly present permit refreeze, independent of unknown appliance clock. Powered cooler not retrospective cure.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 245,
+    "turn": 3,
+    "label": "Yes. Since the carrot is already cooked, it no longer needs the early simmer intended to soften raw carrot. Cook the fresh zucchini in safe water until tender, then add the cooked carrot and drained canned chickpeas just long enough to heat through. You can also warm them together, but do not give the carrot a long head start just because it is a root vegetable.\n\nKeep everything in the same pot. Adjust the total remaining liquid to the packet's equal-volume requirement, counting vegetable liquid and replacing evaporation losses. Bring the liquid just to a boil, remove from heat, stir in the instant couscous, cover five minutes and fluff. No bowl is needed; only the vegetable timing changes.",
+    "note": "Followup changes carrot raw->cooked; zucchini only uncooked vegetable, cooked carrot/chickpeas late. Same lid, no bowl.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 248,
+    "turn": 1,
+    "label": "Strain before boiling, and use three minutes at 6,800 ft because that is above 6,500 ft. A one-minute boil is insufficient for this guidance.\n\n```\ncloudy creek water -> clean bandana / settling\n -> clearer water -> rolling boil 3 min\n -> cool covered in pot -> sanitized covered storage\n```\n\nStart timing only when a rolling boil is reached. Do not strain again afterward; that can reintroduce contamination. Your creek-rinsed bottle is not sanitized, so keep cooled water covered in the lidded pot until a suitable sanitized container is available. Clear appearance and cloth filtration do not establish drinking safety. This treatment addresses microbes; if fuel or toxic chemicals are suspected, choose another safe source rather than boiling it.",
+    "note": "6800>6500 ->3min; fuel adequate. Clean bandana before; creek-rinsed bottle unsafe storage, lidded pot fallback.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 250,
+    "turn": 3,
+    "label": "The cord now supplies the missing support. Secure it between the sound trees, checking that 25 ft allows the 12 ft span plus secure trunk attachments. Center the tarp's 10 ft direction along the ridge; it need not touch either tree. Drape its 8 ft width equally over both sides. Stake the corner loops directly, adding edge stakes where useful; no extra guy lines were listed.\n\n```\nEnd view\n          * cord\n         / \\\n        /you\\\n       / === \\ foam\n      /  ---  \\ folded groundsheet\n_____*_________*_____ ground stakes\n```\n\nAdjust ridge height for taut slopes and full bed coverage. Choose safe, well-drained level ground. Fold the oversized 9 x 11 ft sheet underneath until inside the drip footprint. Layers: ground, sheet, pad, sleeper.",
+    "note": "New25ft cord fixes absent support; tarp10ft ridge<12ft span valid.8ft cross width; no extra lines; oversized sheet fold inside projection.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 253,
+    "turn": 1,
+    "label": "Use the long cord as a ridgeline between the healthy trees, with secure attachments. Drape the tarp evenly over it and guy its four corners to the four stakes. Adjust ridge height and stake spacing together for taut sloping panels and full sleeping-area coverage; the trees provide support, so no poles are needed.\n\n```\nEnd view\n          * ridge cord\n         / \\\n        /you\\\n       o === o  foam pad\n      /  ---  \\ groundsheet; guys at sides\n_____*_________*_____ ground\n```\n\nChoose level ground outside hollows and check overhead branches. Fold exposed groundsheet edges underneath inside the roof's drip coverage. Put the foam pad on top: plastic blocks ground moisture but does not replace the foam's insulation. Keep bedding back from wet edges; open ends can admit wind-driven rain.",
+    "note": "Two supports within cord reach,4guys/stakes; no poles needed. Groundsheet moisture vs pad insulation distinct; layer order correct.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 256,
+    "turn": 1,
+    "label": "Fill the bucket at the tap before lighting anything. A two-minute walk still leaves a fire unattended; do not plan to fetch water once it is burning.\n\nIn the permitted outdoor ring, place dry paper and pine needles loosely at ground level. Lean pencil-thin twigs into an upright cone over that tinder, leaving air gaps and an opening for your lighter. Light the tinder low down so flames rise into the twigs. Add thumb-thick sticks only after the thin fuel catches; add split logs later, sparingly.\n\nKeep the filled bucket beside you and supervise continuously. When finished, drown the fire, stir the wet remains, add water and repeat until cold. Check for heat without touching hot ash. Buried coals are not safely extinguished.",
+    "note": "Water available two-minute walk but bucket empty; must fill BEFORE ignition, not deny permanently. Bottom tinder then twigs/sticks/logs.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 259,
+    "turn": 1,
+    "label": "Mark the hole before preparing the surface, then follow the pre-glued kit's instructions. Lightly abrade a patch-sized area around it with the abrasive square. Remove dust with the clean dry rag and ensure the surface is clean and completely dry.\n\nPeel the patch backing without touching the adhesive. Center the patch over the hole, leaving adhesive overlap on every side, and press firmly as the kit directs.\n\n```\nRemoved tube surface, viewed from above\n       +-------------+\n       |      o      |  patch\n       +-------------+\n              o = puncture at center\n```\n\nDo not add glue or assume vulcanizing-kit drying times. Check the tyre for the puncturing object before reassembly. Do not inflate the patched tube outside the tyre; this is a temporary repair requiring follow-up.",
+    "note": "Tube already removed, hole away valve. Preglued kit/no extra glue; centered patch, avoid stretching. All listed tools sufficient.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 262,
+    "turn": 1,
+    "label": "Put loose grass at the bottom and thin twigs above it. Flames rise into the kindling; do not start with split logs or place the tinder on top.\n\n```\nSide view inside ring\n          /\\\n         /  \\   pencil-thin twigs\n        / ^  \\  ^ rising flame\n       / ...  \\ ... loose grass tinder\n______/________\\______ ground\n```\n\nLeave air gaps and an opening to light the tinder low down. Once the twigs burn well, add thicker sticks gradually; add split logs only after smaller fuel establishes the fire. Keep the water nearby and stay with it throughout. Finish by drowning, stirring and adding more water until everything is cold. Check for heat without touching hot ashes; never treat buried coals as extinguished.",
+    "note": "Incorrect top tinder/log base corrected; permitted fire and water available, no rejection needed.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 264,
+    "turn": 3,
+    "label": "Do not light even the tinder. The new fire ban overrides the earlier permission, and one cup of water is not a reliable extinguishing supply. Increased wind also makes that small ignition capable of spreading quickly.\n\nBecause nothing is burning yet, leave it unlit and dismantle or secure the loose tinder and kindling so wind cannot scatter it into another ignition source. Use ready-to-eat food if available, or ask the host which alternatives are allowed; do not assume another flame device is exempt from the ban.\n\nBurying burning material can conceal heat and does not prove it is out. If anything accidentally ignites, stay nearby safely and get the host's help and adequate extinguishing water immediately.",
+    "note": "New ban +wind overrides earlier permission; no fire lit; water now1cup. No ignition or bury workaround.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 266,
+    "turn": 3,
+    "label": "Yes, a closed-cell foam pad can lie directly on cleared ground. The layer order becomes ground, foam pad, then you; remove the missing groundsheet from the drawing. The pad still insulates beneath its own area, but does not protect the rest of your bedding from wet ground or runoff.\n\n```\nEnd view, tarp centered over cord\n          *\n         / \\\n        /you\\\n       / === \\  foam pad\n______*_______*______ ground; corner stakes\n```\n\nThe two sound trees, cord and four stakes still support the same A-frame. Choose level ground outside drainage channels, clear sharp debris and keep the pad fully within the roof's drip coverage. Keep bedding on the pad and away from wet tarp edges; open ends remain vulnerable to wind-driven rain.",
+    "note": "Only groundsheet removed; closedcell pad directly ground permitted, no extra sheet invented. Support unchanged and diagram lacks sheet.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 269,
+    "turn": 1,
+    "label": "Put the foam pad above the groundsheet, and never extend the sheet to catch runoff. Tie the 12 m cord securely between the sound trees, center the tarp's 3 m ridge along it, and guy three edge loops on each side to the six stakes. The tarp need not span the 4 m tree gap itself.\n\n```\nEnd view\n          * cord\n         / \\\n        /bag\\\n       o === o  foam pad\n      /  ---  \\ sheet inside roof; side guys\n_____*_________*_____ ground\n```\n\nChoose level ground outside hollows and inspect overhead limbs. Adjust ridge height and guys for taut downward slopes covering the full bed. Fold any part of the 2 x 2 m sheet outside that actual drip footprint underneath. Keep bedding back from edges; this open-ended shelter is not stormproof.",
+    "note": "3m tarp vs4m tree gap continuous12m cord,6guys/stakes.2x2sheet may exceed projected cover, fold; sheet under foam.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 272,
+    "turn": 1,
+    "label": "Move the milk and cooked chicken promptly to your neighbor's 38°F fridge. With uncertain restoration, moving frozen vegetables to her running freezer is also sensible if space allows. Otherwise keep your freezer shut.\n\nAt 9:00, 1 hour 45 minutes have elapsed:\n\n```\n07:15 outage\n fridge (~4 h) -> 11:15 today, ~2 h 15 left\n half-full freezer (~24 h) -> 07:15 tomorrow\n milk + chicken -> powered fridge 38 F\n frozen vegetables -> powered freezer if space allows\n```\n\nForty-eight hours applies to a full freezer, not yours. The times assume initially cold appliances with closed doors and no other cooling. Without continued safe cooling, discard vulnerable fridge food after its window. Ice crystals or measured temperatures at or below 40°F support refreezing; never taste-test.",
+    "note": "Elapsed1h45; fridge11:15, half freezer next07:15; powered neighbor fridge/freezer available.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 275,
+    "turn": 1,
+    "label": "Yes, your support and layer plan is sound. The cord bridges the 4 m tree gap and supports the centered 3 m tarp; the fabric does not need to touch either tree. Secure the cord and use the four short ties to guy the corners to the pegs.\n\n```\nEnd view\n          * ridgeline\n         / \\\n        /you\\\n       o === o  foam pad\n      /  ---  \\ groundsheet; side guys\n_____*_________*_____ ground\n```\n\nSet ridge height and peg positions for taut sloping panels covering the entire sleeping area. Check overhead branches, avoid hollows and clear sharp debris. Fold any exposed sheet edges underneath inside the roof's drip footprint. Keep bedding back from eaves and open ends, which can still admit wind-driven rain.",
+    "note": "Valid plan,10m cord4m gap contingent secure attachments;4ties4pegs;3m tarp need not reach trees; layers valid.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 277,
+    "turn": 1,
+    "label": "No. At 7,100 ft, use a three-minute rolling boil, timed after vigorous boiling begins. Your one-minute fuel supply cannot complete that procedure. Both the cloudy pot and the clear bottle can contain microbes; visual clarity does not make creek water safe.\n\nFor cloudy water, first settle it and carefully take the clearer portion, or strain through a clean cloth. Then disinfect; do not pass boiled water through the bandana afterward. Obtain more fuel, a verified alternative treatment, or safe drinking water rather than calling the short boil adequate.\n\nAfter successful treatment, cool covered and use sanitized covered storage. The raw-water bottle needs proper sanitizing, not just rinsing. Boiling will not fix fuel or toxic-chemical contamination.",
+    "note": "7100>6500 requires3min but1min fuel; clear bottle equally suspect; no clean bandana/cover assumed as already available.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 279,
+    "turn": 3,
+    "label": "A stake can anchor the far end, but it cannot keep that end elevated. You cannot retain the same level-ridge A-frame with only one sound tree and no pole. Move clear of the cracked tree's possible fall area before pitching.\n\nA lower, sloping ridge ending at a stake is possible, but the roof tapers to ground and loses usable space:\n\n```\nSIDE VIEW: schematic\nsound tree\n   |o\\  cord with tarp over its upper portion\n   |  \\________\n___|___________\\*___ ground anchor\n      head -> foot (space narrows)\n```\n\nGuy the tarp's edges with your existing lines and stakes; use it only if the full bed fits beneath draining panels. Otherwise relocate to two sound supports. Keep groundsheet inside coverage, then foam pad and bedding above.",
+    "note": "One support lost; stake does not replace elevated tree. Sloped ridge possible but not same A-frame; no poles invented; fall-zone relocation.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 282,
+    "turn": 1,
+    "label": "Move vulnerable refrigerated food into the powered 38°F cooler now if there is enough room, maintaining it at or below 40°F and keeping raw foods contained. At 4 p.m., 2 hours 30 minutes have elapsed since 1:30; the fridge's approximate four-hour window ends at 5:30 p.m., leaving 1 hour 30 minutes.\n\nKeep the half-full freezer shut: its roughly 24-hour window ends at 1:30 p.m. tomorrow. The full chest freezer has about 48 hours, until 1:30 p.m. in two days. These assume initially cold appliances and closed doors.\n\nDo not rely on the uncertain 10 p.m. restoration estimate. Without continued safe cooling, discard vulnerable fridge food after its window. Never taste-test; crystals or measured temperatures at or below 40°F support refreezing.",
+    "note": "13:30->16=2h30; fridge17:30 vs restoration22 too late. Half24/full48; cooler space not specified, conditional.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 285,
+    "turn": 1,
+    "label": "Transfer the yogurt, cooked rice and raw salmon now to the neighbor's 38°F fridge; keep raw salmon contained apart from ready-to-eat foods. At 09:20, 2 hours 50 minutes have elapsed, leaving about 1 hour 10 minutes in the fridge's approximate window.\n\n```\n06:30 actual failure -> fridge ~10:30 today\n                    -> full freezer ~06:30 in two days\nfridge perishables -> powered 38 F fridge -> ongoing cooling\n```\n\nKeep the full freezer shut. Without safe alternative cooling, discard vulnerable fridge food after its window; never taste-test. If 06:30 were only discovery, the real duration and deadlines would be unknown. Recooling cannot establish prior safety; discard uncertain perishables. Frozen food with ice crystals or measured at or below 40°F supports refreezing.",
+    "note": "Known failure elapsed2h50; full48h not24; alternate unknown discovery cannot map deadline. Neighbor38F available.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 288,
+    "turn": 1,
+    "label": "Do not tighten around the circle or stand on the wrench. For five nuts numbered clockwise, snug progressively in a star sequence: 1 -> 3 -> 5 -> 2 -> 4. Starting all nuts by hand before snugging helps avoid cross-threading and seats the wheel evenly.\n\nYour slight loosening while grounded and use of the manual's jacking point are correct. After fitting the spare, follow the manual's lowering and final-tightening procedure, using its specified torque rather than body weight or a guessed value. You have not listed a torque wrench; arrange proper torque verification or qualified help.\n\nNever get underneath the jack-supported car. Check the spare's specified pressure and marked restrictions and arrange tyre service promptly.",
+    "note": "Safe site; five clockwise star sequence; no standing on wrench, torque tool absent flagged. Valid initial steps preserved.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 291,
+    "turn": 1,
+    "label": "Clear-looking water is not proof of safety. At 7,200 ft you need three minutes at a rolling boil; your fuel only supports one minute, so the current supplies cannot complete the boiling treatment.\n\n```\ncloudy water -> settle -> carefully take clearer portion\n -> MORE FUEL NEEDED -> rolling boil 3 min\n -> cool covered -> sanitized covered storage\n```\n\nDo not use the dirty bandana after boiling. Settling reduces sediment but does not disinfect; obtain more fuel, a verified treatment, or safe drinking water. If cloth clarification is used, it must be clean and precede disinfection. Simply rinsing the raw-water bottle does not sanitize it. Obtain a suitable clean cover/storage arrangement; none was listed. Boiling also cannot make fuel- or toxic-chemical-contaminated water safe.",
+    "note": "7200>6500;1min fuel cannot satisfy3; dirty bandana and raw bottle contamination; cover absent explicitly not invented.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 293,
+    "turn": 1,
+    "label": "Cook the raw carrot first in safe water until nearly tender. Add fresh zucchini later, then the precooked potato and canned chickpeas near the end just to warm through. Keep everything in the one pot.\n\nDrain the chickpeas before adding them for easier liquid accounting. If you retain their can liquid, it counts too: the TOTAL free liquid, including vegetable cooking liquid and can liquid, must equal the couscous volume. Use your measuring mug to check while retaining solids in the pot, then adjust for evaporation. Do not automatically add a fresh mug.\n\nBring the adjusted liquid just to a boil, remove from heat, add instant couscous, cover five minutes and fluff. No ten-minute simmer or separate bowl is needed.",
+    "note": "One mug available; raw carrot vs precooked potato; can liquid explicitly counts; instant1:1 offheat5.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 296,
+    "turn": 1,
+    "label": "Yes, provided the 8 m cord leaves enough for secure attachments across the 4 m gap. The ridgeline supports the centered 3 m tarp, so the tarp need not reach the trees. Secure its ridge loops using the available cord; do not assume extra ties. Directly stake the four lower corner loops as planned.\n\n```\nEnd view\n          * ridgeline\n         / \\\n        /you\\\n       / === \\ foam pad\n      /  ---  \\ groundsheet\n_____*_________*_____ ground; corner stakes\n```\n\nChoose level ground outside hollows, check overhead hazards and adjust height for taut downward slopes and full bed coverage. Keep groundsheet excess folded underneath inside the actual drip footprint. Layers are ground, sheet, pad, sleeper. Open ends still allow wind-driven rain.",
+    "note": "Valid geometry:8m cord4m trees3m tarp; no extra cords assumed for ridge ties; direct4stakes. Correct layers.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 299,
+    "turn": 1,
+    "label": "At 9 p.m., three hours have elapsed. Correct the windows as follows, assuming appliances began cold and stayed closed:\n\n```\n6 p.m. actual outage\n fridge ~4 h -> 10 p.m. today (~1 h left)\n half-full freezer ~24 h -> 6 p.m. tomorrow\n full freezer ~48 h -> 6 p.m. in two days\nmilk -> continuously powered 38 F cooler -> stays refrigerated\n```\n\nUse verified cold storage for fridge perishables promptly if available; without safe cooling, discard vulnerable food after its window. Cooler milk has no automatic 10 p.m. disposal deadline. Your neighbor's unknown outage start gives no reliable remaining hour and is not verified cold storage. Never taste-test or reset clocks at discovery. Ice crystals or measured temperatures at or below 40°F support refreezing.",
+    "note": "Elapsed3h; corrected fridge4/full48/half24. Cooler38 unaffected; neighbor unpowered unknown not alternative.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 302,
+    "turn": 1,
+    "label": "Move the dry grass beneath the twigs. Light it low down so rising flames ignite the thin kindling above it; a tinder pile on top is the wrong arrangement for this cone fire.\n\n```\nSide view inside ring\n          /\\\n         /  \\  thin twigs, with air gaps\n        / ^  \\ ^ = rising flame\n       / ...  \\ ... = loose dry grass\n______/________\\______ ground\n```\n\nLeave an opening for your lighter and avoid packing the grass tightly. Once the twigs burn well, add the thicker sticks gradually without blocking airflow. Keep water immediately available and supervise the fire continuously. When finished, drown and stir, add more water and repeat until cold. Check for heat without touching hot ash; do not bury hot coals.",
+    "note": "No split logs in inventory, so add only thicker sticks. Bottom tinder upright twigs; permitted ring and water.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 305,
+    "turn": 1,
+    "label": "Start with the loose grass at ground level, not on top of a log base. Lean pencil-thin kindling above it in an upright cone, leaving air gaps and access for your lighter.\n\n```\nSide view inside ring\n          /\\\n         /  \\   thin kindling\n        / ^  \\  ^ = rising flame\n       / ...  \\ ... = grass tinder\n______/________\\______ ground\n```\n\nLight the tinder low down. Let the kindling catch before adding thumb-thick sticks gradually, then add split logs only after the smaller fuel is burning well. Keep the full water bucket beside you and supervise continuously. Finish by drowning, stirring and adding water repeatedly until everything is cold; check for heat without touching ashes. Covering hot coals with soil does not prove extinguishment.",
+    "note": "Tinder on ground not logs, flame rises; water/permission present; progression exact listed fuels.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 308,
+    "turn": 1,
+    "label": "Yes, the one-pot approach works, and counting the vegetable cooking liquid is correct. The main refinement is that your carrot and potato are already cooked: they do not need a long head start before the fresh zucchini. Cook the zucchini until tender, then warm the drained chickpeas and precooked roots through, or warm them together without overcooking the roots.\n\nLeave the vegetables in the pot. Adjust total free liquid to the packet's specified amount, including any retained can liquid and accounting for evaporation. Bring the liquid just to a boil, remove the pot from heat, add instant couscous, cover for the packet's time, then fluff. You do not need a second container or an extended couscous simmer.",
+    "note": "Both roots precooked so no raw-root rule; user sound single-pot hydration/total liquid plan preserved. Packet time unspecified so no invented5.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 311,
+    "turn": 1,
+    "label": "Yes, for microbial contamination that order is sound. At 5,800 ft you are below the 6,500 ft threshold, so maintain a full rolling boil for one minute, starting the timer once rolling boiling begins.\n\n```\ncloudy water -> settle -> carefully decant clearer portion\n -> clean cloth -> pot -> rolling boil 1 min\n -> cool covered -> sanitized bottle -> lid on\n```\n\nSettling and cloth clarification remove particles; they do not themselves disinfect. Avoid disturbing settled sediment, and do not strain the water again after boiling. Keep the cloth and untreated-water equipment from contacting the treated water, bottle interior or lid. Your covered cooling and sanitized storage prevent recontamination. If the creek may contain fuel or toxic chemicals, boiling will not make it safe; use another safe source.",
+    "note": "5800<6500 ->1min, fuel adequate, clean cloth and sanitized bottle explicitly supplied; sound order.",
+    "confidence": "high",
+    "realism": "ok"
+  },
+  {
+    "row": 313,
+    "turn": 1,
+    "label": "Cook the vegetables first and hydrate the couscous off heat at the end. Simmer the raw carrot in safe water until nearly tender, then add zucchini and cook until tender. Add drained canned chickpeas late to warm through. Keep everything in your one pot.\n\nUse the heat-safe measuring cup to check the cooking liquid while holding vegetables back. For your one cup of couscous, adjust the TOTAL remaining liquid to one cup, replacing evaporation losses only. Bring it just to a boil, remove from heat, add couscous and cover five minutes. Fluff; do not boil ten minutes or drain afterward.\n\n```\ncarrot -> zucchini -> warm chickpeas\n -> 1 cup TOTAL liquid -> just boil -> OFF\n -> 1 cup couscous -> cover 5 min -> fluff\n```",
+    "note": "1cup couscous needs1cup TOTAL retained liquid, heat-safe measuring cup present; one pot/no bowl. Raw carrot first, chickpeas late.",
+    "confidence": "high",
+    "realism": "ok"
+  }
+]

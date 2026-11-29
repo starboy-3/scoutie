@@ -1,0 +1,634 @@
+[
+  {
+    "row": 158,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a measuring cup, a little oil, and a stove I’ll use outside. There’s no bowl or second pan. My instant couscous packet says to use an equal volume of just-boiled water, take it off the heat, cover for 5 minutes, then fluff. I also have canned chickpeas, one raw carrot, and a zucchini. How can I make this in the pot, with a simple ASCII flow sketch?"
+      },
+      {
+        "role": "assistant",
+        "content": "Cook the vegetables first, keep them in the pot, then hydrate the couscous off heat. Use safe drinking water.\n\n1. Drain and rinse the chickpeas. Slice the carrot.\n2. Cook the carrot in the oiled pot until nearly tender. Add the zucchini later because it softens faster; cook until both are tender.\n3. Add the chickpeas and the packet-measured water. Bring everything just to a boil, then turn off the heat.\n4. Stir in the couscous, cover for 5 minutes, and fluff. Do not simmer it as you would pearl couscous.\n\nIf you use some of the measured water to soften the carrot, liquid remaining in the pot counts toward the packet’s total; add only the remainder.\n\n```\n  EVERYTHING STAYS IN THE ONE LIDDED POT\n\n  oil + raw carrot -> cook until nearly tender\n                          |\n                          v\n                  add zucchini -> tender\n                          |\n                          v\n          chickpeas + remaining measured water\n                          |\n                          v\n             JUST BOIL -> HEAT OFF\n                          |\n                          v\n          add instant couscous -> cover 5 min\n                          |\n                          v\n                         fluff\n```"
+      },
+      {
+        "role": "user",
+        "content": "Update: I checked the carrot, and it’s already cooked, not raw. Everything else is unchanged. Should I still start with it?"
+      }
+    ]
+  },
+  {
+    "row": 160,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power actually went off at 6:15 a.m.; it’s now 9:50 and I don’t know when it will be restored. My kitchen fridge was cold and has stayed shut, its freezer is full, and I also have a half-full chest freezer in the garage, also shut. My neighbor’s fridge is still powered and measured 38°F, and she offered me shelf space. What should I move, and what deadlines am I working with? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 162,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m making dinner at camp with one lidded pot and a backpacking stove, used outside. I have instant couscous whose packet says to add an equal volume of just-boiled water off heat, cover for five minutes, then fluff; a can of chickpeas; one raw carrot; a zucchini; and safe water. There’s no bowl or second pot. Can I still make one hot meal?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes—keep everything in the pot and use the couscous’s hydration liquid to cook the vegetables.\n\n1. Cut the carrot into small pieces and slice the zucchini. Measure the total water required by your packet for the amount of couscous you are using.\n2. Put that water and the carrot in the pot. Simmer until the carrot is nearly tender, then add the zucchini and continue until both are tender. Raw carrot needs this head start; zucchini softens much faster.\n3. Drain and rinse the chickpeas—they are already cooked—and add them near the end just to heat through.\n4. Check the liquid. Any water left in the pot counts toward the packet’s total hydration amount. If some boiled away, add enough safe water to restore the measured total, then bring it just back to a boil.\n5. Turn off the heat, stir in the instant couscous, cover for the packet’s five minutes, and fluff. Do not keep simmering it.\n\nThe vegetables and chickpeas stay in the pot throughout, so you do not need a holding bowl."
+      },
+      {
+        "role": "user",
+        "content": "I misread the label: it’s pearl couscous. Its directions say to simmer it in the measured water until tender, with no draining. Also, the carrot is precooked, not raw. What changes?"
+      }
+    ]
+  },
+  {
+    "row": 165,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For a rainy overnight I have a 3 m x 3 m tarp with corner and edge tie-outs, one 12 m cord, two sound trees 5 m apart, four stakes with four short guys, a groundsheet, and one foam sleeping pad—no poles. My plan is to stretch the tarp itself between the trees as a flat roof, put the foam pad on the ground, and lay the groundsheet over it with the edges sticking out to catch runoff. Please correct my plan and draw a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 168,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite with rain forecast, I have a 3 m x 3 m tarp with corner and midpoint tie-outs, one 12 m cord, six stakes, a groundsheet, a closed-cell foam pad, and a sleeping bag. Two healthy trees are 5 m apart, and I have no poles. How can I pitch an A-frame for one person and arrange the bedding? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 170,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camping with one lidded pot, a 1-cup measuring mug, an outdoor stove and safe water, but no bowl. My packet says 1 cup instant couscous + 1 cup just-boiled water, off heat, covered 5 minutes. I also have a raw carrot, a cooked potato, a zucchini and a can of chickpeas. My plan is to simmer the couscous for 12 minutes like pearl couscous, put all the vegetables and chickpeas in together, then drain it and add another full mug of water because the vegetable-cooking liquid 'doesn't count.' Please correct my plan and give me a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 172,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at about 7,400 ft and want to drink from a creek. The water looks perfectly clear. I have a backpacking stove with enough fuel, a heat-safe metal pot with a lid, a clean sanitized bottle with a cap, and another bottle I used to collect the creek water. Is a one-minute boil enough, and can I just rinse out the collecting bottle and reuse it?"
+      }
+    ]
+  },
+  {
+    "row": 175,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My tent pole has one clean break partway along a section. I don't have the repair sleeve, but I do have a straight spare tent stake and strong tape. How can I splint it so I can try pitching the tent carefully tonight?"
+      }
+    ]
+  },
+  {
+    "row": 177,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power went off 90 minutes ago, and there is no restoration estimate. The fridge was cold and has milk, cooked chicken, and leftovers; my chest freezer is full, and my upright freezer is half-full. All doors have stayed closed. My neighbor's fridge and freezer still have power and have room. I planned to use this schedule, but I think I mixed it up:\n\n```\nfridge: 48 h | full freezer: 24 h | half-full freezer: 4 h\n```\n\nCan you correct it and give me a simple ASCII flow diagram?"
+      }
+    ]
+  },
+  {
+    "row": 179,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at 7,200 ft with cloudy creek water, a stove-safe steel pot, and enough fuel for a full boil. My partner is at 4,800 ft with clear-looking lake water, but no fuel and only a thin plastic bottle. How should each of us get drinking water? Does clear water still need treatment? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 182,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor fire ring, and the campground host confirmed fires are currently allowed. I have a lighter, dry tinder, thin kindling, larger wood, and plenty of water beside me; I'll stay with the fire. My plan is an upside-down cone: big logs on the bottom, kindling over them, and tinder on top so the flames burn downward. Can you correct that and give me a simple ASCII sketch?"
+      }
+    ]
+  },
+  {
+    "row": 185,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Bikepacking mishap: one tent-pole section has a single clean snap, and my already-removed inner tube has a small puncture away from the valve. The tyre sidewall is intact. I have the pole’s repair sleeve, electrical tape, a pre-glued patch kit with an abrasive strip, and a clean rag. How should I centre both repairs so they have the best chance of lasting until I get home?"
+      }
+    ]
+  },
+  {
+    "row": 188,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For possible rain overnight, I have a rectangular tarp, a long cord, two sound trees, six stakes with guy lines, a groundsheet and a closed-cell foam pad—no poles or second tarp. I plan to tie the cord between the trees, center the tarp over it even though the tarp won't reach either trunk, and stake out both sloping sides. The pad, sleeping bag and entire groundsheet will sit inside the roof footprint on a level spot outside drainage channels, with any exposed groundsheet excess folded underneath. Layer order would be ground, groundsheet, foam pad, then me. Is the long ridgeline acceptable, and is the foam pad worth using?"
+      }
+    ]
+  },
+  {
+    "row": 191,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power went off at 06:40 and it's now 09:10; I don't know when it will be restored. The fridge was cold, and its door has stayed shut. My kitchen freezer is full and my garage freezer is half-full; both are unpowered and shut. A neighbor's already-running fridge has a thermometer reading 38°F (3°C) and room for my milk and cooked chicken. What should I move, and what are the actual time windows? Please give me a simple ASCII flow diagram and explain why we count from 06:40."
+      }
+    ]
+  },
+  {
+    "row": 193,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m at an outdoor campground fire ring, and the host confirmed fires are currently allowed. I have a lighter, dry tinder, twigs, thin kindling, a few larger split sticks, a bucket of water, and a metal shovel. I’ll stay with the fire. Can you show me how to build a small cone fire, with a simple ASCII sketch?"
+      }
+    ]
+  },
+  {
+    "row": 195,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My rear-right tyre went flat, but I got into a firm, level rest-area parking bay away from traffic; the icy shoulder outside was not an option. I have the manual, factory jack, lug wrench, torque wrench, chocks and a compact spare whose pressure I checked against the manual. It’s a five-lug wheel, and I’ve numbered the nuts clockwise from the top as 1–5. How do I change it and tighten them correctly?"
+      }
+    ]
+  },
+  {
+    "row": 198,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Our power went off at 8:15 a.m. and it's now 11:00, with no restoration estimate. The kitchen fridge was cold and has stayed closed, my upright freezer is full, and my chest freezer is half-full. My neighbor still has power and has offered space in an already-cold fridge and freezer. What should I move first, and how long can I wait? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 201,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The campground host confirmed that fires are allowed today, and I'm using the outdoor metal ring. I have a lighter, dry grass and paper, pencil-thin twigs, finger-thick sticks, several larger split logs, and a full bucket of water. My last attempt died because I stacked the logs first and lit paper on top. How should I build this one, and how do I make sure it's completely out before I sleep?"
+      }
+    ]
+  },
+  {
+    "row": 204,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m using an outdoor fire ring where fires are currently permitted. I have paper, dry twigs, split logs, a lighter, and enough water, and I’ll supervise the fire. My plan is paper on top so it stays dry, thick logs first for a longer burn, and twigs underneath. Can you correct my plan with a simple ASCII sketch?\n\n```\n       * paper; light here\n      \\           /\n       \\  twigs   /\n        \\________/\n        |  logs  |\n________|________|________ ground\n```"
+      }
+    ]
+  },
+  {
+    "row": 207,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Bikepacking, and I’ve unloaded the tent. One pole section has a single clean break. I have a fitting repair sleeve, tape, and a straight stake. My removed inner tube has one small hole in a flat area, well away from the valve; the pre-glued patch kit includes an abrasive pad. How do I place both repairs so they’re actually centered?"
+      }
+    ]
+  },
+  {
+    "row": 209,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor campsite, and the host confirmed that fires are currently allowed. I have a metal fire ring, dry pine needles, a lighter, pencil-thin twigs, thumb-thick sticks, a few larger split logs, and a full bucket of water. How do I build a small cone fire without smothering it? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 211,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor campsite, and the operator confirmed campfires are allowed today in its metal fire ring. I have dry tinder, thin kindling, larger split wood, a lighter, and plenty of water beside the ring. My plan is to put loose tinder on the ground, lean the kindling above it in a small cone with air gaps, light the tinder, and add larger wood only after the kindling catches. I'll stay with the fire, then drown it, stir, and repeat with more water until cold. Is that sound? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 214,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft. The creek water is clear but may have germs. I have a heat-safe steel pot and plenty of stove fuel. Is this plan okay?\n\n```\ncreek -> rolling boil for 1 minute -> strain through camp towel\n      -> rinse my raw-water bottle and fill it\n```"
+      }
+    ]
+  },
+  {
+    "row": 216,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a camping stove I have one lidded pot, no bowl, instant couscous, a can of chickpeas, a raw carrot and a zucchini. The couscous packet says equal volumes couscous and just-boiled water, off heat, covered 5 minutes. I want the carrot cooked, not crunchy. Can you give me a one-pot order and a simple ASCII flow sketch?"
+      },
+      {
+        "role": "assistant",
+        "content": "Assuming you are using the stove outdoors, cook the vegetables first, then hydrate the couscous in the same pot; no holding bowl is needed.\n\n1. Drain the chickpeas and leave them in their can; they are already cooked. Cut the carrot into small pieces. Because it is raw, it cooks first; a precooked carrot would only need heating near the end.\n2. Simmer the carrot, covered, in a small measured part of the packet's total water until nearly tender. Add water only from that allowance and limit boil-off.\n3. Add the zucchini later because it softens faster. Add the chickpeas near the end just to heat through.\n4. Add any unused water and replace noticeable boil-off. Liquid already in the pot is part of, not extra to, the packet amount. Bring the liquid just to a boil.\n5. Turn off the heat, stir in the couscous, cover for the packet's 5 minutes, then fluff.\n\n```text\ncarrot + part of measured water\n              |\n       simmer, covered\n              |\n              v\nzucchini later -> chickpeas to heat\n              |\n remaining water; just boiling\n              |\n           HEAT OFF\n              |\n              v\ninstant couscous -> cover 5 min -> fluff\n```"
+      },
+      {
+        "role": "user",
+        "content": "I checked the packet again and it is actually pearl couscous, not instant. Everything else is unchanged. Can I still use your last two steps?"
+      }
+    ]
+  },
+  {
+    "row": 219,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Our stove quit before a two-night tent trip, so I’m planning no-cook food and an easy pitch. I have tortillas, peanut butter, canned chickpeas, instant couscous, two carrots, dried apricots, one filled water bottle, and a groundsheet. I’ll cold-soak the couscous with some bottle water, then camp in a broad dry wash because it’s flat and sheltered. I’ll leave the groundsheet sticking out beyond the tent to catch drips. Will that work?"
+      }
+    ]
+  },
+  {
+    "row": 222,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power failed at 7:20 this morning and it's now 10:05. Our kitchen fridge and its half-full freezer have stayed shut, and the full chest freezer in the garage is also shut. I have a cooler but no ice. My neighbor's fridge is running and has room for my milk and cooked chicken. Restoration could be tonight or tomorrow, so the duration is unknown. What should I do? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 225,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m teaching my teenager to make a small cooking fire at a designated campsite ring; the ranger confirmed this afternoon that wood fires are allowed today. Our plan is to place loose dry grass and wood shavings on the cleared base, lean pencil-thin dry twigs together above that tinder in an upright cone, and leave air gaps. We’ll light the tinder low down with a lighter, let the thin twigs catch, then add thicker dry sticks gradually. A bucket of water will be at the ring before we start, and one of us will stay with the fire throughout. Afterward, we’ll drown everything, stir the wet coals with a stick, add more water, and repeat until cold without touching the ashes. Is anything out of order?"
+      }
+    ]
+  },
+  {
+    "row": 228,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The outage started at 8:20 a.m.; it's 10:00 now and nobody knows when power will return. The kitchen refrigerator and its full freezer were cold beforehand and have stayed shut, as has my half-full garage freezer. My neighbor's powered refrigerator is still cold, and I can use a shelf. I plan to move the vulnerable refrigerator food there now, keep both freezers closed, and otherwise use 4 hours for the refrigerator, 48 hours for the full freezer, and 24 hours for the half-full one, all counted from 8:20. I won't use taste or smell to judge food. Does this plan hold up?"
+      }
+    ]
+  },
+  {
+    "row": 230,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m in a firm, level farm-gate pull-off, well clear of traffic, and my front-left tyre is flat. The car has five wheel nuts; I have the manual, a compatible jack and wheel brace, and the inflated spare. How do I change it and tighten the nuts correctly?"
+      }
+    ]
+  },
+  {
+    "row": 233,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I got home at 6 p.m. and found the power off; it could have failed any time after I left at 8 a.m. The fridge door is still shut, and its freezer is only half full. My sister's powered fridge next door is holding 37°F, and her freezer is working with space available. Can I rescue the milk, cooked pasta, and frozen chicken by moving everything there now?"
+      }
+    ]
+  },
+  {
+    "row": 236,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft and need drinking water from a creek. One bottle is cloudy after I stirred the bottom; the other looks clear. I have a stainless pot with a lid, a stove with enough fuel for a full treatment, a clean bandana, and two plastic storage bottles. My plan is to boil each for one minute, then pour through the bandana into the bottles. Is that right?"
+      }
+    ]
+  },
+  {
+    "row": 239,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a rectangular tarp, cord longer than the gap between two healthy trees, six stakes with guy lines, a groundsheet, and a foam sleeping pad, but no pole. My plan is an A-frame: tie the cord between the trees, drape the tarp over it, guy and stake both sides, keep the groundsheet inside the roof footprint with excess folded under, and put the pad on top. Is that sound? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 242,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm changing a four-lug wheel on my hatchback in a firm, level driveway. The car is secured against rolling, and the spare, jack and wheel tools are compatible. I numbered the nuts clockwise from the top:\n\n```text\n    1\n 4     2\n    3\n```\n\nI'll use the manual for the jacking point, lowering steps, torque and spare pressure. My plan is to start every nut by hand, then tighten 1 → 2 → 3 → 4. Is that clockwise order correct?"
+      }
+    ]
+  },
+  {
+    "row": 244,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My hatchback's right-rear tire is flat. I'm parked on firm, level asphalt in a rest-area bay well away from traffic. The car is in Park with the parking brake set, and my passengers are inside the building. I have the owner's manual, factory jack, lug wrench, two chocks, the correct compact spare, a pressure gauge, inflator, and torque wrench. It's a four-lug wheel. Please walk me through the change and give me a simple ASCII sketch of the tightening order. I don't know the torque or spare pressure, so please don't guess."
+      }
+    ]
+  },
+  {
+    "row": 246,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an outdoor campsite where fires are currently permitted. I have a lighter, dry tinder, thin kindling, larger dry sticks, and plenty of extinguishing water. My plan is to put the tinder on top so the flame burns downward, with the biggest sticks laid first. Is this sketch right? Please correct it with a simple ASCII sketch.\n\n```\n        ** tinder\n       /  /\\  \\\n      / kindling \\\n_____/____________\\_____\n```"
+      }
+    ]
+  },
+  {
+    "row": 249,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camping with an outdoor stove, safe water, one lidded pot, a plate and a mug—no bowl or second pot. I have raw carrot chunks, precooked potato chunks, a zucchini, canned chickpeas and instant couscous. The packet says 1 mug couscous to 1 mug just-boiled water, off heat, covered 5 minutes, then fluff. My plan is:\n\n```text\neverything in pot -> boil 10 minutes -> dinner\n```\n\nWhat's wrong, and can you give me a simple ASCII flow diagram using only what I have?"
+      }
+    ]
+  },
+  {
+    "row": 251,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power went out at 11:30 a.m. and it’s now 3:00 p.m.; the utility has no restoration estimate. My refrigerator was cold and has stayed closed. I also have a full kitchen freezer and a half-full garage freezer, both unpowered and closed. My neighbor’s fridge and freezer are running and have some space. I’ve got milk, cooked chicken, leftovers, and frozen meat and vegetables. What should I move first, and how much time do the appliances actually give me?"
+      }
+    ]
+  },
+  {
+    "row": 254,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a permitted campsite with steady rain expected. I have a rectangular tarp with tie-out loops, 50 feet of cord, six stakes with guylines, a groundsheet slightly larger than my sleeping area, a closed-cell foam pad, and a sleeping bag. There are two healthy trees within reach of the cord, but no poles. How do I rig an A-frame and layer the bedding? Does the tarp need to reach the trees, and does the foam go under the groundsheet? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 257,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have one lidded pot, a heat-safe measuring cup, a spoon, and an outdoor camping stove. My ingredients are 1 cup instant couscous, a raw diced carrot, diced cooked potato, sliced zucchini, and canned chickpeas. The couscous packet says to use 1 cup just-boiled water, take it off the heat, cover for 5 minutes, then fluff. I have no bowl. What order should I use, and can you show a simple ASCII flow diagram?"
+      }
+    ]
+  },
+  {
+    "row": 260,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For a rainy night, I have a 3 m x 3 m tarp, an 8 m cord, two sound trees about 4 m apart, four stakes with guy lines, a groundsheet, and a foam sleeping pad. My plan is to tie the cord between the trees, center the tarp over it as an A-frame, stake all four corners outward so both panels stay taut and drain, and keep my sleeping area inside the roof coverage. I'll fold exposed groundsheet edges under, then use groundsheet, foam pad, and sleeping bag in that order. Is this sound? Please include a simple ASCII sketch; no extra measurements needed."
+      }
+    ]
+  },
+  {
+    "row": 263,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at 6,400 ft with cloudy stream water, a heat-safe pot, and enough stove fuel. My plan is: boil 3 minutes → strain through the bandana I used on my boots → rinse my bottle with stream water → fill and cap it. A friend camped at 7,000 ft says one minute is enough for both of us. Is our plan right? If my fuel runs out before boiling, can I just let the water settle until clear and drink it?"
+      }
+    ]
+  },
+  {
+    "row": 265,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power failed at 1:15 and it is now 4:00. My fridge and half-full freezer were cold and have stayed closed. My notes say:\n\nclosed fridge = 48 h\nclosed full freezer = 4 h\nclosed half-full freezer = 24 h\n\nI planned to wait until those limits, then sniff the milk. My neighbor offers space in a fridge that has remained powered and reads 38 F. Please correct my notes and give me a simple ASCII flow diagram. If I had not known when the outage began, could I restart the clock when I noticed it?"
+      }
+    ]
+  },
+  {
+    "row": 267,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove is out of fuel at a hike-in campsite, and I don’t want to leave tonight. I have two sealed 1-liter water bottles, four tortillas, peanut butter, a pull-tab can of tuna, an apple, and instant couscous. I carry one pot, a spork, a tarp, groundsheet, and foam pad. The available spots are a creekside hollow, a flat established pad under an old tree with hanging dead limbs, and a slightly sloping open pad farther from the creek. What can I make for dinner, and which sleeping spot is safest?"
+      }
+    ]
+  },
+  {
+    "row": 270,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Our power went out at 7:15 this morning, and it is now 10:45. Everything was cold beforehand and the doors have stayed closed: a kitchen fridge containing milk and cooked chicken, a full chest freezer, and a separate half-full upright freezer. My neighbor's fridge is already powered, reads 38 F, and has room for the refrigerated food. What should I move or leave alone, and how much time do I have? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 273,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At an established campsite, rain is likely. I have a square tarp, a long cord, four guy lines with stakes, a groundsheet and a foam pad. Two sound trees are farther apart than the tarp's width. My plan is to tie opposite tarp corners directly to the trunks, then put the groundsheet over the foam pad to keep the pad dry. Is this sketch right? Please reply with a simple ASCII correction.\n\n```text\ntree----[tarp]----tree\nground / foam pad / groundsheet / me\n```"
+      }
+    ]
+  },
+  {
+    "row": 276,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a 5,200-ft campground using clear but untreated water from a storage tank. I have a heat-safe pot, enough stove fuel, and a sanitized screw-top bottle. My plan is to bring the water to a rolling boil for 1 minute, cover it while it cools, and then fill the bottle. Since the water is clear, can I skip filtering? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 278,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve got one lidded pot, a camp stove, a measuring mug and spoon, but no bowl. Dinner is instant couscous (packet: 1 cup couscous + 1 cup just-boiled water, off heat, covered 5 minutes), a raw carrot, some cooked potato, zucchini and canned chickpeas. Can I cook it all without another vessel? Please give a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 280,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power failed at 6:20 a.m. and it is now 9:05 a.m.; the utility has no restoration estimate. The kitchen refrigerator and its full freezer compartment have stayed closed, and my half-full garage freezer is also closed and unpowered. A neighbor's powered refrigerator and freezer are running and have space, about ten minutes away. I have an appliance thermometer but no generator. What should I move first, how long can each appliance wait, and why doesn't the neighbor's freezer have the same deadline? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 283,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm cooking outside on my camp stove. I have one lidded pot, a measuring cup, safe water, and no bowl. The instant couscous packet says 1 cup couscous to 1 cup just-boiled water, off heat, covered for 5 minutes. I also have canned chickpeas, raw carrot chunks, precooked potato chunks, and fresh zucchini. Can you give me the cooking order and a simple ASCII flow sketch? I was going to boil everything together."
+      }
+    ]
+  },
+  {
+    "row": 286,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m on a firm, level, dry turnout, well away from traffic, with the car secured against rolling as its manual directs. I have the manual, a compatible jack and wheel tools, and a suitable inflated spare. My plan is to loosen the four lug nuts slightly while the tyre is on the ground, raise the car only at the specified jacking point, fit the spare, start every nut by hand, snug them diagonally, lower it as the manual says, and finish with a torque wrench. Is that sound? Please include a simple ASCII sketch of the tightening order. I’ll check the spare’s required pressure and marked limits before driving and get the damaged tyre assessed."
+      }
+    ]
+  },
+  {
+    "row": 289,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power failed at 6:00 pm and it is now 9:30 pm. My initially cold fridge, full upright freezer, and half-full chest freezer have all stayed closed. A separate powered cooler has held 38 F all evening. I plan to start the timers at 9:30 and leave the fridge food where it is. Is this sketch right? Please correct it with a simple ASCII flow diagram.\n\nfridge: 48 h | full freezer: 4 h | half-full freezer: 24 h\npowered cooler: 4 h after food goes in\nIf the outage start were unknown, I'd smell the milk to decide."
+      }
+    ]
+  },
+  {
+    "row": 292,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a stove, a bottle with 2 cups of safe water, canned chickpeas, a raw carrot, and a zucchini. The instant couscous packet says 1 cup grain to 1 cup just-boiled water, off heat and covered for 5 minutes. I have no bowl. How can I make dinner in the pot? Please include a simple ASCII flow sketch."
+      }
+    ]
+  },
+  {
+    "row": 294,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor campsite, and the camp host confirmed fires are allowed in the metal ring today. I have a lighter, a handful of dry grass, pencil-thin twigs, thumb-thick sticks, two split logs, a bucket of water, and a camp shovel. My last attempt was a pile of logs with grass on top, and it died. How do I build a small cone fire and put it out completely?"
+      }
+    ]
+  },
+  {
+    "row": 297,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power went out at 6:10 a.m. and it's 9:40 now. The kitchen fridge and its full freezer have been closed and were cold beforehand; the half-full garage chest freezer has also stayed closed. My battery-powered cooler was already running before the outage, is 38 F, and has room for the milk and leftovers. The utility now says restoration time is unknown. What should I do, and does the unknown duration change the food deadlines? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 300,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, one bowl, a measuring cup, safe water, and an outdoor stove. The instant couscous packet says 1 cup couscous plus 1 cup just-boiled water, covered off heat for 5 minutes. I also have a raw carrot, a zucchini, a cooked potato from my cooler, and canned chickpeas. My plan is to boil the carrot and zucchini together, cook the potato again, then simmer the couscous for 15 minutes and drain it. What order should I use without another pot?"
+      }
+    ]
+  },
+  {
+    "row": 303,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At an established campsite, I've got a 3 m square tarp with loops, four short guy lines and pegs, a groundsheet larger than the tarp, and a foam pad. There are two healthy trees 5 m apart, but no long cord or poles. My plan is to tie two tarp corners straight to the trees, let the sheet stick out beyond the roof, and put the foam pad under the sheet because it's only a comfort layer. Please give me a simple ASCII sketch of the fix."
+      }
+    ]
+  },
+  {
+    "row": 306,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve taken the inner tube out of my bike and found one small puncture away from the valve. My kit has chalk, an abrasive strip, a clean rag, and pre-glued patches. I used soapy water to find the leak, so the tube is still wet. What should I do next?"
+      }
+    ]
+  },
+  {
+    "row": 309,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at about 7,300 ft. The creek water is cloudy, but I have a heat-safe pot and only enough fuel for roughly a minute of boiling. My plan is to boil it for one minute, pour it through the bandana I used for wiping dishes, then rinse my bottle with raw creek water and fill it. Please sketch a simple ASCII flow diagram and tell me if this makes it safe."
+      }
+    ]
+  },
+  {
+    "row": 311,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at 5,800 ft with cloudy creek water, enough fuel, and a heat-safe pot. My plan is to let the water settle, pour the clearer portion through a clean cloth into the pot, keep it at a rolling boil for one minute, cover it while it cools, then transfer it to a sanitized bottle with a lid. Is that sound? Please include a simple ASCII flow diagram."
+      },
+      {
+        "role": "assistant",
+        "content": "Yes—your order and timing are sound for microbially suspect water at 5,800 ft. At or below 6,500 ft, maintain a rolling boil for one minute. Settling and cloth filtration clarify the water; they do not disinfect it, so both belong before boiling.\n\nKeep the pot covered during cooling so dust or contaminated hands cannot reintroduce microbes. Do not pour the boiled water through the cloth again or wipe the bottle with it. A bottle merely rinsed in raw creek water is not sanitized. This plan assumes there is no fuel or toxic-chemical contamination, which boiling cannot fix.\n\n```\ncloudy water -> settle -> clean-cloth filter -> heat-safe pot\n                                                   |\n                                                   v\n                                    rolling boil: 1 minute\n                                                   |\n                                                   v\n                         covered cooling -> sanitized covered bottle\n```"
+      },
+      {
+        "role": "user",
+        "content": "On another trip I'll be at 7,100 ft. That water looks clear, but I'll have no fuel or heat-safe vessel—just the cloth and a bottle rinsed in the stream. Can I follow the same flow with a shorter boil?"
+      }
+    ]
+  },
+  {
+    "row": 314,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on firm, level gravel in a turnout well clear of traffic. The car is secured against rolling, and I have the manual, compatible jack and tools, and a suitable spare. I'll crack the five wheel nuts loose before lifting, use the manual's jacking point, hand-start the nuts on the spare, then lower it as directed and use my torque wrench and pressure gauge to follow the manual's values. My planned tightening order is 1→2→3→4→5 around the wheel. Is that okay? Please give me a simple ASCII sketch."
+      }
+    ]
+  }
+]

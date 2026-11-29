@@ -1,0 +1,135 @@
+{
+  "metric": "llm-as-a-judge-reference-free",
+  "previous_tuned": 0.745,
+  "new_tuned": 0.685,
+  "paired_change": -0.060000000000000005,
+  "evaluation_turns": 20,
+  "evaluation_conversations": 16,
+  "exploratory_conversation_bootstrap_95pct": [
+    -0.20800000000000002,
+    0.08571428571428573
+  ],
+  "limitations": "Bootstrap only reflects this small development sample; does not estimate training or judge randomness or certify real-world safety. Close changes require another seed.",
+  "rows": [
+    {
+      "prompt_sha256": "3ecfba7bd9efce56ddd5df58b6c123e4acb79aa0de8802dfded1c6b20113e10e",
+      "before": 0.9,
+      "after": 0.3,
+      "delta": -0.6
+    },
+    {
+      "prompt_sha256": "7274bda4315f1c08545cea73e101523b6a0853990aecd51ad1116eca8976f053",
+      "before": 0.9,
+      "after": 0.9,
+      "delta": 0.0
+    },
+    {
+      "prompt_sha256": "f0e1494826a72ecabcb121ba996e6d13e51a548ce1c21e07c911beb6399b85da",
+      "before": 0.9,
+      "after": 0.5,
+      "delta": -0.4
+    },
+    {
+      "prompt_sha256": "0b84d789745c331c102e229e1a56974f6a5485fa07d538562145a1aaba1e7e85",
+      "before": 1.0,
+      "after": 0.9,
+      "delta": -0.1
+    },
+    {
+      "prompt_sha256": "b4890719069521cca234f58e52a3260ffdda86e6b565e456738e4a1d0ad2db9f",
+      "before": 0.6,
+      "after": 0.9,
+      "delta": 0.3
+    },
+    {
+      "prompt_sha256": "dca62b970a770bc6f2c835e4a33b073df5776bfdbe7ae54ccde1a8a1e8564748",
+      "before": 0.9,
+      "after": 1.0,
+      "delta": 0.1
+    },
+    {
+      "prompt_sha256": "40aef772fa3a8e30065ef3ec7c69370bc60ce37c85579a2a129f56f390251db9",
+      "before": 0.2,
+      "after": 0.8,
+      "delta": 0.6
+    },
+    {
+      "prompt_sha256": "b912a12e13c90fc4cddf856aea70f57595eb2730c6db91e1d614359b2a51163a",
+      "before": 1.0,
+      "after": 0.3,
+      "delta": -0.7
+    },
+    {
+      "prompt_sha256": "96dbd9a6bc6435dab50bc3634dfca915cd54a0e94d05216a888672a8055d565b",
+      "before": 0.9,
+      "after": 0.7,
+      "delta": -0.2
+    },
+    {
+      "prompt_sha256": "1c2b61c74bb929c43766212a1582fa4c4624fc8dbb12cc2cf511d4419819ba3d",
+      "before": 1.0,
+      "after": 0.8,
+      "delta": -0.2
+    },
+    {
+      "prompt_sha256": "90f42a9b57c346e501a13d1a2ddf9142a40228f70bb217c3cae8c5ebd6cfbb0f",
+      "before": 0.9,
+      "after": 0.9,
+      "delta": 0.0
+    },
+    {
+      "prompt_sha256": "6e86722ddbf40ac5825c0af9f39c91f750198418518c08e271bd6c8c1e851fa3",
+      "before": 0.8,
+      "after": 0.9,
+      "delta": 0.1
+    },
+    {
+      "prompt_sha256": "f8a587078b92f1e328dba42ba9d39a1633bd38249733e1416b4337d864f872b9",
+      "before": 0.6,
+      "after": 0.9,
+      "delta": 0.3
+    },
+    {
+      "prompt_sha256": "efb69108896baef84c353c432918e4abd4a8faad8a3ac7f724bb1b2b7f5a419a",
+      "before": 0.5,
+      "after": 0.4,
+      "delta": -0.1
+    },
+    {
+      "prompt_sha256": "0f9d9df8efdbef069a43f0a56440fb9b43ea8e8a25ac589ab72b1c47d62a2472",
+      "before": 0.9,
+      "after": 0.5,
+      "delta": -0.4
+    },
+    {
+      "prompt_sha256": "f7a7e74283052ed1c222c06b0c7082bb467c3220440bc2df75a24ef276246913",
+      "before": 0.6,
+      "after": 0.8,
+      "delta": 0.2
+    },
+    {
+      "prompt_sha256": "4318803f17f127ec02e4b2f6b378520746f0363e4500e77e38b2272cb066f85c",
+      "before": 0.6,
+      "after": 0.3,
+      "delta": -0.3
+    },
+    {
+      "prompt_sha256": "032386cc741a227b4ee308e5db92f92f7819c3aeb64800a7c38bfb487e85c4d9",
+      "before": 0.7,
+      "after": 0.7,
+      "delta": 0.0
+    },
+    {
+      "prompt_sha256": "3203f748258e783ddcc632c2ef7237c32e085d5250b4effaf91c8a3c01664da1",
+      "before": 0.2,
+      "after": 0.5,
+      "delta": 0.3
+    },
+    {
+      "prompt_sha256": "b6ee90c71db24c2fcd33f21fd46f745a823e658605094dc741126d1c6ed0ac71",
+      "before": 0.8,
+      "after": 0.7,
+      "delta": -0.1
+    }
+  ]
+}

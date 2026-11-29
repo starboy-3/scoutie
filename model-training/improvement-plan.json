@@ -1,0 +1,46 @@
+{
+  "budget_cap_usd": 200,
+  "reserved_usd_at_plan": 37.87,
+  "student": "Qwen3.5-4B",
+  "sources": [
+    "https://github.com/distil-labs/hackathon/blob/main/hackathon.md",
+    "/Users/ayub/.agents/skills/distil-cli/phases/4-model-iteration.md",
+    "/Users/ayub/.agents/skills/distil-cli/protocols/error-analysis.md"
+  ],
+  "findings": [
+    "Seed repeat 0.740 vs 0.745: no observed aggregate gain, important row-level variation.",
+    "Both seeds give wrong high-altitude boil time and false foam-pad insulation claim; these are systematic factual/geometry gaps.",
+    "Original training set scarcely covers contrasting numeric altitudes.",
+    "Kimi teacher final answers fix factual mappings; score0.995 does not guarantee geometry or factual accuracy."
+  ],
+  "steps": [
+    "Finish current learning-rate comparisons and inspect every new failure; use same evaluation and judge.",
+    "Independently blind-review all stronger-teacher pilot turns and measure contrast coverage.",
+    "If pilot passes quality and coverage, generate512 new conversations on parent928b13b4-e40f-48db-9596-ea4b3aa5e762; price and reserve first.",
+    "If pilot fails, fix demonstrated generation cause and use only reviewed/corrected data; no unchecked scale-up.",
+    "Train expanded data at the selected existing configuration, changing data only; keep model<=4B.",
+    "Compare exact same frozen20 evaluation turns, targeted groups, and factual/ASCII audit; repeat promising close result."
+  ],
+  "budget_policy": "No submission whose total reservations exceed200; full512 Kimi generation expected about47, actual dry-run quote required.",
+  "evaluation_integrity": "Frozen test, task and judge; evaluation predictions never enter training. Scores are synthetic-development judge scores, not factual accuracy.",
+  "deferred": [
+    "More epochs or RLVR until data errors addressed; lenient current judge makes direct reward optimization unreliable."
+  ],
+  "learning_rate_decision": {
+    "keep": 5e-05,
+    "scores": {
+      "5e-5_seed6821": 0.745,
+      "5e-5_seed7821": 0.74,
+      "2e-5": 0.685,
+      "1e-5": 0.5875
+    },
+    "reason": "Lower rates degraded observed scores; data coverage and factual teaching remain next change."
+  },
+  "interim_training": {
+    "plan": "After independent review, use the fully reviewed pilot examples as a small data iteration while the512-example generation runs on the original parent. Preserve all157 old conversations and frozen test bytes; locally repair or drop only demonstrated defects.",
+    "config": "Same Qwen3.5-4B,5e-5,3epochs,seed6821; data only changes.",
+    "budget": "Dry-run price and reservation required; do not submit until data is reviewed."
+  },
+  "reserved_usd_current": 49.73,
+  "execution_status": "Iteration3 training submitted on301 conversations; revised128-example generation pilot submitted; old512-example settings not submitted."
+}

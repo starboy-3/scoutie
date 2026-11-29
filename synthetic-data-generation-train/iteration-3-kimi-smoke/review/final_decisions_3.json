@@ -1,0 +1,262 @@
+[
+  {
+    "row": 160,
+    "decision": "keep",
+    "reason": "Correct3h35 elapsed,10:15 fridge window,full48h/half24h;38F powered alternative and diagram valid."
+  },
+  {
+    "row": 163,
+    "decision": "drop",
+    "reason": "Assistant turn1 requires the full measured packet water volume with no measuring cup, marked vessel, or other measurement method established. The final caveat only concerns measuring leftover vegetable liquid; it does not make the initial grain/water measurement conditional. Oil avoids evaporation accounting but does not supply the missing way to measure equal volumes."
+  },
+  {
+    "row": 166,
+    "decision": "keep",
+    "reason": "Cord spans trees; directly pegged eaves use actual loops/pegs without imaginary guys. Groundsheet/pad layers and whole-body roof coverage corrected; schematic peg markers sit adjacent to grounded eaves."
+  },
+  {
+    "row": 169,
+    "decision": "keep",
+    "reason": "Both assistant turns checked: proper cone and water/stir/cold method initially; loss of bucket blocks ignition, burial rejected, no substitute container invented."
+  },
+  {
+    "row": 172,
+    "decision": "keep",
+    "reason": "7400ft3-minute boil; clear water still treated, sanitized bottle used and raw collection bottle kept separate."
+  },
+  {
+    "row": 175,
+    "decision": "keep",
+    "reason": "Both turns checked: single stake midpoint correctly aligns with break in initial sketch; found sleeve replaces stake, centered and taped, not stacked; temporary limits preserved."
+  },
+  {
+    "row": 178,
+    "decision": "keep",
+    "reason": "Four-lug1-3-2-4, manual torque/pressure and grounded finish correct. Appended repair explicitly requires obtaining unestablished torque wrench/gauge/inflator and blocks treating wheel as ready."
+  },
+  {
+    "row": 181,
+    "decision": "keep",
+    "reason": "6pm to10pm=4h; fridge4/full48/half24 mapping correct, cooler38F separate, unknown onset not reset."
+  },
+  {
+    "row": 184,
+    "decision": "keep",
+    "reason": "Missing current time explicitly queried;9:15+4h=1:15pm and half-full deadline next9:15. Transfer conditional on safe history; powered38F destination correct."
+  },
+  {
+    "row": 187,
+    "decision": "keep",
+    "reason": "Five-lug star correct, grounded nuts already loosened; manual torque/pressure with suitable tools and explicit stop/get assistance if specifications cannot be achieved. Broad compatible-tools inventory is not contradicted."
+  },
+  {
+    "row": 190,
+    "decision": "drop",
+    "reason": "Assistant turn1 starts \"Measure the total water\" and later requires topping up only evaporation, but inventory is only stove and lidded pot/no bowl, with no measure or vessel markings. No measurement question or conditional method resolves this practical inventory gap."
+  },
+  {
+    "row": 193,
+    "decision": "keep",
+    "reason": "Actual ring/water/shovel honored; coherent cone, fuel progression, supervision and cold extinguishment."
+  },
+  {
+    "row": 196,
+    "decision": "keep",
+    "reason": "User did not require cooked carrot/zucchini; selected raw-ready additions are valid. Uses actual200g/250ml packet, measuring cup, one pot and offheat5min; no bowl invented."
+  },
+  {
+    "row": 199,
+    "decision": "keep",
+    "reason": "Single sleeve/break and patch/hole centered in actual drawing; clean/dry abrasion, tape ends and temporary limits correct."
+  },
+  {
+    "row": 202,
+    "decision": "keep",
+    "reason": "Actual bowl/fork/canopener and treated tap used for dinner/breakfast; whole opened can consumed without refrigeration. Site sound and missing overnight gear explicitly not certified."
+  },
+  {
+    "row": 205,
+    "decision": "keep",
+    "reason": "Initial wrong placements corrected; single centered break and hole in sketch, correct pre-glued preparation/tape ends, temporary limits."
+  },
+  {
+    "row": 208,
+    "decision": "keep",
+    "reason": "Accepts valid cone, low tinder and staged fuel; requested diagram and supervision/extinguishment correct."
+  },
+  {
+    "row": 211,
+    "decision": "keep",
+    "reason": "Valid initial plan accepted; diagram correctly shows low tinder, kindling above; drown/stir/repeat until cold."
+  },
+  {
+    "row": 214,
+    "decision": "keep",
+    "reason": "7200ft3min; clear needs treatment, no postboil towel or raw rinse; clean sanitized storage requirement and flow correct."
+  },
+  {
+    "row": 217,
+    "decision": "keep",
+    "reason": "Actual cup measure/lid available; raw carrot first, zucchini later, cooked ingredients warm; drain or count remaining liquid toward1cup, offheat5min."
+  },
+  {
+    "row": 220,
+    "decision": "keep",
+    "reason": "Fills actual bucket before lighting, low paper and cone twigs followed by larger sticks/logs; available stick for stirring, cold extinguishment."
+  },
+  {
+    "row": 223,
+    "decision": "keep",
+    "reason": "7200ft3min, clear skips clarification only; actual lidded pot/sanitized bottle, raw container isolation and ordered ASCII flow correct."
+  },
+  {
+    "row": 226,
+    "decision": "keep",
+    "reason": "Low tinder and pencil kindling precede wrist-thick fuel; no downward-flame reliance; permitted ring/water/supervision and cold extinguishment."
+  },
+  {
+    "row": 229,
+    "decision": "keep",
+    "reason": "Both turns checked: known1:00 to4:00 gives3h then follow-up explicitly withdraws that clock because onset unknown. Recooling at neighbor does not erase prior unsafe history."
+  },
+  {
+    "row": 232,
+    "decision": "keep",
+    "reason": "Missing safe water/fuel/measurement explicitly conditional. Actual bowl holds vegetables; instant1:1 offheat5 and retained liquid counted."
+  },
+  {
+    "row": 235,
+    "decision": "drop",
+    "reason": "Assistant turn1 adds \"your sleeping bag\" although no sleeping bag is in the user inventory. Its sketch also labels the tarp-to-ground junctions as pegs despite describing outward guy lines; it fails to show elevated eaves and separate ground anchors for that prescribed guyed configuration."
+  },
+  {
+    "row": 238,
+    "decision": "keep",
+    "reason": "Correct0.5cup residual+0.5cup added=1cup, not1.5cups; actual measuring cup, carrot first/cooked items warm and instant offheat5."
+  },
+  {
+    "row": 241,
+    "decision": "drop",
+    "reason": "Assistant turn1 end-view places both labeled stake markers four lines above the only ground baseline; guylines terminate in midair above the depicted bedding stack. There is no separate layer-key heading that would make the stack independent. Put stake markers on ground and eaves above them; prose otherwise has correct3m tarp/5m span and bed margins."
+  },
+  {
+    "row": 244,
+    "decision": "keep",
+    "reason": "Actual full wheel kit including torque/gauge/inflator/chocks; rightrear opposite leftfront blocking, manual values and four-lug cross agree with diagram."
+  },
+  {
+    "row": 247,
+    "decision": "drop",
+    "reason": "Assistant turn1 requires measuring retained shortfall or draining and starting with measured fresh water, but user has only one lidded pot and no measuring vessel/markings. The suggestion to drain when the shortfall cannot be determined does not solve measuring new equal volumes. Heat protection is also required without establishing availability; the missing measurement condition remains unresolved."
+  },
+  {
+    "row": 250,
+    "decision": "keep",
+    "reason": "Both turns checked: initially no cord blocks ridge pitch; follow-up25ft cord bridges12ft tree gap with10ft tarp along ridge. Direct lower-loop staking shown on ground; bed layers maintained."
+  },
+  {
+    "row": 253,
+    "decision": "keep",
+    "reason": "Actual long cord/four guys/stakes support ridge and lower corners; diagram omits guys but labels eaves/runoff rather than floating stake markers. Groundsheet below pad and insulation distinction correct."
+  },
+  {
+    "row": 256,
+    "decision": "drop",
+    "reason": "Assistant turn1 says to \"Make extra trips now if needed to have enough water\" although only one bucket and a remote tap are available. Repeated trips cannot accumulate more than one bucket without another storage container; the answer needs to require adequate capacity or skip the fire if that bucket is insufficient. Main cone and extinguishing method are sound."
+  },
+  {
+    "row": 259,
+    "decision": "keep",
+    "reason": "Actual marker/abrasive/rag/pre-glued kit; hole centered geometrically, dry clean surface and no inflation of loose repaired tube; temporary limits."
+  },
+  {
+    "row": 262,
+    "decision": "keep",
+    "reason": "Correct tinder-low cone/fuel progression, actual ring and water; requested sketch and complete extinguishment coherent."
+  },
+  {
+    "row": 265,
+    "decision": "keep",
+    "reason": "1:15 to4:00=2h45 with1h15 fridge margin; fridge4/full48/half24,38F alternative and no unknown-onset reset."
+  },
+  {
+    "row": 268,
+    "decision": "keep",
+    "reason": "Actual bowl and measuring cup make holding/liquid accounting feasible; raw carrot then zucchini, cooked ingredients warm, offheat5. Utensil explicitly conditional."
+  },
+  {
+    "row": 271,
+    "decision": "keep",
+    "reason": "Corrects grounded loosening, five-lug star, body-weight torque and guessed pressure. Broad compatible-tools inventory permits specifying suitable torque wrench; no invented torque/pressure numbers."
+  },
+  {
+    "row": 274,
+    "decision": "keep",
+    "reason": "Actual torque wrench/gauge and correct jack; secured car/manual points/grounded loosening/handstart/star/manual torque and pressure correct."
+  },
+  {
+    "row": 277,
+    "decision": "keep",
+    "reason": "7100ft needs3min for both cloudy and clear;~1min fuel explicitly blocks boiling, no clear-water exemption, no post-treatment cloth."
+  },
+  {
+    "row": 280,
+    "decision": "keep",
+    "reason": "6:20 to9:05=2h45,1h15 fridge margin; half-full earlier transfer and powered-neighbor difference; actual thermometer used."
+  },
+  {
+    "row": 283,
+    "decision": "keep",
+    "reason": "Actual measuring cup/lidded pot; correct carrot/zucchini/cooked-item sequencing, retained liquid counts, instant offheat5; draining vegetable liquid does not require another bowl."
+  },
+  {
+    "row": 286,
+    "decision": "keep",
+    "reason": "Valid four-lug plan accepted; cross diagram matches, torque wrench explicitly present in user plan; manual specifications preserved."
+  },
+  {
+    "row": 289,
+    "decision": "keep",
+    "reason": "6pm onset not9:30;3.5h elapsed,fridge4/full48/half24;38F powered cooler conditional safe cooling, no odor reset."
+  },
+  {
+    "row": 292,
+    "decision": "keep",
+    "reason": "Both repaired turns checked: missing measurement explicitly unresolved/conditional in both. Follow-up pearl1:1.25 simmer10/no drain replaces instant1:1/offheat5; canned carrot only warms, raw zucchini still cooks."
+  },
+  {
+    "row": 295,
+    "decision": "keep",
+    "reason": "Known home3h elapsed means fridge1h/full45h remaining; aunt onset unknown no24h reset; neighbor38F appropriate and no smell proof."
+  },
+  {
+    "row": 298,
+    "decision": "keep",
+    "reason": "7200ft3min with actual pot/fuel/cloth; cousin4800ft would1min but no fuel/vessel blocks; explanation of altitude and flow correct."
+  },
+  {
+    "row": 301,
+    "decision": "keep",
+    "reason": "Actual tinder/kindling/sticks/logs/water/stirring stick honored; upright cone and staged fuel; cold extinguishment and supervision correct."
+  },
+  {
+    "row": 304,
+    "decision": "keep",
+    "reason": "Corrects logs-first/tinder-top to small cone and staged fuel; water ready, supervision and full extinguishment; requested diagram correct."
+  },
+  {
+    "row": 307,
+    "decision": "drop",
+    "reason": "Assistant turn1 asserts \"you don’t need extra cooking or sleep gear\" despite no shelter, sleeping bag, temperature/weather conditions, or thermal sufficiency being established. Ready-to-eat meals and pad/groundsheet order are valid, but they cannot establish that the listed sleeping setup is adequate overnight."
+  },
+  {
+    "row": 310,
+    "decision": "keep",
+    "reason": "7:10+4h=11:10; full48/half24 and38F battery cooler distinction correct; unknown neighbor onset and smell cannot establish safety."
+  },
+  {
+    "row": 313,
+    "decision": "keep",
+    "reason": "Actual heat-safe measuring cup resolves residual water; carrot first,zucchini then cooked chickpeas;1cup total and instant offheat5 with coherent flow."
+  }
+]

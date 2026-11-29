@@ -1,0 +1,13 @@
+{
+  "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
+  "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "teacher_generation_id": "f4c7a5c8-53d6-4d5d-b440-4505d33a5ff8",
+  "counts": {
+    "train": 301,
+    "train_turns": 392,
+    "test": 16,
+    "test_turns": 20
+  },
+  "upload_verified": true,
+  "frozen_test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0"
+}

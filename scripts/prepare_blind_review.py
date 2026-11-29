@@ -1,10 +1,10 @@
 """Separate new teacher rows from retained data and hide target answers for review."""
 import argparse,json
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('run',type=Path);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('run',type=Path);p.add_argument('--parent',type=Path,default=Path('dataset-uploads/training-iteration-1/train.jsonl'));a=p.parse_args()
 def read(path):return [json.loads(x) for x in path.read_text().splitlines() if x.strip()]
 def users(row):return tuple(m['content'].strip() for m in row['messages'] if m['role']=='user')
-parent=read(Path('dataset-uploads/training-iteration-1/train.jsonl'));seen={users(r) for r in parent}
+parent=read(a.parent);seen={users(r) for r in parent}
 source=a.run/'output/new/train.jsonl'
 if not source.exists():source=a.run/'output/train.jsonl'
 raw=read(source);new=[];blind=[]

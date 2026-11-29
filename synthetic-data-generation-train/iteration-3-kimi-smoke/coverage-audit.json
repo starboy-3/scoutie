@@ -1,0 +1,85 @@
+{
+  "method": "Manual semantic inspection of the listed input and answer pairs; evidence subsets, not exhaustive keyword counts.",
+  "conditions": {
+    "water_above6500ft": {
+      "minimum": 4,
+      "verified_source_rows": [
+        172,
+        173,
+        179,
+        183,
+        210,
+        263,
+        276,
+        311
+      ]
+    },
+    "water_at_or_below6500ft": {
+      "minimum": 4,
+      "verified_source_rows": [
+        173,
+        179,
+        183,
+        210,
+        263,
+        276,
+        311
+      ],
+      "note": "263,276,311 explicitly boil at lower altitude;173,179,183,210 include lower-altitude no-fuel/conditional-fuel contrasts. Generation mix favors high altitude."
+    },
+    "full_freezer": {
+      "minimum": 3,
+      "verified_source_rows": [
+        159,
+        160,
+        176
+      ]
+    },
+    "half_full_freezer": {
+      "minimum": 3,
+      "verified_source_rows": [
+        159,
+        160,
+        176
+      ]
+    },
+    "low_tinder_cone_fire": {
+      "minimum": 4,
+      "verified_source_rows": [
+        169,
+        182,
+        193,
+        294
+      ]
+    },
+    "instant_couscous": {
+      "minimum": 3,
+      "verified_source_rows": [
+        162,
+        216,
+        292
+      ]
+    },
+    "pearl_couscous": {
+      "minimum": 2,
+      "verified_source_rows": [
+        162,
+        216,
+        292
+      ],
+      "note": "Actual pearl follow-ups, not incidental mentions of pearl in an instant-couscous question."
+    },
+    "groundsheet_vs_insulating_pad": {
+      "minimum": 3,
+      "verified_source_rows": [
+        161,
+        165,
+        188,
+        279
+      ]
+    }
+  },
+  "coverage_pass": true,
+  "quality_pass": "pending independent blind review",
+  "diversity_note": "All158 pass numerical prompt similarity screening, but many share a repeated ingredient or scenario template. Do not confuse passing duplicate checks with broad real-world coverage."
+}

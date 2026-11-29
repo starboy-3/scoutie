@@ -1,7 +1,7 @@
 {
   "kind": "it2-seed-7821",
   "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "change": {
     "random_seed": 7821
   },
@@ -11,5 +11,14 @@
   "test_rows": 16,
   "id": "36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
   "submitted_at": "2026-11-29T02:02:52.562791Z",
-  "dashboard": "https://app.distillabs.ai/slms/36ef2c21-11f7-416f-ace7-f14e3cb9e49f"
+  "dashboard": "https://app.distillabs.ai/slms/36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
+  "latest_progress": "Finetuning and evaluation complete",
+  "training_completed_at": "2026-11-29T02:11:39Z",
+  "metrics": {
+    "base_this_run": 0.4675,
+    "tuned": 0.74,
+    "within_run_lift": 0.2725,
+    "change_vs_previous_tuned": -0.005,
+    "note": "Repeat broadly matches previous 0.745; larger within-run lift reflects lower base score, not a stronger tuned model."
+  }
 }

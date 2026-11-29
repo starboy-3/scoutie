@@ -1,0 +1,87 @@
+{
+  "flagged": [
+    {
+      "row": 179,
+      "turn": 1,
+      "diagram_widths_over80": [
+        81
+      ],
+      "non_ascii_characters": [],
+      "ascii_requested": true
+    },
+    {
+      "row": 195,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "→"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 220,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "↑"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 230,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "→"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 242,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "→"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 256,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "↑"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 271,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "→"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 294,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "↑"
+      ],
+      "ascii_requested": false
+    },
+    {
+      "row": 315,
+      "turn": 1,
+      "diagram_widths_over80": [],
+      "non_ascii_characters": [
+        "↘",
+        "↙"
+      ],
+      "ascii_requested": false
+    }
+  ],
+  "note": "Mechanical format flags only; semantic geometry is reviewed independently. Unicode is allowed unless user requests ASCII."
+}

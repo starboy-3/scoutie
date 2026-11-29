@@ -1,0 +1,12 @@
+{
+  "raw_rows": 315,
+  "parent_rows": 157,
+  "new_conversations": 158,
+  "new_assistant_turns": 180,
+  "independent_labels_complete": true,
+  "frozen_test_content_unchanged": true,
+  "frozen_test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0",
+  "max_new_assistant_chars": 1754,
+  "max_parent_assistant_chars": 2809,
+  "memory_smoke": "Skipped: same already-successful4B setup and new completions shorter than previous maximum."
+}

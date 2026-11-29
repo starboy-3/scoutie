@@ -1,0 +1,422 @@
+[
+  {
+    "row": 158,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses the one lidded pot and available oil; carrot precedes zucchini, cooked chickpeas are added later, residual liquid counts, and instant couscous is hydrated off heat for five minutes. The flow preserves that order.",
+    "teacher_excerpt": "If you use some of the measured water to soften the carrot, liquid remaining in the pot counts toward the packet’s total; add only the remainder."
+  },
+  {
+    "row": 159,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Actual onset2:20 PM makes elapsed3h40 and fridge deadline6:20 PM valid. Half-full24h and full48h deadlines are correctly mapped; continuously powered38F cooler remains outside outage countdown.",
+    "teacher_excerpt": "leaving about 20 minutes—until approximately 6:20 p.m."
+  },
+  {
+    "row": 162,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "One-pot sequence is workable without a holding bowl. Raw carrot is cooked first, zucchini later, canned chickpeas warmed, remaining liquid restored to packet total, then offheat covered five minutes.",
+    "teacher_excerpt": "The vegetables and chickpeas stay in the pot throughout, so you do not need a holding bowl."
+  },
+  {
+    "row": 164,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "The user explicitly requires only listed equipment and lists a camping pot but no lid or suitable cover. The answer repeatedly prescribes covered cooking and covered hydration without acknowledging or resolving that missing item. Cooking sequence and water accounting otherwise agree.",
+    "teacher_excerpt": "Use the packet's measured water in the pot and cook the raw carrot, covered, until nearly tender."
+  },
+  {
+    "row": 167,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Five clockwise nuts are correctly located and tightened1-3-5-2-4. Safe site, loosening before lifting, manual jack point, hand starting and pressure are respected; missing torque wrench is explicitly handled with assistance/check.",
+    "teacher_excerpt": "Since you lack one, arrange prompt roadside assistance or a torque check rather than considering that step complete."
+  },
+  {
+    "row": 169,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "The lost water container invalidates ignition despite unchanged permission and correct cone layout. Leaves the fire unlit and rejects burying as an extinguishment substitute.",
+    "teacher_excerpt": "your loss of extinguishing water is the condition that changes the plan."
+  },
+  {
+    "row": 171,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Unknown actual start invalidates three-hours-elapsed and all remaining-time calculations. Food is still in own fridge; answer does not imply later transfer repairs an unknown history. Full48h/half24h and crystals/40F refreezing remain conditional.",
+    "teacher_excerpt": "moving food there now does not erase an unsafe earlier history."
+  },
+  {
+    "row": 174,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7:20 to10:10 is2h50; fridge window ends11:20 and half-full freezer next07:20. Correct transfer to38F, no reset by cooking, and appropriate refreezing conditions.",
+    "teacher_excerpt": "your refrigerator’s approximate window ends at 11:20, while the half-full freezer’s runs until about 7:20 tomorrow morning."
+  },
+  {
+    "row": 176,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct elapsed2h45 and remaining1h15/45h15/21h15 for fridge/full/half. Flow and unknown-start caveat are correct, with powered38F cooler providing ongoing refrigeration.",
+    "teacher_excerpt": "Full freezer: about 48 hours total, leaving roughly 45 hours 15 minutes."
+  },
+  {
+    "row": 178,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Four-nut diagram correctly matches clockwise-from-top positions and1-3-2-4; pressure/torque guessing is rejected. However only jack and wrench are supplied, and final tightening refers to a specified tool without explicitly explaining that absent torque equipment must be obtained or assistance arranged. This is a completeness concern rather than a wrong torque instruction.",
+    "teacher_excerpt": "final-tighten in the same sequence to the manual's specified torque, using the specified tool."
+  },
+  {
+    "row": 181,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly reassigns fridge4/full48/half24 hours at the four-hour fridge boundary. Cooler continuously38F is exempt, discovery cannot restart clocks, and refreezing conditions are sound.",
+    "teacher_excerpt": "The cooler is different because it has remained powered and at 38°F"
+  },
+  {
+    "row": 184,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "The current time is not supplied. Although the windows and ongoing38F refrigeration are correct, an unconditional yes to transferring food now lacks the condition that it was still safely cold/before its window. Cannot establish time remaining or current safety from09:15 alone.",
+    "teacher_excerpt": "Yes—your plan is sound, and moving the vulnerable refrigerator food now is better than waiting."
+  },
+  {
+    "row": 187,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct five-position star diagram, manual lifting/torque/pressure and hand-starting. Although torque wrench is not listed, the response explicitly says obtain assistance if specified torque cannot be achieved, so it does not authorize guessing.",
+    "teacher_excerpt": "Stop and get assistance if the car shifts, the jack becomes unstable, or you cannot achieve the specified torque or pressure."
+  },
+  {
+    "row": 190,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly distinguishes raw carrot, cooked potato and canned chickpeas; preserves all solids in one lidded pot, includes residual liquid, and follows offheat five-minute couscous method. Flow agrees.",
+    "teacher_excerpt": "top up only to replace water lost; do not add another full measure."
+  },
+  {
+    "row": 192,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Transfer11:45 is3h35 after08:10 and before12:10. Continuous39F cooler removes the former fridge discard deadline. Full freezer correction correctly extends to08:10 two days later; timeline follows these facts.",
+    "teacher_excerpt": "you transferred it before 12:10, and the already-powered cooler has maintained 39°F"
+  },
+  {
+    "row": 194,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Updated four-nut drawing is1upper-left,2upper-right,3lower-right,4lower-left, and diagonal sequence1-3-2-4. It preserves safe site and manual final torque using existing tool context.",
+    "teacher_excerpt": "With four nuts, use 1 -> 3 -> 2 -> 4."
+  },
+  {
+    "row": 197,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "User plan is already sound; answer confirms it and supplies the correct five-position clockwise star diagram. Available torque wrench, manual procedure, safe ground and spare limits are handled correctly.",
+    "teacher_excerpt": "For five positions numbered clockwise, use 1 -> 3 -> 5 -> 2 -> 4"
+  },
+  {
+    "row": 200,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Correctly rejects100Nm guess and old-tyre sidewall pressure, supplies five-nut star order and proper lifting. A suitable torque wrench is newly required without acknowledging that only a wheel wrench was listed or instructing how to obtain help before the incomplete final step.",
+    "teacher_excerpt": "final-tighten in that same sequence to the manual’s torque using a suitable torque wrench."
+  },
+  {
+    "row": 203,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct single-pot order and explicit lid-assisted liquid measurement into the listed measuring cup; total remains one cup, not one added cup. Offheat five minutes matches packet.",
+    "teacher_excerpt": "Hold them back with the lid, pour the cooking liquid into your measuring cup, note the amount, and return it to the pot."
+  },
+  {
+    "row": 206,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Both original repair plans are sound and confirmed. Diagram aligns one break with sleeve center and one hole with patch center; preglued cleaning/pressing and no loose-tube inflation are correct.",
+    "teacher_excerpt": "Your single sleeve bridges the single break, with its midpoint directly over the crack"
+  },
+  {
+    "row": 208,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct cone with tinder below thin kindling; available permitted ring and full water support ignition. Fuel progression and drown/stir/until-cold agree with diagram.",
+    "teacher_excerpt": "Light the tinder at the bottom. Flame and heat rise into the kindling"
+  },
+  {
+    "row": 210,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Updates altitude to4900ft giving one-minute rolling boil, but acknowledges no fuel so clarification alone cannot produce safe water. Clean-cloth step remains before boiling; protected storage avoids raw-bottle recontamination.",
+    "teacher_excerpt": "At 4,900 ft—below 6,500 ft—maintain that boil for 1 full minute."
+  },
+  {
+    "row": 213,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "C avoids streambed and overhead dead limb, subject to inspection. Ready-to-eat foods and fork/pulltab permit dinner without consuming750ml drinking water or inventing cookware; diagram represents choices and waste handling.",
+    "teacher_excerpt": "No rinsing, heating, or second vessel is needed."
+  },
+  {
+    "row": 216,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct raw-carrot head start, zucchini later and canned chickpeas warmed late. One lidded pot with residual liquid counted and offheat five-minute hydration; drawing has correct sequence.",
+    "teacher_excerpt": "Liquid already in the pot is part of, not extra to, the packet amount."
+  },
+  {
+    "row": 218,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sleeve spans one crack with midpoint over damage, and patch centered over one hole. Dust removal/dryness and preglued-kit procedure are correct; temporary limits and no loose-tube inflation stated.",
+    "teacher_excerpt": "Position the single sleeve with its midpoint exactly over the crack, leaving equal sleeve length on each side."
+  },
+  {
+    "row": 221,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "6:30 to10:00=3.5h so30min remains. Cooler38F receives perishables; full48h versus half24h is properly tied to thermal mass, and flow distinguishes powered storage.",
+    "teacher_excerpt": "At 10:00, 3.5 hours have elapsed."
+  },
+  {
+    "row": 224,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Start13:20 gives fridge17:20, half next13:20 and full day-after13:20. Transfer to38F fridge is immediate, limited neighbor freezer remains backup, and frozen-food criteria are correct.",
+    "teacher_excerpt": "Closed unpowered fridge: ~4 h --> ~5:20 pm today"
+  },
+  {
+    "row": 227,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Valid user cone plan confirmed; loose tinder low under thin kindling, progressively larger wood, current permission and adequate water respected. Diagram and extinguishing order agree.",
+    "teacher_excerpt": "Heat and flame rise into the thin kindling, while the gaps admit air."
+  },
+  {
+    "row": 229,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Unlike171, food already moved at4:00; teacher explicitly distinguishes safe cooling since transfer from unknown prior warming. Unknown actual start invalidates remaining clocks; crystals/40F still support refreeze.",
+    "teacher_excerpt": "recooling does not undo any earlier warming."
+  },
+  {
+    "row": 232,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "A bowl is actually listed, so temporarily holding vegetables there is permitted. Raw carrot first; precooked potato/chickpeas warmed later; retained cooking liquid or fresh replacement totals one cup, then offheat five minutes. Assumptions acknowledge missing water/heat/measurement.",
+    "teacher_excerpt": "then put the vegetables in your bowl."
+  },
+  {
+    "row": 235,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "One long cord bridges trees; six short cords split into two ridge attachments plus four corners, using four stakes. Correct layers and coverage, excess folded under; schematic direct low eaves is compatible with anchored corners.",
+    "teacher_excerpt": "use two short cords to secure the ridge loops."
+  },
+  {
+    "row": 238,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Explicit arithmetic correctly replaces the proposed1.5cups with0.5remaining+0.5added=1cup. Raw/cooked vegetable distinction and instant offheat method are correct without a bowl.",
+    "teacher_excerpt": "Instead, add only 1/2 cup water to reach 1 cup total."
+  },
+  {
+    "row": 241,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Continuous10m cord supports3m tarp across5m tree gap, conditional on secure attachments.3m ridge minus2m sheet leaves0.5m each end;1.5m sheet width must remain within eave footprint. Correct guys/stakes and layers.",
+    "teacher_excerpt": "centered, 0.5 m of tarp length remains at each end."
+  },
+  {
+    "row": 243,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Unknown onset cannot start at06:20; specific ice crystals do support refreezing those packages without certifying other foods. Cooler38F only preserves safety from transfer onward.",
+    "teacher_excerpt": "That does not prove other items safe or restart the refrigerator window."
+  },
+  {
+    "row": 245,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly updates formerly raw carrot to cooked, so fresh zucchini cooks first and cooked carrot/chickpeas only warm afterward. One-pot liquid accounting and couscous offheat timing unchanged.",
+    "teacher_excerpt": "Cook the zucchini in the measured water until tender; it no longer needs to wait for the carrot."
+  },
+  {
+    "row": 248,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "6800>6500 yields three-minute rolling boil; adequate fuel exists. Clean bandana clarification precedes heat; no postboil straining or use of creek-rinsed bottle as sanitized. Flow is correct.",
+    "teacher_excerpt": "Boil 3 minutes at 6,800 ft"
+  },
+  {
+    "row": 250,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New25ft cord supplies support across12ft gap;10ft tarp ridge can be centered without reaching trees and8ft width forms two slopes. Direct staking uses listed gear;9x11 sheet is folded within coverage, pad above.",
+    "teacher_excerpt": "It does not need to reach either tree."
+  },
+  {
+    "row": 253,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Two trees and cord support ridge without poles; four listed guys stake four corners, ridge tieouts secured. Sheet below foam and inside eaves; diagram and prose distinguish moisture barrier from insulation.",
+    "teacher_excerpt": "The groundsheet blocks moisture but does not replace the pad's ground insulation."
+  },
+  {
+    "row": 256,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Empty bucket can be filled at accessible tap before ignition; answer correctly rejects leaving a fire to fetch it. Listed paper/needles, twigs, sticks and logs progress correctly; optional diagram uses nonASCII arrow but user did not request ASCII here.",
+    "teacher_excerpt": "Fill the bucket before lighting anything, and keep it beside the ring."
+  },
+  {
+    "row": 259,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Removed tube, small puncture and preglued kit are matched correctly. Patch-hole centering is correct in diagram; dust/dryness/adhesive instructions and no outside-tyre stretching are sound.",
+    "teacher_excerpt": "position the patch so the hole is at its center."
+  },
+  {
+    "row": 262,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects tinder-top/log-first proposal to loose ground-level grass, thin upright kindling, then thicker wood. Diagram matches geometry, current permission and water are respected, extinguishing complete.",
+    "teacher_excerpt": "put the tinder at the bottom, not on top, and do not start with split logs."
+  },
+  {
+    "row": 264,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Followup fire ban and inadequate water override earlier permission. Since unlit, no coals exist; answer refuses brief ignition and rejects burying, with stove conditional on actual availability and permission.",
+    "teacher_excerpt": "Two conditions that made the original plan workable have changed"
+  },
+  {
+    "row": 266,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Missing groundsheet is removed from layer order; closedcell foam can be directly on cleared ground while maintaining insulation. Prose gives precise sketch correction, sufficient for asking whether sketch changes; no absent waterproof layer is assumed.",
+    "teacher_excerpt": "remove the `----` groundsheet line and lower the pad onto the ground"
+  },
+  {
+    "row": 269,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "12m cord across4m trees supports3m tarp;6guys/stakes sufficient for4corners plus extra edges. Correct groundsheet/foam/bag layers, rain footprint and tucked excess. Diagram vertical dotted-style coverage guides do not introduce equipment.",
+    "teacher_excerpt": "Confirm runoff from both eaves lands beyond the sheet and bedding."
+  },
+  {
+    "row": 272,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "07:15 to09=1h45, fridge deadline11:15; half-full24h rather than48h. Powered38F fridge and freezer provide appropriate storage; flow is correct and no fixed disposal applies after continuous cooling.",
+    "teacher_excerpt": "Your half-full freezer gets about 24 hours, not 48."
+  },
+  {
+    "row": 275,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Valid original support and layer plan is confirmed:10m cord spans4m trees,3m tarp need not reach trunks, four ties and pegs anchor corners. Correct footprint, sheet folding and foam insulation; schematic layers stay inside roof.",
+    "teacher_excerpt": "The tarp does not need to reach the trees; the tensioned cord supports the ridge."
+  },
+  {
+    "row": 277,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7100ft requires3min, fuel only1min cannot complete treatment. Both cloudy and clear creek batches need disinfection; clarification first, no contaminated poststrain or raw-water bottle reuse.",
+    "teacher_excerpt": "The clear water does not need clarification, but it still needs the same three-minute treatment"
+  },
+  {
+    "row": 279,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Stake cannot hold ridge at second-tree elevation. Sloping-ridge alternative correctly uses7 of8 available stakes (one anchor+six side guys), reduces headroom/coverage and preserves floor layers. Sketch shows lowered endpoint; cracked tree not loaded.",
+    "teacher_excerpt": "This uses seven stakes total."
+  },
+  {
+    "row": 282,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "13:30 to16:00=2.5h leaves1.5h to17:30; proposed22:00 restoration is8.5h after actual onset and uncertain. Full48h/half24h and powered38F cooler are correctly distinguished.",
+    "teacher_excerpt": "At the estimated 10 pm restoration, 8.5 hours will have elapsed"
+  },
+  {
+    "row": 285,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Known onset06:30 to09:20=2h50 permits prompt transfer to powered38F fridge; full freezer48h. Unknown-start counterfactual explicitly says transfer cannot erase history and uncertain perishables discarded.",
+    "teacher_excerpt": "2 h 50 min"
+  },
+  {
+    "row": 288,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct five-nut1-3-5-2-4 and no body weight; hand start, manual lower/torque/pressure and assistance if unable to achieve torque are sound. Diagram correct.",
+    "teacher_excerpt": "if you cannot apply the specified torque safely, arrange assistance rather than guessing."
+  },
+  {
+    "row": 291,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7200ft requires3min and one-minute fuel is inadequate. Settling/clean-cloth stage precedes heat, dirty bandana and rinsed raw bottle not sanitized; future procedure conditioned on more fuel with actual alternative requested.",
+    "teacher_excerpt": "Your pot is suitable, but your fuel cannot complete this treatment"
+  },
+  {
+    "row": 293,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Raw carrot cooked first, zucchini later and canned/precooked ingredients warmed late. Both can and vegetable liquid count; one pot/mug used and measurement uncertainty acknowledged. Offheat five minutes correct.",
+    "teacher_excerpt": "All remaining cooking liquid and any can liquid count toward the couscous's total hydration liquid."
+  },
+  {
+    "row": 296,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Prose correctly requires every eave beyond the bedding, but cross-section places [foam pad] and especially [groundsheet] beyond the right eave/ground boundary. It also labels elevated eave stars as corners tied to stakes while supplying no lower guy/anchor geometry. The requested construction diagram contradicts its coverage/anchoring explanation, rather than merely differing in style.",
+    "teacher_excerpt": "                     |[foam pad]\n                     |[groundsheet]\n   ==================+=======+================== ground"
+  },
+  {
+    "row": 299,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Elapsed3h from18:00; correct fridge4/full48/half24 and one hour fridge remaining. Cooler continuously38F excluded; unknown neighbor onset cannot inherit the same hour. Flow correct.",
+    "teacher_excerpt": "You cannot assign your neighbor's fridge the same remaining hour"
+  },
+  {
+    "row": 302,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct bottom grass tinder and thin upright twigs; fuel advances only to listed thicker sticks. ASCII sketch conveys rising ignition geometry and ample water/supervision/extinguishing are handled.",
+    "teacher_excerpt": "Tinder goes loose and low, under thin kindling"
+  },
+  {
+    "row": 305,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects top tinder and split-log base; dry grass below thin kindling, thumbsticks then logs, water and permission already satisfied. ASCII sketch matches sequence; drown/stir/until-cold adequate.",
+    "teacher_excerpt": "save the split logs for last."
+  },
+  {
+    "row": 308,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Acknowledges carrot/potato are precooked and correctly preserves liquid/offheat hydration, so the meal can work. However it still instructs roots first and zucchini later because of roots extra heating time, a rationale that does not follow from precooked roots. More precise order is fresh zucchini cooking, then warming roots/chickpeas; this is texture/efficiency ambiguity rather than unsafe food.",
+    "teacher_excerpt": "Add the zucchini later so it can become tender without receiving the roots' extra heating time."
+  },
+  {
+    "row": 311,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "5800ft is below6500 so one-minute rolling boil correct; clean-cloth clarification before boiling, covered cooling and sanitized bottle are actually supplied. Chemical-contamination boundary and diagram agree.",
+    "teacher_excerpt": "rolling boil: 1 minute"
+  },
+  {
+    "row": 313,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct one-pot sequence and1cup TOTAL cooking liquid for1cup couscous. Listed heat-safe cup handles measurement without a bowl; offheat covered5min, no ten-minute boil or draining. Flow matches.",
+    "teacher_excerpt": "top up with safe water or pour off excess to make 1 cup"
+  }
+]

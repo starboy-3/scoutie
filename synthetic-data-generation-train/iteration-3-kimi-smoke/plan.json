@@ -10,5 +10,16 @@
   },
   "frozen_test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0",
   "evaluation_judge_unchanged": true,
-  "training_not_authorized_on_unreviewed_rows": true
+  "training_not_authorized_on_unreviewed_rows": true,
+  "coverage_checks_before_scaling": {
+    "water_with_explicit_altitude_above6500ft_min": 4,
+    "water_with_explicit_altitude_at_or_below6500ft_min": 4,
+    "full_freezer_cases_min": 3,
+    "half_full_freezer_cases_min": 3,
+    "cone_fire_low_tinder_cases_min": 4,
+    "instant_couscous_cases_min": 3,
+    "pearl_couscous_cases_min": 2,
+    "groundsheet_vs_insulating_pad_cases_min": 3,
+    "note": "Semantic checks, not keyword pass claims. A low-error batch still does not scale if condition contrasts are missing."
+  }
 }

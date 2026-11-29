@@ -1,0 +1,13 @@
+{
+  "kind": "iteration-3-kimi-data-smoke2",
+  "status": "JOB_NOT_STARTED",
+  "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
+  "target_new_rows": 128,
+  "quoted_usd": 11.749968,
+  "reserved_usd": 11.75,
+  "inputs": "synthetic-data-generation-train/iteration-3-kimi-smoke2/input",
+  "id": "959fd273-fed7-47be-9e9d-c4c6b54a4aa4",
+  "submitted_at": "2026-11-29T02:47:55.631487Z",
+  "dashboard": "https://app.distillabs.ai/datasets/959fd273-fed7-47be-9e9d-c4c6b54a4aa4"
+}

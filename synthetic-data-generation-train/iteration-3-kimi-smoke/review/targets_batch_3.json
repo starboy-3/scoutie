@@ -1,0 +1,702 @@
+[
+  {
+    "row": 159,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I got home at 6:00 p.m. and the power is off; I don't know when it started. The fridge is closed, the kitchen freezer is half-full and closed, and the garage chest freezer is full and closed. All were cold beforehand. My battery-powered cooler has been running all day, its thermometer log has stayed at 38°F, and it holds milk and cooked chicken. What can I safely wait on?"
+      }
+    ],
+    "teacher_answer": "Keep the unpowered appliance doors closed, but with an unknown outage start you cannot certify their food from elapsed time, touch, or odor. The continuously powered cooler at 38°F is your known safe cold storage.\n\nFor initially cold, closed, unpowered appliances with no alternative cooling, the planning windows counted from the actual outage start are:\n\n- Refrigerator: about 4 hours.\n- Half-full freezer: about 24 hours.\n- Full freezer: about 48 hours.\n\nBecause you do not know how much of those windows passed before 6:00, I cannot say how much time remains or certify the refrigerated perishables. A current temperature reading alone cannot reconstruct an unknown warming history.\n\nThe cooler contents are not on the refrigerator's four-hour unpowered countdown while cooling is continuously maintained at or below 40°F/4°C. For frozen food, the presence of ice crystals or a measured temperature at or below 40°F/4°C can support refreezing. Never taste food to test safety. If you can establish the outage start, the appliance windows can be mapped to approximate clock times."
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite, I have a 3 m square tarp with ridge and corner loops, a 12 m cord, four short guy lines, four stakes, a groundsheet, and a closed-cell foam pad. Two healthy trees are about 6 m apart. My plan is to tie the cord between them as a ridgeline, center the tarp on it with its ridge loops tied to the cord, and stake the four corners so both roof panels are taut and slope downward. I'll fold any exposed groundsheet underneath, put the foam pad on top, and sleep on that. I have no poles. The tarp won't reach the trees, and the cord is much longer than the tarp. Is either a problem for rain?"
+      }
+    ],
+    "teacher_answer": "Neither is a problem, and your plan is sound. The support chain is tree → ridgeline cord → tarp ridge ties; the four staked corner guys tension the roof. The tarp need not reach the trees, and a ridgeline can be longer than the tarp. You do not need poles with the listed equipment.\n\nSet it up with these checks:\n\n1. Choose level ground outside hollows or drainage channels, inspect the trees and overhead limbs, and clear sharp debris from the sleeping area.\n2. Set the ridge at a height that lets your 3 m tarp form two taut, downward-sloping panels while covering the sleeping area and reaching the stake anchors. There is no universal ridge height.\n3. Tension the guys so water cannot collect in sagging pockets. Keep the groundsheet, pad, and bedding fully inside the roof coverage and back from the open ends; wind-driven rain can still enter there.\n4. Your layer order is correct: ground → groundsheet → foam pad → sleeper. Fold exposed sheet edges underneath so none projects beyond the roof coverage or catches runoff. The groundsheet blocks ground moisture, while the foam pad also provides ground insulation, with warmth depending on the pad.\n\nThis gives rain-shedding cover, though the open ends are not full weather protection."
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a stove, a little oil, safe water, instant couscous (packet: equal volumes couscous and just-boiled water, off heat, covered 5 minutes), canned chickpeas, a raw carrot, a zucchini, and a precooked potato. No bowl or second pot. Can I simmer everything together, and in what order?"
+      }
+    ],
+    "teacher_answer": "Don’t simmer everything together. Instant couscous hydrates off heat; pearl couscous uses a different cooking method, so follow your packet rather than treating them as interchangeable. With no bowl, keep the vegetables in the pot throughout.\n\n1. Dice the carrot and potato, and slice the zucchini. Drain and rinse the chickpeas with safe water.\n2. Soften the raw carrot in the oiled pot, stirring to prevent scorching. Add the zucchini later because it becomes tender faster. Then add the chickpeas and precooked potato only to heat through; they do not need the raw carrot’s cooking time.\n3. Add the full measured water volume required by the couscous packet. Bring it just to a boil, remove the pot from the heat, and stir in the couscous.\n4. Cover for the packet’s five minutes, then fluff before eating.\n\nUsing oil for the initial cooking avoids uncertain evaporation losses. If you use water to soften the carrot instead, any remaining cooking liquid counts toward the packet’s total hydration water; without a way to measure what remains, adding the full amount afterward could make the couscous soggy."
+  },
+  {
+    "row": 166,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a rectangular tarp with edge loops, one cord that easily spans two sound trees with tying tails, four pegs, a groundsheet, and a foam pad. The trees are farther apart than the tarp. My plan is to skip the long cord, tie the tarp’s opposite corners directly toward the trees, leave the lower edges loose, put the foam pad on the ground and the groundsheet on top of it, and let the sheet project past the roof to catch rain. I’ll sleep with my feet outside if the tarp won’t reach the trees. What needs fixing?"
+      }
+    ],
+    "teacher_answer": "Use the long cord as the support; the tarp itself does not have to reach the trees. Your bedding order and rain-coverage plan also need changing.\n\n1. On a permitted, level site outside hollows or flood channels, and after checking for unstable overhead limbs, tie the cord securely between the trees.\n2. Drape the tarp across that ridgeline. Peg all four lower corner loops so both panels are taut and slope down to the eaves; loose edges can flap and admit rain.\n3. Place your entire body and bedding inside the roof coverage. Change the pitch or orientation if needed. If they still do not fit, do not treat this as adequate rain coverage rather than leaving your feet exposed.\n4. Lay the groundsheet on the ground, fold exposed excess underneath the sheet, and keep every edge inside the roof coverage so it cannot collect runoff. Put the foam pad on top: the sheet blocks ground moisture, while the foam provides ground insulation.\n\n```text\nSchematic end view (not to scale)\n                o  <- tarp over tree-to-tree cord\n               / \\\n              /   \\\n             /sleep\\\n____________/_______\\____________ ground\n           *         *  <- pegged eaves; two more pegs at far end\n\nBed, bottom -> top: ground | groundsheet | foam pad | sleeper\n```\n\nThis uses only your existing trees, cord, loops, and pegs."
+  },
+  {
+    "row": 169,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The campground host confirmed that fires are allowed today. I have an established outdoor metal fire ring, dry tinder, thin twigs, larger split wood, a lighter, and a full bucket of water. I'll stay with the fire. Can you show me how to build a small cone fire with a simple ASCII sketch?"
+      }
+    ],
+    "teacher_answer": "Build it small, with loose tinder at ground level and thin kindling leaning together above it:\n\n```\n                  thin kindling\n                      /\\\n                     /  \\\n                    /    \\\n                   /  ()  \\   () = loose tinder, LOW\n                  /________\\\n        ==========================  ground inside fire ring\n```\n\n1. Keep the water bucket within reach and use only the permitted outdoor ring.\n2. Place the tinder loosely on the ground; do not pack it solid. Lean the thinnest twigs upward into a cone over it, leaving air gaps and an opening through which you can light the tinder.\n3. Ignite the tinder. Let the thin kindling catch before adding slightly larger sticks, one at a time. Add the split wood only after the smaller fuel is burning well; piling it on early can smother the fire.\n4. Supervise it continuously. When finished, drown it with water, stir the coals and ash, add more water, and repeat until everything is cold. Check for remaining heat without touching hot ash; buried or merely damp-looking coals are not proof of extinguishment."
+  },
+  {
+    "row": 171,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power failed at 1:00 PM and it's now 4:00 PM. The kitchen fridge was cold and has stayed closed and unpowered; its full freezer is also closed. In the garage I have a closed, half-full chest freezer that lost power too. My neighbor's fridge is still running and has space. What should I move or keep, and can you give me a simple ASCII flow diagram?"
+      }
+    ],
+    "teacher_answer": "Count from 1:00, not from when you asked. At 3 hours, the closed fridge is still within its approximate 4-hour window, but move vulnerable perishables now to the neighbor's running fridge if it can keep them at 40 F/4 C or colder. That powered fridge is alternative cold storage; food continuously kept there is not merely waiting out the unpowered-fridge countdown. Minimize opening and transfer directly.\n\nKeep both freezers closed. Their closed, unpowered windows are different:\n\n```text\nKnown start 1:00 -> now 4:00 = 3 h elapsed\n  |\n  +-> closed unpowered fridge: ~4 h total -> move perishables now\n  +-> closed FULL freezer: ~48 h -> keep shut\n  +-> closed HALF-FULL freezer: ~24 h -> keep shut\n\nNeighbor's POWERED fridge -> hold food <= 40 F/4 C\n                          -> alternative cold storage, no outage countdown\n```\n\nThese appliance times assume the doors stay closed and there is no other safe cooling. Do not use smell, touch, or tasting to certify food. For frozen food, ice crystals or a measured temperature of 40 F/4 C or below can support refreezing."
+  },
+  {
+    "row": 173,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,300 ft with two containers of stream water: one cloudy and one perfectly clear. I have a clean cloth, a stainless-steel pot, and enough stove fuel for a full boil. How should I treat them? I also rinsed my storage bottle in the stream. Tomorrow I'll be at 5,800 ft with the pot but expect to be out of fuel, so can I just drink the clear water then?"
+      }
+    ],
+    "teacher_answer": "Today, your heat-safe pot and sufficient fuel make boiling feasible.\n\n1. Clarify the cloudy water before boiling: let it settle and take the clearer portion, or pour it through the clean cloth. The clear water can skip this step, but looking clear does not remove microbes.\n2. Bring each batch to a rolling boil. At 7,300 ft, keep it boiling for 3 minutes; altitudes above 6,500 ft require the longer time.\n3. Let the water cool while protecting it from splashes, dirty cloths and other contamination. Store it covered in a clean, sanitized container.\n4. Your stream-rinsed storage bottle has been recontaminated with raw water. Rinsing is not sanitizing, so clean and sanitize it again before filling it, or use another clean, sanitized, covered container.\n\nAt 5,800 ft, boiling would require a rolling boil for 1 minute if you had fuel and a heat-safe vessel. Without fuel, do not shorten the process or assume clear water is safe. Obtain water from an actually safe source or use a suitable treatment method you have, following its instructions."
+  },
+  {
+    "row": 175,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "My tent pole has one clean break partway along a section. I don't have the repair sleeve, but I do have a straight spare tent stake and strong tape. How can I splint it so I can try pitching the tent carefully tonight?"
+      },
+      {
+        "role": "assistant",
+        "content": "Use the stake as one external splint, provided it is long enough to bridge the break with sound pole on both sides. This is temporary and will not restore the pole's original strength.\n\n1. Unload the pole completely so the sections are not under bending tension.\n2. Align the broken ends without forcing them. Stop if they are sharp, badly splintered, or too deformed to align.\n3. Lay the straight stake alongside the pole, with the stake's midpoint directly over the break.\n4. Wrap tape around the pole and stake near both stake ends so neither end can slip. Keep the break inside the supported span.\n5. Pitch gently, without bending the joint to test it. Arrange a proper pole repair afterward.\n\n```\nside view; stake alongside pole, not to scale\npole:    ---------X---------\nstake:    [=======+=======]\ntape:     ^               ^\n          |               |\n       wrap end        wrap end\n```\n\nX is the break; + is the stake midpoint, aligned with X. The carets mark the tape wraps."
+      },
+      {
+        "role": "user",
+        "content": "I just found the actual repair sleeve at the bottom of the pouch. Should I slide it over the stake and tape everything together?"
+      }
+    ],
+    "teacher_answer": "No. Use the sleeve by itself rather than stacking it over the stake. Only your available support has changed; the same single break still needs to be centered within one support.\n\n1. Unload the pole again and keep the sections aligned.\n2. Remove the stake splint and fit the sleeve over the aligned joint.\n3. Position the sleeve's midpoint directly over the break, leaving sound pole inside both ends of the sleeve. Do not leave the break near either edge.\n4. Tape both sleeve ends to the pole so the sleeve cannot migrate.\n5. Pitch gently and do not flex-test the repaired joint.\n\nThis remains a temporary field repair, not a guarantee of original strength or of the pole lasting the whole trip. If the sections will not align without force, or are sharply splintered, stop rather than forcing the sleeve onto them."
+  },
+  {
+    "row": 177,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power went off 90 minutes ago, and there is no restoration estimate. The fridge was cold and has milk, cooked chicken, and leftovers; my chest freezer is full, and my upright freezer is half-full. All doors have stayed closed. My neighbor's fridge and freezer still have power and have room. I planned to use this schedule, but I think I mixed it up:\n\n```\nfridge: 48 h | full freezer: 24 h | half-full freezer: 4 h\n```\n\nCan you correct it and give me a simple ASCII flow diagram?"
+      },
+      {
+        "role": "assistant",
+        "content": "Your sketch assigns the windows to the wrong appliances. The fridge has the short window; your full freezer has the longest.\n\n```text\nActual outage start = time zero; keep unpowered doors closed\n\nFridge             ~4 h  -> move perishables to powered fridge now\nFull freezer       ~48 h -> keep closed\nHalf-full freezer  ~24 h -> keep closed\n\nNeighbor's powered fridge/freezer -> normal cold storage;\nno outage countdown while they remain powered\n```\n\nThese estimates assume the appliances started cold and stayed closed, without alternative cooling. At 90 minutes, roughly 2.5 hours remain in the fridge's approximate four-hour window, but transfer its perishables promptly in one trip while still cold rather than waiting. With no restoration estimate, arrange that storage now. Discard vulnerable refrigerated food that exceeds four hours without safe cooling; do not taste or smell it to decide.\n\nLeave both freezers closed. If the outage later threatens their windows, transfer food quickly to the powered freezer while it is still frozen."
+      },
+      {
+        "role": "user",
+        "content": "The utility now estimates restoration 12 hours after the outage began. Should I open both freezers and consolidate everything into the full one, and can the fridge food stay put until then?"
+      }
+    ],
+    "teacher_answer": "No. The 12-hour estimate helps planning, but it does not reset or extend the safety windows. Twelve hours is beyond the fridge's approximately four-hour unpowered window, so move its perishables to your neighbor's powered refrigerator now if you have not already; do not leave them until restoration.\n\nKeep both freezers closed rather than warming them by consolidating their contents. If the estimate holds, 12 hours is within the approximate 48-hour full-freezer and 24-hour half-full-freezer windows, counted from the actual outage start. Food in your neighbor's working appliances is under ordinary powered refrigeration or freezing, not an outage countdown.\n\nIf the estimate is withdrawn or extended, continue using those same windows and arrange alternative freezing before they expire. Ice crystals or a verified temperature of 40 F / 4 C or below can support refreezing; smell, touch, or recooling cannot establish that previously warmed food is safe."
+  },
+  {
+    "row": 180,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My front-left tire is flat in a dry, level concrete parking lot, parked away from moving traffic. The car is in Park, the parking brake is set, and the right-rear wheel is chocked. I have the manual, factory jack, lug wrench, torque wrench, pressure gauge, and compact spare. Please walk me through the change and draw a simple ASCII sketch of the tightening order for five lug nuts."
+      }
+    ],
+    "teacher_answer": "Your location and securing steps are suitable, provided the jack and spare are compatible with the car. Keep Park, the brake, and the chock in place.\n\n1. Check the manual for this wheel's jacking point and the spare's required pressure. Measure the pressure; do not guess it.\n2. With the flat tire still on the ground, loosen each nut slightly. Do not remove them or jump on the wrench.\n3. Place the jack only at the specified point and raise the car just enough for the tire to clear. Never put any body part beneath a car supported only by a jack.\n4. Remove the nuts and wheel, mount the spare, and start every nut by hand to avoid cross-threading.\n5. Snug the nuts in the sequence below. Lower the car as the manual directs, then final-tighten in that same sequence to the manual's specified torque.\n\n```\nFive-lug wheel, face-on; positions run clockwise:\n\n              1\n          .-------.\n       5 /           \\ 2\n        |     hub     |\n       4 \\           / 3\n          '---------'\n\nSnug and final-tighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nThe compact spare is temporary, not a permanent tire repair. Follow its marked limits and the manual's recheck instructions, then arrange proper tire service. Stop and get assistance if the jack leans, the car shifts, or a nut will not start cleanly by hand."
+  },
+  {
+    "row": 183,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Please correct my water plan and give me a simple ASCII flow diagram. At 4,000 ft I'll have clear but microbially suspect spring water, no fuel or heat-safe vessel, and just a plastic storage bottle, so I figure I can drink it as-is. At 7,200 ft I'll have cloudy creek water, a sound metal pot, and enough fuel. My sketch is: boil 1 minute -> dirty-bandana filter -> raw-creek bottle rinse -> covered storage. Is that right?"
+      }
+    ],
+    "teacher_answer": "No. Clear water can still need microbial treatment, and your two stops need different decisions.\n\nAt 4,000 ft, boiling is unavailable with your listed inventory: no fuel or heat-safe vessel. Don't rely on clarity or invent a shorter boil; seek a known-safe source or use a treatment method you actually have, as directed. With enough fuel and a heat-safe vessel, 1 minute at a rolling boil would apply there (at or below 6,500 ft).\n\nAt 7,200 ft, your fuel and metal pot support boiling. Settle the cloudy water and take the clearer portion, or strain it through a clean cloth, before boiling; this only clarifies. Maintain a rolling boil for 3 minutes because you are above 6,500 ft. Cool protected from contamination, then store in a clean, sanitized, covered container. Your dirty-bandana filter would recontaminate treated water, and a raw-creek rinse does not sanitize the bottle.\n\n```ascii\nMicrobially suspect water\n          |\n          v\nIf cloudy: settle and take the clearer portion,\n           or strain through a CLEAN cloth\n          |\n          v\nEnough fuel AND a heat-safe vessel?\n     | no                       | yes\n     v                          v\nKnown-safe source or       Rolling boil:\nactual treatment           <= 6,500 ft: 1 minute\n                           > 6,500 ft: 3 minutes\n                                  |\n                                  v\n                  Cool protected from contamination\n                                  |\n                                  v\n                  Clean, sanitized, covered storage\n```"
+  },
+  {
+    "row": 186,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m doing two trailside repairs. For my cracked tent pole, I plan to slide the repair sleeve over so the crack sits just inside one end, then tape only that end. For my removed bike inner tube, I found and marked the puncture; I’ll skip wiping after sanding and put the pre-glued patch so the hole is near its edge. Are those okay? Please give me a simple ASCII sketch of the correct placement."
+      }
+    ],
+    "teacher_answer": "Neither placement is right. The sleeve must support the crack on both sides, and the patch needs adhesive coverage all around the hole.\n\n1. **Pole:** Unload the pole and align the sections without forcing sharp or badly deformed pieces. Center one repair sleeve over the single crack, then tape both sleeve ends to resist slipping. Do not flex-test it; this is a temporary repair, not a restoration of original strength.\n2. **Tube:** Keep track of the marked hole. Lightly abrade the area as your kit directs, remove the sanding dust, and let the surface dry. Dust left on the rubber can prevent adhesion. Without touching the adhesive, center a compatible pre-glued patch over the hole and press firmly as the kit instructs. Pre-glued and vulcanizing patches use different procedures.\n\n```\npole, side view (X = crack)\n       repair sleeve\n   +---------------+\n---|-------X-------|---\n   +---------------+\n   ^               ^\n   tape both sleeve ends\n\ntube patch, face-on (o = hole)\n  +-------------+\n  |             |\n  |      o      |\n  |             |\n  +-------------+\n```\n\nThese are placement schematics, not scale drawings. Treat the tube patch as a temporary trailside repair and check for other damage before reassembly."
+  },
+  {
+    "row": 189,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My inner tube is already off the wheel. I found one small puncture away from the valve and have a compatible pre-glued patch. My plan is to abrade the area, wipe it with the rag I just used on the dusty wheel, and place the patch like this:\n\n```text\n+-----------+\n|         o |\n+-----------+\n```\n\nIs that good enough?"
+      }
+    ],
+    "teacher_answer": "Not quite: center the patch over the puncture, and do not use the dusty rag. Centering provides the intended overlap around the hole; dust can interfere with adhesion.\n\n1. Mark the puncture so you do not lose its location.\n2. Lightly abrade an area larger than the patch, following your kit's instructions.\n3. Remove all abrasive dust using a clean method, then ensure the area is dry. Do not touch the prepared surface.\n4. Prepare the pre-glued patch as its kit directs. Without touching the adhesive, center it over the marked hole and press firmly according to the kit, including around the edges.\n\n```text\n      centered patch\n      +-----------+\n      |           |\n      |     o     |  o = puncture\n      |           |\n      +-----------+\n```\n\nThe sketch is schematic, not a size guide. This is a temporary trailside repair for the removed inner tube. Because your patch is pre-glued, do not add glue or substitute waiting steps from a vulcanizing-patch kit."
+  },
+  {
+    "row": 192,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My home power went out at 8:10 a.m. and it's now 11:25 a.m. The fridge was cold and has stayed shut; the freezer is half full and also shut. I have no cooler running yet. Please give me a simple ASCII timeline showing how long I have and when I need to discard refrigerated food."
+      }
+    ],
+    "teacher_answer": "Count from 8:10, the actual outage start—not from now. You are 3 hours 15 minutes into the outage.\n\n- **Closed, initially cold, unpowered fridge:** about 4 hours total, so until about 12:10 p.m. Without alternative cooling at 40°F/4°C or below, discard vulnerable perishable refrigerated food after that window.\n- **Closed, half-full freezer:** about 24 hours, until about 8:10 a.m. tomorrow. A closed **full** freezer keeps food frozen for about 48 hours.\n\nKeep both doors closed. Do not taste food to judge its safety.\n\n```\nASCII timeline (not to scale)\n\n8:10 outage             11:25 now          about 12:10\n   |-----------------------|------------------|\n   <------ closed fridge: about 4 hours ------>\n                         about 45 min remain\n\nHalf-full freezer: 8:10 + about 24 h -> about 8:10 tomorrow\nFull freezer:      8:10 + about 48 h -> about 8:10 in two days\n```\n\nIf 8:10 was only when you noticed the outage, the actual start is unknown. In that case, these clock deadlines cannot establish that the food remained safe."
+  },
+  {
+    "row": 194,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm parked on firm, level ground in an empty lot, well away from traffic. I have the manual, the correct jack and wheel wrench, a torque wrench, and a sound compatible spare. My five wheel nuts are numbered clockwise 1-5 from the top. Please give me a simple ASCII sketch of the tightening pattern and the key steps."
+      }
+    ],
+    "teacher_answer": "Use the diagonal order 1 -> 3 -> 5 -> 2 -> 4.\n\n```\nFive nuts, wheel viewed face-on (schematic)\n\n          1\n      5       2\n        4   3\n\nOrder: 1 -> 3 -> 5 -> 2 -> 4\n```\n\n1. Secure the car against rolling as the manual directs. Keep it on the firm, level surface.\n2. With the wheel still on the ground, loosen each nut slightly; do not remove them yet.\n3. Jack only at the vehicle's specified jacking point. Never put any part of your body under a car supported only by a jack.\n4. Remove the nuts and wheel, fit the spare, then start every nut by hand to avoid cross-threading.\n5. Snug the nuts in the drawn sequence. Lower the car following the manual, then apply the manual's final-torque procedure and specification with the torque wrench. Do not use body weight on the wrench.\n6. Check spare pressure against the manual or vehicle placard, follow any limits marked on the spare, and arrange proper tyre service.\n\nStop if the ground, jack, tools or spare prove unsuitable."
+  },
+  {
+    "row": 196,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Camp dinner, one lidded pot and no bowl: I have a stove, safe water, a measuring cup, instant couscous whose packet says \"200 g couscous + 250 ml just-boiled water, off heat, covered 5 minutes,\" canned chickpeas, one raw carrot, one cooked potato, and a zucchini. My sketch is below. Is it okay? Please correct it with a simple ASCII flow diagram.\n\n```\neverything + 250 ml couscous water + extra vegetable water\n                         |\n                    simmer 10 min\n```"
+      }
+    ],
+    "teacher_answer": "No. That treats instant couscous like pearl couscous: your instant product should not be simmered, so follow its off-heat packet method. Extra vegetable water cannot simply be added either; any cooking liquid left in the meal counts toward the 250 ml total.\n\nWith no bowl, the simplest sequence avoids cooking and removing vegetables first. Thinly slice the fresh carrot and zucchini and use them raw; both can be eaten raw. The cooked potato and drained, rinsed canned chickpeas are also already cooked. These additions will cool the meal somewhat but need no simmering.\n\n```\n250 ml safe water in pot\n          |\n         boil\n          |\n       off heat\n          |\n stir in 200 g couscous\n          |\n  cover for 5 minutes\n          |\n         fluff\n          |\n add sliced carrot + zucchini,\n cooked potato + chickpeas\n          |\n    mix; do not simmer\n```\n\nIf you specifically want cooked vegetables, raw carrot must cook until tender before the quicker-cooking zucchini is added; the cooked potato only needs heating through. That version needs a workable holding and liquid-measurement plan, not unspecified extra water."
+  },
+  {
+    "row": 199,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a bikepacking trip, my unloaded tent pole has one clean break, and I've already removed the bike's inner tube and marked a pinhole away from the valve. I have the pole's repair sleeve, cloth tape, and a pre-glued patch kit with sandpaper. How do I make both temporary repairs? Please include a simple ASCII sketch showing the sleeve and patch placement."
+      }
+    ],
+    "teacher_answer": "Both are temporary repairs; neither restores original strength.\n\n**Pole**\n1. Keep the pole unloaded. Align the broken sections without forcing splintered or badly bent parts.\n2. Position the single sleeve so its midpoint is directly over the break. Tape both sleeve ends to prevent slipping.\n3. Do not flex-test it. Pitch gently and arrange a proper pole repair or replacement afterward.\n\n**Removed tube**\n1. Follow the pre-glued kit's instructions. Lightly abrade around the marked hole, brush away all sanding dust, and leave the area clean and dry.\n2. Without touching the adhesive, center the patch over the hole and press firmly as directed.\n3. Do not stretch the patched tube by inflating it outside the tyre. A tube patch does not repair a valve-base leak or torn tyre sidewall.\n\n```text\nPOLE, side view (not to scale)\n------[t=======X=======t]------\n               ^\n        break = sleeve midpoint\n[ ] = sleeve; t = tape; X = break\n\nPATCH, top view\n+---------------+\n|               |\n|       o       |\n|               |\n+---------------+\no = hole at patch center\n```"
+  },
+  {
+    "row": 202,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m solo bikepacking for one night with no stove or cooler. I packed a small can of chickpeas, three tortillas, olive-oil packets, salt, chili powder, raisins, dried apricots, and peanut butter. I have one bowl, a fork, a can opener, and a 1-liter bottle; the campground has a treated-water tap. Two sites are open: an established gravel tent pad on level ground, or a grassy hollow beside the creek that looks more sheltered from wind. Which should I use, and how can I make dinner and breakfast with only this gear?"
+      }
+    ],
+    "teacher_answer": "Use the established gravel pad, provided it is not collecting water and has no unstable trees or dead limbs overhead. The creekside hollow is the poorer choice: depressions collect runoff, and creek corridors can flood. Feeling sheltered from wind does not make it safer.\n\n1. Pitch on the existing surface without digging or cutting vegetation.\n2. Keep the groundsheet within the tent floor’s footprint; fold exposed edges underneath so rain cannot run onto it. Put your sleeping pad inside for ground insulation.\n3. Follow the campground’s food-storage rules, and seal scraps and the empty can rather than leaving them beside the tent.\n\nFor dinner, make chickpea-raisin wraps:\n1. At the tap, drain and rinse the chickpeas and refill your bottle.\n2. In your bowl, mash the chickpeas with the fork. Mix in oil, salt, chili powder, and chopped raisins.\n3. Spoon the filling into two tortillas and eat the apricots afterward.\n4. Since you have no cooler, use the whole opened can for dinner and do not save perishable leftovers overnight.\n\nFor breakfast, spread peanut butter on the remaining tortilla. No stove is needed: canned chickpeas are already cooked."
+  },
+  {
+    "row": 205,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have one clean break in an unloaded tent pole, plus a repair sleeve and tape. My bike tube is already off the wheel, with one marked puncture and a pre-glued patch kit. I planned to put the break at the sleeve's end and the hole near the patch's edge:\n\n```text\npole:  ===[==========X]===\npatch: +-------+\n       | o     |\n       +-------+\n```\n\nIs that okay? Please correct it with a simple ASCII sketch."
+      }
+    ],
+    "teacher_answer": "No. Keep your materials and setup, but change both placements: the break must lie at the sleeve's midpoint, and the puncture must lie under the patch's center.\n\n```text\nSchematics - not to scale\n\nPole, side view (X = one break; [ ] = sleeve):\n===[=====X=====]===\n\nPatch, top view (o = puncture):\n+-------------+\n|      o      |\n+-------------+\n```\n\nFor the pole:\n1. Keep it unloaded and align the two sections without forcing damaged parts.\n2. Center that one sleeve over the single break as shown, then tape both sleeve ends so it cannot slip. Do not flex-test it; this temporary repair does not restore original strength.\n\nFor the removed tube:\n1. Use the existing mark to locate the leak.\n2. Lightly abrade the area as your kit directs, remove all dust, and let the surface dry. Dust or moisture can prevent adhesion.\n3. Without touching the adhesive, center the pre-glued patch over the hole and press firmly according to the kit instructions.\n\nBoth are temporary trailside repairs; arrange proper pole and tube/tire inspection afterward."
+  },
+  {
+    "row": 207,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "Bikepacking, and I’ve unloaded the tent. One pole section has a single clean break. I have a fitting repair sleeve, tape, and a straight stake. My removed inner tube has one small hole in a flat area, well away from the valve; the pre-glued patch kit includes an abrasive pad. How do I place both repairs so they’re actually centered?"
+      },
+      {
+        "role": "assistant",
+        "content": "Keep the pole unloaded and align the two sections without forcing damaged edges. Position the sleeve with its midpoint directly over the break, then tape both sleeve ends to stop it migrating. This is temporary: don’t flex-test it or assume the pole has regained its original strength.\n\nFor the tube, mark the hole and follow your pre-glued kit’s instructions. Lightly abrade the surrounding area, remove all the dust, and ensure the surface is dry. Without touching the adhesive, center the patch over the hole and press firmly as directed. Don’t inflate the loose tube to test it.\n\n```text\nPole, side view              Tube patch, face view\n------+------  break         .-------------.\n[===========]  sleeve        |             |\n      ^ midpoint             |      o      |  o = hole\n                             |             |\n                             '-------------'\n```\n\nThe pole break and sleeve midpoint share the same position; the tube hole sits inside the patch center, not near an edge. Arrange proper pole service afterward, and treat the tube patch as a trailside repair."
+      },
+      {
+        "role": "user",
+        "content": "That sleeve turns out to be split lengthwise. Can I use the straight stake instead? The tube hole is still where I said."
+      }
+    ],
+    "teacher_answer": "Yes—only the pole repair changes. Keep it unloaded and aligned, then lay the straight stake alongside the pole with the stake’s midpoint over the same break. Tape both ends of the stake to the pole so it cannot slide. The break must remain inside that supported span. Don’t force sharp or badly deformed pieces, flex-test the joint, or treat this as a complete repair; arrange proper pole service afterward.\n\n```text\nExternal stake splint (schematic, not to scale)\nPole:  ------+------   + = break\nStake: =============   straight stake alongside\n             ^ both midpoints\n```\n\nYour tube situation has not changed. Still follow the pre-glued kit: keep the marked hole at the patch center, use a dry, dust-free abraded surface, avoid touching the adhesive, and press as directed. The stake replaces only the split sleeve; it does not alter the tube repair."
+  },
+  {
+    "row": 210,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft. The creek water looks completely clear, and I have a heat-safe lidded pot, a working stove with enough fuel, a bandana, and one bottle I used to collect the creek water. My plan is: boil for 1 minute → filter through the bandana → rinse the bottle with the boiled water and refill it. Is that right?"
+      }
+    ],
+    "teacher_answer": "No—change both the boiling time and the order. At 7,200 ft, maintain a rolling boil for 3 minutes. Clear water can still contain microbes, and your final two steps could recontaminate it.\n\n1. Since the water is clear, pour it directly into the pot; cloth filtration is unnecessary unless sediment is present.\n2. Bring it to a rolling boil, then start timing. Keep it boiling for a full 3 minutes because you are above 6,500 ft.\n3. Remove it from the heat and let it cool covered. Do not pour it through the bandana after boiling.\n4. Store it in a sanitized, covered container. Rinsing the raw-water collection bottle does not establish that it is sanitized. Use a properly sanitized container, or keep the cooled water covered in the pot meanwhile.\n\n```text\nclear, microbially suspect water\n              |\n              v\n rolling boil: 3 min at 7,200 ft\n              |\n              v\n covered cooling -> sanitized covered storage\n```\n\nCloth filtration removes particles before boiling; it is not a final purification step."
+  },
+  {
+    "row": 212,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve got a flat front tire in a dry, level supermarket lot, parked in a quiet corner well away from traffic. The compact spare is sound, and I have the car’s jack, wrench, chocks, and owner’s manual. I’ve put the automatic in Park, set the parking brake, and chocked the diagonally opposite rear wheel. My plan is to loosen the four lug nuts slightly while the tire is on the ground, jack only at the manual’s specified point, fit the spare, hand-start all nuts, and snug them in the order 1→3→2→4. I numbered the nuts clockwise as 1, 2, 3, 4. Then I’ll lower the car following the manual, torque the nuts to its specification, and check the spare’s specified pressure. Is that sequence right?"
+      }
+    ],
+    "teacher_answer": "Yes—your plan is sound, and 1→3→2→4 is the correct diagonal sequence for the four-lug numbering you described. Your location is suitable provided the surface stays firm, stable, and clear of traffic.\n\nKeep these points in the procedure:\n\n1. Only crack the lug nuts loose before lifting; do not remove them while the wheel bears the car’s weight.\n2. Keep everyone clear of the car, and never put any part of your body beneath it while it is supported by the jack.\n3. Hand-start every nut to avoid cross-threading, then snug them in your stated diagonal order.\n4. Lower the car exactly as the manual directs and apply its specified final torque procedure. Use the manual’s torque value—do not guess or bounce on the wrench.\n5. Check the spare’s pressure before driving, using its specified pressure rather than copying a number from another tire. Follow the compact spare’s marked speed and distance limits.\n\nThe spare is a temporary workaround, so arrange proper tire service promptly. If the jack begins sinking, the car shifts, or conditions become icy or unstable, stop rather than improvising."
+  },
+  {
+    "row": 215,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm in a firm, level supermarket car park, well clear of moving traffic, with a flat rear tyre. The car is secured, and I have the manual, a compatible jack and wheel wrench, plus a sound temporary spare. I numbered the five wheel nuts clockwise 1-5. My plan is to tighten 1-2-3-4-5, then stand on the wrench and inflate the spare to whatever the other tyres show. Please give a simple ASCII sketch of the right pattern."
+      }
+    ],
+    "teacher_answer": "Your site and equipment sound suitable, but change that plan: use a diagonal sequence, never body-weight force, and use the manual or vehicle placard, not another tyre, for torque and pressure.\n\n1. With the car secured against rolling, loosen each fastener slightly while the wheel remains on the ground.\n2. Jack only at the manual's specified point. Never put any part of your body under a car supported only by a jack.\n3. Fit the spare and start every fastener by hand. Snug them in stages using the pattern below, then lower the car and finish according to the manual's lowering and specified-torque procedure.\n4. Set the spare to its specified pressure and obey its marked temporary-spare speed and distance limits. Arrange proper tyre service promptly.\n\n```text\nFive-lug pattern, viewed facing the wheel:\n\n              1\n              o\n        5 o       o 2\n\n          4 o   o 3\n\nSnug in stages: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nStanding or bouncing on the wrench can damage fasteners and prevents controlled tightening. If the ground becomes unstable, the jack sinks, or the tools do not fit correctly, stop and obtain assistance rather than improvising."
+  },
+  {
+    "row": 217,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm cooking outside on my camp stove. I have one lidded pot, a cup measure and spoon, no bowl, enough safe water, instant couscous whose packet says 1 cup couscous plus 1 cup just-boiled water off heat, covered for 5 minutes, canned chickpeas, raw carrot coins, cooked potato chunks, and zucchini. My plan is to boil the couscous like pearl couscous, put all the vegetables in together, and add a full extra cup at the end even if vegetable-cooking liquid remains. Please correct my plan and draw a simple ASCII flow diagram for the one pot."
+      }
+    ],
+    "teacher_answer": "Don't boil this instant couscous like pearl couscous; use its stated off-heat method. Pearl couscous is a different product and follows its own package directions. Your vegetables also need different treatment: raw carrot must cook until tender, zucchini cooks faster, cooked potato only needs heating, and canned chickpeas are already cooked.\n\n1. Drain and rinse the chickpeas. In the pot, cook the carrot in a little water until nearly tender.\n2. Add the zucchini and continue until both are tender. Add the potato and chickpeas near the end to heat through.\n3. With no second vessel, carefully drain the cooking liquid while keeping the food in the pot. Add exactly 1 cup fresh safe water. If you retain cooking liquid instead, it counts toward that 1-cup total; do not add another full cup.\n4. Bring the measured liquid just to a boil, turn off the heat, stir in the couscous, cover for 5 minutes, then fluff. Do not simmer it.\n\nArrows show the order in the same pot:\n\n```text\nraw carrot --> cook until nearly tender\n                     |\n                     v\n       add zucchini --> cook until tender\n                     |\n       cooked potato + chickpeas --> heat through\n                     |\n          drain liquid (or count it in total)\n                     |\n       1 cup total liquid --> JUST BOIL --> HEAT OFF\n                     |\n       instant couscous --> cover 5 min --> fluff\n```"
+  },
+  {
+    "row": 220,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established campsite with a metal fire ring, and the camp host confirmed fires are allowed today. I have a lighter, several sheets of newspaper, dry thin twigs, some thicker sticks, split firewood, and a bucket I can fill at the tap. How do I build a small cone fire without smothering it?"
+      }
+    ],
+    "teacher_answer": "Build it with loose tinder at the bottom and thin kindling leaning together above it; fill the water bucket before lighting anything.\n\n1. Fill the bucket and keep it beside the ring. Use the existing ring and keep the fire small.\n2. Loosely crumple the newspaper in the center. Do not pack it into a solid wad.\n3. Lean thin twigs together over the newspaper, forming an upright cone. Leave air gaps and an opening through which you can reach the tinder.\n4. Light the exposed newspaper low down. Heat and flame rise into the kindling; the tinder does not belong on top.\n5. Once the thin twigs catch, add slightly thicker sticks one at a time. Add split firewood only after the smaller fuel is burning steadily, while preserving air spaces.\n\n```\n              ↑ heat and flame rise\n             /  \\\n            / /\\ \\     thin kindling leaning together\n           / /  \\ \\\n          / ~~~~~ \\    loose newspaper tinder, low underneath\n_________/_________\\____ fire-ring base\n```\n\nStay with the fire continuously—do not leave it to fetch water. To extinguish it, pour water over all the embers, stir with a stick, and add more water. Repeat until everything is cold, with no steam or hissing; never touch hot ash to test it or bury the coals."
+  },
+  {
+    "row": 223,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft. The creek water looks completely clear, so can I just heat it briefly instead of fully boiling it? I have a steel pot with a lid, enough stove fuel for a sustained boil, a clean bandana, a raw-water bottle, and a sanitized bottle that has stayed capped. Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher_answer": "No. Clear water can still contain pathogens, and briefly heating it is not reliable treatment. Assuming the concern is microbes rather than fuel or toxic chemicals:\n\n1. Fill the pot without stirring up creek-bed sediment. Because the water is clear, you do not need the bandana. If it becomes cloudy, settle it and take the clearer portion, or strain it through the clean bandana before boiling.\n2. Using the stove outdoors, bring the water to a rolling boil. Boil it for 3 full minutes because you are above 6,500 ft; start timing when the rolling boil begins. At or below 6,500 ft, the time is 1 minute.\n3. Remove the pot from the heat and let the water cool with the lid on. Do not strain it through the bandana afterward or dip the raw-water bottle into it; either could recontaminate it.\n4. Transfer it to the sanitized bottle without touching the bottle's interior or the inside of its cap, then close it. Keep the raw-water bottle separate; rinsing that bottle does not sanitize it.\n\n```\nclear creek water\n       |\n       v\nrolling boil: 3 minutes at 7,200 ft\n       |\n       v\ncool with pot lid on\n       |\n       v\nsanitized bottle, capped\n```\n\nIf fuel or toxic-chemical contamination is possible, choose another safe source; boiling will not make that water safe."
+  },
+  {
+    "row": 226,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Fires are currently allowed in the designated outdoor ring at my campsite. I have a lighter, loose dry tinder, pencil-thin kindling, wrist-thick sticks, and plenty of water. My plan is to balance the tinder at the top of the cone, light it, and let the flames travel downward. I'll put the wrist-thick sticks in first so the fire lasts. Please correct my plan and draw a simple ASCII sketch."
+      }
+    ],
+    "teacher_answer": "Put the tinder low inside the cone, under thin kindling. Do not rely on flames traveling downward: lighting the low tinder lets heat and flame rise into the kindling. Also, wrist-thick sticks are too large for the initial layout; add them only after smaller fuel catches.\n\n```\n            /\\\n           /  \\       thin kindling leaning together\n          / /\\ \\\n         / /  \\ \\     leave air gaps\n        /  ttt   \\    ttt = loose tinder, low inside\n_______/__________\\________ ground\n           ^\n        light here\n```\n\n1. Have your extinguishing water at the ring before lighting, then place the loose tinder on the base.\n2. Lean pencil-thin kindling together above and around it, leaving gaps for air rather than packing it solid.\n3. Light the tinder with your lighter. Once the thin kindling is catching, add slightly larger sticks gradually. Add wrist-thick wood only after the smaller fuel is burning well, without smothering the flames.\n4. Stay with the fire continuously; do not leave it unattended to collect water or supplies.\n5. To extinguish, drown it with water, stir the remains, add more water, and repeat until everything is cold. Check for remaining heat without touching hot ash."
+  },
+  {
+    "row": 229,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power failed at 1:00 and it's now 4:00. My kitchen refrigerator has stayed shut, its freezer is full, and a separate chest freezer is about half full; both freezers are unopened. My neighbor still has power and has offered space in their already-running refrigerator. What should I move, and how long do I have?"
+      }
+    ],
+    "teacher_answer": "Move the perishable refrigerator food to your neighbor’s already-running refrigerator promptly, provided it can hold the food at 40°F/4°C or colder. Leave both freezers closed.\n\nYour times run from 1:00, the actual outage start—not from 4:00:\n\n1. The closed, initially cold, unpowered refrigerator has about a four-hour cold-holding window, so roughly until 5:00 under those assumptions. Prioritize meat, dairy, leftovers, and other vulnerable perishables. Without alternative cooling, discard vulnerable refrigerated food after that window; do not taste-test it.\n2. The closed full freezer has about 48 hours of cold holding.\n3. The closed half-full chest freezer has about 24 hours. Avoid opening either door to “check.”\n\nOnce food is in the neighbor’s working refrigerator and kept at or below 40°F/4°C, it has continuing alternative refrigeration; your four-hour unpowered-refrigerator countdown does not follow it there. Keep transfers brief and avoid overloading that refrigerator.\n\nFor frozen food later, ice crystals or a measured temperature of 40°F/4°C or below can support refreezing, although quality may decline. These time windows help planning; smell, touch, or recooling cannot prove that food with a questionable history is safe."
+  },
+  {
+    "row": 231,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a designated campsite where fires are currently allowed, I have a lighter, dry grass, pencil-thin twigs, and a few wrist-thick branches, plus a bucket of water. My plan is to put the dry grass on top of an upside-down cone of big branches so the flames burn downward. Can you sketch a better layout?"
+      }
+    ],
+    "teacher_answer": "Your fuel order needs reversing: dry grass is tinder and belongs low inside the cone. Flames rise; they will not reliably travel downward from tinder placed on top. Since your designated outdoor site currently allows fires, use this layout:\n\n```text\nSide view - upright starting cone (not to scale)\n\n             /\\\n            /  \\      thin kindling leans together\n           / /\\ \\\n          / /  \\ \\\n         / / ** \\ \\   ** = loose dry grass, LOW inside\n________/_/_**___\\_\\________ ground\n             ^\n        ignite tinder here\n```\n\n1. Place the loose grass on the ground in the fire area. Lean the thinnest twigs above and around it, leaving air gaps and an opening for your lighter.\n2. Light the grass at the base. Let the thin kindling catch before adding slightly larger sticks; add the wrist-thick branches only after the smaller fuel is burning. Do not pack the cone solid.\n3. Keep the fire small and supervised continuously. Have adequate extinguishing water at hand before lighting, and never leave it unattended to collect more.\n4. To finish, drown the fire, stir the remains, add more water, and repeat until everything is cold. Check for remaining heat without touching hot ash. Buried or merely smoking coals do not prove the fire is out."
+  },
+  {
+    "row": 234,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a 3 m x 3 m tarp with corner loops, a 6 m ridgeline cord, four guy cords, stakes, a groundsheet and a foam sleeping pad. Two sound trees are about 4 m apart, and I've checked that the cord can wrap both trunks and tie off securely. My rain plan is: center the tarp over the ridgeline, guy and stake the corners so both panels are taut and drain, and keep the groundsheet inside the roof footprint with any excess folded underneath. Pad on the sheet, sleeping bag on the pad, everything set back from the eaves. Is this sound? Please confirm with a simple ASCII sketch."
+      }
+    ],
+    "teacher_answer": "Yes, your plan is sound. The trees anchor the cord, and the cord supports the tarp ridge. Because the tarp is centered, its 3 m ridge need not reach either trunk.\n\n1. On permitted, reasonably level ground outside drainage channels, check for unstable overhead branches and clear sharp debris from the sleeping area.\n2. Tension the ridgeline, drape the tarp, then attach the guy cords to the corner loops and stake them outward. Adjust until both panels are taut and slope toward the eaves, without sag pockets that could collect rain.\n3. Keep the sleep system inside the roof's drip area and back from the eaves. Fold exposed groundsheet excess underneath so it cannot catch runoff and channel it beneath you.\n\nYour bottom-to-top order is correct: ground -> groundsheet -> foam pad -> sleeping bag and sleeper. The sheet provides a moisture barrier; the foam pad also provides ground insulation, though effectiveness varies.\n\n```text\nEND VIEW (not to scale; ridge cord runs between the trees)\n                       o  ridgeline\n                      / \\\n                     /   \\\n                    /     \\\n                   /       \\\n                  / sleeper \\\n                 / +-------+ \\\n                /  |  bag  |  \\\n           eave *  |  pad  |  * eave\n               / \\ | sheet | / \\\n              /   \\|_______|/   \\\n       stake *=====+=======+=====* stake\n                      ground\n```\n\nThis arrangement sheds rain, but wind-driven rain or severe weather can still exceed its protection."
+  },
+  {
+    "row": 237,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a 3 m x 3 m tarp, 6 m of cord, four guy lines with stakes, one groundsheet, and one foam sleeping pad—no second tarp or extra pad. Two healthy trees are 4 m apart. My plan is to tie the cord between them as a ridgeline, center the tarp over it so the tarp does not have to reach the trees, and stake out all four lower corners. Under the roof, I'll lay the groundsheet, fold any exposed excess underneath, put the foam pad on top, and sleep on the pad. Is this sound? Please give a simple ASCII sketch of the supports, rain runoff, and bed layers."
+      }
+    ],
+    "teacher_answer": "Yes—assuming the 6 m cord can be secured around both actual trunks, your layout is sound. The cord is the ridge support; the tarp need not reach either tree. Keep both panels taut and sloping, and guy all four lower corners to your stakes. Choose a ridge height and stake positions that keep you, the pad, and the entire groundsheet inside the eaves' drip lines. That provides the rain coverage; folding exposed sheet edges underneath prevents them from catching runoff.\n\n```text\nSide view: supports (not to scale)\ntree |--cord--[centered 3 m tarp ridge]--cord--| tree\n\nEnd view: two of the four corner guys\n\n                    o  <- cord ridge\n                   / \\\n                  /   \\\n                 /     \\\n                /       \\\n               /  you    \\\n              /  =====    \\  <- foam pad\n             /             \\\n            /v             v\\\n     ------*-|---sheet-----|-*------- ground\n       * = stakes; v = rain runoff at the eaves\n\nBed, bottom to top:\nground -> groundsheet -> foam pad -> you\n```\n\nThe groundsheet is the moisture barrier. The foam pad also provides ground insulation, though its warmth varies; this layout does not require a second tarp or pad. Use a permitted, reasonably level site outside depressions and drainage channels, remove sharp debris, and check for unstable trunks or dead overhead branches."
+  },
+  {
+    "row": 240,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a 3 m square tarp, 8 m of cord, four stakes, a foam pad and a sleeping bag, but no groundsheet. Two sound trees are 5 m apart. My plan is to tie opposite tarp corners directly to the trees and pull harder to make up the length difference, leaving the cord unused. I also thought the foam pad was pointless without a groundsheet, so I'd leave it outside as a doormat. Please correct my sketch with a simple ASCII drawing.\n\n```\ntree o====3 m tarp====o tree\n          [sleeping bag]\n       [foam pad in the rain]\n```"
+      }
+    ],
+    "teacher_answer": "No—pulling harder is not the fix. The cord, not the tarp fabric, should span the tree gap; a tarp can be shorter than its ridgeline.\n\n1. Tie the 8 m cord between the trees, using the surplus for the tree attachments. Drape the tarp over the middle with its 3 m length along the ridge; it need not reach either trunk.\n2. Stake the four lower corners, two per side. Make both panels taut and sloping, with no sagging pockets. Dry-fit the ridge height rather than using a universal number, and keep your bag and pad completely inside the roof's drip edges.\n3. Clear sharp debris, then put the pad under you inside the covered area. It still provides ground insulation without a groundsheet; do not leave it exposed as a doormat. However, your listed kit lacks a dedicated ground-moisture barrier, so do not assume the bag will stay dry on wet soil. If you add a sheet later, the order is ground, sheet with exposed edges folded under and kept inside the roof, pad, then sleeper.\n\n```\nSIDE VIEW (not to scale)\ntree o--o=================o--o tree\n        <--- 3 m tarp --->\n     8 m cord continues to the tree ties\n\nEND VIEW\n                o  cord ridge\n               / \\\n              /   \\\n             /     \\\n            / [you] \\\n           /[foam pad]\\\n    ______o_____________o______ ground\n          ^             ^\n       stake pair    stake pair\n```"
+  },
+  {
+    "row": 243,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power failed at 6:20 this morning and it's now 10:20. The fridge, full chest freezer, and half-full upright freezer were cold and have stayed shut. My note says: fridge 48 hours, full freezer 24 hours, half-full freezer 4 hours. I planned to wait until those deadlines, then move everything to my neighbor's powered cooler, which has been running all night and reads 38°F. Does that plan work?"
+      }
+    ],
+    "teacher_answer": "No—the time windows are attached to the wrong appliances, and waiting to use working cold storage would needlessly warm the fridge food.\n\nFor closed, initially cold, unpowered appliances with no alternative cooling:\n- Refrigerator: about **4 hours**.\n- Full freezer: about **48 hours**.\n- Half-full freezer: about **24 hours**.\n\nCount from the actual outage start. From 6:20 to 10:20 is four hours, so your fridge is at its approximate limit now. Both freezers remain within their approximate closed-door windows; keep them shut rather than opening them to inspect.\n\nFor fridge food, use the neighbor's cooler promptly rather than waiting, provided it is genuinely powered and maintaining **40°F/4°C or below**. Its thermometer reading is more useful than the temperature setting alone, and avoid overloading it. Food held continuously at that temperature is actively refrigerated, with no unpowered-appliance countdown while safe cooling continues. If vulnerable refrigerated food has already gone more than about four hours without safe cooling, discard it. Moving, smelling, touching, or recooling food cannot prove that earlier warming was safe."
+  },
+  {
+    "row": 245,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a stove, safe water, canned chickpeas, a raw carrot, zucchini, and instant couscous. The packet says equal volumes of couscous and just-boiled water, off heat, covered for 5 minutes. I have no bowl. What order works, and can you give me a simple ASCII flow sketch?"
+      }
+    ],
+    "teacher_answer": "Cook everything in the pot and use the vegetable-cooking liquid as part of the couscous water—no holding bowl needed.\n\n1. Cut the carrot into small pieces and the zucchini into larger pieces.\n2. Measure the packet’s full water amount into the pot. Add the carrot, cover, and simmer until nearly tender.\n3. Add zucchini and cook until both vegetables are tender. If water boiled away, replace the loss with safe water so the total remaining liquid matches the packet amount. Do not add another full measure: residual liquid counts toward hydration.\n4. Drain the chickpeas—they are already cooked—then add them and heat through.\n5. Bring the liquid just back to a boil. Turn off the heat, stir in the instant couscous, cover for the packet’s 5 minutes, then fluff. Do not keep simmering it.\n\n```\nwater + raw carrot\n        |\n        v\n simmer until nearly tender\n        |\n        v\n add zucchini -> cook until tender\n        |\n        v\n add chickpeas -> heat through -> liquid just boiling\n                                      |\n                                   HEAT OFF\n                                      |\n                                      v\n                    add couscous -> cover 5 min -> fluff\n```\n\nPearl couscous is different; if that is what you actually have, follow its package method instead."
+  },
+  {
+    "row": 247,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have an outdoor stove, one pot with a lid, and no bowl. My ingredients are instant couscous whose packet says equal volumes of couscous and just-boiled water, off heat, covered for 5 minutes; canned chickpeas; a raw diced carrot; a precooked diced potato; and sliced zucchini. My plan is to simmer the couscous for 10 minutes like pearl couscous, put the carrot and potato in together, add the zucchini at the start, and then pour in the packet’s full water amount without counting the vegetable-cooking water left in the pot. Will that work?"
+      }
+    ],
+    "teacher_answer": "Not as written: your packet is for instant couscous, so don’t simmer it like pearl couscous, and the vegetables need different treatment.\n\nWith one pot and no bowl, leave the vegetables in the pot:\n\n1. Cook the raw carrot in safe water until nearly tender. Add the zucchini later because it softens faster.\n2. Add the precooked potato and drained, rinsed chickpeas near the end. The potato only needs heating through, and canned chickpeas are already cooked.\n3. Account for the liquid before adding couscous. Any cooking water left in the pot counts toward the packet’s total liquid. Either keep it and add only the shortfall, or carefully drain it with the lid, using heat protection, and start with measured fresh water. If you cannot determine the shortfall, draining is less guesswork; don’t add a full extra measure on top.\n4. Bring the intended liquid to a boil, remove the pot from the heat, stir in the couscous, cover for the packet’s five minutes, then fluff. Don’t continue simmering.\n\nPearl couscous is a different product and would need its own package method."
+  },
+  {
+    "row": 250,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm setting up at a permitted campsite before rain. I have an 8 ft x 10 ft tarp with corner and edge loops, six stakes, a 9 ft x 11 ft plastic groundsheet, and a foam sleeping pad—but no cord. Two healthy trees are 12 ft apart. Can I drape the tarp between the trees and stake it out? I was going to put the foam pad under the groundsheet for insulation. Please give me a simple ASCII sketch."
+      }
+    ],
+    "teacher_answer": "Not with the listed gear: two trees by themselves are not an attachment system, and the tarp cannot be assumed to span the gap. You need sound cordage for a ridgeline or another real, supported shelter structure. Do you have any cordage or a purpose-made supported pole system? I cannot draw a workable ridgeline until that is resolved.\n\nYou can still prepare the site and bed. Use level ground outside depressions or flood channels, check for unstable trees and dead overhead limbs, and clear sharp debris. Your foam pad is not merely for comfort: it provides ground insulation, with effectiveness varying by pad. Put it above the moisture barrier, not below it.\n\nBecause your sheet is larger than the tarp, do not leave it spread out. Once the roof is pitched, fold all exposed sheet edges underneath and keep them inside the roof's drip coverage; otherwise they can collect rain and channel it under you.\n\n```\nbottom -> top\nground -> plastic groundsheet -> foam sleeping pad -> sleeper\n             excess folded under\n```"
+  },
+  {
+    "row": 252,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m parked on firm, level ground in a wide turnout, well away from traffic, with my hazard lights on. I’ve secured the car against rolling as the manual directs and have a compatible jack, wheel wrench, and usable spare. For my five-lug wheel, I numbered the fasteners clockwise 1 through 5 and plan to tighten them 1→3→5→2→4. I’ll loosen them slightly before lifting, jack only at the manual’s specified point, hand-start every fastener after fitting the spare, then follow the manual’s lowering and torque procedure. Is that sequence right?"
+      }
+    ],
+    "teacher_answer": "Yes—your plan is sound, and **1→3→5→2→4** is the correct diagonal sequence for five fasteners numbered clockwise 1 through 5. No change is needed.\n\nKeep these details in the procedure:\n\n1. Loosen each fastener slightly while the wheel is still on the ground, but do not remove it yet. The car’s weight helps keep the wheel from turning.\n2. Raise the car only as needed to fit the spare. Never put any part of your body beneath a car supported only by a jack.\n3. Hand-start all five fasteners so none is cross-threaded. Use your sequence for the manual’s snugging and final-tightening steps.\n4. Use the manual’s exact torque specification. Do not guess, jump on the wrench, or add an improvised lever for extra force.\n5. Check spare pressure against the vehicle’s specified value and obey any speed or distance limits marked on a temporary spare. Arrange proper tire service afterward.\n\nIf the jack sinks or leans, the car shifts, or the ground or traffic conditions become unsafe, stop rather than continuing."
+  },
+  {
+    "row": 255,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm bikepacking and my stove is out of fuel. I have two tortillas, a sealed ready-to-eat tuna pouch, peanut butter, raisins, one litre of bottled water, and a waste bag—no bowl. Nearby are a flat clearing in a dry streambed, a level established tent pad, and a sheltered spot under a leaning dead tree. Which should I use, and how can I make dinner? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher_answer": "Use the level established pad if camping is permitted there and your inspection finds sound trees overhead and no depression or drainage channel crossing it. It is the best of the three based on your description, not a guarantee of safety. Reject the dry streambed because dry ground can still be a flood channel. Reject the leaning dead tree because it or its limbs could fall.\n\n1. At the pad, check overhead again, then remove small sharp stones and sticks from the sleeping area before pitching.\n2. Assuming these foods suit you, put the tuna in tortilla 1, fold and roll it, and eat it now. Do not save opened tuna without refrigeration.\n3. Spread peanut butter on tortilla 2, add raisins, and roll it. Neither wrap needs cooking, added water, or a bowl.\n4. Keep your litre available for drinking rather than washing packaging. Catch crumbs, seal the pouch and scraps in the waste bag, and follow local wildlife food- and waste-storage rules.\n\n```text\nstreambed or dead tree --> reject\nlevel established pad --> check permission, overhead, drainage\n                               |\n                               v\n                    clear debris; pitch sleep area\n                               |\n                               v\n             two wraps --> eat --> bag scraps and pouch\n```\n\nThat litre is your entire stated supply, so do not assume it also covers tomorrow; plan around a reliable safe water source."
+  },
+  {
+    "row": 258,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft with two bottles of stream water: one looks clear and the other turned cloudy after heavy rain. I have a clean cloth, a heat-safe steel pot with a lid, and a stove, but its fuel canister is empty. If I can borrow a little fuel, can I boil the clear bottle for 30 seconds and just strain the cloudy bottle through the cloth? What's the correct process?"
+      }
+    ],
+    "teacher_answer": "Neither shortcut disinfects the water. Because you are above 6,500 ft, microbially suspect water needs a rolling boil maintained for 3 minutes. At or below 6,500 ft the timing is 1 minute, but that shorter time does not apply at your camp. Clear appearance also does not prove water is safe.\n\nWith an empty canister, you cannot currently boil either batch. Seek a known-safe source or an actual treatment method whose instructions you have and can follow; do not shorten the boil to match whatever fuel becomes available.\n\nIf you obtain enough fuel for the complete treatment:\n\n1. Let the cloudy water settle, or strain it through the clean cloth, and take the clearer portion. This only removes sediment; it does not disinfect.\n2. Boil the clarified water and the originally clear water in separate batches if necessary. Bring each to a rolling boil and maintain it for 3 minutes.\n3. Remove the pot from heat and let the water cool covered, protected from splashes and contact with untreated water.\n4. Store it covered in a clean, sanitized container.\n\nDo not filter the boiled water back through the raw-water cloth. Also, merely rinsing either raw-water bottle does not sanitize it, so do not return treated water to it on that basis."
+  },
+  {
+    "row": 261,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camping in a permitted site with two sound trees 5 m apart. I have a 3 m square tarp with two ridge loops and four corner loops, six short tie-out cords, one 8 m cord, four stakes, a groundsheet, and a foam sleeping pad. My plan is to stretch the tarp itself straight between the trees, put the foam pad on the ground, lay the groundsheet over the pad, and leave the sheet sticking out beyond the tarp so rain runs away. I have no pole or second tarp. What's wrong, and can you draw a simple ASCII correction?"
+      }
+    ],
+    "teacher_answer": "Use the trees to anchor the 8 m cord, and let that cord support the tarp; the 3 m tarp does not have to bridge the 5 m gap itself. Reverse the bedding order too: groundsheet on the ground, foam pad above it, then you. The sheet blocks ground moisture; the foam pad provides ground insulation.\n\n1. On level ground outside any drainage channel, tie the cord between the trees.\n2. Use two short tie-outs to fasten the tarp's two ridge loops to the cord. Drape the tarp over the ridgeline.\n3. With the other four tie-outs, stake all four corners. Tension both roof panels so they slope and shed water; keep you and the pad back from dripping eaves.\n4. Clear sharp debris, lay the groundsheet, and fold any excess underneath so none projects beyond the roof's rain coverage. Put the foam pad on top, then sleep on the pad.\n\n```text\ntop view (not to scale)\ntree o======+========+======o tree\n            tarp on cord\n\ncross-section (S = stake)\n               /\\\n              /  \\\n             /you \\\n            / pad  \\\n       S---/________\\---S\n   -------- ground --------\n```\n\nThe horizontal line under the pad is the groundsheet; its edges must be tucked under, not left out to collect rain. No pole or second tarp is needed for this arrangement."
+  },
+  {
+    "row": 264,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established campsite where the host confirmed campfires are allowed today. I have a metal fire ring, a lighter, dry pine needles, pencil-thin twigs, thumb-thick sticks, and a few split logs. There's a full bucket of water beside me, and I'll stay with the fire. Can you show me how to build a small cone fire? My last attempt just smouldered because I piled big sticks on top."
+      }
+    ],
+    "teacher_answer": "Your materials are suitable; the main correction is to start small at the bottom and add larger fuel only after the kindling catches.\n\n```\n        side view inside the fire ring\n                 /\\\n                /  \\     thin kindling leaning together\n               /    \\\n              /  ..  \\   .. = loose tinder at ground level\n             /________\\\n        ===================== ground\n```\n\n1. Clear loose needles and leaves from the immediate ring area. Keep the split logs aside for now.\n2. Place a loose bundle of dry pine needles at ground level in the centre. Do not compress it into a solid mat.\n3. Lean pencil-thin twigs together above and around the tinder, forming an upright cone. Leave gaps for air and an opening through which you can reach the tinder.\n4. Light the tinder low down. The flame will rise into the kindling. Once those twigs are burning, add slightly larger sticks one at a time without closing the air spaces. Add split logs only after the smaller fuel has established a fire.\n5. Supervise continuously and keep the water immediately available.\n6. To finish, pour on water, stir the wet remains with a stick, and add more water. Repeat until everything is cold, checking for remaining heat without touching the ashes. Never bury coals as proof of extinguishment or leave the fire unattended to fetch water."
+  },
+  {
+    "row": 266,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a permitted campsite with rain likely. I have two sound trees, a cord long enough to tie between them, a rectangular tarp with corner loops, four stakes, an intact groundsheet, and a closed-cell foam sleeping pad. Please show me a simple ASCII A-frame setup and the layer order underneath me. I don't have a second tarp or any poles."
+      }
+    ],
+    "teacher_answer": "Use the cord as the ridgeline; the trees support the cord, not the tarp's corners.\n\n1. Choose reasonably level ground outside depressions or drainage channels, check overhead for dead limbs, and clear sharp debris.\n2. Tie the cord taut between the trees. Set its height for your actual tarp: both panels must slope down to their stakes and still cover the whole sleeping area. The tarp need not reach the trees.\n3. Drape and center the tarp over the cord. Stake all four lower corners through their loops, pulling the panels taut so water runs off. Keep yourself and the pad back from the eaves; a roof ending over part of the sleeper is not full rain coverage.\n4. Inside the roof, lay the groundsheet on the ground and fold exposed excess underneath. Put the foam pad on it, then sleep on the pad.\n\n```\nRidge support: sound tree o====taut cord====o sound tree\n\nCross-section, not to scale:\n                   *\n                  / \\       * = tarp centered on cord\n                 /   \\\n                /  O  \\      O = sleeper\n               /  ===  \\     === = foam pad (insulation)\n              /  ----   \\    ---- = groundsheet (moisture barrier)\n      stake  /___________\\  stake\n                    ground\n```\n\nThe open ends can still admit wind-driven rain; this is not a stormproof shelter."
+  },
+  {
+    "row": 268,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I’ve got one lidded pot, a bowl, a measuring cup, and my stove outside. Food: instant couscous whose packet says 1 cup couscous to 1 cup just-boiled water, cover 5 minutes; a can of chickpeas; a raw carrot; a precooked potato; and half a zucchini. Can I make this in one pot? A friend told me to simmer the couscous like pearl couscous and throw all the vegetables in together."
+      }
+    ],
+    "teacher_answer": "You can use one pot, but don’t simmer that instant couscous or add all the vegetables together. Use the bowl to hold the vegetables while you measure the couscous liquid accurately.\n\n1. Cut the carrot into small pieces and simmer it in a little safe water until nearly tender. Add the zucchini later, since it softens faster.\n2. When both are nearly ready, add the precooked potato and the drained, rinsed chickpeas. Those are already cooked, so they only need heating through. Transfer the solids to the bowl, leaving the cooking liquid in the pot.\n3. The packet’s 1 cup water is the total hydration liquid. Pour the cooking liquid into the measuring cup and add safe water until you have 1 cup total, then return it to the pot. If there is already more than 1 cup, use only 1 cup rather than adding another full cup.\n4. Bring that measured liquid just to a boil. Take the pot off the heat, stir in 1 cup couscous, cover for the packet’s 5 minutes, then fluff with a fork.\n5. Mix in the vegetables and serve.\n\nPearl couscous is a different product; if you substitute it, follow its own package method. For your instant couscous, the off-heat covered soak and total-liquid measurement prevent undercooking or a soupy result."
+  },
+  {
+    "row": 271,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on a firm, level paved turnout, well clear of traffic. The parking brake is set, the automatic is in Park, and I've chocked the wheel diagonally opposite the flat. I have the manual, a compatible jack and tools, and a usable spare. My plan is to raise the car first, then loosen the five nuts, and tighten them clockwise 1-2-3-4-5. I'll bounce on the wrench to get them tight and inflate the spare to whatever pressure seems close. Is anything wrong?"
+      }
+    ],
+    "teacher_answer": "Yes—the site and securing steps are reasonable if the surface stays stable, but change the lifting, fastening, torque and inflation parts.\n\n1. Check the spare's pressure before starting; set it to the vehicle manual's specification and observe the spare's marked limits. Do not guess.\n2. With the flat wheel still on the ground, loosen each fastener slightly, but do not remove them.\n3. Lift at the manual's jacking point, only enough to remove the flat and fit the spare. Never put any part of your body under a car supported only by the jack.\n4. Fit the spare and start every fastener by hand. Snug them in stages using this five-lug diagonal order:\n\n```\nFive-lug wheel, schematic:\n\n            1\n        5       2\n           (o)\n        4       3\n\nOrder: 1 → 3 → 5 → 2 → 4\n```\n\n5. Lower the car following the manual, then tighten in that same pattern to the manual's torque specification with a suitable torque wrench. Do not bounce on a wrench or use body weight.\n6. Follow any compact-spare speed and distance restrictions, and arrange proper tire service; fitting a spare does not repair the damaged tire.\n\nStop if the car shifts, the jack sinks, or conditions cease to be firm and level."
+  },
+  {
+    "row": 274,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve got a flat front-left tyre in a firm, level, well-lit parking lot, parked away from moving traffic. The car has five lug nuts, and I have the owner’s manual, the correct jack, a wheel wrench and torque wrench, a compact spare, and a tyre-pressure gauge. What’s the safe order for changing the wheel and tightening the nuts?"
+      }
+    ],
+    "teacher_answer": "Your location and equipment sound suitable, provided the spare is undamaged, compatible and correctly inflated; check its markings and the manual rather than guessing pressure.\n\n1. Switch off, apply the parking brake, and secure the car against rolling as the manual directs. Keep passengers clear.\n2. With the flat wheel still on the ground, loosen each lug nut slightly—do not remove them yet.\n3. Place the jack only at the manual’s specified front-left jacking point. Raise the car just enough to fit the inflated spare. Never put any part of your body beneath a car supported only by a jack.\n4. Remove the nuts and wheel, fit the spare, then start every nut by hand to avoid cross-threading.\n5. Number the five nut positions clockwise 1–5. Snug them in stages using **1 → 3 → 5 → 2 → 4**. This alternating pattern helps the wheel seat evenly rather than tilt on the hub.\n6. Lower the car and follow the manual’s lowering and final-tightening procedure, using your torque wrench at the manual’s specified torque. Do not jump on the wrench or estimate torque.\n7. Recheck the spare’s pressure, obey its marked speed and distance limits, and arrange proper tyre service promptly.\n\nStop and seek assistance if the jack sinks, the car shifts, or a fastener cannot be turned safely."
+  },
+  {
+    "row": 276,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a 5,200-ft campground using clear but untreated water from a storage tank. I have a heat-safe pot, enough stove fuel, and a sanitized screw-top bottle. My plan is to bring the water to a rolling boil for 1 minute, cover it while it cools, and then fill the bottle. Since the water is clear, can I skip filtering? Please include a simple ASCII flow diagram."
+      },
+      {
+        "role": "assistant",
+        "content": "Yes—your plan is sound for microbial contamination, and no sediment-filtering step is needed if the water is genuinely clear. Clear water can still contain pathogens, so the boil is still necessary.\n\nAt 5,200 ft, you are below 6,500 ft, so time 1 minute from the start of a rolling boil. Above 6,500 ft, the time would be 3 minutes. Keep the pot covered while cooling, then fill the sanitized bottle and cap it. Let the water cool before filling an ordinary plastic bottle. Do not rinse the bottle with untreated water or strain the finished water through a used cloth.\n\n```\nclear source water (still microbe-suspect)\n                    |\n                    v\n         heat-safe pot + enough fuel\n                    |\n                    v\n    rolling boil for 1 minute at 5,200 ft\n                    |\n                    v\n               cool, covered\n                    |\n                    v\n       sanitized bottle -> cap -> protect\n```\n\nThis treatment addresses microbes, not suspected fuel or toxic chemical contamination; those require another safe source."
+      },
+      {
+        "role": "user",
+        "content": "For a later trip at 7,400 ft, the source may be cloudy. I would have a clean cloth and bottles, but no stove fuel or heat-safe pot. Could I just strain it twice? If someone lends me a pot and a little fuel, would 90 seconds be enough? Please update the ASCII sketch."
+      }
+    ],
+    "teacher_answer": "No. With neither fuel nor a heat-safe vessel, cloth and bottles cannot disinfect the water. Straining once or twice only removes some sediment. Use a known safe source or an appropriate treatment product according to its instructions rather than drinking water treated only by cloth.\n\nIf you borrow a heat-safe pot and enough fuel to reach and maintain the full boil, clarify the cloudy water first: let it settle if practical, then pass the clearer portion through the clean cloth into the pot. At 7,400 ft, which is above 6,500 ft, boil at a rolling boil for 3 minutes; 90 seconds is not enough.\n\n```\ncloudy water\n     |\n     v\nsettle if practical, then clean cloth\n     |\n     v\nborrowed heat-safe pot + stove + enough fuel\n     |\n     v\nrolling boil for 3 minutes at 7,400 ft\n     |\n     v\ncool covered -> sanitized bottle -> cap\n```\n\nDo not pass the cooled water through the cloth again; that can recontaminate it. A bottle merely rinsed with raw water is not sanitized."
+  },
+  {
+    "row": 279,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established campsite with a 3 m square tarp that has corner and mid-edge loops, a 9 m cord, six 2 m guy lines, eight stakes, a groundsheet and a closed-cell foam pad. Two sound trees are 4 m apart. Can you show a simple ASCII sketch of an A-frame for rain, including the sleeping layers?"
+      }
+    ],
+    "teacher_answer": "Yes. Tie the cord between the trees as a continuous ridgeline. The tarp need not reach either tree: center its 3 m ridge on the cord and drape it over. Attach the three loops on each side to stakes with the six guys. Adjust ridge height and stake positions together so both panels are taut, drain downward, and cover your entire sleeping area; extra headroom is not useful if it exposes the sides.\n\nChoose level ground outside hollows, check overhead limbs, and clear sharp debris. Keep the groundsheet inside the roof's ground coverage, folding exposed excess underneath. Bottom to top: ground, groundsheet, foam pad, then you and your sleeping bag. The foam pad provides ground insulation; it does not replace the sheet's rain-runoff protection.\n\n```\nSIDE VIEW: schematic, not to scale\ntree o====[=== 3 m tarp ridge ===]====o tree\n          continuous 9 m cord\n\nEND VIEW: one guy shown per side\n                 o  ridgeline\n                / \\\n               /   \\\n              /     \\  taut tarp\n             o       o  edges\n            /           \\  guys\n             [sleeping area]\n___________*_____________*_______________ ground\n```"
+  },
+  {
+    "row": 281,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My front-left tyre is flat. I'm on firm, level asphalt in a closed parking area, well away from traffic. The car is in Park with the parking brake set. I have the owner's manual, correct jack, lug wrench, torque wrench, chocks, a serviceable spare, and a pressure gauge/inflator. The wheel has five nuts. How do I change it, and can you include a simple ASCII sketch of the tightening order?"
+      }
+    ],
+    "teacher_answer": "Yes. Your firm, level, traffic-free site is suitable; stop if the car shifts or the jack sinks.\n\n1. Read the manual's jacking and spare-wheel instructions. Chock a wheel that will remain on the ground.\n2. With the flat wheel still on the ground, loosen each of its five nuts slightly. Do not remove them yet.\n3. Use only the manual's specified jacking point. Raise the car just enough for the wheel to clear, and keep every part of your body out from under it.\n4. Remove the nuts and wheel. Fit the spare and start every nut by hand to avoid cross-threading. Snug them in the sequence below.\n5. Lower the car following the manual, then tighten to its specified torque with your torque wrench. Never estimate torque by standing on a wrench.\n6. Before driving, set spare pressure to the manual or vehicle-placard specification and follow any speed or distance limits marked on the spare. Arrange proper tyre service.\n\nThe alternating pattern seats the wheel evenly against the hub.\n\n```text\nWheel face; o = hub\n\n            1\n        5       2\n          ( o )\n        4       3\n\nSnug, then final torque: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nRepeat that pattern for final torque."
+  },
+  {
+    "row": 284,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have two sound trees 4 m apart, a 3 m square tarp with eight perimeter loops, an 8 m cord, six short ties, four stakes, a groundsheet, foam pad, and sleeping bag. My plan is to skip the cord, tie one 3 m tarp edge directly between the trees, leave the groundsheet sticking out beyond the roof, and put the foam pad under the sheet so it insulates me. Will that keep me dry? Please give a simple ASCII sketch of the corrected setup."
+      }
+    ],
+    "teacher_answer": "Not as planned: the 3 m tarp edge cannot directly span the 4 m gap, and your ground layers are reversed. The foam pad does insulate; it belongs above the groundsheet.\n\n1. Tie the 8 m cord between the trees as a ridgeline, at a height leaving sleeping room and sloping panels. Center the tarp across it; the tarp need not reach the trunks.\n2. Use two short ties to fasten the loops at the ridge ends to the cord. Use the remaining four ties and four stakes to anchor the lower corners. Pull both panels taut so water drains. The two lower-edge midpoint loops need two additional sound anchors if you want them tensioned; leave them unstaked with your current inventory.\n3. On level ground outside drainage channels, stack ground -> groundsheet -> foam pad -> sleeping bag. Fold every exposed groundsheet edge under, inside the roof footprint.\n\n```text\nTOP VIEW (not to scale; O = tree)\nO----- ridgeline, 4 m between trees -----O\n        [===== 3 m tarp ridge =====]\n\nEND VIEW\n              o  tarp tied to ridgeline\n             / \\\n            /   \\  taut, sloping tarp\n           /     \\\n          *       *  lower corners tied to stakes\n          | bag   |\n          | pad   |\n          |_sheet_|  excess tucked under\n  ~~~~~~~~~ ground ~~~~~~~~~\n```\n\nThe panels shed rain, but the open ends can admit wind-driven rain. Keep bedding back from the openings; this is not a stormproof guarantee."
+  },
+  {
+    "row": 287,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm in a dry, firm, level farm lay-by, well clear of traffic, with a flat rear tyre. My car has five wheel nuts. I have the vehicle manual, the correct jack and wheel wrench, a torque wrench, chocks, a compatible serviceable compact spare and a pressure gauge. How should I change the wheel, and can you give me a simple ASCII sketch of the tightening order?"
+      }
+    ],
+    "teacher_answer": "Based on your description, your surface and equipment are suitable; stop if the car moves, the jack leans, or conditions change.\n\n1. Switch off and secure the car against rolling as the manual directs: parking brake, Park or in gear, and chocks on a wheel staying on the ground.\n2. With the flat wheel still on the ground, loosen each nut slightly; do not remove them yet.\n3. Place the jack only at the manual's jacking point for that corner. Raise the car just enough to fit the spare. Never put any part of your body beneath a car supported only by a jack.\n4. Remove the nuts and wheel, fit the spare, and hand-start every nut. Snug them in the order below.\n5. Lower the car following the manual, then torque the nuts in that same order to the manual's specification. Do not bounce on the wrench or use body weight.\n6. Before driving, check spare pressure against its placard/manual and observe its marked limits; arrange proper tyre service.\n\n```text\nFive-nut wheel, viewed face-on; numbers run clockwise:\n\n              1\n          5       2\n             ___\n            /   \\\n           |  o  |\n          4 \\___/ 3\n\nTighten: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nThe diagram is an order guide, not a torque specification."
+  },
+  {
+    "row": 290,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Solo bikepacking, with rain likely overnight. I have a 3 m x 3 m tarp with loops, 12 m of cord, four stakes, a 2 m x 1.5 m groundsheet, a foam sleeping pad, and my sleeping bag. There are two sound trees 4 m apart, but no trekking poles. How do I pitch real rain coverage, and does the foam pad go above or below the groundsheet? Please include a simple ASCII sketch."
+      }
+    ],
+    "teacher_answer": "Use the trees and cord to make an A-frame; you do not need poles. Assuming a permitted, level spot outside depressions and drainage channels, first check for unstable trees or dead branches overhead and clear sharp debris from the bed area.\n\n1. Tie the cord tightly between the trunks as the ridgeline. Center the tarp’s 3 m ridge within the 4 m gap, leaving about 0.5 m to each trunk. The cord spans the gap; the tarp need not reach the trees.\n2. Drape the tarp over the cord and stake all four corner loops. Adjust ridge height and stake positions together until both panels are taut and slope down to the eaves. Keep the entire bed inside that coverage; runoff must land beyond the groundsheet, not on it.\n3. Layer the bed from bottom to top: ground, groundsheet, foam pad, sleeping bag and you. The sheet blocks ground moisture; the foam pad also provides insulation, though its effectiveness varies. Fold any exposed sheet excess underneath itself within the roof coverage.\n\n```text\nTop view, ridgeline only (not to scale)\nO--0.5 m--[====== 3 m tarp ======]--0.5 m--O\n|<--------------- 4 m -------------->|\ntree                                tree\n\nEnd view\n               ridge\n                 /\\\n                /  \\\n               /    \\\n              /      \\\n             / you+bag \\\n            /  ======   \\   foam pad\n           /  --------   \\  groundsheet\n----------S----------------S---------- ground\n          ^                ^\n       corner stakes, two of four\n```\n\nThe open ends can still admit wind-driven rain, so do not treat this improvised shelter as stormproof."
+  },
+  {
+    "row": 292,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one lidded pot, a stove, a bottle with 2 cups of safe water, canned chickpeas, a raw carrot, and a zucchini. The instant couscous packet says 1 cup grain to 1 cup just-boiled water, off heat and covered for 5 minutes. I have no bowl. How can I make dinner in the pot? Please include a simple ASCII flow sketch."
+      },
+      {
+        "role": "assistant",
+        "content": "Cook the raw carrot first; the instant couscous's covered rest will not soften it. Keep everything in the same pot and use the stove outdoors.\n\n1. Drain and rinse the chickpeas, leaving them in their can. Slice the carrot thinly and cut the zucchini into pieces.\n2. Cook the carrot with enough measured water to prevent scorching, keeping the rest in the bottle. When it is nearly tender, add the zucchini. Add the already-cooked chickpeas near the end just to heat through.\n3. Return any unused measured water to the pot. All remaining vegetable-cooking liquid counts toward the packet's 1 cup total; add safe water or boil off excess as needed. Bring the liquid just to a boil, turn off the heat, stir in the couscous, cover for 5 minutes, then fluff.\n\n```\nRAW carrot + part of measured water\n               |\n               v\n      simmer until nearly tender\n               |\n               v\n zucchini -> tender; chickpeas -> hot\n               |\n               v\n liquid adjusted to 1 cup TOTAL -> just boil\n               |\n               v\n heat OFF -> INSTANT couscous -> cover 5 min -> fluff\n```"
+      },
+      {
+        "role": "user",
+        "content": "I checked again: it's pearl couscous, not instant. Its absorption directions say 1 cup grain to 1 1/4 cups water, simmer 10 minutes, with no draining. Also, the carrot is canned, not raw. Same pot and no bowl; please update the sketch."
+      }
+    ],
+    "teacher_answer": "Use the pearl-couscous directions instead; the instant 1-cup soak and 5-minute rest no longer apply. The canned carrot is already cooked, so it only needs heating.\n\n1. Put 1 cup pearl couscous and 1 1/4 cups safe water in the pot and begin the packet's 10-minute simmer.\n2. Add the raw zucchini early enough during that simmer for its pieces to become tender; smaller pieces will need less time.\n3. Near the end, add the drained canned carrot and rinsed chickpeas, then heat everything through. Serve directly from the pot.\n\n```\npearl couscous + 1 1/4 cups safe water\n                  |\n                  v\n        start packet's 10-minute simmer\n                  |\n                  v\n add RAW zucchini early enough to become tender\n                  |\n                  v\n canned carrot + chickpeas near end -> heat through\n                  |\n                  v\n              serve from pot\n```"
+  },
+  {
+    "row": 295,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power here failed at 6:00 and it is now 9:00. My refrigerator and full freezer have been closed and unpowered since then. I also found a half-full freezer at my aunt's place, but nobody knows when its outage began. My neighbor's refrigerator is still powered, measures 38 F, and has room for my milk and leftovers. I planned the sketch below and will smell-test everything later. Please correct it with a simple ASCII flow diagram.\n\nfridge 48 h | full freezer 4 h | half-full freezer 24 h from now\nneighbor's running fridge: 4 h maximum"
+      }
+    ],
+    "teacher_answer": "Your refrigerator and full-freezer windows are reversed, and an unknown outage cannot be restarted at 9:00. Three hours have elapsed at your home. Assuming the appliances were initially cold, doors stayed closed, and there was no alternative cooling:\n\n- Refrigerator: about 4 hours total, so roughly 1 hour remains in that window.\n- Full freezer: about 48 hours total, so roughly 45 hours remain.\n- Half-full freezer: about 24 hours total from its actual outage start. With an unknown start, do not certify its food by time or smell.\n\nMove the milk and leftovers promptly to the neighbor's already-powered 38 F refrigerator, keeping them cold during transfer. Continuous storage at 40 F/4 C or below is safe alternative cooling, not a four-hour countdown. Keep your full freezer shut. Freezer food that still has ice crystals or measures 40 F/4 C or below can support refreezing; smell, reheating, or recooling cannot prove previously warm food safe.\n\n```\nhome: 06:00 -> 09:00 = 3 h elapsed\n  closed fridge, unpowered: 4 h total -> about 1 h left\n  closed FULL freezer:     48 h total -> about 45 h left\n\naunt's HALF-FULL freezer: 24 h from ACTUAL outage start\n  start unknown -> safety history unknown; smell proves nothing\n\nmilk/leftovers -> powered fridge at 38 F (<=40 F/4 C)\n               -> continuous safe alternative cooling\n```"
+  },
+  {
+    "row": 298,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,200 ft and only have cloudy stream water. I have a heat-safe pot with a lid, a stove with enough fuel to sustain a boil, and a clean cloth. My cousin is at 4,800 ft with clear stream water, but his stove has no fuel and his only container is a plastic bottle. How should each of us handle drinking water, and why are the boil times different? Please include a simple ASCII flow diagram."
+      }
+    ],
+    "teacher_answer": "Assuming microbes are the concern, not fuel or toxic chemicals:\n\n**Your water at 7,200 ft:**\n1. Settle it and take the clearer portion, or filter it through the clean cloth. Do this **before** boiling; cloth alone does not disinfect.\n2. Bring the clarified water to a rolling boil in the pot, then boil for **3 full minutes**, starting the timer only when the rolling boil begins.\n3. Cool it covered and protected from dirty hands, utensils and splashes. Store extra water in a sanitized, covered container. Do not pass boiled water through that cloth afterward or rinse containers with raw water; both can recontaminate it.\n\n**Your cousin at 4,800 ft:** Clear water can still contain pathogens. With fuel and a heat-safe vessel, he would use a rolling boil for **1 full minute**. The rule is 1 minute at or below 6,500 ft and 3 minutes above it; the longer time compensates for lower boiling temperatures at altitude. But he has no fuel and only a plastic bottle, so he cannot boil it. He needs a known-safe source or suitable treatment used as directed, not a shortened boil or a plastic bottle over a flame.\n\nArrows show treatment order:\n```\nYOU: 7,200 ft, cloudy\nsettle/cloth -> rolling boil 3 min -> protected cooling\n                                   -> sanitized covered storage\n\nCOUSIN: 4,800 ft, clear but suspect\nwith fuel + heat-safe pot: rolling boil 1 min\nactual: no fuel + plastic only -> safe source or valid treatment\n```"
+  },
+  {
+    "row": 301,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an outdoor campsite with a metal fire ring, and the ranger confirmed fires are permitted today. I have a lighter, dry newspaper, loose dry pine needles, pencil-thin twigs, finger-thick sticks, two wrist-thick split logs, a full bucket of water, and a long stirring stick. I'll stay with the fire. Can you give me a simple ASCII sketch and explain how to build and put out a small cone fire? I keep putting the newspaper on top and wondering why the twigs don't catch."
+      }
+    ],
+    "teacher_answer": "Put the tinder at the bottom, not the top. Heat and flames rise, so tinder underneath can ignite the thin kindling above it; paper burning on top may simply flare and burn away.\n\n1. Keep the water within reach. Loosely combine a small amount of newspaper and pine needles at the center of the existing ring. Do not pack them solid.\n2. Lean pencil-thin twigs together above and around the tinder, making an upright cone. Leave a lighting opening and air gaps.\n3. Light the tinder low through the opening. Once the thin twigs catch, add finger-thick sticks gradually. Add a wrist-thick split log only after the smaller wood is burning well, and keep the fire small rather than smothering it with fuel.\n\n```\nSide view, upright cone (not to scale)\n          /\\\n         /  \\      thin kindling leaning together\n        /    \\\n       /  **  \\    ** = loose tinder, low at the base\n      /________\\\n  ================== ground inside existing ring\n         ^\n      light tinder; heat and flame rise\n```\n\nTo extinguish it, stop adding wood. Pour on water, stir the wet coals and ash with the stick, then add more water. Repeat until everything is cold, checking for remaining heat without touching the ash. Do not bury hot coals, and never leave the fire unattended, even to fetch more water."
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor fire ring, and the campground host confirmed fires are allowed today. I have a lighter, dry grass tinder, thin twigs, thicker sticks, two larger split logs, and a full bucket of water beside me. My plan is to put the big logs down first, build a twig cone over them, and place the tinder at the peak because I thought flames would travel downward. I'll stay with the fire. Is that right? Please give me a simple ASCII sketch of the correct layout."
+      }
+    ],
+    "teacher_answer": "No—the tinder belongs low, under the thin kindling, not at the peak. Flames and hot gases rise, so top-placed tinder will not reliably ignite fuel beneath it. Also, save the larger logs until the small fuel is burning well.\n\n```text\n             /\\\n            /  \\     thin, dry kindling leaning together\n           / /\\ \\\n          / /  \\ \\   leave air gaps and a lighting opening\n         /  ~~~~  \\  ~~~~ = loose tinder, LOW underneath\n        /__________\\\n   ====================  ground inside the fire ring\n```\n\n1. Place loose tinder on the base. Lean the thinnest twigs above and around it without packing them solid.\n2. Light the tinder through the opening and let the thin kindling catch.\n3. Add thicker sticks gradually, preserving air spaces. Add the larger split logs only after the smaller fuel is burning well; do not smother it.\n4. Stay with the fire continuously. Have enough water available for repeated extinguishing before lighting, and never leave the fire unattended to fetch more.\n5. To finish, stop adding fuel, drown the fire, stir the remains, and add more water. Repeat until everything is cold, checking for remaining heat without touching hot ashes. Do not consider buried coals extinguished."
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove is out of fuel, so for one night I’m planning peanut-butter tortillas, dried fruit, and a can of chickpeas I’ll drain and eat with a clean spoon. I have a can opener, bottled drinking water, no cooler, and no food allergies. For camp, I’ve chosen an established, level pad well away from a dry wash, checked for unstable trees and dead overhead branches, and cleared small sharp debris. I’ll tuck the groundsheet edges underneath and put my foam pads on top. Does this work without adding more gear?"
+      }
+    ],
+    "teacher_answer": "Yes—your plan works as written, and you don’t need extra cooking or sleep gear.\n\nFor dinner:\n1. Open the can when you’re ready to eat and drain the chickpeas. They’re already cooked; rinsing is optional, so don’t spend limited drinking water on it.\n2. Make the peanut-butter tortillas and use your clean spoon for the chickpeas. Reserve the bottled water for drinking rather than dishwashing.\n3. Without a cooler or another method keeping food at or below 40°F/4°C, treat the opened chickpeas as perishable. Finish them within 2 hours, or within 1 hour above 90°F/32°C; don’t save leftovers for morning. Follow storage labels on the other opened packages.\n\nYour campsite choices are also sound. Level ground outside the wash reduces pooling and runoff exposure, while your overhead check and debris clearing address falling limbs and punctures. Your layer order is correct: ground, groundsheet, foam pad, sleeper. The foam supplies ground insulation as well as cushioning. Keep exposed sheet edges folded under, as planned, so they cannot collect rain.\n\nFinally, contain crumbs and rubbish and follow the site’s wildlife food-storage rules. If the site requires a particular storage container or method, that local requirement is the one thing your gear list doesn’t settle."
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power failed here at 7:10 and it's now 10:00. My fridge, full freezer, and half-full freezer are all unpowered and have stayed closed. I also have a battery-powered cooler that was already running before the outage and is holding a measured 38°F. My plan is to move the perishable fridge food into that cooler now, otherwise keep the fridge shut, and allow about 48 hours for the full freezer and 24 for the half-full one. Is that right? My neighbour also found a fridge with no power, but nobody knows when its outage started; the food smells fine, so can we count four hours from discovery?"
+      }
+    ],
+    "teacher_answer": "Yes—your plan is sound, including the two freezer windows. The cooler matters because it was already operating and is measurably cold.\n\n- **Working cooler at 38°F:** this is alternative cooling at or below 40°F/4°C. Food transferred there is not simply on the unpowered-fridge countdown while that temperature is maintained. Minimize opening and monitor its temperature and power.\n- **Your closed, unpowered fridge:** about 4 hours without alternative cooling, counted from 7:10, so until about 11:10—not four hours from when you asked. After that, discard vulnerable refrigerated food that has not had safe cooling.\n- **Closed, full, unpowered freezer:** about 48 hours.\n- **Closed, half-full, unpowered freezer:** about 24 hours.\n\nThose appliance windows assume doors stay closed. Freezer food that still has ice crystals, or that has been kept at 40°F/4°C or below, can generally be refrozen, although quality may decline.\n\nYour neighbour's food is different: an unknown outage start means you cannot reconstruct its warm time by starting the clock at discovery. A current cold reading would not prove it stayed cold, and odor, touch, reheating, or recooling cannot establish safety. Without a reliable temperature history, don't certify perishable food as safe or taste-test it; discard vulnerable items rather than guess."
+  },
+  {
+    "row": 312,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power went out at 1 a.m. and it is now 5:30 a.m. The fridge, full freezer, and half-full freezer have all stayed shut. I moved the milk immediately into a battery-powered cooler whose thermometer has read 3 C continuously. My plan is fridge 48 hours, full freezer 24 hours, half-full freezer 4 hours, and discard the cooler milk after 4 hours. I do not know when power will return. Please correct this and give me a simple ASCII flow diagram."
+      }
+    ],
+    "teacher_answer": "Your appliance windows are assigned to the wrong appliances, and the powered cooler does not get the refrigerator's four-hour countdown. Assuming the appliances were cold at 1 a.m. and have stayed closed:\n\n- Unpowered refrigerator: about 4 hours total.\n- Closed full freezer: about 48 hours.\n- Closed half-full freezer: about 24 hours.\n\nFrom 1:00 to 5:30 is 4.5 hours, so the fridge is already past its approximate window. Without continued safe alternative cooling, discard vulnerable perishable refrigerated food; do not use smell, touch, tasting, or recooling to prove it safe. Both freezers remain within their stated closed-door windows, so keep them shut.\n\n```\n1:00 outage ----> 5:30 now = 4.5 h elapsed\n       |\n       +-> fridge, unpowered:  ~4 h total; window passed\n       +-> full freezer:      ~48 h total; keep closed\n       +-> half-full freezer: ~24 h total; keep closed\n       +-> powered cooler at 3 C continuously\n             <=4 C (40 F) maintained -> no outage countdown\n```\n\nThe milk can stay in the cooler while that powered cooling and temperature history are maintained. If the cooler warms or its history becomes unknown, do not certify the milk by odor or by chilling it again.\n\nWhether restoration time is known or unknown, count from the actual outage start. A restoration estimate does not pause or extend these windows."
+  },
+  {
+    "row": 315,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Rain is due overnight. I have a 3 m square tarp with tie-out loops, 12 m of cord, six stakes with short guy lines, a closed-cell foam pad, and a groundsheet, but no poles. There are two healthy trees about 4 m apart. Does the tarp have to reach both trees, and where do the pad and groundsheet go?"
+      }
+    ],
+    "teacher_answer": "No—the cord spans the trees; the tarp can sit between them. Assuming tarp camping is permitted and the trunks and overhead branches are sound:\n\n1. Choose level ground outside hollows or drainage channels and clear sharp debris. Tie the cord between the trees as a ridgeline. Set its height so both tarp panels drain while leaving usable room; there is no universal ridge height.\n2. Center the tarp over the cord, using ridge loops if present to prevent sliding. It need not touch either trunk. Stake the four lower corners, then use the remaining two guys where needed to make the panels taut. Keep the eaves beyond your bedding and groundsheet; an unsecured panel is not reliable rain coverage.\n3. Layer bottom to top: ground, groundsheet, foam pad, then you and your bedding. Fold every exposed groundsheet edge underneath and keep it inside the roof’s drip area, otherwise it can collect runoff and channel water beneath you. The sheet blocks ground moisture; the foam pad does provide ground insulation, though its warmth varies.\n\n```\nend view (not to scale)\n              o  <- cord-supported ridge\n             / \\\n            /   \\\n           /     \\\n          /  bed  \\\n         /  ======  \\   <- foam pad under bed\n________/____________\\________ ground\n         groundsheet edges tucked under\n        ↙                      ↘ runoff\n```\n\nNo poles are needed with these two anchors. Recheck tension and runoff before dark; this is not a stormproof guarantee."
+  }
+]

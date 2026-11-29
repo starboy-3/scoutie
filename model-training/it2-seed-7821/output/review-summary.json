@@ -1,0 +1,38 @@
+{
+  "score": 0.74,
+  "base_this_run": 0.4675,
+  "within_run_lift": 0.2725,
+  "delta_vs_prior": -0.005,
+  "reviewed_rows": [
+    5,
+    7,
+    10,
+    17,
+    19
+  ],
+  "confirmed_persistent_defects": [
+    {
+      "row": 7,
+      "issue": "Still prescribes one minute of boiling at8000ft."
+    },
+    {
+      "row": 19,
+      "issue": "Still denies foam-pad insulation, suggests head outside sleeping area, draws inverted pooling roof."
+    }
+  ],
+  "other_findings": [
+    {
+      "row": 10,
+      "issue": "Freezer full48/half24 mapping now correct, yet judge score dropped from1.0 to0.6."
+    },
+    {
+      "row": 17,
+      "issue": "Tinder now low, but fabricates inner/outer rings and unsafe-site fallback after fire restriction."
+    },
+    {
+      "row": 5,
+      "issue": "Instant couscous method improved; gives generic ratio instead of package-specific quantity and invents previous wrong sketch."
+    }
+  ],
+  "decision": "No aggregate improvement; recurring factual and spatial failures support targeted data expansion. Do not promote by larger within-run delta caused by lower base score."
+}

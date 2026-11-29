@@ -1,0 +1,16 @@
+{
+  "train_rows": 157,
+  "water_prompts_with_explicit_numeric_altitude_or_distance": [
+    {
+      "row": 15,
+      "prompt": "I'm camping at about 8,000 feet and my trip partner insists water only needs a quick minute of boiling up here, same as at home. I thought elevation changed something. How long should I actually boil water from a stream to make it safe, and does it matter that the water is a bit cloudy?"
+    },
+    {
+      "row": 136,
+      "prompt": "Creek water here is pretty muddy after the rain. My plan: fill my bottle straight from the creek, boil it hard for a minute, then pour it through my bandana into my drinking cup to catch the sediment. We're camping around 4,000 feet. Does that work? What if the only other water source smells faintly like fuel? I'd rather just boil that really hard instead of the muddy creek."
+    }
+  ],
+  "fire_prompt_keyword_count": 4,
+  "couscous_prompt_count": 9,
+  "caveat": "Keyword inventory, not exhaustive semantic classification."
+}

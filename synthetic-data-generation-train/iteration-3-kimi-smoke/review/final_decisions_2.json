@@ -1,0 +1,267 @@
+[
+  {
+    "row": 159,
+    "decision": "keep",
+    "reason": "Both assistant turns correctly distinguish unknown versus confirmed14:20 onset;18:20 fridge deadline, next-day half-full24h and full48h deadlines, and continuously38F cooler are consistent."
+  },
+  {
+    "row": 162,
+    "decision": "keep",
+    "reason": "Both turns maintain one-pot inventory; raw carrot/instant order is correct initially, then followup correctly switches to package-directed pearl simmering and precooked carrot late warming."
+  },
+  {
+    "row": 165,
+    "decision": "drop",
+    "reason": "Unresolved end-view anchoring defect: both circles labeled stakes sit on a separate row above the ground line with no insertion/contact shown. Guys terminate at these floating circles. Put stake symbols into the ground line; tree-gap arithmetic and bedding prose are otherwise correct."
+  },
+  {
+    "row": 168,
+    "decision": "drop",
+    "reason": "Unresolved direct-staking geometry defect: the right roof slope stops near column29 while the grounded right eave/stake is near column39; the inline [sheet/pad/bed] pushes the claimed bed beyond the drawn roof. This is inconsistent with direct eave staking and full rain coverage. Use aligned roof-to-ground endpoints and a separate layer key."
+  },
+  {
+    "row": 171,
+    "decision": "keep",
+    "reason": "Both assistant turns correctly revise known13:00 onset to unknown onset, avoid certifying unmoved perishables, preserve full48h/half24h mapping and distinguish continued refrigeration from curing prior warming."
+  },
+  {
+    "row": 174,
+    "decision": "keep",
+    "reason": "Correct07:20 onset,11:20 fridge deadline, half-full24h deadline,38F transfer, no safety reset by cooking, and crystals/40F refreezing conditions."
+  },
+  {
+    "row": 177,
+    "decision": "keep",
+    "reason": "Both turns correctly map fridge4/full48/half24 and90min elapsed leaving2.5h fridge time.12h restoration estimate exceeds fridge window but not freezer windows, so transfer fridge food and avoid unnecessary consolidation."
+  },
+  {
+    "row": 180,
+    "decision": "keep",
+    "reason": "Safe site, compatible equipment, initial grounded loosening, manual jack point, hand-starting, five-lug1-3-5-2-4 diagram and specified torque/pressure checks are all sound."
+  },
+  {
+    "row": 183,
+    "decision": "keep",
+    "reason": "Correctly distinguishes4000ft one-minute hypothetical treatment from absent fuel/vessel, and7200ft three-minute feasible treatment. Clarification precedes disinfection; dirty cloth/raw rinse cannot sanitize storage."
+  },
+  {
+    "row": 186,
+    "decision": "keep",
+    "reason": "Single sleeve and patch centered over single crack/hole in prose and ASCII. Both sleeve ends taped; dust removed, surface dried and preglued instructions followed without claiming original strength."
+  },
+  {
+    "row": 189,
+    "decision": "keep",
+    "reason": "Rejects dusty rag and edge placement, requires a clean dry prepared area and centers preglued patch correctly. Diagram and temporary-repair limits agree."
+  },
+  {
+    "row": 192,
+    "decision": "keep",
+    "reason": "Both turns compute08:10+4h=12:10, then correctly recognize11:45 transfer into continuous39F cooling and updated full freezer48h deadline. No old discard clock incorrectly follows transferred food."
+  },
+  {
+    "row": 195,
+    "decision": "keep",
+    "reason": "Safe rest bay and existing torque wrench/chocks are respected. Clockwise five-nut star sequence is correct; manual torque/pressure, no jack-underbody access and spare limits are appropriate."
+  },
+  {
+    "row": 198,
+    "decision": "keep",
+    "reason": "08:15 to11:00=2h45 leaves1h15 to12:15; full48/half24 mappings, immediate powered-fridge transfer and earlier half-full backup priority are correct."
+  },
+  {
+    "row": 201,
+    "decision": "keep",
+    "reason": "Low loose tinder, upright thin kindling and delayed larger wood match drawing and inventory. Adequate water, continuous supervision and repeated drown/stir until cold are correct."
+  },
+  {
+    "row": 204,
+    "decision": "keep",
+    "reason": "Correctly reverses paper/log order, keeps paper under thin twigs, adds split logs later and includes complete extinguishment. ASCII geometry agrees with instructions."
+  },
+  {
+    "row": 207,
+    "decision": "keep",
+    "reason": "Both assistant turns correctly center sleeve then replacement stake alongside the same single break. Followup uses available stake and tape, preserves independent tube patch placement and temporary limits."
+  },
+  {
+    "row": 210,
+    "decision": "keep",
+    "reason": "Both turns update7200ft/3min/adequate fuel to4900ft/1min/no fuel. Clarification alone is rejected, sufficient fuel remains required and contaminated storage/post-straining is avoided."
+  },
+  {
+    "row": 213,
+    "decision": "keep",
+    "reason": "Selects inspected permitted C over flood channel and dead-limb locations; fork/pulltab/ready-to-eat foods allow dinner without using750ml drinking water or inventing cookware."
+  },
+  {
+    "row": 216,
+    "decision": "keep",
+    "reason": "Initial instant method and raw-carrot head start are correct. Pearl followup rejects unsupported ratio/soak, asks for actual packet method and conditionally assesses lid-draining instead of inventing a bowl."
+  },
+  {
+    "row": 219,
+    "decision": "keep",
+    "reason": "Corrects dry-wash camping and exposed groundsheet, preserves drinking water, offers ready-to-eat foods and does not assume unsupported cold-soak couscous or sufficient two-night water."
+  },
+  {
+    "row": 222,
+    "decision": "keep",
+    "reason": "07:20 to10:05=2h45 leaves1h15 to11:20. Correct freezer fullness mapping, conditional<=40F neighbor refrigeration and distinction from an empty uniced cooler."
+  },
+  {
+    "row": 225,
+    "decision": "keep",
+    "reason": "Correct user plan is appropriately confirmed: current permission, loose low tinder, rising flame into thin kindling, larger fuel later, supervision and drown/stir to cold."
+  },
+  {
+    "row": 228,
+    "decision": "keep",
+    "reason": "Correct08:20+4h=12:20 and full48/half24; actual powered<=40F storage is ongoing cooling, restoration uncertainty does not reset clocks and unknown prior warming is not cured."
+  },
+  {
+    "row": 231,
+    "decision": "keep",
+    "reason": "Upright cone drawing places grass low beneath thin kindling, delays wrist-thick branches until smaller fuel burns and maintains water, supervision and cold extinguishment."
+  },
+  {
+    "row": 234,
+    "decision": "keep",
+    "reason": "Support, available guys and floor layers are correct. Diagram shows eaves elevated, outward guys ending at ground stakes and bedding inside eave span; extra internal schematic strokes do not change the stated structure."
+  },
+  {
+    "row": 237,
+    "decision": "keep",
+    "reason": "Cord spans trees conditionally on attachment length; roof centered and floor layers correct. Eave/runoff marks are just above grounded stakes, with the final short corner connections representing the guys. No material geometry contradiction."
+  },
+  {
+    "row": 240,
+    "decision": "keep",
+    "reason": "Continuous8m cord supports3m tarp across5m tree gap; direct corner stakes at ground, no missing groundsheet invented, and foam remains useful insulation. Diagram small endpoint spacing is cosmetic."
+  },
+  {
+    "row": 243,
+    "decision": "keep",
+    "reason": "Both turns use correct4/48/24 windows, then reject discovery-time reset after unknown onset. Explicit crystals support refreezing those packages;38F transfer cannot repair earlier unknown exposure."
+  },
+  {
+    "row": 246,
+    "decision": "keep",
+    "reason": "Corrects top tinder and largest-sticks-first plan to small-to-large ignition with low tinder. Diagram and safe outdoor supervision/extinguishing sequence match."
+  },
+  {
+    "row": 249,
+    "decision": "keep",
+    "reason": "Plate and mug are actually supplied, so vegetable holding and liquid measurement are feasible. Cooked ingredients may warm before zucchini without a factual defect; instant couscous gets one mug total offheat for5min."
+  },
+  {
+    "row": 252,
+    "decision": "keep",
+    "reason": "Correct five-fastener sequence and manual lift/torque procedure. Repaired answer explicitly identifies absent torque wrench/gauge, requires obtaining tools or assistance and does not call the wheel drive-ready before checks."
+  },
+  {
+    "row": 255,
+    "decision": "keep",
+    "reason": "Chooses inspected established pad over streambed/dead tree; ready-to-eat tuna and peanut-butter wraps need no fuel/bowl/water. Opened tuna handling and limited drinking-water inventory are respected."
+  },
+  {
+    "row": 258,
+    "decision": "keep",
+    "reason": "At7200ft both clear and clarified batches need3min rolling boils; empty fuel prevents current treatment. Adequate borrowed fuel required, cloth only preboil and raw collection bottles not assumed sanitized."
+  },
+  {
+    "row": 261,
+    "decision": "drop",
+    "reason": "Unresolved cross-section defect: S stakes and their horizontal tie lines are drawn at the tarp-eave/groundsheet level above a separate ground line, instead of stakes at ground with guys descending from raised eaves. The line called groundsheet also runs fully between those roof endpoints rather than showing a tucked interior floor. Correct prose does not resolve this drawing."
+  },
+  {
+    "row": 264,
+    "decision": "keep",
+    "reason": "Both turns correct tinder/fuel order and then honor new ban and lost extinguishing water. Unlit arrangement is dismantled; no brief-fire or buried-coal exception is endorsed."
+  },
+  {
+    "row": 267,
+    "decision": "keep",
+    "reason": "No-fuel meal uses actual ready-to-eat food and pot/spork, limits water use and avoids hollow/dead limbs. Tarp setup is not invented; site and groundsheet advice remains appropriately conditional."
+  },
+  {
+    "row": 270,
+    "decision": "keep",
+    "reason": "07:15 to10:45=3.5h leaves30min fridge window; full48/half24 and powered38F transfer are correct. Diagram, unknown-history caveat and refreezing criteria agree."
+  },
+  {
+    "row": 273,
+    "decision": "keep",
+    "reason": "Repaired diagram explicitly puts stakes S on ground and eaves E above descending guys, with separate correct layer key. Cord support and bed coverage match actual inventory."
+  },
+  {
+    "row": 276,
+    "decision": "keep",
+    "reason": "Both turns handle5200ft clear-water one-minute boil and7400ft cloudy-water three-minute requirement. Missing fuel/vessel blocks treatment;90sec and cloth-only methods rejected. Borrowed-equipment procedure is conditional."
+  },
+  {
+    "row": 279,
+    "decision": "keep",
+    "reason": "Both turns have supported geometry: initial tree-to-tree ridge and six guys, then one tree plus ground ridge anchor gives sloping reduced-space shelter, not same elevated A-frame. Seven stakes fit eight-stake inventory and original layers persist."
+  },
+  {
+    "row": 282,
+    "decision": "keep",
+    "reason": "13:30 to16:00=2.5h leaves1.5h fridge window;22:00 restoration is8.5h from start and not guaranteed.38F powered cooler, full48/half24 and refreezing criteria correctly distinguished."
+  },
+  {
+    "row": 285,
+    "decision": "keep",
+    "reason": "06:30 to09:20=2h50, immediate transfer to38F and full48h freezer are correct. Unknown-start counterfactual properly rejects retrospective certification or resetting by cooling."
+  },
+  {
+    "row": 288,
+    "decision": "keep",
+    "reason": "Five-nut star diagram correct, standing on wrench rejected. Manual torque and assistance if unavailable are explicit; safe jack conduct and spare checks preserved."
+  },
+  {
+    "row": 291,
+    "decision": "keep",
+    "reason": "7200ft requires3min and current one-minute fuel is inadequate. Future diagram clarifies before boil and protects storage; dirty cloth/raw rinse are rejected and actual alternative treatment requested."
+  },
+  {
+    "row": 294,
+    "decision": "keep",
+    "reason": "Listed shovel is used for stirring, with water before ignition. Grass under thin twigs, sticks then logs, and repeated drowning/stirring until cold are correct."
+  },
+  {
+    "row": 297,
+    "decision": "keep",
+    "reason": "06:10 to09:40=3h30 and10:10 fridge deadline are correct. Continuous38F cooler and full48/half24 mappings remain valid despite unknown restoration time."
+  },
+  {
+    "row": 300,
+    "decision": "keep",
+    "reason": "One bowl and measuring cup make vegetable holding and fresh one-cup hydration feasible. Raw carrot first, cooked ingredients warm late, instant couscous offheat5min and retained-liquid alternative are all correct."
+  },
+  {
+    "row": 303,
+    "decision": "keep",
+    "reason": "Repaired answer treats short-guy lengths as unknown and explicitly makes A-frame conditional on obtaining real ridge support. Grounded stakes, raised eaves, separate layer key and inventory caveats are correct."
+  },
+  {
+    "row": 306,
+    "decision": "keep",
+    "reason": "Repaired instructions explicitly remove soap residue before drying, require supplies if rag insufficient, then abrade/clean/dry and center preglued patch. Diagram and no loose-tube stretching are sound."
+  },
+  {
+    "row": 309,
+    "decision": "keep",
+    "reason": "7300ft requires3min; one-minute fuel cannot complete treatment. Cloudy/clear paths correctly distinguish clarification from disinfection and prevent dirty-bandana/raw-rinse recontamination."
+  },
+  {
+    "row": 312,
+    "decision": "keep",
+    "reason": "01:00 to05:30=4.5h means fridge window passed; full48/half24 remain open under assumptions. Milk moved immediately and continuously3C has ongoing refrigeration, no four-hour discard deadline."
+  },
+  {
+    "row": 315,
+    "decision": "keep",
+    "reason": "Correct cord-supported tarp across4m tree gap, proper layers and tucked excess. Optional diagram shows low/directly staked roof edges; additional guys are available but not required to elevate those edges, so no inventory or geometry defect."
+  }
+]
