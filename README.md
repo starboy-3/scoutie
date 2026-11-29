@@ -1,3 +1,5 @@
+<img src="docs/images/scoutie-logo.svg" width="96" height="96" alt="scoutie logo">
+
 # scoutie
 
 **Practical know-how, one conversation at a time.**
