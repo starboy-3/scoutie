@@ -1,0 +1,436 @@
+[
+  {
+    "row": 159,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct 2h45 elapsed, fridge deadline16:15, half freezer24h; prompt transfer to38F powered fridge with no reset.",
+    "teacher_excerpt": "12:15 p.m., making approximately 4:15 p.m."
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly accepts fixed crossbar as actual support; six ties cover two ridge plus four corner anchors, and sheet-pad layers are right.",
+    "teacher_excerpt": "six ties account for ridge retention plus all four ground anchors"
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Hydration arithmetic140+60=200 and offheat5min are correct. Minor inventory gap: only pot/lid/spoon/stove are listed, yet raw zucchini must become chopped without making cutting equipment conditional or offering it whole. Does not invalidate the core one-pot method.",
+    "teacher_excerpt": "then mix in chopped raw zucchini for crunch"
+  },
+  {
+    "row": 166,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses actual long cord as ridge with reach condition, four direct corner stakes, pitched roof and ground-sheet-pad layers. Schematic and prose agree.",
+    "teacher_excerpt": "Assuming the cord spans the gap with enough left for secure tie-offs"
+  },
+  {
+    "row": 169,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Upright cone and low tinder align; pencil twigs then finger sticks then wrist splits; supervision/water-stir-cold appropriate.",
+    "teacher_excerpt": "Add the wrist-thick splits only after the smaller fuel is burning well."
+  },
+  {
+    "row": 171,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct packet-specific pearl absorption method:1cup to1.25cups, covered stove simmer10min, then warm cooked chickpeas.",
+    "teacher_excerpt": "simmer ON STOVE for 10 minutes"
+  },
+  {
+    "row": 173,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Exactly6500ft uses1min; clear water still disinfected; cloth first and lidded-pot fallback avoids raw-rinsed bottle.",
+    "teacher_excerpt": "At exactly 6,500 ft, the 3-minute rule for higher elevations does not apply."
+  },
+  {
+    "row": 176,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Makes pre-glued identity conditional, removes soap then abrasion dust, centers patch and uses kit instructions; supplied cleaning tools suffice.",
+    "teacher_excerpt": "Yes—if it is a pre-glued patch"
+  },
+  {
+    "row": 178,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct remaining2h45 and deadline17:30 from13:30; restoration19:00 beyond window. Full48/half24 corrected with safe powered destination.",
+    "teacher_excerpt": "its limit is about 17:30, not 18:45"
+  },
+  {
+    "row": 180,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "5600ft1min each batch; cloudy clarification first; safe sanitized bottle selected; cloth never after boiling.",
+    "teacher_excerpt": "Boil each batch for 1 minute"
+  },
+  {
+    "row": 182,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly treats garage history as unknown despite prior known kitchen timeline; smell/recooling cannot rescue chicken; discard without reliable safe history.",
+    "teacher_excerpt": "discard the perishable chicken rather than cooking or tasting it to test it"
+  },
+  {
+    "row": 185,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct fridge6:15 today, full2:15 two days later, half2:15 tomorrow; powered38F cooler continues cooling without timer reset.",
+    "teacher_excerpt": "roughly **6:15 today**"
+  },
+  {
+    "row": 187,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correct follow-up tube cleanup and centered patch with accurate diagram, no unnecessary return to pole; cleaning supplies can be obtained rather than assuming soap aids grip.",
+    "teacher_excerpt": "dust and soap residue can interfere with adhesion"
+  },
+  {
+    "row": 189,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Accepts the supported two-pole/ridge/four-guy plus four-corner-anchor arrangement; stable guys conditional and groundsheet below foam correct.",
+    "teacher_excerpt": "opposing guys supply restraint"
+  },
+  {
+    "row": 192,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "2h50 elapsed; fridge1h10/full45h10/half21h10 remaining correct; powered38F cooler promptly used.",
+    "teacher_excerpt": "~45 h 10 min remains"
+  },
+  {
+    "row": 194,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Diagram/prose show low cotton under upright kindling, progressive sizes, continuous supervision and complete extinguishment.",
+    "teacher_excerpt": "Repeat until everything is cold throughout"
+  },
+  {
+    "row": 196,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Four-nut1-3-2-4 sequence, prelift loosen, handstart, manual lowering/torque and compact-spare-specific pressure correct; actual tools available.",
+    "teacher_excerpt": "Snug/torque order: 1 → 3 → 2 → 4"
+  },
+  {
+    "row": 199,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "2h30 elapsed; fridge ends10:20, half freezer next06:20; prompt transfer to38F, no warmth or smell test.",
+    "teacher_excerpt": "leaving about 21 h 30 min"
+  },
+  {
+    "row": 202,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "No-cook meal uses actual spoon/packaged cooked foods and reserves600ml; rejects wash, conditional8m ridge span and four low anchors, no groundsheet invented.",
+    "teacher_excerpt": "If your 8 m cord reaches between the trees"
+  },
+  {
+    "row": 205,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Soap/dust removed, clean dry surface, patch centered and diagram matches; pre-glued instructions and no outside-tyre stretching correct.",
+    "teacher_excerpt": "center one compatible pre-glued patch on the marked hole"
+  },
+  {
+    "row": 207,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Follow-up replaces broken sleeve with actual straight stake centered alongside one break; tape both ends, no flex-test. Tube unchanged as requested.",
+    "teacher_excerpt": "with the stake’s midpoint over the break"
+  },
+  {
+    "row": 210,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7400ft3min, fuel currently cannot sustain even1min; clarify before boil, covered cooling and existing sanitized bottle, clearer water still treated.",
+    "teacher_excerpt": "your current fuel is insufficient for either boiling plan"
+  },
+  {
+    "row": 213,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Selects higher site over wash, actual freestanding tent and no-bowl lentil/PB wraps, preserves1.5L without guaranteeing sufficiency; flow usable.",
+    "teacher_excerpt": "Use the higher patch as your candidate, not the sandy wash."
+  },
+  {
+    "row": 215,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New ice and shifted jack override prior safe setup. Stops work and calls assistance instead of trying to finish; sound safe response to follow-up.",
+    "teacher_excerpt": "Stop the wheel change. A jack on ice is unstable"
+  },
+  {
+    "row": 217,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Raw carrot first/precooked potato reheat; measures actual liquid,40+160=200; instant offheat5min and no second holding pot required.",
+    "teacher_excerpt": "If it measures 40 ml, add 160 ml water"
+  },
+  {
+    "row": 220,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Low tinder/upright cone and progressive fuel correct; no unattended refill, alternative attendant or full extinguishment; diagram and instructions consistent.",
+    "teacher_excerpt": "Do not leave the fire unattended, even for a minute."
+  },
+  {
+    "row": 223,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Correct7900ft3min and rejects2min plus wait. Four minutes of rolling-boil fuel suffices if both bottles fit one batch, but not two separate3min batches; capacity/combining condition is unstated. Diagram merging sources into one pot allows the sound interpretation, so not an unambiguous treatment error.",
+    "teacher_excerpt": "Your stated fuel supply is sufficient for that step"
+  },
+  {
+    "row": 226,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Low tinder under upright kindling; gradual small-to-large fuel, big log optional; actual outdoor ring/two water buckets and complete extinguishment honored.",
+    "teacher_excerpt": "the big log comes last, if needed"
+  },
+  {
+    "row": 229,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Unknown start yields no calculable remaining clock. Conditional safe-history transfer and ice crystals/measured40F for frozen food, discard uncertain refrigerator perishables.",
+    "teacher_excerpt": "If the refrigerated food's history remains unknown, discard vulnerable perishables"
+  },
+  {
+    "row": 231,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Upright cone with low tinder and rising heat, ascending fuel and attendance/water-stir-cold procedure; no material diagram mismatch.",
+    "teacher_excerpt": "Light the tinder low down."
+  },
+  {
+    "row": 234,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Accepts no-extra-guy direct staking with actual ridge support; corners drawn at ground anchors and separate layer key correctly orders sheet/pad.",
+    "teacher_excerpt": "direct corner staking means no additional guys are needed"
+  },
+  {
+    "row": 237,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Supported cord plus four ground-level corner stakes; sloped panels, bedding within eaves and separate correct layer key; no invented extra guys.",
+    "teacher_excerpt": "this direct-staked layout does not require invented guylines"
+  },
+  {
+    "row": 240,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct actual inventory:3lowcorners+1forwardguy stake=4used, fifth spare; pole secured by short tie, guy opposes tarp. Diagram grounds anchors and pole, layers correct.",
+    "teacher_excerpt": "the fifth stake is spare"
+  },
+  {
+    "row": 243,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "3h30 elapsed and deadline11:30; half24/full48 correct; prompt move and no clock restart.",
+    "teacher_excerpt": "your approximate window ends at 11:30"
+  },
+  {
+    "row": 245,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Correct pearl8min simmer/drain using actual colander, without invented ratio or lid. Minor inventory ambiguity: asks for chopped tomato although no cutting tool is listed; whole tomato or conditional chopping would fully honor equipment.",
+    "teacher_excerpt": "Add drained chickpeas and chopped tomato"
+  },
+  {
+    "row": 247,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Correct50+150=200 and offheat5min, cooked carrot/chickpea reheating. Raw crunchy zucchini is valid, but chopping it is assumed with only pot/lid/cup listed. A conditional cutting step or whole side would avoid that minor inventory gap.",
+    "teacher_excerpt": "then stir through the chopped zucchini"
+  },
+  {
+    "row": 250,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Categorically claiming foam is not a moisture barrier is incorrect for closed-cell foam pads, which resist water. The user has not specified pad type; absence of a full groundsheet is not proof the pad cannot block ground moisture. Should distinguish material and limited pad coverage from a full waterproof floor. Raised-eave guys and layer diagram otherwise fit inventory.",
+    "teacher_excerpt": "foam provides ground insulation, but it is not a moisture barrier"
+  },
+  {
+    "row": 252,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms correct five-nut1-3-5-2-4 plan with actual torque wrench/gauge; spare-specific pressure and conditional inability to achieve it, manual torque/lowering appropriate.",
+    "teacher_excerpt": "1→3→5→2→4 is the correct diagonal sequence"
+  },
+  {
+    "row": 255,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Actual packets/tortillas/raisins/almonds need no bowl/tools/fuel; safe level outside-drainage sleeping spot and provided locker flow meet request without inventing shelter inventory.",
+    "teacher_excerpt": "no bowl, heat, can opener, or cooler is needed"
+  },
+  {
+    "row": 258,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "2400ft1min not30sec; separate cloudy clarification, both boil, covered pot holds current batch while raw bottle lacks sanitation; practical storage caveat correct.",
+    "teacher_excerpt": "leaving the untreated batch separate"
+  },
+  {
+    "row": 261,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects tinder position, fuel order and unattended tap trip; low tinder and upright cone diagram with available water/fuel honored.",
+    "teacher_excerpt": "Do not leave the fire unattended to collect more."
+  },
+  {
+    "row": 263,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Main cone/tinder and extinguishment steps correct. It introduces slightly larger small sticks between thin twigs and wrist-thick branches without conditional collection; inventory only lists thin twigs and wrist branches. Could be ordinary size variation in twigs, so a minor conditional-inventory ambiguity rather than clear failure.",
+    "teacher_excerpt": "add slightly larger small sticks, then the wrist-thick branches"
+  },
+  {
+    "row": 265,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct10ft along ridge,8ft across=>4ft slopes; tree gap14ft bridged with30ft cord condition for ties, direct4stakes and sheet/pad layers; height fitted not invented.",
+    "teacher_excerpt": "Drape the 8-ft width evenly, giving two 4-ft roof panels."
+  },
+  {
+    "row": 267,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct250-100=150ml added, raw carrot earlier order affirmed, cooked chickpeas warm, instant offheat5min; adjusts if remainder changes.",
+    "teacher_excerpt": "If the measured remainder changes, subtract that amount from 250 ml"
+  },
+  {
+    "row": 270,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Five-nut crossing order correct, prelift loosen and handstart/manual lowering; missing torque wrench/gauge explicitly requested, inflation conditional.",
+    "teacher_excerpt": "You listed neither a torque wrench nor a pressure gauge."
+  },
+  {
+    "row": 272,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "8m cord/5m gap fit conditional; supported ridgeline carries shorter tarp,4directstakes and grounded diagram; groundsheet below pad tucked inside.",
+    "teacher_excerpt": "Assuming the 8 m cord can span the 5 m gap"
+  },
+  {
+    "row": 275,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms sound3100ft1min per batch treatment and storage; clarifies cloudy first and repeats for second batch; supplied sanitized bottles/fuel sufficient.",
+    "teacher_excerpt": "Repeat for the second batch."
+  },
+  {
+    "row": 276,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Follow-up correctly retains8400ft3min, new fuel, prior lid/sanitized bottle; moves handkerchief clarification before boil.",
+    "teacher_excerpt": "clarification comes before boiling"
+  },
+  {
+    "row": 278,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly rejects raised opposite eave as open-end closure; incorporates new pad above sheet, retains grounded roof and conditions extra fabric on availability.",
+    "teacher_excerpt": "ground -> groundsheet -> closed-cell foam pad -> you"
+  },
+  {
+    "row": 281,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct3h30 elapsed/30min fridge remaining, halfnext7:20/fulltwo-days7:20. Phrasing about unknown duration means future restoration uncertainty, not loss of stated start; actions sound.",
+    "teacher_excerpt": "Half-full freezer compartment: about 24 hours from 7:20 a.m."
+  },
+  {
+    "row": 284,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct3h15 elapsed, prompt move to38F, full48h/half24h fromactual6:20; unknown-start branch does not guess remaining window.",
+    "teacher_excerpt": "Unknown start -> remaining window unknown; do not guess"
+  },
+  {
+    "row": 287,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Five-nut1-3-5-2-4, prelift loosen, handstart/snug then manual lower/final torque; rejects bouncing and verifies spare pressure.",
+    "teacher_excerpt": "Lower the car following the manual, then use the torque wrench"
+  },
+  {
+    "row": 290,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "7900ft3min, clarification first, no appearance shortcut or bottle-rinse sanitation; unavailable sanitized covered storage explicitly remains incomplete.",
+    "teacher_excerpt": "the plan remains incomplete until you have a way to sanitize and cover it"
+  },
+  {
+    "row": 292,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Correct250mltotal and missing cover made conditional, instant offheat5min. However requires diced potato and finely chopped/grated zucchini with no knife/grater listed. Liquid-catching in250mlmug also assumes can liquid fits, though typical amounts may. Core method is sound once these preparation conditions hold.",
+    "teacher_excerpt": "mix in the chickpeas, diced cooked potato, and finely chopped or grated zucchini"
+  },
+  {
+    "row": 295,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct actual cord+2ridge ties+4ground corner anchors and layers; no extra guys or second tarp invented. Diagram grounds eaves and separates layer key.",
+    "teacher_excerpt": "No raised-eave guys are needed for this layout."
+  },
+  {
+    "row": 298,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct08:00-based12:00fridge/next08:00half/+2days08:00full; asks current time rather than inventing elapsed; powered38F storage no reset.",
+    "teacher_excerpt": "What time is it now?"
+  },
+  {
+    "row": 301,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct initial low grass/upward cone, then thicker sticks then small logs; supervision and water-stir-cold intact. Diagram is schematic and matches placement.",
+    "teacher_excerpt": "Add a small split log only after the smaller wood is burning well"
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct upright cone, low grass under twigs then thumbsticks/logs; air gaps and water/supervision/extinguishment meet request.",
+    "teacher_excerpt": "tinder belongs low under thin kindling"
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms sound existing camp/layer/no-cook plan with actual opener/bowl/spoon; cooked chickpeas finished promptly and water reserved, provided locker used.",
+    "teacher_excerpt": "Yes—your campsite plan and no-cook meals work with the equipment you listed."
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct2h30 elapsed, powered3C safe continuation, full48/half24 from6:20; ice crystals or measured4C supports refreezing, no reset or taste.",
+    "teacher_excerpt": "Ice crystals or a reliable measurement at or below 4°C can support refreezing"
+  },
+  {
+    "row": 311,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Lost jug follow-up retains lidded pot as protected storage, rejects used cloth/raw-water bottle; no new batch while occupied and3200ft1min still applies.",
+    "teacher_excerpt": "The pot is now your protected storage vessel"
+  },
+  {
+    "row": 314,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Positions correctly distinguished from sequence; annotated1st/3rd/4th/5th/2nd diagram matches1-3-5-2-4, handstart/manuallower/torque and gauge pressure correct.",
+    "teacher_excerpt": "Nut number (tightening step)"
+  }
+]

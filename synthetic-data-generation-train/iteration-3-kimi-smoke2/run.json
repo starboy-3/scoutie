@@ -1,6 +1,6 @@
 {
   "kind": "iteration-3-kimi-data-smoke2",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
   "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
   "target_new_rows": 128,
@@ -9,5 +9,42 @@
   "inputs": "synthetic-data-generation-train/iteration-3-kimi-smoke2/input",
   "id": "959fd273-fed7-47be-9e9d-c4c6b54a4aa4",
   "submitted_at": "2026-11-29T02:47:55.631487Z",
-  "dashboard": "https://app.distillabs.ai/datasets/959fd273-fed7-47be-9e9d-c4c6b54a4aa4"
+  "dashboard": "https://app.distillabs.ai/datasets/959fd273-fed7-47be-9e9d-c4c6b54a4aa4",
+  "generated_new_rows_last_seen": 126,
+  "review_status": "All187 turns independently reviewed plus all158 conversations cross-reviewed; subset approved",
+  "review": {
+    "new_conversations": 158,
+    "reviewed_assistant_turns": 187,
+    "initial_comparison_counts": {
+      "debatable": 10,
+      "agree": 163,
+      "reviewer_mistake": 13,
+      "clear_error": 1
+    },
+    "all_labels_realism_ok": true,
+    "all_labels_high_confidence": true,
+    "whole_conversation_review_count": 158,
+    "crossreview_drop_count": 7,
+    "raw_retained_conversations": 143,
+    "excluded_conversations": 15,
+    "excluded_source_rows": [
+      158,
+      163,
+      193,
+      223,
+      236,
+      241,
+      245,
+      247,
+      250,
+      263,
+      275,
+      277,
+      292,
+      300,
+      304
+    ],
+    "reviewer_serialization_defects": "13 reviewer answers lost ASCII backslashes; counted as reviewer mistakes, not teacher errors. Actual teacher drawings rechecked in conversation review.",
+    "quality_decision": "Reviewed/filtered subset approved for training; repeated inventory and batch-capacity assumptions require changed generation settings before larger generation. Targeted128-row pilot submitted; unmodified384-row expansion not submitted."
+  }
 }

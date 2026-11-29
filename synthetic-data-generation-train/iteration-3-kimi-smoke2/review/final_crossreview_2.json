@@ -1,0 +1,320 @@
+[
+  {
+    "row": 211,
+    "disposition": "keep",
+    "reason": "Correct bottom tinder/open twig cone, thicker fuel only after kindling catches, continuous supervision and water/stir/until-cold extinguishment. Actual ASCII shows a coherent upright cone with tinder low; supplied lighter and water used.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 212,
+    "disposition": "keep",
+    "reason": "Affirms valid five-lug plan: clockwise positions1-3-5-2-4, loosen grounded, manual jack/lowering/torque, pressure with available gauge and inflator. No invented missing requirement.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 213,
+    "disposition": "keep",
+    "reason": "Rejects sandy wash in favor of inspected higher permitted ground; freestanding tent/stakes available. Two tortillas, ready-to-eat lentils and peanut butter/apricots use spork without stove or bowl. Flow matches procedure;1.5L adequacy is not guaranteed.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 214,
+    "disposition": "keep",
+    "reason": "5900ft requires1min rolling boil for clear and cloudy water. Clarification precedes treatment; raw-rinsed bottles not treated as sanitized, covered pot fallback given. Actual flow merges both sources before boiling.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 215,
+    "disposition": "keep",
+    "reason": "Initial four-lug diagram correctly maps1-3-2-4 and instructions use manual torque and pressure. Follow-up ice/shifted loaded jack overrides original safe site; stops work and calls assistance without suggesting reseating loaded jack or driving.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 216,
+    "disposition": "keep",
+    "reason": "Initial250ml total uses measured50+200, raw zucchini before warming cooked carrot/chickpeas. Follow-up skips raw simmer for all-precooked ingredients and explicitly adjusts topup if actual residue differs;50ml diagram remains a conditional example, not compulsory evaporation.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 217,
+    "disposition": "keep",
+    "reason": "Raw carrot cooked first, precooked potato/chickpeas only heated;40+160=200ml conditional on actual measure. Packet5min covered off-heat method and one-pot flow correct. No material inventory or diagram contradiction.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 218,
+    "disposition": "keep",
+    "reason": "Sleeve spans one centered crack with both ends taped; patch centered on tube pinhole. Listed abrasive/rag/pre-glued kit used correctly; actual ASCII center positions align. No free-tube inflation or strength guarantee.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 219,
+    "disposition": "keep",
+    "reason": "Rejects unsupported5min cold couscous, makes ready-to-eat meal with pot/spoon/tortillas, and rejects dry creek bed. Correctly identifies absent supports/anchors rather than inventing a pitched tarp; groundsheet below foam.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 220,
+    "disposition": "keep",
+    "reason": "Inventory-supported grass/twigs/thumb sticks/logs order, open cone drawn with low tinder, no unattended refill. Water/stir/water until cold consistent with supplied bucket and conditional responsible supervision.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 221,
+    "disposition": "keep",
+    "reason": "06:20->10:05=3h45; fridge15min nominal remaining to10:20. Full48h/half24h correctly separated,38F powered alternative and conditional refreezing correct. Flow and prose agree.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 222,
+    "disposition": "keep",
+    "reason": "08:00->10:30=2.5h, fridge1.5h remaining to noon; half24h/full48h from start. Powered38F fridge and working freezer available; continuous cooling and no-reset logic correct.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 223,
+    "disposition": "drop",
+    "reason": "Fuel/batch capacity is not established: two raw-water bottles and an unspecified-size pot are given, with only heat-up plus4min boiling fuel. Answer says fuel is sufficient and merges both water paths into a3min boil without conditioning on both bottles fitting one batch. If two batches are required they need at least6min of rolling boiling plus reheating. Timing and flame-failure advice otherwise correct; drop for unsupported capacity assurance, not a proven wrong3min altitude rule.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 224,
+    "disposition": "keep",
+    "reason": "07:30->10:00=2.5h;1.5h fridge window to11:30. Vulnerable beans/melon/fish transfer to38F, leave full/half freezers closed, do not open unnecessarily just to use one-bag space. Later safety/refreezing conditions correct.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 225,
+    "disposition": "keep",
+    "reason": "Correct supplied fire sequence affirmed: loose low tinder, open twig cone, split sticks after ignition, water/stir/repeat until cold. Raised pan and current permission preserved; no diagram requested.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 226,
+    "disposition": "keep",
+    "reason": "Actual ASCII corrects inverted/top-tinder user drawing to upright cone with low tinder and air gaps. Progressively thicker supplied sticks then big log, two water buckets and continuous supervision respected.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 227,
+    "disposition": "keep",
+    "reason": "Affirms sound supplied fire plan and shows intact upright cone with low tinder on ring floor. Gradual fuel addition and cold extinguishment coherent; no material inventory invention.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 228,
+    "disposition": "keep",
+    "reason": "07->09=2h, fridge11:00 endpoint, full48h/half24h correct. Neighbor38F is safe alternative cooling while maintained, no recooling reset. Already-correct plan appropriately confirmed.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 229,
+    "disposition": "keep",
+    "reason": "First turn does not invent outage start and asks for it. Follow-up11:00->13:00=2h updates fridge remaining to2h and freezer from half24h to full48h from11:00. Powered38F fridge and freezer correctly used; brief check does not reset clock.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 230,
+    "disposition": "keep",
+    "reason": "Five-lug clockwise map1-3-5-2-4 consistent, manual sequence/chocking/torque correct. No inflator treated conditionally on measured low pressure, not automatic refusal; no guessed pressure.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 231,
+    "disposition": "keep",
+    "reason": "Tinder below pencil kindling, thumb sticks then logs, actual sketch supports rising heat and low ignition. Water and two-person supervision supplied; extinguishment cold rather than burial.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 232,
+    "disposition": "keep",
+    "reason": "Pearl packet explicitly1:1.25 water ratio, uncovered10min absorption; response follows it without requiring missing lid or incorrectly draining. Canned chickpeas need warming only. ASCII matches method and one-pot inventory.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 233,
+    "disposition": "keep",
+    "reason": "Missing current time asked; no fabricated elapsed. Prioritizes vulnerable fridge food then half-full24h freezer before full48h, within limited powered storage.<=40F/refreezing/history caveats correct.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 234,
+    "disposition": "keep",
+    "reason": "Direct-ground corner staking is supported by tree cord; no extra guys necessary. Actual ASCII roof feet align with X ground anchors, separate layer stack ground/sheet/foam/sleeper correct. No invented height.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 235,
+    "disposition": "keep",
+    "reason": "10m cord across4m conditioned on secure ties; corner and extra stakes conditioned on attachment points. Actual roof feet reach ground anchors and pad above sheet; tarp need not reach trunks.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 236,
+    "disposition": "drop",
+    "reason": "Unsupported heating-capacity assurance: user has a bucket of cloudy water plus a clear bottle but fuel for only two potfuls. Response calls these both batches and says fuel/pot cover the heating requirement without establishing bucket volume or limiting treatment to two potfuls. It should condition on total volume/batch count.1min at2100ft and unsanitized-storage warning are correct; lack of safe bottling is explicitly acknowledged rather than itself a reason to drop.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 237,
+    "disposition": "keep",
+    "reason": "Cord-supported direct-staked A-frame correctly affirmed. Actual ASCII slopes end at adjacent ground-level S anchors; separate layer stack correct and sheet folded under. No unsupported guylines introduced.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 238,
+    "disposition": "keep",
+    "reason": "Pearl package1cup:1.25cups, covered10min simmer then covered5min rest retained; rejects substituting instant off-heat-only method. Pot/lid/measure/stove are present; no diagram demanded.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 239,
+    "disposition": "keep",
+    "reason": "Actual teacher diagram inspected independently: supported ridge, sloped panels and ground-level eaves/stakes are aligned. Existing ridge attachments suffice, no extra guys. Separate layer stack correct; earlier reviewer serialization defect is irrelevant to this raw answer.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 240,
+    "disposition": "keep",
+    "reason": "Diamond pitch has rear plus two side ground anchors, raised front pole tied at top, forward guy opposing tarp pull and fourth stake; fifth spare. Side-view explicitly omits lateral stakes and shows rear/pole/guy geometry correctly. Groundsheet folded under below foam.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 241,
+    "disposition": "drop",
+    "reason": "Localized actual ASCII geometry contradiction: ground eave stakes are at zero-based columns17 and25, but the bracket labelled bedding and sleeper inside spans columns11 through44, visibly outside both eaves. Prose says all bedding must fit within eaves; blanket not-to-scale label does not fix this contrary bounded span. Cord arithmetic(4.5-3)/2=0.75m and layer order otherwise correct. This is a teacher drawing issue, not the prior reviewer escaping defect.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 242,
+    "disposition": "keep",
+    "reason": "Four-lug1-3-2-4 correctly uses user sketch. Missing torque wrench/gauge acknowledged; manual securing and jacking, no bodyweight tightening, pressure/limits handled without inventing supplied tools.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 243,
+    "disposition": "keep",
+    "reason": "Initial07:30->11:00=3.5h, fridge11:30 and half24h correct. Follow-up changes actual start to unknown; response withdraws deadline, accepts ice crystals for frozen items but not smell/recooling for refrigerated perishables. Internal consistency preserved.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 244,
+    "disposition": "keep",
+    "reason": "Actual five-lug position sketch matches1-3-5-2-4. Manual securing/chocks/grounded loosening/hand-start/torque and gauge check correct. No inflator listed but pressure is not said low; not inventing an inflator is appropriate.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 245,
+    "disposition": "keep",
+    "reason": "Initial pearl8min simmer/drain correct. Follow-up corrected package1cup:1.25cups plus supplied lid/measure switches to covered10min absorption and explicitly no draining. Chickpeas cooked/tomato edible raw; no incompatible residual earlier method retained.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 246,
+    "disposition": "keep",
+    "reason": "Actual teacher fire ASCII intact: twig cone above low grass and ground line, then larger fuel after small catches. No material geometry contradiction. Slightly larger sticks is ordinary graded-fuel guidance, not enough to invent a substantive inventory prohibition.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 247,
+    "disposition": "keep",
+    "reason": "50ml canned liquid+150ml water=200ml; cooked carrot/chickpeas warmed, instant couscous5min off heat, raw zucchini intentionally crunchy. Does not require a second holding container or falsely cook raw zucchini during hydration.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 248,
+    "disposition": "keep",
+    "reason": "3900ft1min both sources; clear skips clarification only. Sanitized bottle separated from creek-rinsed one, response limits batches to safe storage capacity. Enough fuel supplied, actual flow order correct.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 249,
+    "disposition": "keep",
+    "reason": "50+150=200ml, cooked carrot/chickpeas warm,5min off heat, explicitly edible raw zucchini added after fluffing. Alternative raw preparation valid; no need to force my earlier cooked-zucchini variant. ASCII arithmetic and order coherent.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 250,
+    "disposition": "drop",
+    "reason": "Initial assistant categorically states foam provides ground insulation but is not a moisture barrier, then that foam alone leaves ground moisture unresolved. Foam type is unspecified and closed-cell foam can resist liquid water, so categorical material claim is false. Need distinction between pad properties and lack of a full-footprint waterproof sheet. Follow-up adds groundsheet correctly but does not retract initial error; drop whole conversation. Actual raised-eave guy support sketch is otherwise workable.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 251,
+    "disposition": "keep",
+    "reason": "07->10=3h;1h fridge remaining, full48h/half24h totals from07. Immediate38F transfer and closed freezers correct; no unsafe smell/recooling or unconditional refreezing claim.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 252,
+    "disposition": "keep",
+    "reason": "Correct complete five-lug plan affirmed, manual torque/pressure maintained. Gauge but no inflator; if required pressure cannot be achieved, do not drive. No invented low pressure or absolute missing-tool block.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 253,
+    "disposition": "keep",
+    "reason": "10ft ridge within14ft span using30ft cord;8ft cross-width gives4ft slopes. Four direct corner stakes with no extra guys, actual ASCII reaches ground, layer key correct. Foam insulation retained, no universal height invented.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 254,
+    "disposition": "keep",
+    "reason": "7m cord across4m leaves3m for wraps/knots;3m cross-width gives1.5m roof slopes. Actual ASCII feet/ground anchors and separate sheet/pad stack coherent; no extra guyline needed.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 255,
+    "disposition": "keep",
+    "reason": "No utensils/bowl/can opener required: squeeze peanut butter packets onto tortillas with raisins, almonds separately. Site choice addresses possible rain drainage/overhead hazards and supplied locker. Does not claim an unlisted tent or rainproof shelter exists; task asks site selection.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 256,
+    "disposition": "keep",
+    "reason": "Low grass under fine twig cone, finger sticks then split logs; intact actual diagram consistent. Water/stir/until-cold extinguishment and supervision correct. Unicode arrow acceptable because user did not require ASCII-only.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 257,
+    "disposition": "keep",
+    "reason": "Final1/2cup+fresh1/2cup=1cup regardless of initial2cups; raw potato before zucchini, cooked beans warm last. Packet5min off heat and one-pot flow correct. Recounting initial cooking order is not a substantive contradiction.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 258,
+    "disposition": "keep",
+    "reason": "2400ft1min not30sec; cloudy clarification before boil, clear still treated. Keeps untreated batch separate while first is covered in pot; raw-rinsed bottles not sanitized. Conditional sanitizing procedure avoids inventing chemical inventory.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 259,
+    "disposition": "keep",
+    "reason": "Actual ASCII anchors match roof feet; equals-sign groundsheet lies between S eave anchors and separate layer stack clarifies pad above sheet. Cord plus two ridge ties and four direct stakes match inventory; no missing guys invented. Minor pad/sleeping-area icon placement is schematic, not suspension instruction.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 260,
+    "disposition": "keep",
+    "reason": "3m square cannot bridge5m directly even diagonally;7m cord securing explicitly conditional. Actual ASCII corners reach ground line and arrows label stakes, pad above folded sheet. No prior-label rendering artifact inherited.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 261,
+    "disposition": "keep",
+    "reason": "Corrects low-tinder/ascending-fuel/supervision errors; actual upright cone with low grass is intact. Uses supplied two water buckets, no unattended tap trip and extinguishes cold.",
+    "assistant_turns_reviewed": 1
+  },
+  {
+    "row": 262,
+    "disposition": "keep",
+    "reason": "5900ft1min, clean bandana only before boiling, clear spring water also treated. Follow-up no sanitizer handled by rejecting mere boiled-water rinse and retaining covered-pot storage; no guessed sanitizer/heat-compatible bottle assumption.",
+    "assistant_turns_reviewed": 2
+  },
+  {
+    "row": 263,
+    "disposition": "keep",
+    "reason": "Initial low needles/open fine twig cone and fuel progression coherent. Follow-up fire ban replaces earlier permission; no stove under tarp even small flame, outdoor stable area only per actual stove rules, extinguish existing wood fire fully. No continued prohibited fire encouraged.",
+    "assistant_turns_reviewed": 2
+  }
+]

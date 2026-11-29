@@ -1,0 +1,18 @@
+{
+  "kind": "training-iteration-4-2b",
+  "status": "JOB_NOT_STARTED",
+  "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "student_model": "Qwen3.5-2B",
+  "quoted_usd": 0.14489925,
+  "reserved_usd": 0.15,
+  "train_rows": 444,
+  "expanded_train_rows": 558,
+  "test_rows": 16,
+  "expanded_test_rows": 20,
+  "change": "Data only versus iteration3-2B: add143 reviewed conversations, same training settings and frozen evaluation.",
+  "hypothesis": "Additional correct examples may improve the smaller student beyond its previous0.2725 absolute lift; no guarantee.",
+  "memory_smoke": "Same successful2B configuration, batch1/2048; skipped per hackathon workflow.",
+  "id": "adceb89f-7063-46b7-959f-71e67bfd9fde",
+  "submitted_at": "2026-11-29T03:29:35.096820Z",
+  "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde"
+}

@@ -11,15 +11,17 @@
     "Seed repeat 0.740 vs 0.745: no observed aggregate gain, important row-level variation.",
     "Both seeds give wrong high-altitude boil time and false foam-pad insulation claim; these are systematic factual/geometry gaps.",
     "Original training set scarcely covers contrasting numeric altitudes.",
-    "Kimi teacher final answers fix factual mappings; score0.995 does not guarantee geometry or factual accuracy."
+    "Kimi teacher final answers fix factual mappings; score0.995 does not guarantee geometry or factual accuracy.",
+    "Reviewed Kimi top-up improved4B score0.745 to0.850; within-run lift0.3475. High-altitude boiling, freezer mapping and tinder placement improved in actual answers.",
+    "Shelter slice remains weak at0.55; some high-scored water and wheel answers contain contradictions. More reviewed targeted data is preferred over a random hyperparameter sweep.",
+    "Second pilot:187 turns blind-reviewed and158 conversations cross-reviewed; exclude15 conversations including ambiguous inventory, insufficient batch-capacity qualification, false foam claim and ASCII inconsistency."
   ],
   "steps": [
-    "Finish current learning-rate comparisons and inspect every new failure; use same evaluation and judge.",
-    "Independently blind-review all stronger-teacher pilot turns and measure contrast coverage.",
-    "If pilot passes quality and coverage, generate512 new conversations on parent928b13b4-e40f-48db-9596-ea4b3aa5e762; price and reserve first.",
-    "If pilot fails, fix demonstrated generation cause and use only reviewed/corrected data; no unchecked scale-up.",
-    "Train expanded data at the selected existing configuration, changing data only; keep model<=4B.",
-    "Compare exact same frozen20 evaluation turns, targeted groups, and factual/ASCII audit; repeat promising close result."
+    "Append143 approved revised-pilot conversations to301-row best dataset, remove duplicate/evaluation overlap, preserve frozen test.",
+    "Train4B with unchanged3epochs,5e-5,seed6821; compare same frozen evaluation and audit final answers.",
+    "Complete2B comparison on301-row dataset; select by measured within-run lift and report quality separately.",
+    "Review new targeted128-row pilot before considering scale-up; generation emphasizes actual shelter geometry and inventory consistency.",
+    "Repeat a promising result or vary epochs only when residual errors and score uncertainty justify it."
   ],
   "budget_policy": "No submission whose total reservations exceed200; full512 Kimi generation expected about47, actual dry-run quote required.",
   "evaluation_integrity": "Frozen test, task and judge; evaluation predictions never enter training. Scores are synthetic-development judge scores, not factual accuracy.",
@@ -37,10 +39,18 @@
     "reason": "Lower rates degraded observed scores; data coverage and factual teaching remain next change."
   },
   "interim_training": {
-    "plan": "After independent review, use the fully reviewed pilot examples as a small data iteration while the512-example generation runs on the original parent. Preserve all157 old conversations and frozen test bytes; locally repair or drop only demonstrated defects.",
+    "plan": "Append reviewed pilot2 subset to301-row best dataset; do not replace old training rows. Larger384/512 generation remains unsubmitted.",
     "config": "Same Qwen3.5-4B,5e-5,3epochs,seed6821; data only changes.",
     "budget": "Dry-run price and reservation required; do not submit until data is reviewed."
   },
-  "reserved_usd_current": 49.73,
-  "execution_status": "Iteration3 training submitted on301 conversations; revised128-example generation pilot submitted; old512-example settings not submitted."
+  "reserved_usd_current": 61.14,
+  "execution_status": "Iteration4-4B and2B submitted on444 reviewed conversations; iteration3-2B scored0.10 to0.3725 in logs; targeted128-row generation running.",
+  "selection_metric": "Within-run tuned score minus unmodified base score, per user competition clarification; report absolute and relative lift separately and retain factual/ASCII audit.",
+  "student_comparison": {
+    "candidate": "Qwen3.5-2B",
+    "parent_run": "it3-qwen3.5-4b",
+    "dataset": "7f5ca476-8913-4209-81fb-1f431739160c",
+    "change": "student size only",
+    "rationale": "Compare natural distillation gains on same data and evaluation; smaller laptop model may retain adequate quality with more learning headroom. No prompt,judge,baseline settings,or test changes."
+  }
 }

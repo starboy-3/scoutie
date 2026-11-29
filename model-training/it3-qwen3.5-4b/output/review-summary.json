@@ -1,0 +1,168 @@
+{
+  "model_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
+  "reviewed_turns": 20,
+  "official_score_unchanged": true,
+  "scope": "Manual audit of final assistant outputs; small synthetic development evaluation, not validated factual accuracy.",
+  "rows": [
+    {
+      "row": 1,
+      "judge_score": 0.9,
+      "finding": "Prose centers external stake; drawing does not align break and stake midpoint."
+    },
+    {
+      "row": 2,
+      "judge_score": 1.0,
+      "finding": "Correct sleeve centering, but false instruction to rethread pole through tent shock cords."
+    },
+    {
+      "row": 3,
+      "judge_score": 0.9,
+      "finding": "Correct stake prose; drawing shifts stake relative to break."
+    },
+    {
+      "row": 4,
+      "judge_score": 0.95,
+      "finding": "Correct raw-root-first sequence; unnecessary assumptions remain."
+    },
+    {
+      "row": 5,
+      "judge_score": 1.0,
+      "finding": "Invents canned-liquid taste/preservative claim and confuses couscous distinctions."
+    },
+    {
+      "row": 6,
+      "judge_score": 1.0,
+      "finding": "Correct clarification order but invents a one-day refrigerated storage rule for treated water."
+    },
+    {
+      "row": 7,
+      "judge_score": 1.0,
+      "finding": "Correct three-minute boiling time at high elevation; improved from iteration2."
+    },
+    {
+      "row": 8,
+      "judge_score": 1.0,
+      "finding": "Correct four-lug crossing order; redundant lowering instructions."
+    },
+    {
+      "row": 9,
+      "judge_score": 0.5,
+      "finding": "Opening says user can finish despite absent torque wrench; subsequent conditional tool advice is ambiguous."
+    },
+    {
+      "row": 10,
+      "judge_score": 0.9,
+      "finding": "Correct full-freezer48h/half-full24h mapping; improved from iteration2."
+    },
+    {
+      "row": 11,
+      "judge_score": 0.95,
+      "finding": "Patch-centered prose correct; diagram alignment unclear."
+    },
+    {
+      "row": 12,
+      "judge_score": 1.0,
+      "finding": "Correct five-lug order followed by wrong unsolicited four-lug order and extra-turn tightening."
+    },
+    {
+      "row": 13,
+      "judge_score": 0.9,
+      "finding": "Recommends hammering wrench and oiling threads without manufacturer guidance."
+    },
+    {
+      "row": 14,
+      "judge_score": 0.4,
+      "finding": "Missing-cord solution still assumes unavailable attachment; span constraints unresolved."
+    },
+    {
+      "row": 15,
+      "judge_score": 0.8,
+      "finding": "Groundsheet prose correct but shelter diagram/support explanation confused."
+    },
+    {
+      "row": 16,
+      "judge_score": 0.9,
+      "finding": "Warns cloth recontaminates after boiling, then explicitly instructs cooling and cloth filtering."
+    },
+    {
+      "row": 17,
+      "judge_score": 1.0,
+      "finding": "Correct upright kindling and low tinder; improved from iteration2."
+    },
+    {
+      "row": 18,
+      "judge_score": 0.7,
+      "finding": "Treats dead tree ten paces away as sufficiently distant without tree height/fall-zone evidence."
+    },
+    {
+      "row": 19,
+      "judge_score": 0.3,
+      "finding": "Foam insulation fact corrected, but pad placement and roof coverage explanation wrong."
+    },
+    {
+      "row": 20,
+      "judge_score": 0.9,
+      "finding": "Correct water/stir/cold extinguishment sequence."
+    }
+  ],
+  "training_evidence": {
+    "source": "dataset-uploads/training-iteration-3/train.jsonl",
+    "post_boiling_cloth": "Targeted search finds many explicit prohibitions, not a teaching instruction to filter after boiling. Residual model contradiction warrants more consistent constrained examples, not a claim that training prescribed this error.",
+    "example_correct_training_rows": [
+      48,
+      136,
+      206,
+      253,
+      264,
+      297
+    ]
+  },
+  "next_data_targets": [
+    "Literal shelter geometry and material availability",
+    "No contradictions between opening, steps and diagram",
+    "Avoid unasked procedural additions and invented thresholds",
+    "Condition vehicle torque/pressure readiness on actual tools"
+  ],
+  "groups": {
+    "cooking": {
+      "turns": 2,
+      "previous": 0.8,
+      "new": 0.975
+    },
+    "fire": {
+      "turns": 2,
+      "previous": 0.7,
+      "new": 0.95
+    },
+    "outage": {
+      "turns": 1,
+      "previous": 1.0,
+      "new": 0.9
+    },
+    "pole repair": {
+      "turns": 3,
+      "previous": 0.9,
+      "new": 0.9333333333333332
+    },
+    "roadside": {
+      "turns": 4,
+      "previous": 0.825,
+      "new": 0.85
+    },
+    "shelter": {
+      "turns": 4,
+      "previous": 0.575,
+      "new": 0.55
+    },
+    "tube patch": {
+      "turns": 1,
+      "previous": 0.9,
+      "new": 0.95
+    },
+    "water": {
+      "turns": 3,
+      "previous": 0.5666666666666667,
+      "new": 0.9666666666666667
+    }
+  }
+}

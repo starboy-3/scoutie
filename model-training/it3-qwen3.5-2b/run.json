@@ -1,0 +1,30 @@
+{
+  "kind": "training-iteration-3-2b",
+  "status": "JOB_RUNNING",
+  "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
+  "student_model": "Qwen3.5-2B",
+  "quoted_usd": 0.1010085,
+  "reserved_usd": 0.11,
+  "train_rows": 301,
+  "expanded_train_rows": 392,
+  "test_rows": 16,
+  "expanded_test_rows": 20,
+  "change": "Student size only; same reviewed data,3epochs,5e-5,seed6821,task,test and judge as iteration3-4B.",
+  "selection_metric": "Within-run tuned minus base score; factual and diagram quality audited separately.",
+  "memory_smoke": "Skipped per hackathon guide:2B supported by prep, same batch1 and shorter-than-previous completions.",
+  "id": "f322e029-6137-4826-bd05-f5cadb7987ea",
+  "submitted_at": "2026-11-29T03:08:16.588712Z",
+  "dashboard": "https://app.distillabs.ai/slms/f322e029-6137-4826-bd05-f5cadb7987ea",
+  "latest_progress": "Finetuning complete in logs; final metrics/predictions pending",
+  "training_completed_at": "2026-11-29T03:22:02Z",
+  "train_runtime_seconds": 246.7389,
+  "finetuning_completed_at": "2026-11-29T03:27:59Z",
+  "metrics": {
+    "base_this_run": 0.1,
+    "tuned": 0.3725,
+    "within_run_lift": 0.2725,
+    "relative_lift": 2.725,
+    "source": "Completed evaluation in logs; final artifacts pending",
+    "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student."
+  }
+}

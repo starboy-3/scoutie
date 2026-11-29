@@ -1,6 +1,6 @@
 {
   "kind": "training-iteration-3",
-  "status": "JOB_NOT_STARTED",
+  "status": "JOB_SUCCESS",
   "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
   "quoted_usd": 0.1010085,
   "reserved_usd": 0.11,
@@ -12,5 +12,19 @@
   "memory_smoke": "Skipped: previously successful setup; new maximum completion shorter than existing data.",
   "id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
   "submitted_at": "2026-11-29T02:51:55.018624Z",
-  "dashboard": "https://app.distillabs.ai/slms/c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb"
+  "dashboard": "https://app.distillabs.ai/slms/c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
+  "latest_progress": "Final metrics and predictions retrieved; all20 final answers audited",
+  "training_completed_at": "2026-11-29T03:03:16Z",
+  "train_runtime_seconds": 385.812,
+  "finetuning_completed_at": "2026-11-29T03:10:26Z",
+  "metrics": {
+    "base_this_run": 0.5025,
+    "tuned": 0.85,
+    "within_run_lift": 0.3475,
+    "relative_lift": 0.691542288557214,
+    "vs_previous_tuned": 0.105,
+    "vs_previous_max_lift": 0.075,
+    "source": "Final metrics endpoint"
+  },
+  "audit": "output/review-summary.json"
 }

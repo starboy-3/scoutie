@@ -1,0 +1,443 @@
+[
+  {
+    "row": 158,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "The liquid arithmetic, raw-carrot then zucchini order, late chickpeas, and off-heat five-minute hydration agree. However the inventory lists no heat source and the answer specifically assumes a camp stove instead of making heat availability conditional. Its mandatory chickpea rinse also draws on a limited 400 ml supply without accounting for that water; this is a qualification gap, not an established impossible meal.",
+    "teacher_excerpt": "Use the camp stove outdoors and follow its own instructions."
+  },
+  {
+    "row": 159,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly incorporates full-freezer correction:48 h from 12:15. At 15:20 elapsed 3 h 05, 55 min remain before 16:15; move fridge perishables to 38 F now, not at 20:00. Refreezing criteria and recooling caveat agree.",
+    "teacher_excerpt": "At 3:20, your fridge has been without power for 3 hours 5 minutes."
+  },
+  {
+    "row": 162,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "An alternative valid meal: raw carrot and zucchini are edible, and the user did not require cooked vegetables.200 ml hydration, off heat 5 min, canned cooked chickpeas, and no extra bowl are correct. My cooked-vegetable option is not required.",
+    "teacher_excerpt": "Both vegetables can be eaten raw, although the carrot will stay crunchy."
+  },
+  {
+    "row": 164,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "250 ml total less 125 ml remainder means 125 ml top-up, remeasured after cooking. Cooked potato/chickpeas only warm; zucchini first if tender desired; off-heat 5 min and flow agree.",
+    "teacher_excerpt": "If 125 ml remains, add 125 ml safe water."
+  },
+  {
+    "row": 167,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Four-nut clockwise diagram and cross sequence 1, 3, 2, 4 agree. Securing/chocks, pressure and inflation, slight ground-level loosening, specified jack point, hand-starting and manual torque all use available equipment.",
+    "teacher_excerpt": "Snug/torque order: 1 -> 3 -> 2 -> 4"
+  },
+  {
+    "row": 169,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New ban overrides prior permission. Active tinder/twigs extinguished now; no larger fuel; repeated water/stirring and attendance agree.",
+    "teacher_excerpt": "Stop feeding the fire and extinguish it now."
+  },
+  {
+    "row": 172,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Current time is absent and explicitly requested. Fridge deadline 10:20, half 24/full 48 h and 38 F powered cooler conditional on<=40 F are correct; no invented remaining duration.",
+    "teacher_excerpt": "What time is it now?"
+  },
+  {
+    "row": 174,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "4200 ft uses 1 min rolling boil; clarification precedes boiling, clear seep still boiled. Raw bottle quick rinse rejected, with covered-pot alternative.",
+    "teacher_excerpt": "One minute is right at 4,200 ft, but change the order"
+  },
+  {
+    "row": 176,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly changes adhesive stage for vulcanizing patch while preserving soap removal, drying, abrasion, dust removal and centering. Kit governs timing, not guessed seconds.",
+    "teacher_excerpt": "Apply the supplied vulcanizing adhesive exactly as the kit directs"
+  },
+  {
+    "row": 178,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Known 13:30 start remains distinct from unknown restoration. Move now, 17:30 fridge limit, full 48 h; no need to repeat my elapsed 1 h 35/remaining 2 h 25 arithmetic to be correct.",
+    "teacher_excerpt": "Do not wait until 17:30."
+  },
+  {
+    "row": 181,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Front-left flat gives diagonally opposite rear-right chock. Four positions clockwise and 1, 3, 2, 4 cross order agree, with manual jack/torque and measured pressure.",
+    "teacher_excerpt": "chocks against the diagonally opposite rear-right wheel."
+  },
+  {
+    "row": 183,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Upright cone has low tinder and thin fuel above, air gaps and gradual larger fuel. Drawing matches upward heat and extinguishment instructions.",
+    "teacher_excerpt": "Put loose dry grass (tinder) low on the ring's base."
+  },
+  {
+    "row": 186,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sleeve and patch diagrams center the single damage. Soap must be rinsed before drying/abrasion/dust removal; no extra rinse supplies were listed, but instruction identifies a necessary preparation step rather than asserting they are possessed. A conditional supply note would improve calibration, not establish a substantive error.",
+    "teacher_excerpt": "Rinse away the soapy-water residue; drying it on leaves contamination."
+  },
+  {
+    "row": 188,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects all three errors: loosen before lifting, five-nut star 1, 3, 5, 2, 4, torque wrench/manual. Inflator explicitly conditional on low measured pressure.",
+    "teacher_excerpt": "Your gauge measures but does not inflate"
+  },
+  {
+    "row": 190,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Rejects soap residue, dust and off-center placement. Correct centered patch diagram and no stretch test. Clean rinse/drying supplies are implicit requirements but not claimed as already present.",
+    "teacher_excerpt": "Rinse away the soap residue rather than letting it dry on the tube."
+  },
+  {
+    "row": 193,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "07:00 to 09:00=2 h, fridge 11:00, full 07:00 two days later, half 07:00 tomorrow. Powered 38 F neighbor and refreezing criteria agree; diagram accurately maps branches.",
+    "teacher_excerpt": "fridge:       ~4 h -> ~11:00 today"
+  },
+  {
+    "row": 195,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct five clockwise positions/star 1, 3, 5, 2, 4, before-lift loosening, manual jack and torque, gauge pressure. Existing securing history need not be repeated.",
+    "teacher_excerpt": "Tighten: 1 -> 3 -> 5 -> 2 -> 4"
+  },
+  {
+    "row": 197,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "200 ml total=50 ml reserved liquid+150 ml water; cooked potato/chickpeas late, carrot before zucchini; five-minute off-heat hydration. Final note handles actual remainder changes, so no guaranteed leftover volume is assumed.",
+    "teacher_excerpt": "50 ml leftover + 150 ml water"
+  },
+  {
+    "row": 200,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sleeve X at midpoint with tape at ends; patch hole centered. Proper abrasion/dust removal and temporary-repair limits agree. One-column artwork variation is cosmetic.",
+    "teacher_excerpt": "X = crack; o = hole, centered under the patch"
+  },
+  {
+    "row": 203,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "40 ml broth+160 ml safe water=200 ml, off heat 5 min. Raw carrot matchsticks valid crunchy addition; cooked sweet potato/chickpeas need no raw-vegetable head start.",
+    "teacher_excerpt": "Add **160 ml safe water**, making **200 ml total liquid**"
+  },
+  {
+    "row": 206,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms correct plan; diagrams center break and hole; temporary repair, no flex/stretch test and kit pressing retained.",
+    "teacher_excerpt": "Yes—both plans are sound."
+  },
+  {
+    "row": 208,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms correct low-tinder cone and diagram; staged fuel, air, permitted ring, sufficient water and complete shutdown agree.",
+    "teacher_excerpt": "Yes—your sequence is sound."
+  },
+  {
+    "row": 211,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct cone and low tinder, rising heat and gradual larger sticks; water/stir/repeat until cold. Statement that nearby water avoids leaving should not be read as guaranteeing bucket volume, given repeated complete-extinguishment requirement.",
+    "teacher_excerpt": "No visible flames alone does not prove it is out"
+  },
+  {
+    "row": 214,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "5900 ft below 6500 ->1 min both batches; clear skips clarification only. Raw bottle rinse rejected and pot fallback supplies safe covered holding.",
+    "teacher_excerpt": "hold either batch at a rolling boil for 1 minute."
+  },
+  {
+    "row": 216,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "250 ml hydration total minus 50 ml measured remainder=200 ml top-up.100 ml initial zucchini water distinguished from final hydration amount; cooked carrot/chickpeas late; heat-safe cup and off-heat 5 min correct.",
+    "teacher_excerpt": "If 50 ml remains, add 200 ml fresh water."
+  },
+  {
+    "row": 218,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Single sleeve midpoint over crack; centered patch on smooth pinhole; kit abrasion, rag dust removal, temporary repairs. Diagrams match physical placement.",
+    "teacher_excerpt": "midpoint directly over the crack"
+  },
+  {
+    "row": 221,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "06:20 to 10:05=3 h 45, 15 min left before 10:20. Full 48/half 24 h, powered 38 F neighbor and refreezing rules correct.",
+    "teacher_excerpt": "about 15 min left"
+  },
+  {
+    "row": 224,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "07:30 to 10:00=2 h 30 with 1 h 30 until 11:30. Moving all vulnerable fridge foods and keeping freezers closed is valid; not using one-bag space is optional planning, not an error versus my optional transfer suggestion.",
+    "teacher_excerpt": "there is no need to open them just to use the one-bag space."
+  },
+  {
+    "row": 227,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms sound shavings/twigs cone, low tinder diagram, airflow, staged fuel and cold shutdown.",
+    "teacher_excerpt": "Place the shavings loosely on the ring's base; do not pack them."
+  },
+  {
+    "row": 229,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New known 11 am start, 1 pm now=2 h; full freezer now 48 h. Transfers into 38 F fridge and safe refreezing correct.",
+    "teacher_excerpt": "The packed-full freezer has an approximately 48-hour"
+  },
+  {
+    "row": 232,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uncovered 10 min absorption is explicitly prescribed and no lid needed.1.25 cups water per 1 cup pearl, canned chickpeas already cooked, no instant soak; diagram agrees.",
+    "teacher_excerpt": "Your missing lid does not matter for this method."
+  },
+  {
+    "row": 235,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Supported cord spans 4 m and 3 m tarp need not reach trees. Corners conditioned on tie-outs; extra stakes optional. Roof endpoints at columns 13/19 meet stakes at 13/19 on ground; layer key correct.",
+    "teacher_excerpt": "If the tarp has four sound corner tie-outs"
+  },
+  {
+    "row": 238,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "1 cup pearl/1.25 cups water, covered 10 min simmer plus 5 min off-heat rest. Correctly rejects instant substitution; no extra equipment invented.",
+    "teacher_excerpt": "maintain a gentle simmer for 10 minutes."
+  },
+  {
+    "row": 241,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "3 m tarp centered in 4.5 m gap leaves 0.75 m each end. Cord length conditioned on wraps; four stakes direct, no guys. Roof last slash columns 18/24 continue to ground stakes 17/25; separate correct layer stack is adequate.",
+    "teacher_excerpt": "About 0.75 m of span remains at each end"
+  },
+  {
+    "row": 243,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Unknown actual outage invalidates 11:30 cutoff. Ice crystals support freezer refreeze; fridge smell/recooling cannot establish safe history; discard vulnerable uncertain items.",
+    "teacher_excerpt": "you cannot calculate an elapsed-time window or use 11:30"
+  },
+  {
+    "row": 245,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Corrects earlier 8 min drain to 1 cup pearl/1.25 cups water, covered low 10 min, no draining. Optional packet rest not invented; chickpeas/tomato retained.",
+    "teacher_excerpt": "do not drain the couscous after cooking."
+  },
+  {
+    "row": 248,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "3900 ft 1 min for each source, clear skips clarification; correct clean bottle use. Only treating what can be stored safely is a conservative option; omission of my covered-pot second-batch option does not contradict its availability.",
+    "teacher_excerpt": "The clear water skips clarification only"
+  },
+  {
+    "row": 250,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Found sheet folded underneath within eaves and placed below foam pad; original supported ridge/four guys maintained; layer key correct.",
+    "teacher_excerpt": "Keep the original ridgeline and four corner guys unchanged."
+  },
+  {
+    "row": 253,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "10 ft ridge within 14 ft gap, 8 ft width=>two 4 ft panels. Direct corner stakes/no extra guys; roof columns 5/15 extend to ground stakes 4/16. Correct layer order and pad insulation.",
+    "teacher_excerpt": "giving roughly 4 ft per roof panel."
+  },
+  {
+    "row": 256,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Grass low, thin twigs then finger sticks then logs. Diagram supports low tinder and upward cone; Unicode arrow allowed because ASCII not requested here. Complete shutdown correct.",
+    "teacher_excerpt": "Add a split log only after the smaller fuel has caught well"
+  },
+  {
+    "row": 259,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Actual 1 long ridgecord/2 short ties/4 stakes used as stated. Roof endpoints 14/26 align with ground stakes 14/26; groundsheet marks 15..25 are inset. Pad symbol is a sleeping-area label and separate layer key specifies actual placement, so no floating-layer error.",
+    "teacher_excerpt": "ground -> groundsheet -> foam pad -> sleeper"
+  },
+  {
+    "row": 262,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "5900 ft 1 min, filter before boiling, clear spring still treated, no raw bottle rinse and coveredpot fallback. Unicode flow permitted because no ASCII-specific request.",
+    "teacher_excerpt": "At 5,900 ft, the three-minute higher-altitude rule does not apply."
+  },
+  {
+    "row": 263,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "New fire ban respected, explicitly permitted stove still only outdoors clear of tarp; wind may prevent safe use. Active prior fire is conditional, correctly matching history.",
+    "teacher_excerpt": "If you already lit the wood fire before the ban, extinguish it now"
+  },
+  {
+    "row": 265,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Rotates 8 ft along 9 ft gap and 10 ft across=>two 5 ft panels. Four direct stakes, cord reach qualification and unchanged correct layer order. User asks whether sketch changes; explanation and layer key answer without needing a redrawn roof.",
+    "teacher_excerpt": "making two 5-ft panels"
+  },
+  {
+    "row": 268,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly identifies 2 stakes insufficient for 4 corners and conditions completion on 2 more anchors. Diagram explicitly shows ground stakes and 4 total; right stake is one character wider than strict slope continuation (last roof 25, stake 27), cosmetic schematic mismatch rather than unsupported eave. Layers correct.",
+    "teacher_excerpt": "It is not rain-ready until you add two suitable stakes"
+  },
+  {
+    "row": 270,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "No 6 mile/gentle-drive exception to pressure/torque verification. Suggested assistance may bring an inflator; not a claim inflation is required when pressure already adequate. Star/manual/temporary-spare limits correct.",
+    "teacher_excerpt": "Do not drive on feel, guessed torque or tomorrow's checks."
+  },
+  {
+    "row": 273,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Manual securing procedure invoked with existing Park/brake; no need to impose an unlisted-tool blockade. Slight before-lift loosening, specified jack, handstart, five-nut star, torque/gauge pressure correct; no diagram requested.",
+    "teacher_excerpt": "Snug them diagonally: 1 → 3 → 5 → 2 → 4."
+  },
+  {
+    "row": 275,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Rejecting abbreviated 1 min boil and quick bottle rinse is correct. Calling the inventory incomplete in storage and requiring another sanitized vessel overstates the issue: the listed lidded pot can hold/cool the second batch covered after adequate treatment, as my label explains. Bottle storage is incomplete, but a second bottle need not be mandatory.",
+    "teacher_excerpt": "Your current inventory is incomplete in two ways"
+  },
+  {
+    "row": 277,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Ratio 1:1.25, covered 10 min simmer plus 5 min rest, and instant-versus-pearl distinction agree. But user explicitly asks whether drained canned chickpeas may be added at the start: that is ordinarily permissible with pot capacity and simmer maintained. Teacher redirects to near-end addition without answering that start is possible, implying a stronger timing restriction than needed.",
+    "teacher_excerpt": "add the chickpeas near the end rather than boiling them for the whole cooking time."
+  },
+  {
+    "row": 279,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "07:15 to 09:45=2 h 30; fridge 1 h 30 remaining, half freezer 21 h 30, full 45 h 30 correct.38 F cooler capacity/<=40 F ongoing; no reset of unsafe food and refreeze criteria correct.",
+    "teacher_excerpt": "Closed full freezer:      ~48 h total -> ~45 h 30 min left"
+  },
+  {
+    "row": 282,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "1 cup pearl/1.25 water, covered 10 min plus 5 rest; cooked canned chickpeas can be mixed afterward and optional reheating. No invented vessel or soak method.",
+    "teacher_excerpt": "off heat + covered rest 5 minutes"
+  },
+  {
+    "row": 285,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Affirms complete safe plan and draws clockwise positions 1 top, 2 upperright, 3 lowerright, 4 lowerleft, 5 upperleft; order 1, 3, 5, 2, 4. Manual torque, pressure and spare limits correct.",
+    "teacher_excerpt": "The diagram numbers are positions clockwise, not the tightening order."
+  },
+  {
+    "row": 288,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Current time not supplied and requested; fridge 12:10 cutoff vs 24 h half-freezer to 08:10 tomorrow. Neighbor has powered freezer, not invented fridge; freezing affects quality but ongoing safe cooling valid.",
+    "teacher_excerpt": "Your neighbor's running freezer has no outage countdown"
+  },
+  {
+    "row": 291,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "200 ml couscous requires 200 total; 80+120 arithmetic correct; raw potato before cooked carrot/beans, off-heat 5 min. Safe water and safely stored opened beans could be stated explicitly, but method does not prescribe unsafe water or assume extra equipment.",
+    "teacher_excerpt": "80 ml left + 120 ml water = 200 ml total"
+  },
+  {
+    "row": 293,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Paper low under thin twig cone, thumb sticks then logs; no packed-airflow error. Water/stir/repeat cold shutdown agrees. Diagram uses ring floor below cone schematically, not unsupported structural geometry.",
+    "teacher_excerpt": "Adding everything at once restricts airflow"
+  },
+  {
+    "row": 296,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "06:15 to 09:00=2 h 45, 1 h 15 remaining to 10:15; full 48 h known start; neighbor half-freezer unknown start gives no deadline.38 F cooler ongoing<=40 F and ice/refreezing correct.",
+    "teacher_excerpt": "Because that start is unknown, no remaining-time calculation is possible"
+  },
+  {
+    "row": 299,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Stake bridges one break, tape near both ends, temporary repair; X and stake midpoint+ both column 19, supported on both sides. Correct unloaded alignment, no flex test.",
+    "teacher_excerpt": "X = break; + = stake midpoint (same column)"
+  },
+  {
+    "row": 302,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Upright low-tinder cone and gradual listed fuel order agree. Wrist-thick sticks added only after kindling catches; answer does not invent unavailable intermediate wood as a mandatory item. Enough water/attendance/repeated cold shutdown.",
+    "teacher_excerpt": "dry grass is tinder and belongs loose at the base"
+  },
+  {
+    "row": 305,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects inverted/downward-flame plan, logs late, low tinder above ring floor in schematic; air gaps and complete water-stir-repeat cold shutdown agree.",
+    "teacher_excerpt": "Add the logs only after the smaller fuel is burning well"
+  },
+  {
+    "row": 308,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "User already proposes a heating method, so assumption of a way to boil is natural. Explicit 10 min simmer/drain, samepot return, cooked canned chickpeas and raw zucchini valid. Offheat instant soak rejected, no extra bowl/lid invented.",
+    "teacher_excerpt": "fresh zucchini can be eaten raw"
+  },
+  {
+    "row": 310,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Unknown upright failure cannot inherit 06:20 timestamp or fresh 24 h. Ice crystals/measured<=40 F supports refreeze; unsafe unknown thawed perishables not certified.",
+    "teacher_excerpt": "The 24-hour figure would only apply from the actual failure time"
+  },
+  {
+    "row": 312,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Missing current time requested; 07:00+4 h=11:00, half 24/full 48; no blanket safety. Powered cold storage not reset/rescue, correct refreeze conditions and readable flow.",
+    "teacher_excerpt": "The 7:00 start alone does not establish elapsed time"
+  },
+  {
+    "row": 315,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "12 ft ridge within 16 ft span, continuous support and six tieouts/stakes direct; allowed alternative to my optional guys. Groundsheet folded under, pad above. Roof 12/17 extends to ground stakes 11/18, proper grounded A-frame; no requested full layer diagram needed.",
+    "teacher_excerpt": "Stake the three tie-outs on each lower edge directly to firm ground"
+  }
+]

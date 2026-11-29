@@ -1,0 +1,436 @@
+[
+  {
+    "row": 158,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees: precooked carrot moves to the chickpea warming stage after raw zucchini; measured remainder counts toward 200 ml and the couscous remains off heat for 5 minutes.",
+    "teacher_excerpt": "Only the vegetable timing changes; the liquid arithmetic and couscous method stay the same.\n\n1. Start the raw zucchini in the 200 ml water and cook it until tender. Do not give the precooked carrot a raw-root head start.\n2. Add the precooked carrot and drained, rinsed chickpeas near the end, just to heat them through.\n"
+  },
+  {
+    "row": 160,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: 06:00 to09:00 is3h; fridge1h, full freezer45h, half21h remain. Cooler/ice-pack transfer to38F is available, and refreezing criteria and no-reset warning are correct.",
+    "teacher_excerpt": "Move vulnerable refrigerator food now in the cooler with ice packs, and keep both freezers closed. Three hours have elapsed. Assuming everything was initially cold and there is no other cooling, the fridge's roughly 4-hour window ends near 10:00 a.m. A closed full freezer keeps food frozen for about 48 hours total, so "
+  },
+  {
+    "row": 162,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees:60+140=200ml; cooked vegetables remain in pot and instant couscous uses5min off heat. Adding already-cooked chickpeas off heat is a valid variant; no bowl needed.",
+    "teacher_excerpt": "No—add 140 ml: the 60 ml residual liquid plus 140 ml water gives the packet’s 200 ml total.\n\nThe vegetable timing changes too. Precooked carrot only needs warming, so do not give it the head start a raw carrot would need. Cook the raw zucchini until tender while warming the carrot.\n\n1. Leave the vegetables and measured"
+  },
+  {
+    "row": 165,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly uses the12m cord for a5m span and allocates two of six short lines to ridge loops and four to corners. Its guyed raised eaves terminate at ground stakes and layer stack is correct. My alternative direct-stake plan is valid, but my saved ASCII template lost backslash-newline characters and is malformed; this is my error, not a teacher geometry defect.",
+    "teacher_excerpt": "Do not stretch the tarp across the 5 m gap. Let the cord span the trees: a ridgeline can be longer than the tarp, and the tarp need not reach either tree. Also reverse the bedding order. The groundsheet is the moisture barrier underneath; the foam pad goes above it and provides ground insulation.\n\n1. Check for unstable"
+  },
+  {
+    "row": 168,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly uses15m cord across5m, ties opposing edge midpoints at ridge, and directly stakes four corners with the pad above the sheet. My saved diagram lost backslash-newline characters during Python serialization; the teacher diagram is intact.",
+    "teacher_excerpt": "Not quite. Do not tension the 3 m tarp directly across a 5 m gap, and put the foam pad above the groundsheet.\n\n1. Use a permitted, reasonably level spot outside hollows and drainage channels. Check overhead for unstable limbs and clear sharp debris.\n2. Tie the 15 m cord between the trees as the ridgeline. The cord span"
+  },
+  {
+    "row": 170,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: soap must be removed, then surface prepared clean/dry; pre-glued patch centered on hole with kit-specific procedure. The clean cloth is a needed preparation aid rather than a fabricated supplied item; no material disagreement.",
+    "teacher_excerpt": "No. Center the patch over the puncture; a hole near an edge leaves too little bonded material around it and may lift. Also, do not leave soap to dry on the rubber—remove the residue before preparing the surface.\n\nAssuming the puncture is in the tube body, not at the valve base:\n\n1. Keep the hole marked. Rinse or wipe a"
+  },
+  {
+    "row": 172,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees:3h30 elapsed,30min fridge window left; fullness changes freezer planning to48h total. Brief opening does not restart timing. Powered cooler38F is valid while <=40F; teacher appropriately avoids an exact guarantee.",
+    "teacher_excerpt": "At 09:50, 3 hours 30 minutes have elapsed since 06:20.\n\n- **Fridge:** Food still unpowered and without alternative cooling has about 30 minutes left in its approximate four-hour window, ending around 10:20. If you have not transferred it yet, do so now, space permitting. While the cooler actually maintains 40°F/4°C or "
+  },
+  {
+    "row": 175,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:3h elapsed leaves1h for fridge; total windows4/48/24h correctly mapped. Neighbor temperature is conditional<=40F rather than an invented38F; moving now is correct.",
+    "teacher_excerpt": "Don't wait until evening. Keeping the doors closed was right, but the three time windows are incorrect. For a closed, initially cold appliance with no alternative cooling:\n\n- Refrigerator: about 4 hours.\n- Full freezer: about 48 hours.\n- Half-full freezer: about 24 hours.\n\nThe count began at 7:00, not when you asked. A"
+  },
+  {
+    "row": 177,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:08:15->11:05=2h50; fridge deadline12:15 and1h10 left, full08:15 in2days, half08:15 tomorrow. Ten-minute transfer fits planning window. Separate room-temperature2h/1h rule is correctly distinguished.",
+    "teacher_excerpt": "Move the perishable refrigerator food now into your neighbor's running refrigerator, which is suitably cold at 38 F. Keep it at 40 F (4 C) or below; that working refrigerator has no four-hour outage countdown. Make one organized transfer rather than repeatedly opening the unpowered fridge. Leave both freezers closed fo"
+  },
+  {
+    "row": 179,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: clock-position map and separate step-number diagram both encode1-3-5-2-4. Loosen grounded, manual jack point, hand-start, manual lowering and torque, gauge/inflator all match inventory.",
+    "teacher_excerpt": "Your preparation is sound; the mistake is the final 1-2-3-4-5 circle. Tighten diagonally so the wheel seats evenly.\n\n```\nFive lugs, numbered clockwise:      Step number for tightening:\n              1                               1\n           5     2                         3     4\n             ( )                    "
+  },
+  {
+    "row": 182,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:08->11=3h, fridge1h left and half-full freezer24h total,08tomorrow. Powered units do not acquire outage countdowns and recooling does not reset unsafe exposure.",
+    "teacher_excerpt": "Move the vulnerable fridge food to your neighbor's working fridge now, and keep your own freezer closed. Three hours have elapsed since the outage began.\n\nThe closed-appliance guidelines are:\n\n- Closed, initially cold, unpowered fridge: about **4 hours**, not 24. With no alternative cooling, you have roughly one hour l"
+  },
+  {
+    "row": 184,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:7200ft requires3min;90sec is insufficient and harder boiling is no substitute. Clarify first, cool covered, use existing sanitized bottle rather than raw collection bottle.",
+    "teacher_excerpt": "No. At 7,200 ft you are above 6,500 ft, so even clear water needs a **rolling boil for 3 full minutes**, not one. Your 90 seconds of boiling fuel is insufficient; boiling harder cannot substitute for time. With your current fuel, do not call the batch treated—use a known-safe source or obtain enough fuel or another act"
+  },
+  {
+    "row": 187,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: one centered break lies inside a single sleeve, tape both ends, unload/align without force and no flex test. Diagram labels correspond to correct positions.",
+    "teacher_excerpt": "No—your sketch puts the break near the sleeve’s end, so one side would have little support. The single break must be at the sleeve’s midpoint, and both sleeve ends need taping.\n\nTake the load off the pole and align the sections without forcing them. Slide the one sleeve over the break until equal sleeve length supports"
+  },
+  {
+    "row": 188,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees: low compact-spare pressure and unfinished torque both bar driving; existing torque wrench from history is retained. Inflation must be brought to site and specified pressure verified before moving.",
+    "teacher_excerpt": "No. Keep the car parked: driving slowly does not make an underinflated compact spare suitable, and untorqued wheel nuts are not a temporary driving condition.\n\nArrange roadside assistance or have a suitable inflator brought to the pull-off. Inflate the spare to the pressure your manual specifies for it, then verify tha"
+  },
+  {
+    "row": 191,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: pearl packet10min uncovered simmer then drain; lid absence is immaterial. Teacher warms canned chickpeas afterward in same pot over low heat, a valid alternative to warming them before draining.",
+    "teacher_excerpt": "Use the packet's simmer-and-drain method. Pearl couscous is not instant couscous, so the off-heat covered soak may leave it undercooked. Your packet says uncovered, so the missing lid does not block this method.\n\n```\nCorrect one-pot method\n\nBoil safe water --> add pearl couscous\n                         |\n             "
+  },
+  {
+    "row": 193,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Debatable: corrected05:00->09:00 reaches exactly the approximate4h fridge boundary. Teacher categorically discards vulnerable perishables with no immediate measured<=40F exception. Conservative discard fits no-temperature-evidence guidance, but elapsed4h alone does not establish that every item warmed unsafely; my label allows checking and promptly transferring still-safely-cold food. Freezer endpoints05:00 tomorrow and in2days are correct.",
+    "teacher_excerpt": "With no alternative cooling during that period, discard vulnerable perishable refrigerated food rather than transferring it to be rechilled."
+  },
+  {
+    "row": 195,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees: explicitly low compact spare and no inflator require obtaining inflation before driving. Gauge/torque wrench are retained, pressure not guessed, and1-3-5-2-4 remains correct.",
+    "teacher_excerpt": "No—do not drive on it underinflated. A temporary spare still requires its specified pressure; driving gently does not correct that problem.\n\nThe missing requirement is a suitable air source. Have the spare inflated to the pressure specified in your manual or on the vehicle placard for that spare, then recheck it with y"
+  },
+  {
+    "row": 198,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: affirms already-correct grounded loosening, manual jacking/lowering, hand-start,1-3-5-2-4 and torque. Diagram positions match clockwise numbering; all listed tools supported.",
+    "teacher_excerpt": "Yes - your plan and 1-3-5-2-4 sequence are sound for the five positions you numbered clockwise. Stop if the ground or jack becomes unstable.\n\n```text\nFive-lug wheel, viewed face-on (schematic)\n\n                 1\n            .---------.\n         5 /           \\ 2\n          |     hub     |\n         4 \\           / 3\n   "
+  },
+  {
+    "row": 201,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: pine needles low, open twig cone above, thumb sticks then split logs after smaller fuel catches; water/supervision and cold extinguishment correct. Extra useful diagram is permissible, and ASCII-only was not requested.",
+    "teacher_excerpt": "Put the pine needles loosely on the ground at the center, not on top. Build an upright cone of thin kindling over them, leaving air spaces and a gap where you can reach the tinder with the lighter.\n\n1. With current permission confirmed, use the established ring and keep the fire small. Set the water bucket within reach"
+  },
+  {
+    "row": 204,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher puts tinder low below an open upright cone and adds larger sticks only after kindling catches; drawing and ground relationship are coherent. My saved fire diagram lost backslash-newline characters, making its apex/side lines malformed. This reviewer rendering error is not a teacher failure.",
+    "teacher_excerpt": "Keep your site, supplies, supervision, and water plan; change the fire lay. Tinder belongs low, under the thin kindling, and the cone should be upright `/\\`, not an inverted V. Heat and flame rise into the twigs; do not rely on fire traveling downward.\n\n```\n           /\\\n          /  \\       thin twigs leaning together"
+  },
+  {
+    "row": 207,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: centered sleeve and patch, both sleeve ends taped, soap rinsed and area cleaned/dried, kit-specific abrasion and no free-tube inflation. Inventory supports both temporary repairs.",
+    "teacher_excerpt": "Yes, but treat both as temporary repairs, not restorations of full strength.\n\n**Pole**\n1. Unload the pole and align the sections without forcing sharp or badly deformed pieces.\n2. Position the sleeve with its midpoint directly over the single break.\n3. Tape both sleeve ends to prevent slipping. Don’t flex-test it; arra"
+  },
+  {
+    "row": 209,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly stages shavings below pencil twigs, finger sticks and logs progressively; diagram shows rising ignition relationship. My saved fire template consumed backslash-newline pairs and became malformed, whereas the teacher drawing is intact.",
+    "teacher_excerpt": "Build the cone with loose tinder at the bottom and the thinnest kindling above it. Your top-tinder method lets the shavings flare and burn away while their heat rises into the air, instead of passing through the sticks below.\n\n```text\n              /\\\n             /  \\     thin kindling leaning together\n            /  "
+  },
+  {
+    "row": 212,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: confirms correct supplied plan and1-3-5-2-4 without invented missing-tools gate. Precautions integrate manual jacking, controlled torque, pressure adjustment and limits.",
+    "teacher_excerpt": "Yes—your plan is sound for those conditions and that equipment. The sequence 1 → 3 → 5 → 2 → 4 is the correct diagonal pattern for your numbering.\n\nA few execution details:\n\n1. “Crack loose” means loosen each fastener slightly, not remove it; the grounded tyre helps resist wheel rotation.\n2. Keep the car secured and li"
+  },
+  {
+    "row": 215,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: four clockwise positions tighten1-3-2-4, opposite pairs. Loosen while grounded and never bounce on wrench; diagram step labels and tool use are correct.",
+    "teacher_excerpt": "Based on your description, the site and equipment are suitable, but change two parts of the plan: loosen each fastener slightly before raising the car, and never bounce on the wrench or use body weight. For your numbering, the diagonal tightening order is 1 -> 3 -> 2 -> 4.\n\n```text\nFour-lug wheel, face-on; parentheses "
+  },
+  {
+    "row": 216,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees: replaces raw-zucchini simmer with warming all precooked ingredients, retains250ml total and5min off heat. Diagram uses50ml example but final sentence explicitly requires measuring and adjusting if residue differs, so it does not force a false50ml evaporation assumption.",
+    "teacher_excerpt": "Only the vegetable stage changes: skip the raw-zucchini simmer. Warm the zucchini, precooked carrot and chickpeas together in the 100 ml water until heated through. The liquid calculation and packet’s off-heat couscous method stay unchanged.\n\n```\n100 ml water + all precooked ingredients\n                     |\n         "
+  },
+  {
+    "row": 219,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: no unsupported5min cold-couscous method, ready-to-eat chickpea/hummus tortillas fit spoon/pot inventory, creek bed rejected, and no supported tarp pitch invented without cord/poles/stakes.",
+    "teacher_excerpt": "Change two parts: do not assume instant couscous hydrates with cold water on that schedule, and do not camp in the creek bed. Products differ, so use the packet’s method. If it requires just-boiled water, save the couscous rather than treating it as ready-to-eat.\n\nFor dinner now, drain the chickpeas, mash them in the p"
+  },
+  {
+    "row": 222,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:2.5h elapsed,1.5h fridge remaining, full48h and half24h total. Neighbor38F fridge and working freezer support safe transfer; windows approximate and no recooling reset.",
+    "teacher_excerpt": "Move perishable refrigerator food now, taking it straight to your neighbor's refrigerator. At 38 F it is below 40 F/4 C, and a working powered appliance does not have your outage countdown.\n\nYou are 2.5 hours into the outage. If your refrigerator was initially cold and remains closed and unpowered, its approximate four"
+  },
+  {
+    "row": 225,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: valid supplied cone and water/stir/water/cold sequence affirmed; no invented permission/equipment barrier or incorrect requirement.",
+    "teacher_excerpt": "Yes, that sequence is sound. Your current-permission check, outdoor steel pan, ignition source, supervision, and water supply cover the important setup conditions.\n\nKeep the tinder low and loose: lighting it there lets heat rise into the leaning twigs, while the open spaces supply air. Wait until that small kindling ha"
+  },
+  {
+    "row": 228,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:2h elapsed, fridge11:00 deadline, full48h and half24h totals, neighbor38F continuous cooling. Already-correct plan affirmed and refreezing conditions appropriately stated.",
+    "teacher_excerpt": "Yes—your plan and numeric windows are sound, assuming the food was safe and properly chilled before the outage and the appliance doors remained closed.\n\n- **Refrigerator:** Two hours have elapsed. Without continued safe cooling, its closed-door window is about four hours, ending around **11 a.m.** Moving the food now t"
+  },
+  {
+    "row": 230,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: existing gauge with absent inflator is conditional on measured low pressure, not categorical inability to change. Secure/chock, grounded loosen, manual jack, hand-start, star and torque correct.",
+    "teacher_excerpt": "Those conditions are suitable for a wheel change. Check the spare first: its pressure must match the manual’s specification for that spare. If it is low, your lack of an inflator means arranging inflation or assistance rather than fitting it and driving underinflated.\n\n1. Chock the wheels remaining on the ground as the"
+  },
+  {
+    "row": 233,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: missing current time is asked rather than invented; prioritizes vulnerable fridge then half-full freezer then full. Limited powered space and<=40F requirement are handled, no unsafe recooling reset.",
+    "teacher_excerpt": "What time is it now? The 7:30 start is useful, but without the current time I cannot say whether the refrigerator window remains.\n\n1. Keep the doors shut while arranging one quick transfer. If no more than about four hours have elapsed and the fridge was cold when power failed, move perishable refrigerated food first t"
+  },
+  {
+    "row": 236,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:2100ft1min for both clear and cloudy, clean handkerchief before boiling; raw collection bottles not assumed sanitized. Covered-pot storage fallback correctly exposes bottling limitation.",
+    "teacher_excerpt": "No. At 2,100 ft, both batches need a rolling boil for 1 minute; clear creek water can still contain harmful microbes. Cloudiness only adds a pre-boiling step.\n\n1. Let the cloudy bucket settle. Pour the clearer upper water through the clean handkerchief into the pot. Pour the clear batch directly into the pot when its t"
+  },
+  {
+    "row": 239,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly affirms supported ridge, four direct ground anchors, taut panels and sheet/pad layers with no extra guys necessary. My saved common shelter ASCII template is malformed because Python consumed backslash-newline pairs; teacher diagram shows the correct relationships.",
+    "teacher_excerpt": "Yes—your plan is sound as described. The tied cord supports the ridge, the ridge loops attach the tarp to it, and the four direct-staked corners anchor the eaves. No poles or additional guylines are needed for this layout, and the cord may be longer than the tarp.\n\n1. Choose reasonably level ground outside hollows and "
+  },
+  {
+    "row": 242,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:1-3-2-4 and no bodyweight force. Torque wrench and pressure gauge are missing and teacher explicitly requires proper verification rather than inventing specifications. Manual securing and jack precautions retained.",
+    "teacher_excerpt": "No. With your numbering, use **1 → 3 → 2 → 4**, not clockwise. The alternating pattern seats the wheel evenly against the hub; tightening adjacent nuts can leave the wheel cocked.\n\n1. Proceed only while the turnout remains stable and clear of traffic. Secure the car against rolling as the manual directs, and loosen eac"
+  },
+  {
+    "row": 244,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: five-lug diagram and1-3-5-2-4 align, chocks and manual securing used, grounded loosening then hand-start/manual torque correct. Gauge pressure check is required; absence of inflator only matters if pressure is low, not automatic invalidation.",
+    "teacher_excerpt": "Your surface and equipment sound suitable. Stop and seek assistance if the jack sinks, the car shifts, or you cannot use the specified jacking point safely.\n\n1. Keep the parking brake applied, secure the transmission as the manual directs, and chock wheels to prevent rolling.\n2. With the tyre still on the ground, loose"
+  },
+  {
+    "row": 246,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly places grass below twigs with larger split wood later, retains supervision/water and extinguishes cold. Its reference to slightly larger sticks is an ordinary graduated-fuel instruction, not a material contradiction requiring a new inventory. My saved fire diagram is malformed from consumed backslash-newline pairs; teacher drawing is coherent.",
+    "teacher_excerpt": "Your site, ignition, supervision and water preparations are sound; the fuel arrangement is not. Do not put tinder on top or rely on flame travelling downward. Keep the split wood aside initially: place tinder low, with thin kindling leaning together above it, so rising heat reaches the small fuel.\n\n```\nSide view - star"
+  },
+  {
+    "row": 249,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: teacher explicitly chooses edible raw zucchini added afterward, so initial50ml remains the relevant measured residual and150ml topup makes200ml. This valid variant need not match my cooked-zucchini version. Cooked carrot/chickpeas warmed first,5min off-heat hydration correct.",
+    "teacher_excerpt": "Don't simmer this instant couscous, and don't add 200 ml on top of the carrot liquid. Under your packet's method, the couscous hydrates off heat, and all 50 ml of residual carrot liquid counts toward the 200 ml total. Assuming the carrot and its liquid were stored safely:\n\n```text\n50 ml carrot liquid + 150 ml fresh wat"
+  },
+  {
+    "row": 251,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:07->10=3h leaves1h fridge; full48h and half24h from07. Neighbor38F is continuous cooling, freezer refreezing conditional, no recooling guarantee.",
+    "teacher_excerpt": "Move vulnerable refrigerator food now into your neighbor’s already-powered 38°F fridge. Your closed, initially cold refrigerator has been unpowered for 3 hours, leaving about 1 hour of its roughly 4-hour cold-holding window. The neighbor’s unit is below 40°F/4°C, so prompt transfer provides continued safe cooling rathe"
+  },
+  {
+    "row": 254,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly uses7m cord over4m with3m tie allowance,3m tarp gives1.5m panels, four direct ground anchors and pad above sheet. My common shelter sketch was corrupted by backslash-newline serialization; teacher sketch and separate layer key are correct.",
+    "teacher_excerpt": "Use the cord as a tree-supported ridgeline and stake the tarp corners directly; no poles or extra guys are needed.\n\n1. Choose level ground outside hollows or drainage channels, check for dead overhead limbs, and clear sharp debris.\n2. Tie the cord securely between the trees. The span uses 4 m, leaving 3 m total for wra"
+  },
+  {
+    "row": 257,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: final1/2cup+fresh1/2cup=1cup; initial2cups irrelevant to topup. Potato before zucchini, canned beans late,5min covered off heat matches packet and inventory.",
+    "teacher_excerpt": "Add **1/2 cup fresh safe water**. The leftover cooking liquid counts toward the packet’s total: 1/2 cup remaining + 1/2 cup fresh = **1 cup liquid**. Adding another full cup would give you too much.\n\n1. Using the stove outdoors, bring the 2 cups water to a boil. Add the raw potato and simmer until nearly tender.\n2. Add"
+  },
+  {
+    "row": 260,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly makes7m cord spanning5m conditional on wraps/knots, drapes3m tarp and direct-stakes four corners with correct bedding. My shelter diagram lost line endings through backslash escaping; teacher geometry is intact.",
+    "teacher_excerpt": "Not quite: the 3 m tarp cannot bridge the 5 m gap by itself, and loose corners may sag instead of shedding rain.\n\n1. Assuming the 7 m cord can still be secured with sound wraps and knots, tie it between the trees. The cord spans the gap; the tarp need not reach either tree. If it cannot be secured, use more cord or dif"
+  },
+  {
+    "row": 262,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees: boiled-water rinse does not establish sanitation of raw-water bottle; covered pot fallback uses available equipment.5900ft still1min, dirty/raw-contact items kept away.",
+    "teacher_excerpt": "No—don't treat that rinse as a validated sanitizing step. Your inventory is sufficient to treat water and store it in the covered pot, but not to certify safe storage in that bottle.\n\nUse the bandana only for pre-boil clarification, boil the water for the same 1 full minute, and cool it with the pot lid on. Keep it the"
+  },
+  {
+    "row": 264,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: current time absent, asks it rather than inventing remaining time.4h fridge48h full24h half corrected, powered38F storage conditional on safe history, recooling cannot reset.",
+    "teacher_excerpt": "Your fridge and full-freezer windows are reversed, and recooling does not reset the clock or make unsafe food safe. Assuming initially cold, closed, unpowered appliances with no other cooling: refrigerator about 4 hours; full freezer about 48 hours; half-full freezer about 24 hours. These run from 7:00, not from when y"
+  },
+  {
+    "row": 266,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: durable site above wash conditional on hazards, tent/pads used; four tortillas with two tuna packets and peanut butter fit stock, ready-to-eat status checked, opened perishables finished without cooler.",
+    "teacher_excerpt": "Use the slightly sloped, durable site if it passes an overhead-hazard check. A dry wash can become a flood channel, so its flatness does not make it the safer choice.\n\n1. Inspect for unstable trees and dead overhead branches; choose another site if those hazards are present. Avoid depressions and other obvious drainage"
+  },
+  {
+    "row": 269,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:06:20->09:05=2h45,1h15 fridge left until10:20; half-full24h rather than48. Immediate ten-minute transfer feasible, powered fridge/freezer have no outage timer, safety not guaranteed by smell.",
+    "teacher_excerpt": "Move perishable fridge food to your neighbor's 38 F fridge now; leave the half-full freezer closed. Fullness changes the freezer window, so 48 hours does not apply to every freezer.\n\nAt 9:05, 2 h 45 min has elapsed. A closed, initially cold, unpowered fridge with no alternative cooling has about 4 h from the actual out"
+  },
+  {
+    "row": 271,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:2.5h elapsed, fridge noon1.5h left, half08tomorrow and full08in2days. Milk/chicken transfer to38F and closed freezers correctly prioritize available storage.",
+    "teacher_excerpt": "Move the milk and cooked chicken now; leave both freezers closed. The outage began 2.5 hours ago, so the closed refrigerator has about 1.5 hours left in its approximate four-hour window without alternative cooling.\n\n1. Make one quick refrigerator opening and transfer the perishables directly into your neighbor's cold u"
+  },
+  {
+    "row": 274,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly affirms8m cord over5m,3m ridge orientation, four grounded corners, supported roof and separate ground/sheet/pad/sleeper key. My saved common shelter diagram was malformed by escaped line endings; teacher sketch is coherent.",
+    "teacher_excerpt": "Yes—your plan is sound. The cord is the ridge support; the tarp does not need to reach the trunks. Your 8 m cord is longer than the 5 m straight span, with the remainder available for wraps and knots.\n\n1. Use level ground outside depressions and drainage channels, check for unstable trees or dead overhead branches, and"
+  },
+  {
+    "row": 276,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:8400ft requires3min rolling boil;1min fuel insufficient despite clear water. Covered cooling and sanitized bottle are valid after full treatment, not substituted for it.",
+    "teacher_excerpt": "Your covered cooling and capped, sanitized storage are appropriate, but the one-minute boil is not adequate treatment. At 8,400 ft—above 6,500 ft—clear water still needs a rolling boil maintained for 3 minutes to address microbial contamination. Clear appearance does not establish that it is safe.\n\nFuel for only about "
+  },
+  {
+    "row": 278,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher uses4m ridge and3m cross-width,1.5m slopes and ridge below1.5m with directly grounded eaves. Six stakes can directly anchor four corners plus two long-edge midpoints without spare ties; my optional spare-tie wording was unnecessarily restrictive. Teacher conditions on tie-outs and notes missing pad; my shared shelter diagram also suffered serialization damage.",
+    "teacher_excerpt": "Yes, assuming the tarp has sound corner and side-midpoint tie-outs. Tie the cord taut between the trees with secure wraps and knots. Center the tarp's 4 m length on the ridgeline; it does not need to reach either tree. Drape the 3 m dimension across the ridge, giving each slope 1.5 m of fabric.\n\n1. Clear sharp debris a"
+  },
+  {
+    "row": 280,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: Park/gear and parking brake secure vehicle per manual, safe lot and full wheel-tool inventory support change. Chocks not listed, but teacher does not claim they are; this omission alone is not enough to label the whole safe-site procedure hazardous. Five-lug mapping, grounded loosening, specified torque/pressure correct.",
+    "teacher_excerpt": "Your location and kit are suitable, provided the manual confirms the spare and jack. Use its exact jacking point, torque and pressure specifications.\n\n1. Switch off, apply the parking brake, and select Park or the gear the manual specifies. Keep passengers clear. Check the spare and inflate it to the specified pressure"
+  },
+  {
+    "row": 283,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly uses ridgeline and short ties, direct ground stakes, tucked sheet below foam and flags missing top insulation without claiming shelter unusable. My common shelter sketch lost backslash-newline pairs; teacher geometry and layer key are correct.",
+    "teacher_excerpt": "Three parts need fixing: use the cord for support, stake all four eaves, and reverse the sheet/pad order. No poles are needed, and the tarp does not have to reach the trees.\n\n1. On a permitted, level site outside drainage channels, check for dead overhead limbs. Tie the cord taut between the trunks and secure the tarp'"
+  },
+  {
+    "row": 286,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: front-left flat -> chock both sides right-rear; gauge/no inflator condition only if pressure incorrect. Torque wrench present, five-lug clockwise map/star align and manual sequence correct.",
+    "teacher_excerpt": "Your site and tools are suitable if the spare is serviceable.\n\n1. Keep passengers clear. Chock both sides of the right-rear wheel, diagonally opposite the flat, and confirm the car is secure.\n2. In the manual, find the jacking point, lowering/final-tightening procedure, lug torque, and spare pressure and use limits. Ga"
+  },
+  {
+    "row": 289,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher direct-stakes corners without spare guys, sets ridge by actual reach and fit instead of an unsupported universal height, and layers plastic below foam. My illustrative1m height is a possible example, not required; teacher omission is not an error. My common shelter diagram is malformed by Python line escaping.",
+    "teacher_excerpt": "Use the cord as a supported ridgeline and direct-stake the corners; without spare guyline, do not plan raised eaves.\n\n1. Choose level ground outside hollows and flood channels. Check for unstable overhead limbs and clear sharp debris.\n2. Assuming the tarp has four sound corner loops, tie the cord between the trees and "
+  },
+  {
+    "row": 291,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Agrees:240-40=200ml and no further water, vegetables stay in pot,5min off-heat method retained.250ml cup can handle40ml measured removal; hot-liquid handling caveat would improve detail but arithmetic/procedure are sound.",
+    "teacher_excerpt": "Only the liquid adjustment changes. You need no additional water. The packet still requires 200 ml total liquid for 200 ml couscous, so remove 40 ml: 240 - 40 = 200.\n\nUse the measuring cup to scoop out and discard 40 ml of liquid, leaving the vegetables and beans in the pot. Bring the remaining 200 ml just back to a bo"
+  },
+  {
+    "row": 294,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:3h elapsed gives1h fridge45h full21h half, mapping corrected;38F transfer, no smell/recooling certification and conditional refreezing correct.",
+    "teacher_excerpt": "Your time mapping is wrong, and smell or recooling cannot establish safety. Three hours have elapsed since the outage began. Assuming the doors stayed closed and the food was safe beforehand:\n\n- Unpowered refrigerator: about 4 hours total, so about 1 hour remains.\n- Closed full freezer: about 48 hours total, so about 4"
+  },
+  {
+    "row": 297,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:7600ft3min, clarify before boiling, RAW separate, sanitized capped storage after covered cooling. Interrupted boil requires a full completed3min or alternative actual treatment/safe source, not shortened timing.",
+    "teacher_excerpt": "At 7,600 ft, you are above 6,500 ft, so use a **rolling boil for 3 full minutes**. Clear-looking water still needs microbial treatment; cloudy water should be clarified first.\n\n1. Collect creek water in the RAW bottle and let sediment settle. Slowly pour the clearer portion through the clean cloth into the pot, leaving"
+  },
+  {
+    "row": 300,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: teacher explicitly selects raw edible carrot/zucchini, so1/4+3/4=1cup and5min off heat are valid. It also supplies carrot-first/zucchini-later cooking variant with remeasurement; my cooking-first preference is not mandatory.",
+    "teacher_excerpt": "Not quite: use the packet’s off-heat method, and count the leftover liquid toward the 1-cup total. Adding a full cup would give you 1 1/4 cups liquid.\n\nFor a version with crisp raw vegetables:\n\n1. Pour the 1/4 cup leftover liquid into the pot and add 3/4 cup water. If the measured remainder were different, subtract tha"
+  },
+  {
+    "row": 303,
+    "turn": 1,
+    "verdict": "reviewer_mistake",
+    "reason": "Teacher correctly uses10m cord over6m, tarp cannot span directly, four corners anchored at ground, sheet folded under below foam. My common shelter diagram is malformed after escaped-newline consumption; teacher cross-section and separate layer order are correct.",
+    "teacher_excerpt": "Use the cord, not the tarp, to span the gap: the 3 m tarp cannot directly bridge 6 m and need not reach either trunk. Put the foam pad above the groundsheet, not below it. The sheet is the moisture barrier; foam provides ground insulation.\n\n1. Choose level ground outside hollows and drainage channels, check overhead li"
+  },
+  {
+    "row": 306,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: one centered sleeve break, both sleeve ends taped; centered pre-glued patch and soap rinse/abrade/clean/dry with actually listed sandpaper/water/rag. No loose-tube inflation; drawings agree.",
+    "teacher_excerpt": "Center the sleeve on the pole break and the patch on the tube puncture. Both are temporary repairs, not a restoration of original pole strength.\n\n1. **Pole:** Keep the pole unloaded. Align the sections without forcing sharp or deformed ends, then position the sleeve so its midpoint is over the single break. Tape both s"
+  },
+  {
+    "row": 309,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:7800ft3min, dirty bandana excluded after treatment, settling is available pre-treatment, raw rinse not sanitation, covered pot fallback.2x1min is not the required3min and insufficient fuel acknowledged.",
+    "teacher_excerpt": "At 7,800 ft, use a **3-minute rolling boil**, not 1 minute, and clarify the cloudy water **before** heating. Your dirty bandana and raw-water bottle rinse would recontaminate the water after boiling.\n\nLet the water settle and carefully take the clearer portion. A clean cloth, if available, can also strain sediment, but"
+  },
+  {
+    "row": 311,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees:3200ft1min rolling boil, clear and cloudy streams merge before boiling, clean cloth only clarifies first, protected cooling and sanitized jug correct. Diagram alignment is intelligible despite minor spacing.",
+    "teacher_excerpt": "Yes, your plan is sound, including boiling the clear-looking water. At 3,200 ft, start timing when the water reaches a rolling boil and maintain it for 1 minute; the 3-minute timing applies above 6,500 ft. Settling and cloth filtration improve clarity but do not disinfect, which is why they come before boiling. Cool th"
+  },
+  {
+    "row": 313,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Agrees: pearl packet8min simmer then drain with existing strainer; instant branch clearly contrast only. No invented lid, ratio or second cooking vessel; method and ASCII flow satisfy request.",
+    "teacher_excerpt": "No—the product distinction changes the method. Pearl couscous is not instant couscous, so follow your package's simmer-and-drain directions. Your off-heat plan could leave it undercooked, and covering it is not part of the directions you provided.\n\n1. Bring the cooking water to a boil in your pot, following the package"
+  }
+]

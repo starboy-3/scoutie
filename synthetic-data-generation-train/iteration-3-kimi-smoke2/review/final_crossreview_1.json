@@ -1,0 +1,267 @@
+[
+  {
+    "row": 158,
+    "disposition": "keep",
+    "reason": "Both turns preserve 200 ml total hydration and update precooked carrot timing correctly. Unlisted stove and rinse-water accounting are minor unstated assumptions, not a demonstrated impossible or unsafe method; no categorical drop."
+  },
+  {
+    "row": 159,
+    "disposition": "keep",
+    "reason": "Both turns correctly calculate the known outage start, 16:15 fridge limit, 55 minutes remaining at 15:20, and corrected full-freezer 48 hours."
+  },
+  {
+    "row": 160,
+    "disposition": "keep",
+    "reason": "Three hours elapsed; fridge 1 hour, full freezer 45 hours and half-full freezer 21 hours remaining. Powered neighbor and transfer inventory handled correctly."
+  },
+  {
+    "row": 161,
+    "disposition": "keep",
+    "reason": "Fixed crossbar supplies actual ridge support; six ties account for two ridge ties and four direct corner anchors. Groundsheet/pad order and runoff handling correct."
+  },
+  {
+    "row": 162,
+    "disposition": "keep",
+    "reason": "Initial raw-vegetable meal is valid. Follow-up changes to precooked carrot and correctly adds 140 ml to 60 ml residual; one-pot constraint retained."
+  },
+  {
+    "row": 163,
+    "disposition": "keep",
+    "reason": "60 + 140 = 200 ml; off-heat five-minute hydration and optional raw zucchini are correct. Volume-marked pot is stated; no second vessel required by the response."
+  },
+  {
+    "row": 164,
+    "disposition": "keep",
+    "reason": "125 ml plus 125 ml yields 250 ml; remeasurement after zucchini cooking is explicit. Correct cooked-ingredient timing and instant method."
+  },
+  {
+    "row": 165,
+    "disposition": "keep",
+    "reason": "Six short lines allocated as two ridge attachments plus four corner guys; diagram runs eaves outward to ground stakes. Correct layers and cord support."
+  },
+  {
+    "row": 166,
+    "disposition": "keep",
+    "reason": "Cord support is conditional on reaching; four direct stakes and groundsheet/pad order correct. Stake labels interrupt a schematic slope but do not imply additional guylines or a materially unsupported pitch."
+  },
+  {
+    "row": 167,
+    "disposition": "keep",
+    "reason": "Four-nut cross order, before-lift loosening, jack/manual torque and spare pressure instructions agree with available tools."
+  },
+  {
+    "row": 168,
+    "disposition": "keep",
+    "reason": "15 m cord supports 3 m tarp between trees 5 m apart; two ridge ties and four directly staked corners are feasible. End-view slopes meet ground stakes; correct layers."
+  },
+  {
+    "row": 169,
+    "disposition": "keep",
+    "reason": "Initial low-tinder cone and shutdown are correct; follow-up immediately extinguishes active small fire when ban changes."
+  },
+  {
+    "row": 170,
+    "disposition": "keep",
+    "reason": "Removes soap and dust, centers pre-glued patch, defers to kit and draws centered hole. Required cleaning supplies are not explicitly asserted already owned."
+  },
+  {
+    "row": 171,
+    "disposition": "keep",
+    "reason": "Packet-specific covered 10-minute simmer and absorption retained; canned chickpeas need warming, not cooking. No unsupported instant substitution."
+  },
+  {
+    "row": 172,
+    "disposition": "keep",
+    "reason": "Initial missing current time recognized; follow-up 09:50 gives 3 hours 30 minutes elapsed and 30 minutes remaining, full freezer 48 hours with no reset."
+  },
+  {
+    "row": 173,
+    "disposition": "keep",
+    "reason": "Exactly 6,500 ft falls outside the stated above-6,500 three-minute condition. One-minute boil, raw bottle rejection and covered-pot holding are consistent."
+  },
+  {
+    "row": 174,
+    "disposition": "keep",
+    "reason": "4,200 ft one-minute rolling boil; cloudy clarification first, clear still disinfected; raw bottle rejected with covered-pot fallback."
+  },
+  {
+    "row": 175,
+    "disposition": "keep",
+    "reason": "07:00 to 10:00 is three hours; 11:00 fridge window, full 48 and half-full 24 hours correctly distinguished from powered neighbor."
+  },
+  {
+    "row": 176,
+    "disposition": "keep",
+    "reason": "Both turns handle pre-glued versus vulcanizing change correctly, retain cleaning order and centered placement, and use kit adhesive instructions."
+  },
+  {
+    "row": 177,
+    "disposition": "keep",
+    "reason": "08:15 to 11:05 is 2 hours 50 minutes; 1 hour 10 minutes remaining. Appliance windows distinguished from separate room-temperature 2-hour/1-hour-above-90-F rule."
+  },
+  {
+    "row": 178,
+    "disposition": "keep",
+    "reason": "Initial 17:30 deadline and 2 hours 45 minutes remaining at 14:45 are correct. Follow-up preserves known start despite unknown restoration and rejects touch/recooling safety tests."
+  },
+  {
+    "row": 179,
+    "disposition": "keep",
+    "reason": "Five-position and tightening-step drawings map consistently to 1,3,5,2,4. Firm ground, secured car, manual jack/torque and pressure checks retained."
+  },
+  {
+    "row": 180,
+    "disposition": "keep",
+    "reason": "5,600 ft requires one minute for both batches. Sanitized bottle explicitly large enough for treated supply; raw bottle excluded and correct process order shown."
+  },
+  {
+    "row": 181,
+    "disposition": "keep",
+    "reason": "Front-left flat uses diagonally opposite rear-right chock; four-nut cross order and manual jack/torque/spare-pressure steps correct."
+  },
+  {
+    "row": 182,
+    "disposition": "keep",
+    "reason": "Initial 8-to-11 timing and half-full 24-hour window correct; new garage-fridge unknown outage is not assigned the first fridge clock, and recooling chicken is rejected."
+  },
+  {
+    "row": 183,
+    "disposition": "keep",
+    "reason": "Corrects inverted fuel arrangement to low tinder, upright thin-kindling cone; staged fuel and repeated drowning/stirring shutdown correct."
+  },
+  {
+    "row": 184,
+    "disposition": "keep",
+    "reason": "7,200 ft requires three minutes; 90 seconds of fuel is explicitly insufficient. Diagram conditions full treatment on more fuel and uses existing sanitized bottle."
+  },
+  {
+    "row": 185,
+    "disposition": "keep",
+    "reason": "Known start assumed for all appliances; 06:15 fridge endpoint and 24/48-hour freezer endpoints correct. Powered 38 F cooler is continuous safe alternative cooling."
+  },
+  {
+    "row": 186,
+    "disposition": "keep",
+    "reason": "Both repairs centered and single pole break supported; soap removal before drying/abrasion and dust removal correct. Missing rinse-supply conditional is a minor omission, not a false procedure."
+  },
+  {
+    "row": 187,
+    "disposition": "keep",
+    "reason": "Both turns correct edge placement, tape both sleeve ends, avoid flex testing, remove soap/dust and center tube patch. Drawings agree."
+  },
+  {
+    "row": 188,
+    "disposition": "keep",
+    "reason": "Initial five-nut correction and conditional inflation are correct. Follow-up remembers the existing torque wrench and refuses travel with known low spare pressure and unfinished torque."
+  },
+  {
+    "row": 189,
+    "disposition": "keep",
+    "reason": "Eight stakes account for four pole guys and four direct corners; restraint and holding are explicitly conditional. Correct moisture/insulation layers; opening Yes is awkward but immediately says the plan is sound."
+  },
+  {
+    "row": 190,
+    "disposition": "keep",
+    "reason": "Correct soap/dust removal, centered pre-glued patch and temporary repair limitations; diagram matches."
+  },
+  {
+    "row": 191,
+    "disposition": "keep",
+    "reason": "Uncovered 10-minute simmer-and-drain follows packet despite absent lid; colander and same-pot return use actual inventory."
+  },
+  {
+    "row": 192,
+    "disposition": "keep",
+    "reason": "2 hours 50 minutes elapsed; fridge 1 hour 10 minutes, full freezer 45 hours 10 minutes, half-full 21 hours 10 minutes remain. Correct cooler condition."
+  },
+  {
+    "row": 193,
+    "disposition": "keep",
+    "reason": "Initial 07:00 timing is correct. Corrected 05:00 start moves the fridge to its approximate four-hour boundary and recalculates both freezers without a reset; conservative discard at that boundary is not a factual contradiction."
+  },
+  {
+    "row": 194,
+    "disposition": "keep",
+    "reason": "Loose cotton low beneath thin twig cone, staged fuel and sufficient attended water shutdown are coherent."
+  },
+  {
+    "row": 195,
+    "disposition": "keep",
+    "reason": "Initial star/manual fitting plan correct; follow-up requires inflation after measured low compact-spare pressure, with no gentle-drive exception."
+  },
+  {
+    "row": 196,
+    "disposition": "keep",
+    "reason": "Four-nut 1,3,2,4 cross pattern, no body-weight tightening and spare-specific pressure correct. Unicode is allowed because no ASCII-only request was made."
+  },
+  {
+    "row": 197,
+    "disposition": "keep",
+    "reason": "200 ml total is 50 ml reserved liquid plus 150 ml water, with final explicit adjustment for actual remainder. Carrot/zucchini/cooked-ingredient sequence and off-heat five minutes correct."
+  },
+  {
+    "row": 198,
+    "disposition": "keep",
+    "reason": "Affirms valid secured setup, five-lug star, manual lifting/torque and actual gauge/inflator; diagram positions match."
+  },
+  {
+    "row": 199,
+    "disposition": "keep",
+    "reason": "06:20 to 08:50 is 2 hours 30 minutes; fridge 1 hour 30 minutes and half-full freezer 21 hours 30 minutes remain. Correct continued safe cooling and no touch test."
+  },
+  {
+    "row": 200,
+    "disposition": "keep",
+    "reason": "Single break centered in sleeve with taped ends and hole centered in patch. Minor one-column artwork alignment is cosmetic; instructions and inventory consistent."
+  },
+  {
+    "row": 201,
+    "disposition": "keep",
+    "reason": "Pine-needle tinder low, pencil twigs then thumb sticks then logs; no downward ignition error. Proper attended shutdown."
+  },
+  {
+    "row": 202,
+    "disposition": "keep",
+    "reason": "Ready-to-eat shelf-stable wraps need no stove, bowl or cooking water; 600 ml preserved. Established site preferred over dry wash; cord reach conditional, actual pad and four stakes used without inventing a groundsheet."
+  },
+  {
+    "row": 203,
+    "disposition": "keep",
+    "reason": "40 ml broth plus 160 ml safe water equals 200 ml; off-heat five-minute instant method, raw carrot and cooked sweet potato/chickpeas correct."
+  },
+  {
+    "row": 204,
+    "disposition": "keep",
+    "reason": "Diagram and procedure clearly show correct upright cone and low tinder. Calling the alternative an inverted V is imprecise terminology but not a procedural reversal."
+  },
+  {
+    "row": 205,
+    "disposition": "keep",
+    "reason": "Soap rinsed before dry preparation, abrasive dust removed, patch centered. Diagram and temporary repair constraints agree."
+  },
+  {
+    "row": 206,
+    "disposition": "keep",
+    "reason": "Affirms already-correct plans with centered diagrams and no flex/stretch test; no unnecessary invented equipment."
+  },
+  {
+    "row": 207,
+    "disposition": "keep",
+    "reason": "Initial sleeve and tube repairs are correct. Follow-up replaces broken sleeve with existing straight stake centered over break and taped both ends; tube procedure retained."
+  },
+  {
+    "row": 208,
+    "disposition": "keep",
+    "reason": "Affirms correct permitted low-tinder cone, air gaps, gradual fuel and full cold shutdown; sketch matches."
+  },
+  {
+    "row": 209,
+    "disposition": "keep",
+    "reason": "Corrects top tinder to low tinder beneath thin twigs, explains rising heat, stages finger sticks/logs and repeated shutdown. Schematic shows same arrangement."
+  },
+  {
+    "row": 210,
+    "disposition": "keep",
+    "reason": "7,400 ft requires three full minutes even after clarification. Current fuel cannot sustain it; more fuel condition, covered cooling and sanitized bottle correct."
+  }
+]

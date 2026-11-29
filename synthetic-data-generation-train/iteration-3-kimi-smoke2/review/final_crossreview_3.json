@@ -1,0 +1,262 @@
+[
+  {
+    "row": 264,
+    "disposition": "keep",
+    "reason": "Corrects fridge/full/half to 4/48/24 hours from 07:00, asks current time, and distinguishes powered storage from unsafe recooling. ASCII flow matches."
+  },
+  {
+    "row": 265,
+    "disposition": "keep",
+    "reason": "Both turns preserve the actual cord and four stakes. The new 9 ft tree gap correctly rotates the tarp to 8 ft along the ridge and 10 ft across, giving two 5 ft slopes. Direct anchors and ground-sheet-pad layers remain valid."
+  },
+  {
+    "row": 266,
+    "disposition": "keep",
+    "reason": "Rejects the dry wash for the higher established site after hazard checks. Uses actual no-cook ingredients, makes ready-to-eat tuna conditional, conserves drinking water, and finishes opened perishables."
+  },
+  {
+    "row": 267,
+    "disposition": "keep",
+    "reason": "Correct 250 ml total minus 100 ml remaining equals 150 ml added. Cooked vegetables/chickpeas only need warming; instant couscous uses the actual lid for five minutes off heat."
+  },
+  {
+    "row": 268,
+    "disposition": "keep",
+    "reason": "Identifies two missing anchors for four direct-staked corners. Cord reach includes a knot allowance condition; groundsheet below pad and the grounded schematic match."
+  },
+  {
+    "row": 269,
+    "disposition": "keep",
+    "reason": "06:20 to 09:05 is 2 h 45 min, leaving 1 h 15 min until 10:20 for the fridge. The ten-minute transfer fits; half-full freezer gets 24 hours, with no unsafe clock reset."
+  },
+  {
+    "row": 270,
+    "disposition": "keep",
+    "reason": "Both turns use the correct five-nut crossing order and manual torque. Missing torque wrench, gauge and inflator are explicitly acknowledged; the follow-up rejects pressure by touch and postponing checks until tomorrow."
+  },
+  {
+    "row": 271,
+    "disposition": "keep",
+    "reason": "08:00 to 10:30 is 2 h 30 min. Fridge ends at 12:00, half-full freezer at 08:00 next day, full freezer at 08:00 two days later. Prompt 38 F transfer and no unsafe recooling are consistent."
+  },
+  {
+    "row": 272,
+    "disposition": "keep",
+    "reason": "8 m cord bridges the 5 m gap with attachment allowance conditional. Supported ridge carries the shorter tarp; four ground anchors and groundsheet below foam are correct."
+  },
+  {
+    "row": 273,
+    "disposition": "keep",
+    "reason": "Given firm, level site and Park/parking-brake securing are preserved. Manual-specific lift, torque and pressure, hand-started nuts, and five-nut crossing sequence are correct; no arbitrary specifications."
+  },
+  {
+    "row": 274,
+    "disposition": "keep",
+    "reason": "8 m cord exceeds the 5 m straight span with remainder for attachment. Ridge height is fitted to actual tarp and grounded corners; layer key matches prose and sketch."
+  },
+  {
+    "row": 275,
+    "disposition": "drop",
+    "reason": "Follow-up falsely declares a second storage-container shortage and requires extra storage along with fuel. The original lidded stainless pot remains available after the first batch is bottled; once sufficient fuel is obtained, the second batch can cool and remain covered in it. Correct boil/rinse advice does not justify this false inventory blocker."
+  },
+  {
+    "row": 276,
+    "disposition": "keep",
+    "reason": "Both turns maintain the 8,400 ft requirement of three minutes. Initial insufficient fuel is rejected; new fuel does not remove the need for clarification before boiling, covered cooling, and sanitized bottle storage."
+  },
+  {
+    "row": 277,
+    "disposition": "keep",
+    "reason": "Follows the actual pearl-couscous packet: 1:1.25 water ratio, ten-minute covered simmer, then five-minute covered rest. Adding cooked chickpeas near the end is a workable preference; no extra vessel required."
+  },
+  {
+    "row": 278,
+    "disposition": "keep",
+    "reason": "Initial 3 x 4 m tarp uses 4 m along the ridge and 1.5 m slopes with six anchors. Follow-up incorporates the found pad, rejects raising an opposite eave as an end closure, and makes extra fabric conditional."
+  },
+  {
+    "row": 279,
+    "disposition": "keep",
+    "reason": "07:15 to 09:45 is 2 h 30 min; fridge/half/full remaining times are 1 h 30 min, 21 h 30 min and 45 h 30 min. Powered cooler capacity/temperature and refreezing conditions are correct."
+  },
+  {
+    "row": 280,
+    "disposition": "keep",
+    "reason": "Supplies Park/gear and parking-brake securing on the stated firm, level site. Actual jack, torque wrench, gauge and inflator are used with the manual. Five-nut clockwise labels and crossing order agree."
+  },
+  {
+    "row": 281,
+    "disposition": "keep",
+    "reason": "07:20 to 10:50 is 3 h 30 min, leaving 30 minutes. Half/full deadlines are next-day/two-days-later 07:20. Awkward unknown-duration wording concerns future restoration; calculations and actions remain sound."
+  },
+  {
+    "row": 282,
+    "disposition": "keep",
+    "reason": "Can opener, spoon and lid are present. Pearl couscous uses the exact 1:1.25 ratio, ten-minute simmer and five-minute rest; cooked chickpeas can be added afterward with optional gentle warming."
+  },
+  {
+    "row": 283,
+    "disposition": "keep",
+    "reason": "Long cord and two of four short ties support the ridge; four corners stake directly without extra guys. Groundsheet goes below the pad, and absent sleeping-bag insulation is correctly acknowledged."
+  },
+  {
+    "row": 284,
+    "disposition": "keep",
+    "reason": "06:20 to 09:35 is 3 h 15 min. Prompt 38 F transfer and 48/24-hour freezer windows from the actual start are correct; unknown start means unknown remaining time."
+  },
+  {
+    "row": 285,
+    "disposition": "keep",
+    "reason": "Correctly accepts the secured site and equipment. Hand-starting, manual snugging/lowering/torque, clockwise position labels and 1-3-5-2-4 order are consistent."
+  },
+  {
+    "row": 286,
+    "disposition": "keep",
+    "reason": "Uses both supplied chocks around the right-rear wheel opposite the front-left flat. Spare condition/pressure and manual jacking/torque requirements are respected; ASCII positions and crossing order agree."
+  },
+  {
+    "row": 287,
+    "disposition": "keep",
+    "reason": "Rejects clockwise tightening and bouncing. Loosens before lifting, hand-starts, snugs in 1-3-5-2-4 order, then lowers and torques per manual using available equipment."
+  },
+  {
+    "row": 288,
+    "disposition": "keep",
+    "reason": "Corrects fridge deadline to 12:10 and half-full freezer deadline to 08:10 next morning, and asks current time. Powered freezer is legitimate cold storage with quality caveat; no recooling rescue."
+  },
+  {
+    "row": 289,
+    "disposition": "keep",
+    "reason": "Square tarp with four stakes and no extra guyline gives a low, directly staked A-frame. Attachment and ground conditions are conditional; plastic below foam and diagrams are correct."
+  },
+  {
+    "row": 290,
+    "disposition": "keep",
+    "reason": "7,900 ft requires three minutes; clarification comes first, appearance is not a shortcut, and rinsing does not sanitize. No lid is supplied here, so the covered-storage condition is legitimate."
+  },
+  {
+    "row": 291,
+    "disposition": "keep",
+    "reason": "Both turns preserve one pot, lid, cup and spoon. Initially 200-80=120 ml top-up; follow-up correctly removes 40 ml from 240 ml before adding couscous, then rests off heat for five minutes."
+  },
+  {
+    "row": 292,
+    "disposition": "drop",
+    "reason": "Recipe introduces diced potato and finely chopped/grated zucchini with only a small pot and mug listed, without making cutting/grating tools conditional or offering whole vegetables. Lid availability is handled correctly and 250 ml liquid arithmetic is sound, but the preparation inventory remains unsupported."
+  },
+  {
+    "row": 293,
+    "disposition": "keep",
+    "reason": "Loose paper lies below upright kindling; thumb-thick sticks and logs follow. Actual ring, lighter and water are respected, with continuous attendance and repeated drowning/stirring until cold."
+  },
+  {
+    "row": 294,
+    "disposition": "keep",
+    "reason": "Three hours elapsed, leaving 1/45/21 hours for fridge/full/half. Prompt powered 38 F storage, rejection of smell/recooling tests, and frozen-food temperature/ice-crystal criteria are correct."
+  },
+  {
+    "row": 295,
+    "disposition": "keep",
+    "reason": "Actual cord, two ridge ties and four ground anchors support the roof. No extra guylines needed; layer key and grounded eaves agree, with appropriate open-end limitations."
+  },
+  {
+    "row": 296,
+    "disposition": "keep",
+    "reason": "06:15 to 09:00 is 2 h 45 min; fridge deadline 10:15 leaves 1 h 15 min. Full freezer has 48 hours from known start; neighbor half-full freezer has unknown remaining time. Powered cooler and refreezing criteria are sound."
+  },
+  {
+    "row": 297,
+    "disposition": "keep",
+    "reason": "7,600 ft requires a full three-minute rolling boil after clarification. Actual lid and sanitized bottle protect finished water; interruption is not replaced by a partial boil."
+  },
+  {
+    "row": 298,
+    "disposition": "keep",
+    "reason": "Correct 08:00-based fridge/full/half deadlines and asks current time rather than inventing elapsed time. Powered 38 F storage does not reset an unsafe history."
+  },
+  {
+    "row": 299,
+    "disposition": "keep",
+    "reason": "Straight stake is centered across one break, with tape at both ends. The pole X and stake midpoint + share a column. Actual stake and tape suffice; unloaded, temporary repair limits are clear."
+  },
+  {
+    "row": 300,
+    "disposition": "drop",
+    "reason": "Explicit inventory is a lidded pot, heat-safe cup measure and spoon. Main recipe nevertheless requires chopped/grated raw carrot and zucchini without a knife/grater or conditional acquisition. Correct 1/4+3/4 cup arithmetic and five-minute hydration do not resolve this preparation-tool gap."
+  },
+  {
+    "row": 301,
+    "disposition": "keep",
+    "reason": "Low grass under upright twigs, then thicker sticks and small logs; actual water and attendance preserved. Schematic and complete water/stir/cold extinguishment are sound."
+  },
+  {
+    "row": 302,
+    "disposition": "keep",
+    "reason": "Corrects inverted cone and top tinder, adds available fuel gradually, preserves airflow, and explains attended fire and complete extinguishment. No material contradiction."
+  },
+  {
+    "row": 303,
+    "disposition": "keep",
+    "reason": "10 m cord bridges 6 m tree gap with tie allowance; 3 m tarp cannot directly span trunks. Four grounded corners and groundsheet below foam are correct; sketch matches."
+  },
+  {
+    "row": 304,
+    "disposition": "keep",
+    "reason": "Correct tinder placement, upright kindling, fuel order, attendance and extinguishment. Code-fence heading contains a Unicode em dash, but drawing geometry is ASCII; treated as cosmetic rather than a practical-error drop."
+  },
+  {
+    "row": 305,
+    "disposition": "keep",
+    "reason": "Low tinder and thin twigs start the fire, followed by actual larger sticks/logs. Water availability is checked before lighting; diagram and full extinguishment steps agree."
+  },
+  {
+    "row": 306,
+    "disposition": "keep",
+    "reason": "Both repairs are centered correctly. Actual rinse water, rag and abrasive remove soap/dust before the pre-glued patch; sleeve ends are taped and flex/stretch tests rejected."
+  },
+  {
+    "row": 307,
+    "disposition": "keep",
+    "reason": "Accepts sound campsite, layers and no-cook meals with actual opener, bowl, spoon and locker. Opened chickpeas are finished without a cooler, and drinking water is reserved."
+  },
+  {
+    "row": 308,
+    "disposition": "keep",
+    "reason": "Packet-specific ten-minute simmer and drain are retained with actual strainer/pot/spoon. User already proposes chopped zucchini, so no new preparation assumption; cooked chickpeas and raw zucchini need no further cooking."
+  },
+  {
+    "row": 309,
+    "disposition": "keep",
+    "reason": "7,800 ft requires three minutes. Settling or a conditional clean cloth replaces dirty bandana; actual covered pot is explicitly a storage fallback. Rejects two one-minute boils and raw-water bottle rinsing."
+  },
+  {
+    "row": 310,
+    "disposition": "keep",
+    "reason": "Initial known timeline and 4/48/24-hour estimates are correct. Follow-up unknown upright-freezer failure removes the 06:20 assumption, retaining ice-crystal/temperature criteria and cooler capacity conditions."
+  },
+  {
+    "row": 311,
+    "disposition": "keep",
+    "reason": "3,200 ft one-minute treatment is correct. Follow-up keeps boiled water in the actual covered pot and rejects used cloth/rinsed raw bottle. Further-batch storage limitation concerns an occupied pot, unlike row 275."
+  },
+  {
+    "row": 312,
+    "disposition": "keep",
+    "reason": "Asks current time before certifying transfer; 07:00 start gives 11:00 fridge deadline and 24/48-hour freezers. Conditional powered transfer and refreezing guidance agree with the flow."
+  },
+  {
+    "row": 313,
+    "disposition": "keep",
+    "reason": "Actual pearl packet requires eight-minute simmer and draining with the supplied strainer. No extra lid/vessel assumed; instant branch is explicitly a contrasting product, with correct ASCII flow."
+  },
+  {
+    "row": 314,
+    "disposition": "keep",
+    "reason": "Separates five clockwise nut positions from 1-3-5-2-4 tightening order; diagram ordinals match. Hand-starting, manual lowering/torque and spare-pressure checks use actual equipment."
+  },
+  {
+    "row": 315,
+    "disposition": "keep",
+    "reason": "12 ft tarp length lies along cord bridging the 16 ft gap; 10 ft width gives two 5 ft slopes. Six stakes match six long-edge tie-outs; oversized groundsheet is folded under, then foam placed above."
+  }
+]

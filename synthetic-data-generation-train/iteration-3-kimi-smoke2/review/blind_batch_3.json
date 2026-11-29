@@ -1,0 +1,678 @@
+[
+  {
+    "row": 159,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power went off at 12:15 p.m.; it's 3:00 now. Both appliances were cold and have stayed closed. My freezer is half full. No one knows when power will return. My sister's fridge next door still has power and reads 38°F. Should I move food now or wait?"
+      }
+    ]
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a designated campsite there's a solid, fixed crossbar between two posts. I have a 3 m × 4 m tarp with ridge and corner loops, six short ties, four stakes, a groundsheet, and a closed-cell foam pad. The crossbar is low enough that the centered tarp can slope to ground-level stakes on both sides. My plan is to use two ties to stop the ridge slipping on the crossbar, stake the four lower corners directly with the other ties, keep all bedding inside the eaves, fold exposed groundsheet edges underneath, and sleep on the foam pad. Is that a sound rain setup without adding poles or a cord ridgeline?"
+      }
+    ]
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I’ve got one volume-marked pot with a lid, a spoon and an outdoor stove. The pot already contains cooked carrot, drained canned chickpeas and diced cooked potato, all heated through, with 60 ml cooking liquid left. I also have a raw zucchini I’m happy to eat crunchy, plus instant couscous. The packet says: 200 ml couscous + 200 ml just-boiled water, off heat, covered 5 minutes, then fluff. Can I finish it all in this pot, and does the leftover liquid count?"
+      }
+    ]
+  },
+  {
+    "row": 166,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a rectangular tarp with corner and midpoint loops, one long cord, four stakes, a groundsheet, and a foam sleeping pad. Two healthy trees are farther apart than the tarp is wide. My plan is to tie the tarp's upper corners straight to the trunks, leaving the cord unused, then stake the lower corners. I'll leave the groundsheet sticking out beyond the tarp to catch drips, and put the foam pad underneath it so the sheet keeps the pad dry. Is that a sound A-frame?"
+      }
+    ]
+  },
+  {
+    "row": 169,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor fire ring, and the camp host confirmed fires are allowed today. I have a lighter, dry grass, pencil-thin twigs, finger-thick sticks, a few wrist-thick splits, and a bucket of water beside the ring. Can you show me a simple ASCII sketch of a cone fire and explain the lighting order?"
+      }
+    ]
+  },
+  {
+    "row": 171,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Outside at camp I have one lidded pot, a measuring cup, a stove, pearl couscous, and canned chickpeas. The packet says: 'For each 1 cup couscous, boil 1 1/4 cups water; stir in couscous, cover, and simmer 10 minutes, or until the water is absorbed. Fluff.' My plan is to pour the just-boiled water over everything, take the pot off the stove, cover it for five minutes, and fluff, because that is how I make instant couscous. The chickpeas can cook with it. Can you correct the plan and give me a simple ASCII flow diagram?"
+      }
+    ]
+  },
+  {
+    "row": 173,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at exactly 6,500 ft. I have clear water from a stream and, as a backup, cloudy water from a silty side pool. My stove has fuel, and I have a heat-safe steel pot with a lid and a clean cloth. My only bottle was just rinsed in the stream. What's the quickest safe way to get drinking water, and can I skip boiling the clear water?"
+      }
+    ]
+  },
+  {
+    "row": 176,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I used soapy water to find a puncture in my removed bike tube. I've marked the hole and have clean rinse water, a clean dry rag, the kit's abrasive pad, and what looks like a pre-glued patch. Can I patch it now?"
+      }
+    ]
+  },
+  {
+    "row": 178,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power failed at 13:30 and it's now 14:45. The fridge (milk and cooked chicken) and a completely full freezer were cold beforehand and are closed. The utility estimates restoration at 19:00. My sister's fridge upstairs still has power and has room. My plan is to wait four hours from now, then move the fridge food. Please correct my simple ASCII sketch and show what to do:\n\n```text\nnow + 4 h -> move fridge food\nfull freezer -> 24 h\nhalf-full freezer -> 48 h\n```"
+      }
+    ]
+  },
+  {
+    "row": 180,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 5,600 feet and collected two bottles of creek water: one is cloudy after rain, and the other looks clear. I have a heat-safe steel pot with a lid, a camp stove with enough fuel, a clean cloth, and a sanitized capped bottle large enough for the treated water. Another bottle held raw creek water and has only been rinsed. How do I treat both batches, and why can't the clear water skip boiling? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 182,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "Our power went off at 8 a.m. and it's now 11 a.m. The kitchen fridge and half-full freezer have stayed closed. My neighbor's fridge and freezer never lost power. My plan is to leave the milk and leftovers here because a closed fridge lasts 24 hours, and I think the half-full freezer lasts 48 hours. If I move food next door later, doesn't it get a fresh four-hour clock?"
+      },
+      {
+        "role": "assistant",
+        "content": "Move the vulnerable fridge food to your neighbor's working fridge now, and keep your own freezer closed. Three hours have elapsed since the outage began.\n\nThe closed-appliance guidelines are:\n\n- Closed, initially cold, unpowered fridge: about **4 hours**, not 24. With no alternative cooling, you have roughly one hour left in that general window.\n- Closed, half-full, unpowered freezer: about **24 hours**, not 48—approximately until 8 a.m. tomorrow if it remains closed.\n- Closed, full, unpowered freezer: about **48 hours**.\n\nYour neighbor's normally operating fridge does not have a four-hour outage countdown. If it maintains food at **40°F (4°C) or colder**, it provides continued safe cooling. However, transferring food does not erase time already spent warming, so do not wait until tomorrow or use recooling to rescue food that exceeded its safe window. Likewise, a working powered freezer has no 24- or 48-hour countdown.\n\nTransfer the milk, leftovers, and other perishables promptly without leaving either refrigerator door open unnecessarily. Keep your half-full freezer shut rather than opening it repeatedly to check or rearrange food. These time windows are general guidance; smell, touch, or reheating cannot prove that a particular food is safe."
+      },
+      {
+        "role": "user",
+        "content": "The garage fridge was also off when I found it, but nobody knows when that happened. The chicken in it smells normal, and I've now chilled it in my neighbor's fridge. That makes it safe again, right?"
+      }
+    ]
+  },
+  {
+    "row": 185,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The outage started at 2:15 and it's now 3:00; nobody knows when service will return. My kitchen fridge and its full freezer compartment have no power and have stayed shut, and the half-full chest freezer in the garage is also unpowered and closed. I have a powered camping cooler already holding 38°F. My plan is to move the fridge's meat, milk, and leftovers into that cooler now, then leave both freezers alone. Is that sound, and what deadlines should I write down?"
+      }
+    ]
+  },
+  {
+    "row": 187,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "On a bikepacking trip, my tent pole developed one clean break. I have its repair sleeve and cloth tape. I plan to leave the break near one end of the sleeve, tape only that end, then bend the pole to test it:\n\n`------[========X]--------`\n\nIs that right? Please reply with a simple ASCII sketch."
+      },
+      {
+        "role": "assistant",
+        "content": "No—your sketch puts the break near the sleeve’s end, so one side would have little support. The single break must be at the sleeve’s midpoint, and both sleeve ends need taping.\n\nTake the load off the pole and align the sections without forcing them. Slide the one sleeve over the break until equal sleeve length supports each side, then tape both ends to prevent slipping.\n\n```\n------[========X========]------\n      1        2        3\n```\n\n1 and 3: tape the sleeve ends. 2: the break, centered in the sleeve.\n\nDo not bend or flex-test it. This is a temporary repair, not a restoration of original strength or a guarantee for the remaining trip; arrange a proper pole repair afterward. If the sections will not align straight without force, stop rather than forcing them."
+      },
+      {
+        "role": "user",
+        "content": "Thanks. While I’m fixing things: my bicycle’s inner tube is already removed, and I marked a puncture away from the valve using soapy water. I roughened the area but left the dust and soap film, figuring they would help my pre-glued patch grip. I’ll place the hole at the patch’s edge so I can still see it. Could you sketch that too?"
+      }
+    ]
+  },
+  {
+    "row": 189,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For a permitted overnight stop, I have a rectangular tarp with reinforced tie-outs, two trekking poles, plenty of cord, eight stakes, a groundsheet and a closed-cell foam pad. My A-frame plan is to run a cord ridgeline between the pole tops and give each pole two opposing guylines to stakes. I’ll drape the tarp over the ridgeline and stake its four lower corners directly at ground level, leaving taut sloping panels. My sleeping spot will be entirely inside the eaves. On cleared level ground, I’ll lay the groundsheet with excess folded under, then put the foam pad on top. I’m not expecting the groundsheet to insulate me. Is anything in that support or layering plan backwards?"
+      }
+    ]
+  },
+  {
+    "row": 192,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power went off at 8:10 and it's now 11:00; the utility has no restoration estimate. My fridge, full chest freezer, and half-full upright freezer were all cold and have stayed closed. I also have a powered cooler running at 38°F (3°C). What should I move, and how much time remains? Please give me a simple ASCII flow sketch."
+      }
+    ]
+  },
+  {
+    "row": 194,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a campground, the host confirmed that fires are currently allowed in the outdoor metal fire ring. I have matches, loose cotton tinder, dry twigs of several thicknesses, some small split firewood, and two full buckets of water. My last attempt smoked because I piled everything on at once. Can you give me a simple ASCII sketch of a cone fire and explain how to light it and put it out?"
+      }
+    ]
+  },
+  {
+    "row": 196,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m changing a flat on a dry, firm, level paved turnout, completely clear of traffic. The engine is off, parking brake on, transmission in Park, passengers out, and the wheel diagonally opposite the flat is chocked. I have the manual, the supplied compact spare, compatible jack, lug wrench, torque wrench, pressure gauge, inflator and chocks. The four nuts are numbered clockwise 1–4 from the top. Can I tighten them 1-2-3-4, stand on the wrench for the last bit, and use the ordinary tyre pressure on the door sticker?"
+      }
+    ]
+  },
+  {
+    "row": 199,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power went off at 6:20 this morning and it's now 8:50; nobody can estimate when service will return. The refrigerator and half-full chest freezer were cold and have stayed closed. My neighbor's powered fridge is 38 F and has room, and she also has space in her working freezer. What should I move now, and what can wait? Why is waiting until things feel warm a bad test? Please include a simple ASCII flow diagram using these actual times."
+      }
+    ]
+  },
+  {
+    "row": 202,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove is out of fuel on an overnight bike trip. I have two tortillas, a shelf-stable pouch of cooked lentils, a shelf-stable single-serve hummus cup, a carrot, a spoon, and 600 ml of drinking water. No bowl, cooler, fire, or extra water. For camp, I have a tarp, 8 m of cord, four stakes, and a foam pad. There's a level established site beside two healthy-looking trees, and a flatter patch in a dry wash. What can I eat, and where and how should I set up?"
+      }
+    ]
+  },
+  {
+    "row": 205,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’ve taken the inner tube out and marked one ordinary puncture, well away from the valve. I used soapy water to find it. My plan is to roughen the rubber, leave the dust on for grip, and place a pre-glued patch off-center so I can still see the hole:\n\n```text\n+---------------+\n| o             |\n+---------------+\n```\n\nIs that right? Please sketch the correct placement."
+      }
+    ]
+  },
+  {
+    "row": 207,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "My tent pole has one clean break, and I’ve already removed my bike’s punctured inner tube. I have the pole’s repair sleeve, tape, a pre-glued patch kit, soapy water, clean water, and a clean rag. Can I make temporary repairs to both?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, but treat both as temporary repairs, not restorations of full strength.\n\n**Pole**\n1. Unload the pole and align the sections without forcing sharp or badly deformed pieces.\n2. Position the sleeve with its midpoint directly over the single break.\n3. Tape both sleeve ends to prevent slipping. Don’t flex-test it; arrange a proper repair later.\n\n**Removed tube**\n1. Locate and mark the hole. If you use soapy water, rinse and wipe away all soap residue, then dry the tube—drying soap onto it is not cleaning.\n2. Abrade the area only as your kit directs, remove all dust, and leave the surface clean and dry.\n3. Without touching the adhesive, center the patch over the hole and press firmly as the kit directs.\n4. Don’t inflate the patched tube outside the tyre to stretch or test it.\n\n```text\nPole, side view: X = break; brackets = sleeve ends\n======[========X========]======\n\nRemoved tube, patch face view: o = hole\n.-----------.\n|     o     |\n'-----------'\n```"
+      },
+      {
+        "role": "user",
+        "content": "The sleeve cracked before I could use it, but I have a straight tent stake. Does that change the pole fix? The tube is still as described."
+      }
+    ]
+  },
+  {
+    "row": 210,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m camped at 7,400 ft. The creek water is cloudy. I have a heat-safe pot with a lid, a camp stove, a clean cloth, and one sanitized bottle with a cap. My fuel is only enough to bring the pot to a rolling boil, not keep it there. My plan is to cloth-filter it, boil it for 1 minute to save fuel, cool it uncovered, then bottle it. If I borrow more fuel and the settled water looks clear, can I follow the same plan?"
+      }
+    ]
+  },
+  {
+    "row": 213,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm bikepacking with a small freestanding tent and its stakes, but no stove. I have two tortillas, peanut butter, a ready-to-eat lentil pouch, dried apricots, one spork, no bowl, and 1.5 L of treated water. The obvious campsite is a level sandy wash with two healthy trees; a higher patch nearby is open and level. Can you give me a simple ASCII flow diagram for choosing a safe place to camp and making dinner?"
+      }
+    ]
+  },
+  {
+    "row": 215,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I've got a flat tyre in a firm, level, closed car park, well away from traffic. The car is in Park, the parking brake is on, and I have wheel chocks, the manual, the correct jack, a sound spare, a lug wrench, torque wrench, pressure gauge and inflator. My four wheel nuts are numbered clockwise: 1 at the top, 2 right, 3 bottom and 4 left. I planned to raise the car first, loosen them, then tighten 1 -> 2 -> 3 -> 4 by bouncing on the wrench. Please sketch the correct sequence in simple ASCII."
+      },
+      {
+        "role": "assistant",
+        "content": "Based on your description, the site and equipment are suitable, but change two parts of the plan: loosen each fastener slightly before raising the car, and never bounce on the wrench or use body weight. For your numbering, the diagonal tightening order is 1 -> 3 -> 2 -> 4.\n\n```text\nFour-lug wheel, face-on; parentheses show tightening order\n\n                 1\n              (1st)\n                 |\n  4 (4th) -------o------- 2 (3rd)\n                 |\n                 3\n              (2nd)\n\n         Order: 1 -> 3 -> 2 -> 4\n```\n\n1. Chock the wheels as the manual directs. With the tyre still on the ground, loosen each fastener slightly, but do not remove any.\n2. Set the jack only at the manual's jacking point and lift as instructed. Never put any body part under a car supported only by a jack.\n3. Remove the wheel, fit the spare, and start every fastener by hand to avoid cross-threading. Snug them in the drawn order.\n4. Lower the car following the manual's procedure. Tighten in the same order with the torque wrench set to the manual's specified value; do not guess.\n5. Use the gauge and inflator to obtain the pressure specified for that spare by the manual or vehicle tyre-information placard. Follow any temporary-spare speed and distance markings, then arrange proper tyre service."
+      },
+      {
+        "role": "user",
+        "content": "Sleet has now put ice under the jack, and the jack has shifted slightly with the car just off the ground. Can I finish quickly if I promise not to get underneath?"
+      }
+    ]
+  },
+  {
+    "row": 217,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have one pot with a lid, a marked 250 ml cup, and an outdoor camp stove. My instant couscous packet says: add 200 ml just-boiled liquid off the heat, cover for 5 minutes, then fluff. I also have raw diced carrot, precooked potato chunks, and canned chickpeas, and I expect about 40 ml of vegetable-cooking liquid to remain in the pot. My plan is to give the precooked potato the same head start as the raw carrot, simmer the couscous for 10 minutes, and add a full 200 ml water to the leftover liquid. Please correct the plan and give me a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 220,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The campground host confirmed fires are allowed in the metal ring today. I have a lighter, dry grass, pencil-thin twigs, thumb-thick sticks, a few larger split logs, and a bucket of water. How should I build a small cone fire? Can I leave it for a minute to refill the bucket?"
+      }
+    ]
+  },
+  {
+    "row": 223,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 7,900 ft with two bottles of creek water: one looks clear, and one is cloudy because I stirred up sediment. I have a heat-safe pot with a lid, a clean bandana, a sanitized screw-cap bottle, and enough stove fuel for heat-up plus four minutes of rolling boil. Can you show me a simple ASCII treatment flow? If the flame dies after two minutes, can I just cover the pot and let it sit?"
+      }
+    ]
+  },
+  {
+    "row": 226,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm using an established outdoor fire ring where fires are currently allowed. I have dry grass for tinder, thin twigs, progressively thicker dry sticks, one large log, a lighter, and two buckets of water. My plan is to light the tinder on top so the flame travels downward, then add the big log. Please correct my sketch with a simple ASCII drawing.\n\n```text\n     big log next\n    ============\n       tinder       <- light here\n      ~~~~~~~~\n    \\  twigs  /\n     \\        /\n  ================ ground\n```"
+      }
+    ]
+  },
+  {
+    "row": 229,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power is out at my house. The refrigerator and freezer were cold beforehand and their doors have stayed shut. The freezer is only half full. I was out, so I don't know when the outage started. My neighbor's powered fridge and freezer have space. What should I do with the food?"
+      }
+    ]
+  },
+  {
+    "row": 231,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At our campground, the host said fires are allowed in the existing metal ring today. We have a lighter, dry tinder, pencil-thin kindling, thumb-thick sticks, a few split logs, and a bucket of water already beside the ring. Two of us will stay with it. My plan is to put the tinder on top of the cone and light it so the flames burn downward into the wood. Can you give me a simple ASCII sketch of the right setup?"
+      }
+    ]
+  },
+  {
+    "row": 234,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a rectangular tarp with corner loops, one long cord, four stakes, a groundsheet, and a foam sleeping pad, but no extra guy cord. Two sound trees are close enough for the cord to reach between them. My plan is to tie the cord as a ridgeline, drape the tarp across it, pull both sides taut, and stake the four corners directly at ground level. Then I'll put down the groundsheet, fold its exposed edges underneath, and lay the foam pad on top. Is this sound? Please give me a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 237,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted site, I have a rectangular tarp, a cord long enough to span two sound trees, four stakes, a groundsheet, and a foam pad. My plan is to tie the cord between the trees as a ridgeline, drape the tarp over it into an A-frame, stake all four lower corners directly at ground level, and sleep on the groundsheet and foam pad fully inside the eaves. I'll fold exposed groundsheet excess underneath. Is this sound? Please confirm with a simple ASCII sketch and layer stack."
+      }
+    ]
+  },
+  {
+    "row": 240,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a square tarp with reinforced corner loops, one trekking pole, a short tie, a 3 m guy cord, five stakes, a groundsheet and a foam pad. For an open-front diamond pitch, I'll stake three corners low, hold the fourth corner up with the pole, and skip the guyline because the taut tarp should keep the pole upright. I'll put the foam pad down first and spread the groundsheet over it, leaving a margin outside the tarp to catch drips. Is that sound? Please give me a simple ASCII support sketch."
+      }
+    ]
+  },
+  {
+    "row": 243,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The power failed at 7:30 and it's 11:00 now. My fridge and half-full freezer have stayed shut. My neighbor's fridge and freezer are still running. I figure a half-full freezer buys 48 hours (24 if full), so I'll wait until this afternoon, move everything next door, and the cold appliances will restart the fridge's four-hour clock. Sound plan?"
+      }
+    ]
+  },
+  {
+    "row": 245,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have a stove, one pot, a colander, pearl couscous, canned chickpeas, and a tomato. The couscous packet says, \"simmer in boiling water for 8 minutes, then drain.\" I was going to treat it like instant couscous and soak it off the heat. Will that work? Please show a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 247,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My one-pot dinner plan is to simmer instant couscous for 10 minutes with canned chickpeas, chopped precooked carrot and raw zucchini. The packet actually says: ‘200 ml just-boiled water, off heat, cover for 5 minutes, then fluff.’ I have a lidded pot, a marked 250 ml measuring cup, and 50 ml of chickpea liquid reserved from the can. I planned to use 200 ml water plus that liquid. What should I change?"
+      }
+    ]
+  },
+  {
+    "row": 250,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a rectangular tarp, a cord ridgeline already tied securely between two sound trees, four corner guylines, four stakes, and a foam sleeping pad—but no groundsheet. Rain is likely. I want a low A-frame with the eaves slightly raised. Can you give me a simple ASCII sketch of the supports and show the pad layer?"
+      }
+    ]
+  },
+  {
+    "row": 252,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m in a firm, level paved bay in a closed service yard, well clear of traffic. The car is in Park with the parking brake set and the opposite wheels chocked. I have the manual, the correct jack and wheel wrench, a torque wrench, a pressure gauge, and an undamaged compact spare. For five nuts numbered clockwise 1–5, my plan is: loosen each slightly before lifting; use only the manual’s jacking point; fit the spare and hand-start every nut; snug them 1→3→5→2→4; lower and torque in that same order exactly as the manual directs; then check the spare against its specified pressure and obey its marked limits. Is that sound?"
+      }
+    ]
+  },
+  {
+    "row": 255,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My stove is out of fuel at a walk-in campground, and rain is possible overnight. I have two flour tortillas, two single-serving peanut butter packets, a small bag of raisins, roasted almonds, and a sealed bottle of drinking water. No bowl, utensils, can opener, or cooler, and I have no food allergies. Each established site has a food locker. How should I make dinner and choose a safe sleeping spot? Please include a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 258,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 2,400 feet and collected two bottles of lake water, one clear and one cloudy. I have a backpacking stove with plenty of fuel, a clean heat-safe steel pot with a lid, and a clean cloth. Can I boil each batch for 30 seconds and pour it back into a bottle after rinsing the bottle out?"
+      }
+    ]
+  },
+  {
+    "row": 261,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an established outdoor campsite, and the ranger confirmed campfires are allowed in the metal ring today. I have a lighter, dry grass, pencil-thin twigs, thicker sticks, and two buckets of water. I drew this cone fire and planned to light the grass on top, then add big sticks underneath and jog to the tap for more water while it catches. What's wrong, and can you show a simple ASCII sketch?\n\n      \\  /\n   grass on top\n      /  \\\n     twigs"
+      }
+    ]
+  },
+  {
+    "row": 263,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at a drive-in campsite where the host says wood fires are currently allowed. There's an outdoor metal fire ring, and I have dry pine needles, a lighter, thin dry twigs, some wrist-thick branches, and two buckets of water. My plan is to lay the big branches down first, put the pine needles on top, and light them. Will that work?"
+      }
+    ]
+  },
+  {
+    "row": 265,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For a rainy overnight, I have a 10 x 8 ft tarp with corner loops, 30 ft of cord, two sound trees 14 ft apart, four stakes, a 6 x 4 ft groundsheet, and a foam sleeping pad. No extra guys. Please give me setup steps and a simple ASCII sketch, including the bedding layers."
+      }
+    ]
+  },
+  {
+    "row": 267,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I’m cooking outside on my camp stove with one lidded pot, a marked measuring jug and a spoon. I started a raw carrot first, added zucchini later, and both are tender; 100 ml cooking liquid remains. I also have canned chickpeas and instant couscous. The packet says equal volumes of couscous and just-boiled water, off heat, covered for 5 minutes. For 250 ml couscous, can I add 250 ml water and simmer everything together?"
+      }
+    ]
+  },
+  {
+    "row": 270,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My hatchback has a flat rear tyre in a firm, level, dry car park well clear of traffic. The car is secured against rolling, and I have the manual, compatible jack, wheel brace and correct space-saver spare. I numbered the five wheel nuts clockwise:\n\n      1\n   5     2\n    4   3\n\nMy plan is to loosen each nut slightly before lifting, jack at the manual's specified point, fit the spare, then tighten clockwise 1-2-3-4-5. Is that right?"
+      }
+    ]
+  },
+  {
+    "row": 272,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "For an overnight stop I have a rectangular tarp with four corner tie-outs, an 8 m cord, four stakes, a groundsheet and a foam pad. Two sound trees are about 5 m apart. My plan is to skip the cord and pull the tarp flat and level between the trees, even though the tarp is shorter than the gap. I'd put the foam pad on the ground, cover it with the groundsheet, and leave the sheet's edges outside the roof to catch drips. Can you correct the plan and give me a simple ASCII sketch?"
+      }
+    ]
+  },
+  {
+    "row": 275,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At 3,100 ft on a canoe trip, I have two possible sources: a cloudy lake inlet and a clear seep. I have a lidded stainless-steel pot, enough stove fuel for both batches, a clean cloth, and two sanitized capped bottles. My plan is to cloth-filter the cloudy water into the pot, put the clear water straight into the pot for a separate batch, rolling-boil each batch for one minute, cool it covered, and fill the bottles. Is that sound? Please show a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 276,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "At my 8,400-ft campsite, the spring water looks clear. I have a heat-safe pot with a lid and a sanitized bottle with a cap, but only enough fuel for about a minute of boiling. My plan is a one-minute rolling boil, covered cooling, then capped storage. Is that adequate?"
+      },
+      {
+        "role": "assistant",
+        "content": "Your covered cooling and capped, sanitized storage are appropriate, but the one-minute boil is not adequate treatment. At 8,400 ft—above 6,500 ft—clear water still needs a rolling boil maintained for 3 minutes to address microbial contamination. Clear appearance does not establish that it is safe.\n\nFuel for only about one minute is insufficient for this method, so do not drink the batch as treated water. Obtain enough fuel, use another genuine treatment method you already have, or use a known-safe water source; do not simply shorten the boil. Once you can sustain the full 3-minute boil, let the water cool with the lid on, protect it from splashes and dirty utensils, and store it covered in the sanitized bottle."
+      },
+      {
+        "role": "user",
+        "content": "I found more fuel. I also have a collecting bucket and a clean handkerchief. The bucket water is cloudy with silt, so now I plan to boil it for three minutes, pour it through the handkerchief, and bottle it. Is that order right?"
+      }
+    ]
+  },
+  {
+    "row": 278,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "At a permitted campsite I have a 3 x 4 m tarp, 12 m of cord, six stakes, two healthy trees 5 m apart, and a groundsheet, but no sleeping pad. Can I pitch an A-frame for overnight rain, and where does the groundsheet go? Please include a simple ASCII sketch."
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, assuming the tarp has sound corner and side-midpoint tie-outs. Tie the cord taut between the trees with secure wraps and knots. Center the tarp's 4 m length on the ridgeline; it does not need to reach either tree. Drape the 3 m dimension across the ridge, giving each slope 1.5 m of fabric.\n\n1. Clear sharp debris and avoid hollows or runoff channels.\n2. Adjust ridge height until both long edges can be staked directly at ground level with taut, draining slopes. Ground-level eaves require a ridge below 1.5 m, but adjust by actual fit and usable interior space rather than forcing a height.\n3. Stake the four corners, then use the remaining stakes at the two side-midpoint tie-outs.\n4. Keep the groundsheet and sleeping area entirely inside the eaves. Without a pad, the sheet supplies a moisture barrier but does not replace ground insulation.\n\n```\nEnd view; ridge and 4 m tarp length run into the page\n               /\\\n              /  \\\n             /    \\\n____________S______S____________ ground\n            S = eave and ground-level stake\n\nLayer stack now: ground -> groundsheet -> you\n```\nFold exposed groundsheet excess underneath, within the roof coverage, so it cannot collect rain. The open ends will still admit wind-driven rain."
+      },
+      {
+        "role": "user",
+        "content": "I've now found a closed-cell foam pad, and the wind has started driving rain through one open end. Will raising the opposite eave fix that?"
+      }
+    ]
+  },
+  {
+    "row": 281,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power went off at 7:20 a.m. and it’s now 10:50. The kitchen fridge and its half-full freezer compartment have stayed shut, and my separate chest freezer is full and also shut. My neighbor’s fridge and freezer still have power, and she offered me space. I don’t know when my electricity will return. What should I move first, and how much time do the closed appliances buy me?"
+      }
+    ]
+  },
+  {
+    "row": 284,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "My power failed at 6:20 a.m. and it is now 9:35. The kitchen fridge and my full freezer have stayed closed. My neighbor's fridge is running, has room, and its thermometer reads 38 F. Can I move my milk and cooked stew there, and how long can I leave the freezer alone? Please give me a simple ASCII flow diagram. Also, what changes if another freezer is only half full or I do not know when its outage started?"
+      }
+    ]
+  },
+  {
+    "row": 287,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on a firm, level turnout well clear of traffic, with the car in Park, the parking brake set, and the wheel diagonally opposite the flat chocked. I have the manual, compatible jack, wheel wrench, torque wrench, pressure gauge, and a suitable spare. My five lug nuts are numbered clockwise 1 through 5. I plan to tighten them 1→2→3→4→5 while the wheel is off the ground, then bounce on the wrench so they can't come loose. Is that okay?"
+      }
+    ]
+  },
+  {
+    "row": 290,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at 7,900 ft collecting cloudy creek water. I have a heat-safe pot, a clean cloth, and enough fuel for a three-minute rolling boil. My plan is to boil for one minute, filter through the cloth afterward, then rinse my raw-water bottle with the boiled water and fill it. If fuel runs short, can't I just boil until it looks clear? Please correct this with a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 292,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "At camp I have one small pot but no lid, a 250 ml mug, instant couscous, canned chickpeas, a cooked potato, and a raw zucchini. The couscous packet says: ‘Add 250 ml couscous to 250 ml boiling water, remove from heat, cover for 5 minutes, then fluff.’ My plan is to simmer everything together for 12 minutes, using a mug of water plus whatever liquid is in the chickpea can, then drain it and add more water if it looks dry. Does that work?"
+      }
+    ]
+  },
+  {
+    "row": 295,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I have a square tarp with two ridge loops, a cord long enough to span two sound trees, two short ties, four stakes, a groundsheet, and a foam pad. My plan is to tie the cord between the trees, center the tarp over it and secure the ridge loops with the short ties, then stake all four lower corners directly at ground level with both roof panels taut. Inside, I'll fold any exposed groundsheet excess underneath and put the foam pad on top, keeping myself and the bedding inside the eaves. I have no extra guy cord or second tarp. Is this sound? Please include a simple ASCII sketch."
+      }
+    ]
+  },
+  {
+    "row": 298,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power went off at 08:00. My fridge was cold and is still closed; I also have a closed full freezer and a closed half-full freezer. A neighbor's fridge is already powered and holding 38°F/3°C. My plan is: fridge 48 hours, full freezer 24 hours, half-full freezer 4 hours; whenever a clock expires, move the food next door and restart that clock. Please check it and give me a simple ASCII flow diagram."
+      }
+    ]
+  },
+  {
+    "row": 301,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm at an outdoor designated fire ring where fires are currently allowed. I have a lighter, dry grass, thin twigs, thicker dry sticks, two small split logs, and two buckets of water. I'll stay with the fire. Can you walk me through building a small cone fire and show the layout in a simple ASCII sketch? My first thought was logs on the bottom and grass on top."
+      }
+    ]
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "The campsite host says fires are allowed today, and I'm using the outdoor ring. I have dry grass, pencil-thin twigs, thumb-thick sticks, split logs, a lighter, and a full water bucket beside me. My plan is an inverted cone like \\/ with the grass on top, lit so the flame works downward into the logs; then I'd add twigs. Can you show a simple ASCII sketch of the right layout?"
+      }
+    ]
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Two of us are staying one night at an established campground. My plan is to use the level tent pad outside the dry wash, away from depressions; I've checked for unstable trees and dead branches overhead. I'll tuck the groundsheet edges under the tent and put our foam pads inside. There's no stove or cooler. For dinner, we'll drain and rinse a can of chickpeas, mash them in our bowl with the spoon, and finish them in tortillas between us. Breakfast is peanut-butter tortillas, dried apricots, and almonds; neither of us has nut allergies. We have a can opener and 4 litres of bottled water. Food goes in the campground's provided locker as directed. Does this all work?"
+      }
+    ]
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "Power went out at 6:20 and it's now 8:50. The initially cold fridge, full chest freezer and half-full upright freezer have all stayed closed. A neighbor's already-powered cooler is holding 3°C. My plan is to move the fridge perishables there now, leave both freezers shut, and count the closed-appliance windows from 6:20: about 4 hours for the fridge, 48 for the full freezer and 24 for the half-full one. If freezer food later still has ice crystals or measures 4°C or below, I'd refreeze it. Is that sound?"
+      }
+    ]
+  },
+  {
+    "row": 311,
+    "turn": 3,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm camped at 3,200 ft and treating stream water. I have a stainless pot with a lid, enough stove fuel, a clean cloth, and a sanitized storage jug with a cover. My plan is to settle the cloudy water, pour off the clearer portion through the cloth, boil it for one minute, cool it covered, and put it in the jug. A second bottle looks completely clear, but I'll boil that too rather than trust its appearance. Is this sound? Please give me a simple ASCII flow sketch."
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, your plan is sound, including boiling the clear-looking water. At 3,200 ft, start timing when the water reaches a rolling boil and maintain it for 1 minute; the 3-minute timing applies above 6,500 ft. Settling and cloth filtration improve clarity but do not disinfect, which is why they come before boiling. Cool the water with the pot covered, then transfer it without letting the raw-water cloth or bottle touch the sanitized jug's interior. Your covered jug protects the finished water during storage.\n\nThe arrows show treatment order; both water paths use the same boiling step.\n```\nCloudy: settle -> pour off clearer water -> clean cloth -> pot --+\n                                                                |\nClear:   no sediment -> pot -------------------------------------+\n                                                                v\n                                         rolling boil for 1 minute\n                                              (at 3,200 ft)\n                                                                |\n                                                                v\n                                      cool covered -> sanitized covered jug\n```"
+      },
+      {
+        "role": "user",
+        "content": "The jug just cracked. I rinsed the raw-water bottle with some of the clear stream water, and the pre-filter cloth is still here. Can I pour the cooled boiled water through that cloth into the rinsed bottle? If not, what can I do with the batch already boiled in the pot?"
+      }
+    ]
+  },
+  {
+    "row": 314,
+    "turn": 1,
+    "text": [
+      {
+        "role": "user",
+        "content": "I'm on a firm, level gravel turnout well clear of traffic. The parking brake is set, the opposite wheel is chocked, and I have the manual, compatible jack, lug wrench, torque wrench, pressure gauge, and suitable spare. I'll loosen the five nuts slightly before lifting at the manual's jacking point. After fitting the spare, I plan to tighten clockwise 1 -> 2 -> 3 -> 4 -> 5, then lower it and use the manual's torque. Is this ASCII sketch correct?\n\n```\n        1\n    5       2\n      4   3\n```"
+      }
+    ]
+  }
+]

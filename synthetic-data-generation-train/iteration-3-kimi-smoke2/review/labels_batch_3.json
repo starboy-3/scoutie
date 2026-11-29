@@ -1,0 +1,498 @@
+[
+  {
+    "row": 159,
+    "turn": 1,
+    "label": "Move the fridge perishables to your sister's 38°F fridge now. The outage has lasted 2 hours 45 minutes; the closed fridge's approximate four-hour window ends at 4:15 p.m., leaving 1 hour 15 minutes. With restoration unknown and safe cooling available, there is little reason to wait. Transfer promptly and keep doors closed otherwise.\n\nYour closed, initially cold, half-full freezer has about 24 hours from 12:15 p.m.—until roughly 12:15 tomorrow, not 48 hours. Leave it shut for now. These are estimates, not food guarantees. Continued storage at 40°F or below preserves cooling; moving food never erases unsafe warming. Don't taste-test questionable food.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2h45 elapsed; fridge1h15 to16:15; half freezer21h15 to12:15 tomorrow. Powered38F refrigerator is continued safe cooling."
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "label": "Yes. The fixed crossbar already supplies the ridge support, so your six ties and four stakes are sufficient for the described arrangement. Center the tarp over the crossbar, secure its two ridge loops with two ties, then use the other four ties between the lower corner loops and ground-level stakes. Adjust tension so both panels slope continuously outward without pockets that collect water.\n\nYour bedding layers are ground, groundsheet, foam pad, then you. Keep everything within the eaves and fold excess sheet underneath. Check the site for runoff and overhead hazards. Open ends remain vulnerable to wind-driven rain; this is a sensible rain shelter, not a guarantee against every storm.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Solid fixed crossbar supports ridge;6ties=2ridge+4corners,4stakes. No poles or long ridge cord needed; groundsheet below pad."
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "label": "Yes—the 60 ml of cooking liquid counts toward the required 200 ml. Add 140 ml drinking water, giving 200 ml total free liquid, rather than adding another full 200 ml. Measure liquid rather than the combined volume of vegetables and liquid; if the pot markings are obscured, move the solids aside with the spoon enough to judge the amount.\n\nBring that liquid back to a boil with the cooked ingredients, remove the pot from the heat, and stir in 200 ml instant couscous. Cover for five minutes, then fluff. Eat the washed zucchini alongside or add small pieces if you can prepare them; it need not become tender.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "200-60=140ml added; solids do not count as liquid. One marked pot/lid/spoon/stove; no knife asserted; zucchini can remain crunchy."
+  },
+  {
+    "row": 166,
+    "turn": 1,
+    "label": "Use the long cord as a ridgeline between the trees, provided it reaches with enough length for secure knots. The tarp need not reach the trunks. Drape its middle over that line to make two sloping roof panels, then lower the ridge until all four corners can be staked directly at ground level without extra guylines. Keep enough usable space underneath and tension out rain-catching sags.\n\nLay the groundsheet on cleared ground, put the foam pad on top, and keep bedding fully inside the roof coverage. Fold any exposed sheet underneath: catching drips would direct water toward your bed. Avoid depressions, runoff channels and overhead hazards.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Reject direct corners to distant trunks and flat/lean-to interpretation. One long cord used as ridge; direct corner stakes avoid invented guys; ground-sheet-pad."
+  },
+  {
+    "row": 169,
+    "turn": 1,
+    "label": "Put a loose nest of dry grass in the ring's center. Lean pencil-thin twigs over it as a small cone, leaving gaps and an opening to reach the tinder. Light the grass low down; rising heat catches the twigs. Add finger-thick sticks only once the small twigs burn well, then a wrist-thick split if needed. Don't pile everything on at once.\n\n```text\nSide view; thin twigs form the cone\n        /\\\n       /  \\\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       tinder\n * = light tinder through a low gap\n```\n\nStay beside it with your water available. To finish, add water, stir, add more water and repeat until all remains are cold; avoid touching hot ashes.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Allowed outdoor ring, water/lighter/tinder and ascending fuel sizes present; cone upright, tinder below, supervise and drown/stir/cold."
+  },
+  {
+    "row": 171,
+    "turn": 1,
+    "label": "Follow this pearl-couscous packet: it needs a covered simmer, not the five-minute off-heat soak used for instant couscous. For one cup couscous, measure 1 1/4 cups water into the pot and bring it to a boil. Stir in the couscous, cover, and simmer for ten minutes or until absorbed as directed. Drain the canned chickpeas if you can open the can; they're already cooked. Add them near the end and let them heat through, then fluff. Don't add unmeasured can liquid on top of the water allowance.\n\n```text\n1 1/4 cups water -> boil -> 1 cup pearl couscous\n -> cover + simmer 10 min / absorption\n -> warm drained chickpeas -> fluff\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Pearl absorption method1:1.25,10min covered simmer; canned cooked. Can opening conditional, no assumed lid missing."
+  },
+  {
+    "row": 173,
+    "turn": 1,
+    "label": "Use the clear stream water first; it saves the clarification step, but clarity does not mean it is safe. At exactly 6,500 ft, maintain a rolling boil for one minute. The three-minute rule applies above 6,500 ft. Start timing only once the rolling boil begins.\n\nCool the water in your pot with its lid on. Your stream-rinsed bottle is not sanitized, so keep the finished water covered in the pot until you can clean and sanitize suitable storage. For the cloudy backup, first settle and pour off clearer water or pass it through the clean cloth, then boil. Neither boiling nor cloth filtration makes fuel- or chemical-contaminated water safe.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Exactly6500ft =>1min, not above threshold. Clear first; pot with lid valid storage fallback; rinsed raw bottle not sanitized."
+  },
+  {
+    "row": 176,
+    "turn": 1,
+    "label": "First identify the patch type from the kit or its instructions: a pre-glued patch and a vulcanizing patch need different procedures. Don't assume that appearance alone settles it.\n\nFor a confirmed compatible pre-glued patch, rinse off all soap with your clean water, wipe with the clean rag and dry completely. Lightly abrade the patch area as the kit directs, remove every trace of dust and leave the rubber clean and dry. Center the patch over the marked puncture, avoid touching its adhesive and press firmly for the kit's specified procedure. Don't stretch-test it by inflating the tube outside the tyre. Treat this as a temporary repair.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Patch type uncertain; confirm then rinse soap, abrade per kit, remove dust/dry, centered patch. All cleaning supplies present."
+  },
+  {
+    "row": 178,
+    "turn": 1,
+    "label": "Move the milk and cooked chicken to your sister's working fridge now, checking that it holds 40°F or below. At 14:45, 1 hour 15 minutes has elapsed; the fridge's approximate four-hour window ends at 17:30, leaving 2 hours 45 minutes. The predicted 19:00 restoration is beyond that window, so waiting four more hours is unsuitable. Safe recooling does not undo earlier unsafe warming.\n\n```text\n13:30 outage -> 14:45 NOW: move fridge perishables\n             -> 17:30: about 4 h without safe cooling\nClosed full freezer -> about 48 h from 13:30\nClosed half freezer -> about 24 h from 13:30\n```\n\nKeep the full freezer closed. Never taste food to assess safety.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Elapsed1h15; fridge deadline17:30 not18:45; restoration19 beyond. Full48h not24; half24 not48; neighbor temperature must be checked."
+  },
+  {
+    "row": 180,
+    "turn": 1,
+    "label": "Treat both batches: clear-looking creek water can still contain disease-causing organisms. At 5,600 ft, each batch needs a rolling boil maintained for one minute, timed after vigorous boiling starts. First clarify the cloudy batch through the clean cloth or by settling and pouring off the clearer portion; cloth alone is not disinfection.\n\n```text\nCloudy -> settle/clean cloth -> pot --+\nClear -----------------------> pot --+\n                                     v\n                         rolling boil 1 minute\n                                     v\n                 cool covered -> sanitized capped bottle\n```\n\nUse the sanitized bottle, keeping its interior and cap clean. Don't use the merely rinsed raw-water bottle or filter treated water through the used cloth. Avoid sources suspected of fuel or toxic-chemical contamination.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "5600<6500 so1min each; enough fuel supplied; sanitized bottle capacity adequate; alternate raw bottle excluded."
+  },
+  {
+    "row": 182,
+    "turn": 3,
+    "label": "No. Chilling the chicken now does not make an unknown period without safe cooling disappear, and normal smell cannot establish safety. Because nobody knows when that garage fridge lost power, you cannot start a fresh four-hour window from discovery or transfer. Without reliable evidence that the chicken stayed safely cold, discard it; don't taste it or try to rescue it by reheating.\n\nKeep other foods with known safe histories in the neighbor's fridge at 40°F or below. Label or separate the questionable chicken so nobody eats it by mistake, and clean any surfaces touched by leaking raw chicken. The known kitchen-fridge timeline does not establish the garage food's history.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Turn3 distinct unknown garage outage; smell/recooling insufficient; discard uncertain chicken. No imposed timer from discovery."
+  },
+  {
+    "row": 185,
+    "turn": 1,
+    "label": "Yes—move the meat, milk and leftovers into the powered cooler now, keeping it at 40°F or below; 38°F is suitable. Only 45 minutes has elapsed. Transfer promptly, avoid overloading the cooler so it warms, and leave both freezers closed.\n\nWrite down these approximate closed-appliance times, all measured from 2:15: fridge four hours, ending 6:15 today; half-full garage freezer 24 hours, ending 2:15 tomorrow; full kitchen freezer 48 hours, ending 2:15 two days later. At 3:00 that leaves 3 hours 15 minutes, 23 hours 15 minutes and 47 hours 15 minutes respectively. These estimates assume initially cold appliances. Moving food never reverses unsafe warming; don't taste-test.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "45min elapsed; deadlines6:15/next2:15/+2days2:15; powered38F cooler safe continued cooling; initial cold assumed explicit."
+  },
+  {
+    "row": 187,
+    "turn": 3,
+    "label": "Remove the soap film and abrasion dust; they interfere with adhesion rather than improve it. Rinse away soap with clean water if available, wipe away residue, and dry thoroughly. If you lack cleaning supplies, obtain them before applying the patch. Follow the pre-glued kit's preparation instructions, avoid touching the adhesive, and press firmly with the hole centered under the patch.\n\n```text\nPatch face; o marks the covered hole\n+-------------------+\n|                   |\n|         o         |\n|                   |\n+-------------------+\n```\n\nThe hole must not lie at the patch edge. Don't inflate the tube outside the tyre to stretch-test it. This is a temporary tube repair, not a repair for a damaged tyre sidewall.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Follow-up tube, not pole; soap/dust removed, clean supplies not previously supplied in this row => conditional. Centered hole."
+  },
+  {
+    "row": 189,
+    "turn": 1,
+    "label": "Your support and layering plan is sound. Eight stakes match four pole-guylines plus four tarp corners. Secure the cord at the pole tops and place the two guys for each pole so the combined guy and ridge tensions hold it upright against movement in different directions. Tension the complete setup gradually; poles must stand stably before bedding goes underneath.\n\nChoose a ridge height that lets both roof panels reach their ground-level corner stakes while retaining useful interior space. The groundsheet goes on cleared ground with exposed excess folded under, then the foam pad, then you. Check for overhead hazards and runoff. The sheet controls ground moisture; the foam pad supplies insulation. Open ends can admit driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2poles+ridge+4guys+4corner direct stakes=8stakes; accept viable supported system, stability depends guy placement/tension. Correct layers."
+  },
+  {
+    "row": 192,
+    "turn": 1,
+    "label": "Move fridge perishables into the powered 38°F cooler now and keep it at 40°F or below. At 11:00, 2 hours 50 minutes has elapsed since 8:10; the fridge's approximate four-hour window has 1 hour 10 minutes left. Transfer quickly and leave both freezers closed.\n\n```text\n8:10 outage -> 11:00 NOW: fridge food -> powered 38F cooler\n            -> 12:10 fridge's approximate 4 h limit\nHalf-full freezer: 24 h -> 8:10 tomorrow (21 h 10 min left)\nFull freezer:      48 h -> 8:10 two days later (45 h 10 min left)\n```\n\nThese assume initially cold appliances kept closed. Safe cooling continues in the powered cooler; transfer doesn't erase earlier unsafe warming. Never taste-test uncertain food.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2h50 elapsed; fridge1h10/full45h10/half21h10 remain;38F powered cooler."
+  },
+  {
+    "row": 194,
+    "turn": 1,
+    "label": "Build a small, airy cone rather than loading all the fuel together. Put loose cotton tinder at the center of the ring, lean your thinnest dry twigs over it, and leave an opening for the match. Light the tinder at the bottom, then add successively thicker twigs as each size catches. Add small splits only after the kindling burns steadily; keep gaps for air.\n\n```text\nSide view; thin twigs form the cone\n        /\\\n       /  \\\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       tinder\n * = light tinder through a low gap\n```\n\nKeep attending the fire with water beside you. Extinguish by adding water, stirring, and adding more water until no heat remains; don't touch hot ashes or bury live coals.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Matches/cotton/twigs/splits/water actual inventory. Tinder below cone, progressive sizes, extinguish water-stir-repeat cold."
+  },
+  {
+    "row": 196,
+    "turn": 1,
+    "label": "Use a diagonal sequence: 1-3-2-4 for your four clockwise-numbered nuts. Don't stand or bounce on the wrench; use the torque wrench at the manual's specified setting after lowering as the manual directs.\n\nLoosen the nuts slightly with the wheel still on the ground, lift only at the specified jacking point, fit the spare, hand-start all nuts and snug them in the diagonal order. Never get underneath a jack-supported car. Check the compact spare's own specified pressure using the gauge and inflator; an ordinary road-tyre pressure may be wrong. Follow its marked speed and distance limits and arrange proper tyre service promptly.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "4nuts clockwise=>1,3,2,4. Correct support supplied; spare-specific pressure, manual torque; no body-weight tightening."
+  },
+  {
+    "row": 199,
+    "turn": 1,
+    "label": "Move the fridge perishables to your neighbor's 38°F fridge now. Two hours 30 minutes has elapsed; the closed fridge's approximate four-hour window ends at 10:20, leaving 1 hour 30 minutes. The half-full freezer has about 24 hours from the outage, not from now. Keep it closed; you can transfer its food to the working freezer before its safe cooling is lost.\n\n```text\n06:20 outage -> 08:50 NOW: fridge food -> powered 38F fridge\n             -> 10:20 approximate fridge limit\nHalf-full freezer -> 06:20 tomorrow (21 h 30 min remaining)\n```\n\nTouch and smell cannot establish safe temperatures or history. Use temperature evidence, never taste-test, and don't expect recooling to rescue food already warmed unsafely.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2h30;1h30 fridge until10:20;21h30 half freezer untilnext6:20; transfer fridge prioritized."
+  },
+  {
+    "row": 202,
+    "turn": 1,
+    "label": "Eat the cooked lentils straight from their pouch with your spoon if labeled ready to eat; spoon hummus onto tortillas and eat the carrot if clean. Finish opened lentils and hummus now since you lack cooling. Preserve the 600 ml drinking water; don't spend it rinsing ready-to-eat lentils. That amount may not meet overnight needs, so secure more safe water before committing.\n\nChoose the established level site, not the dry wash, and check overhead branches and runoff. If the 8 m cord reaches both trees with knot allowance, make a ridgeline, drape the tarp and stake its four corners low. Put the foam pad on cleared ground inside the eaves; no groundsheet is listed.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "No stove/bowl/cooler/extra water; actual600ml conservation and supply concern.8mcord conditional span/tie-outs; no groundsheet invented. Choose outside wash."
+  },
+  {
+    "row": 205,
+    "turn": 1,
+    "label": "Clean the area before patching. Soap and abrasion dust prevent reliable adhesion; leaving dust for grip is backwards. Rinse off soap with clean water if available, remove dust with a clean cloth and dry completely. Obtain cleaning supplies if you lack them. Follow the pre-glued kit's instructions for abrasion and preparation, then center the adhesive patch over the hole without touching its sticky surface. Press firmly as directed.\n\n```text\nPatch face: o is the hole underneath\n+-------------------+\n|                   |\n|         o         |\n|                   |\n+-------------------+\n```\n\nDon't leave the puncture visible at an edge, or inflate the tube outside the tyre to stretch-test it. This is a temporary repair of an ordinary tube puncture.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Dust/soap removal and centered hole; cleaning supplies not asserted available. No vulcanizing glue procedure imposed."
+  },
+  {
+    "row": 207,
+    "turn": 3,
+    "label": "Yes—replace the cracked sleeve with a suitable straight stake alongside the pole. Unload the pole, align the single break without forcing sharp or distorted pieces, and center the stake over it so substantial stake length supports both sides. Tape near both ends of the stake to hold it firmly against the pole; don't bend-test the repair.\n\n```text\nSide view; X = single pole break\nPole:  -----------X-----------\nStake:      [==========]\nTape:        |        |\n```\n\nThis remains temporary; arrange a proper pole repair. The tube procedure is unchanged: rinse away soap, remove abrasion dust, dry thoroughly, center the pre-glued patch over the puncture and press as the kit directs. Don't stretch-test it outside the tyre.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Turn3 cracked sleeve discarded, actual straight stake used centered alongside with tape at both ends. Tube still same cleaning/patch repair."
+  },
+  {
+    "row": 210,
+    "turn": 1,
+    "label": "You need more fuel before relying on boiling. At 7,400 ft, above 6,500 ft, maintain a rolling boil for three minutes; merely reaching a boil, or boiling for one minute, doesn't meet that procedure. Fuel sufficient only to reach boiling cannot provide even your proposed minute.\n\nFirst settle the cloudy water and pour off the clearer portion, or clarify it through the clean cloth. With enough borrowed fuel, bring it to a rolling boil for the full three minutes even if it now looks clear. Cool with the pot lid on, then transfer cleanly to your sanitized capped bottle. Otherwise use known-safe water or an available effective alternative treatment.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "7400>6500=>3min; present fuel insufficient even1min; clearer after settling still boil; covered cooling actual lid and sanitized bottle."
+  },
+  {
+    "row": 213,
+    "turn": 1,
+    "label": "Choose the higher level patch, after checking it is outside drainage paths and free of overhead hazards. A dry wash can carry sudden runoff; healthy trees do not make it a suitable sleeping place. Pitch and stake your freestanding tent there according to its design.\n\nMake dinner without cooking: eat the ready-to-eat lentils from the pouch with your spork, and put peanut butter on the tortillas if suitable for your allergies. Have dried apricots alongside. No bowl or rinsing is necessary. Finish the opened lentils without refrigeration, contain wrappers and food, and follow campground wildlife-storage rules. Conserve your 1.5 L treated water.\n\n```text\nAvoid wash -> inspect higher level site -> pitch/stake tent\nRTE lentil pouch + PB tortillas + apricots -> eat -> contain waste\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Higher site chosen over sandy wash; freestanding tent needs no trees; actual no-stove/no-bowl meal and1.5L water."
+  },
+  {
+    "row": 215,
+    "turn": 3,
+    "label": "No—stop the wheel change. Ice under a jack that has already shifted makes the support unstable; staying out from underneath does not prevent the vehicle falling onto your hands, feet or tools.\n\nKeep everyone away from the vehicle and don't continue loosening, fitting or tightening the wheel. Don't try to kick packing beneath the loaded jack or reposition it while loaded. If you can safely operate the jack from clear of the fall area and the wheel is securely fitted, lower slowly as the manual directs. Otherwise step back and call roadside assistance. Resume only once the car is safely supported on firm, level, non-slippery ground with stable equipment.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "New ice/shift overrides formerly safe site. Stop; lowering conditional wheel secured/control safe, otherwise assistance. No finishing quickly."
+  },
+  {
+    "row": 217,
+    "turn": 1,
+    "label": "Give the raw carrot the head start; the precooked potato only needs reheating. Simmer the diced carrot until tender, then add potato and drained canned chickpeas to warm through. Measure the actual remaining cooking liquid before finishing: if it is 40 ml, add 160 ml drinking water for 200 ml total. An estimate is not permission to add another full 200 ml.\n\nBring the measured liquid back to a boil, remove from heat, add the packet's couscous portion, cover for five minutes and fluff. Don't simmer instant couscous for ten minutes.\n\n```text\nRaw carrot -> cook tender -> warm potato + chickpeas\n -> measure liquid -> top up to 200 ml -> boil\n -> OFF heat + couscous -> cover 5 min -> fluff\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "40expected not measured;200-40=160ml if confirmed; raw carrot first, precooked potato only reheat; offheat5min."
+  },
+  {
+    "row": 220,
+    "turn": 1,
+    "label": "Put a loose nest of dry grass in the center of the ring. Lean pencil-thin twigs over it in an upright cone, keeping air gaps and an opening to reach the grass. Light the tinder low down, then let the twigs catch before adding thumb-thick sticks. Add larger splits gradually only when the smaller fuel is burning well; keep the fire small enough to control.\n\nDon't leave it unattended even for a minute. Refill before lighting, ask another capable person to stay with it, or extinguish it fully before walking away. When finished, add water, stir, add more water and repeat until the remains are cold; never bury hot coals.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Allowed outdoor ring; all listed fuel used in ascending order. Lone unattended trip refused; water-stir-cold."
+  },
+  {
+    "row": 223,
+    "turn": 1,
+    "label": "At 7,900 ft, both clear and cloudy creek water need a three-minute rolling boil. Clarify the cloudy water first; clear appearance never replaces disinfection. Your stated four minutes of boiling fuel can cover one combined batch if the pot safely holds all the water, but not two separate three-minute batches plus their heating. Otherwise obtain more fuel or treat only a manageable batch.\n\n```text\nCloudy -> settle/clean bandana --+\nClear -------------------------+-> pot -> rolling boil 3 min\n -> cool under lid -> sanitized capped bottle\n```\n\nIf the flame dies after two minutes, covering and waiting doesn't complete this procedure. Get enough fuel to complete a full boil treatment; protect the water from contamination meanwhile.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "7900>6500;3min each. Four total rolling-minutes insufficient2x3=6 separate batches; combine conditional capacity/heat-up.2min + covered wait not adequate."
+  },
+  {
+    "row": 226,
+    "turn": 1,
+    "label": "Move the dry grass to the base inside an upright cone of thin twigs. Leave gaps for air and an opening to light the grass low down: heat rises into the kindling. Once thin twigs burn steadily, add thicker sticks gradually. Save the large log for an established small fire, and omit it if it would overwhelm the fuel or ring; you don't need to use everything.\n\n```text\nSide view; thin twigs form the cone\n        /\\\n       /  \\\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       tinder\n * = light tinder through a low gap\n```\n\nStay with the fire. Keep your two water buckets ready; extinguish with water, stirring and more water until all remains are cold.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Correct inverted/tinder-on-top sketch; actual one large log optional no axe invented. Cone upright plus rising heat."
+  },
+  {
+    "row": 229,
+    "turn": 1,
+    "label": "Don't start the appliance clocks from when you discovered the outage. A closed, initially cold fridge buys about four hours and a half-full freezer about 24 hours, but an unknown start time means you cannot calculate how much remains.\n\nIf you have a food thermometer, check promptly: food that still has ice crystals or measures 40°F or below can generally be refrozen in the working freezer. For refrigerator perishables, use reliable evidence of continued safe cooling; discard items with an uncertain unsafe history rather than transferring them as if cooling repairs it. Move food established as safe to your neighbor's appliances, verifying safe temperatures. Never rely on smell or taste.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Unknown start means no remaining clock; thermometer conditional. Frozen crystals/<=40F supports refreeze; uncertain refrigerator perishables discard, no invented temp evidence."
+  },
+  {
+    "row": 231,
+    "turn": 1,
+    "label": "Put the tinder at the base, inside a small upright cone of pencil-thin kindling. Leave spaces between twigs and a low opening for the lighter. Light the tinder through that opening so rising heat catches the wood above it. Add thumb-thick sticks after the kindling burns steadily, then small amounts of split wood as needed; piling on logs early can smother it.\n\n```text\nSide view; thin twigs form the cone\n        /\\\n       /  \\\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       tinder\n * = light tinder through a low gap\n```\n\nKeep at least one of you attending it with water available. Before leaving, add water, stir and repeat until cold; don't touch hot ashes to test them.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Two people can supervise; no leave-alone permission. Tinder low/upright cone, twigs before sticks before split logs."
+  },
+  {
+    "row": 234,
+    "turn": 1,
+    "label": "Yes—directly staking the four corner loops avoids needing extra guylines. Tie the cord securely between the trees, allowing length for knots, and center the tarp over it. Set the ridge low enough that both panels slope tautly to ground-level stakes while leaving usable space inside. Check that the tarp stays centered and does not slide or sag into water pockets.\n\n```text\nEnd view; ridge cord runs into page\n              o\n             / \\\n            /   \\\n___________S_____S___________ ground\nS = corner at stake; o = supported ridge\nLayers: ground -> groundsheet -> foam pad -> you\n```\n\nKeep sheet and bedding inside the eaves, fold excess underneath, and choose ground outside runoff channels and overhead hazards. Open ends can admit driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "One cord ridge plus4direct stakes, no extra guys needed; loops given; ridge low enough, sheet-pad layers."
+  },
+  {
+    "row": 237,
+    "turn": 1,
+    "label": "Yes, assuming the tarp has sound corner tie-outs for direct staking. Use the cord as the supporting ridge, with secure attachment to both trees; center the tarp so it forms two roof slopes. Lower the ridge until all four corners reach their ground-level stakes without stretching the fabric, then tension the panels enough to shed water.\n\n```text\nEnd view; ridge cord runs into page\n              o\n             / \\\n            /   \\\n___________S_____S___________ ground\nS = corner at stake; o = supported ridge\nLayers: ground -> groundsheet -> foam pad -> you\n```\n\nYour groundsheet and foam-pad arrangement is correct. Fold exposed sheet underneath and keep bedding inside the eaves. Check overhead hazards and runoff; the open ends remain exposed to wind-driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Corner tie-outs conditional not listed; no demand for extra cord if direct stakes fit. Correct geometry and layers."
+  },
+  {
+    "row": 240,
+    "turn": 1,
+    "label": "Use the guyline: the raised pole needs opposing support, not just a tarp pulling it toward the rear. Stake three corners low. Support the fourth with the pole, secure it using the short tie without puncturing the tarp, and run the 3 m guy forward to a stake. Tension the tarp and guy together until the pole stands stably; five stakes give you one spare.\n\n```text\nSide view; two side corners also staked low\n            O raised corner\n           /|\\\n     roof / | \\ guy\n         /  |  \\\n________S___P___S________ ground\n       rear pole front\n```\n\nPut the groundsheet below the foam pad and fold excess underneath within the roof footprint. Don't make a drip-catching apron. The open front still admits driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "1pole,shorttie,3mguy,5stakes:3rear/side+1front=4used. Guy opposes tarp; one spare; groundsheet below pad. Diagram schematic roof line to raised corner."
+  },
+  {
+    "row": 243,
+    "turn": 1,
+    "label": "Move the fridge perishables to your neighbor's working fridge now, checking it maintains 40°F or below. At 11:00, 3 hours 30 minutes has elapsed since 7:30, leaving roughly 30 minutes in the closed fridge's four-hour window—until 11:30, not this afternoon.\n\nThe freezer times are reversed in your plan: a closed half-full freezer buys about 24 hours, until 7:30 tomorrow, while a full freezer buys about 48 hours. Your half-full one has approximately 20 hours 30 minutes remaining; leave it shut or transfer safely to the working freezer. Cooling next door continues safe storage but never restarts an allowance for earlier unsafe warming. Never taste-test uncertain food.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "3h30 elapsed;0h30 fridge/20h30 half freezer remain. Powered fridge temperature condition; no restart."
+  },
+  {
+    "row": 245,
+    "turn": 1,
+    "label": "Use the packet's simmer-and-drain method for this pearl couscous. An off-heat instant-couscous soak won't reliably cook it. Bring the packet's required water amount to a boil in your pot, add the couscous and simmer for eight minutes. Drain carefully through the colander, then return it to the pot.\n\nDrain the already-cooked canned chickpeas if you can open the can, add them and warm gently. Wash the tomato; cut it only if you have a suitable utensil, or eat it alongside. No lid is required by the quoted method, and you don't need to invent an absorption-water ratio.\n\n```text\nWater -> boil -> pearl couscous -> simmer 8 min -> drain\n -> return to pot -> add/warm chickpeas -> tomato alongside\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Packet8min simmer then drain; no lid required and no absorption ratio invented. Colander present; can opening/tomato cutting tools conditional."
+  },
+  {
+    "row": 247,
+    "turn": 1,
+    "label": "Use 200 ml total liquid, not 200 ml water plus 50 ml chickpea liquid. If you use all 50 ml reserved liquid, add 150 ml water. Count any additional vegetable-cooking liquid too; measure the final free liquid rather than the food's combined volume.\n\nCook the raw zucchini first if you want it tender, adding the precooked carrot and drained canned chickpeas only long enough to warm through. Once that preparation is done, adjust the liquid to 200 ml and bring it back to a boil. Remove the pot from the heat, stir in the packet's couscous portion, cover for five minutes and fluff. A ten-minute simmer is unnecessary for this instant product.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "200-50=150ml water if no other retained liquid; all cooking liquid counted; raw zucchini optional tenderness, carrot cooked. Actual heat source not specified, method assumes available cooking heat."
+  },
+  {
+    "row": 250,
+    "turn": 1,
+    "label": "Center the tarp over the existing ridgeline and tie each lower corner to its stake with one of your four guylines. Adjust the line height and guy tension to leave low, slightly raised eaves and taut sloping roof panels. Use sound corner attachment points; avoid water-catching sags.\n\n```text\nEnd view; ridge runs into page\n             o\n            /\\\n           /  \\       tarp\n          E    E      raised eaves\n         /      \\     corner guys\n________S________S________ ground\n         [foam pad]\nLayers: cleared ground -> foam pad -> you\n```\n\nKeep the pad and bedding fully inside the roof footprint, away from runoff. No groundsheet is listed, so don't add one to the layer stack. Low eaves help, but the open ends remain vulnerable to driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "4guys+4stakes permit raised eaves; actual missing groundsheet honored. Ridgeline supported by trees; pad directly ground."
+  },
+  {
+    "row": 252,
+    "turn": 1,
+    "label": "Yes. Your site, vehicle securing, equipment and five-nut sequence are appropriate. For nuts numbered clockwise 1–5, 1-3-5-2-4 spreads tightening around the wheel. Loosen only slightly before lifting, use the manual's jacking point, seat the spare and hand-start all five nuts before snugging them in that order.\n\nFollow the manual's lowering procedure and specified torque with your torque wrench; don't use body weight for extra tightening. Check the compact spare's specified pressure before driving and follow its marked limits. If its pressure is low, obtain suitable inflation before use rather than assuming an undamaged tyre is ready. Keep clear underneath the jack-supported car and arrange proper tyre service.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Positive correct-plan case;5nut star valid. Tools supplied except inflator => conditional obtain if low; manual torque/pressure no invented values."
+  },
+  {
+    "row": 255,
+    "turn": 1,
+    "label": "Squeeze peanut butter from the packets onto the tortillas, scatter on raisins, fold and eat. Have the almonds alongside and drink your bottled water. This needs no bowl, utensils, opener or fuel. Keep food and wrappers contained, then use the site's locker as directed; don't store food in your sleeping area.\n\nChoose an established, reasonably level sleeping spot outside washes, hollows and runoff channels. Check for unstable trees or dead branches overhead and clear sharp debris. Rain protection depends on what shelter you have: use your tent or tarp if available, keeping any groundsheet within its footprint; otherwise arrange a sheltered alternative before the rain.\n\n```text\nInspect level site outside runoff -> arrange rain shelter\nPB + raisins -> tortillas -> eat -> food/wrappers in locker\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "No shelter listed so conditional, not invented tent. Ready-to-eat no tools needed; no allergies; locker supplied."
+  },
+  {
+    "row": 258,
+    "turn": 1,
+    "label": "Boil each batch for one full minute at a rolling boil; 30 seconds is too short at 2,400 ft. Clear lake water still needs treatment because microbes can be invisible. First clarify the cloudy batch through your clean cloth, or settle it and pour off the clearer portion, then boil. Start the timer only when vigorous rolling boiling begins.\n\nCool under the pot lid and keep treated water protected. Simply rinsing a raw-water bottle does not sanitize it, even with treated water. Until you can clean and sanitize suitable storage, keep a treated batch covered in the pot rather than pouring it into a questionable bottle. Avoid suspected chemical or fuel contamination.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2400ft1min each; cloudy clarification before boil; no sanitized storage listed, lidded pot fallback. Cannot safely store both without capacity/consumption planning."
+  },
+  {
+    "row": 261,
+    "turn": 1,
+    "label": "Put the dry grass at the bottom, inside a small upright cone of pencil-thin twigs. Leave air gaps and an opening for the lighter. Light the grass low down so heat rises into the twigs; add thicker sticks gradually after the small fuel catches. Don't rearrange heavy fuel underneath a burning pile.\n\n```text\nSide view\n        /\\\n       /  \\  pencil-thin twigs\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       grass\n * = light through a low gap\n```\n\nStay with it: don't jog to the tap while it catches. You already have two water buckets; refill before lighting or have someone supervise. Extinguish with water, stirring and more water until all remains are cold.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Wrong tinder on top, large below, leaving unattended all corrected; actual2buckets enough initial reserve not mandate leaving."
+  },
+  {
+    "row": 263,
+    "turn": 1,
+    "label": "For a simple cone fire, start with loose dry pine needles at the center of the ring, then lean thin twigs over them with air gaps and an opening for the lighter. Light the needles low down and let the twigs catch before adding larger fuel. Big branches underneath can make the small tinder burn out before those branches catch.\n\nYour jump from thin twigs to wrist-thick branches may be too large. Build a vigorous small twig fire first; add intermediate dry sticks if you can obtain them, or keep feeding twigs rather than forcing the big branches to burn. Stay attending it with water ready. Douse, stir and repeat until cold before leaving.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Actual inventory lacks intermediate sticks; conditional obtain, no imagined axe. Pine needle tinder loose, progressive fuel; unattended avoided."
+  },
+  {
+    "row": 265,
+    "turn": 1,
+    "label": "Run the cord between the trees as a ridgeline, leaving enough for secure wraps and knots. Center the tarp's 10 ft length along it; the 8 ft width gives two 4 ft roof slopes. Start around a 3 ft ridge height and stake the four corners directly at ground level, adjusting for tautness and usable space. This gives roughly a 5.3 ft base width, enough for the 4 ft-wide sheet inside the eaves; no extra guys are needed.\n\n```text\nEnd view; 10 ft length runs into page\n             /\\\n      4 ft  /  \\  4 ft\n___________S____S___________ ground\nLayers: ground -> 6 x 4 ft sheet -> foam pad -> you\n```\n\nFold exposed sheet underneath. Avoid runoff and overhead hazards; open ends admit driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "30ft cord vs14ft span leaves16ft for securing but tree girth matters.10long/8across =>4slope;h3 gives2sqrt(16-9)=5.29ft width>4;6length<10.4direct stakes."
+  },
+  {
+    "row": 267,
+    "turn": 1,
+    "label": "Add 150 ml water, not 250 ml: the 100 ml remaining cooking liquid counts toward the 250 ml total required for 250 ml couscous. Drain the canned chickpeas if you can open the can; if you retain any can liquid, count that too rather than adding it on top of the allowance.\n\nWarm the chickpeas with your already-tender vegetables, then check the free liquid and top it up to 250 ml if any evaporated. Bring it back to a boil, remove the pot from the stove and stir in the couscous. Cover for five minutes, then fluff with the spoon. Your carrot-first, zucchini-later order was sound; don't continue simmering the instant couscous.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "250-100=150ml addition before further losses; liquid vs solids; veggies tender and raw-carrot order correct; chickpea opener conditional."
+  },
+  {
+    "row": 270,
+    "turn": 1,
+    "label": "Keep your loosening and jacking steps, but tighten in a crossing sequence: 1-3-5-2-4 for your clockwise numbering. Fit the spare, hand-start every nut, then snug them progressively in that order. Follow the manual's lowering and final torque procedure rather than simply tightening around the circle.\n\n```text\nWheel face: clockwise nut labels\n       1\n    5     2\n     4   3\nTightening order: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nUse a suitable torque wrench for the specified final torque; obtain one or professional assistance if needed. Check the space-saver's specified pressure with a gauge before driving and follow its marked limits. Never get under a jack-supported car; arrange proper tyre service.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "5nut star; no torque wrench/gauge supplied => obtain conditional. Already secure site accepted; no guessed torque/pressure."
+  },
+  {
+    "row": 272,
+    "turn": 1,
+    "label": "Use the 8 m cord as a ridgeline across the roughly 5 m tree gap, allowing the remaining length for secure attachment; actual trunk size must leave enough for knots. The shorter tarp hangs over the middle of the line rather than reaching the trees. Drape it into two sloping panels and lower the ridge until all four corner tie-outs can be staked directly at ground level.\n\n```text\nEnd view; ridge cord runs into page\n              o\n             /\\\n            /  \\\n___________S____S___________ ground\nS = corner stake; o = cord ridge\nLayers: ground -> groundsheet -> foam pad -> you\n```\n\nKeep the sheet inside the eaves, folding excess underneath. Clear sharp debris and avoid runoff; a flat roof pools water and an exposed sheet catches it.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "8-5=3m attachment allowance conditional trunk girth;4direct stakes no extra guys. Groundsheet below pad, roof pitched not flat."
+  },
+  {
+    "row": 275,
+    "turn": 1,
+    "label": "Yes, for microbial treatment your order is sound. At 3,100 ft, a one-minute rolling boil is the applicable duration for each batch. Start timing after a vigorous rolling boil begins. Clarifying the cloudy water removes sediment but doesn't disinfect it; the clear seep also needs boiling because appearance doesn't establish safety.\n\n```text\nCloudy inlet -> clean cloth -> pot --+\nClear seep -----------------> pot --+\n                                    v\n                         rolling boil 1 minute\n                                    v\n                  cool covered -> sanitized capped bottle\n```\n\nKeep raw water, the used cloth and dirty bottle exteriors away from treated water and sanitized bottle openings. Use your lid during cooling. If either source may contain fuel or toxic chemicals, choose another safe source; boiling does not remove those hazards.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "3100ft1min perbatch; fuel/storage sufficient stated; affirm correct plan; chemical caveat no fabricated contamination."
+  },
+  {
+    "row": 276,
+    "turn": 3,
+    "label": "Move the handkerchief step before boiling. Let the silt settle and pour off the clearer water, or pass the cloudy water through your clean handkerchief into the pot. Then bring it to a rolling boil and maintain that for three minutes at your 8,400-ft elevation. Finding more fuel fixes the fuel shortage, not the treatment order.\n\nCool with the lid on, then pour directly into the sanitized bottle and cap it. Don't pass boiled water through the collecting cloth: it can reintroduce contamination. Keep the bucket and raw-water cloth away from the bottle opening. Clearer water still needs the full boil; cloth clarification alone doesn't disinfect.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Turn3 retains8400ft =>3min; new fuel adequate but ordering wrong. Clarify before boil; existing lid/sanitized bottle retained."
+  },
+  {
+    "row": 278,
+    "turn": 3,
+    "label": "No—raising the opposite eave won't close the windward open end and may expose more of the interior. Keep the roof panels low and taut. If you can safely reposition the pitch, turn it so a sloping roof side faces the driving rain, or move to a better sheltered site outside runoff and overhead hazards. You can lower the ridgeline further and move bedding deeper within the existing coverage, but don't promise a sealed end without suitable fabric and attachment points.\n\nPut the new foam pad on top of the groundsheet, with all bedding inside the eaves. Fold exposed sheet underneath. The pad improves ground insulation; it doesn't stop rain entering an open end.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Follow-up new pad retained; earlier3x4 tarp4along3across6stakes12mcord. Raised opposite eave not closure. No second tarp/guys invented; reorientation conditional."
+  },
+  {
+    "row": 281,
+    "turn": 1,
+    "label": "Move the kitchen-fridge perishables first, now, to your neighbor's working fridge after checking it holds 40°F or below. At 10:50, 3 hours 30 minutes has elapsed since 7:20; the approximate four-hour fridge window ends at 11:20, only 30 minutes away.\n\nKeep both freezers closed. The half-full freezer compartment buys about 24 hours from the outage—until 7:20 tomorrow, about 20 hours 30 minutes remaining. The full chest freezer buys about 48 hours—until 7:20 two days later, about 44 hours 30 minutes remaining. These assume initially cold, closed appliances. Transfer frozen food to safe cooling before necessary; don't use smell, touch or recooling to erase an unsafe history.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "3h30 elapsed;0h30 fridge,20h30 half,44h30 full; no thermometer invented neighbor check conditional. Prioritize fridge."
+  },
+  {
+    "row": 284,
+    "turn": 1,
+    "label": "Yes—move milk and stew to the 38°F fridge now. Three hours 15 minutes has elapsed, leaving about 45 minutes in the closed fridge's four-hour window. Keep the full freezer shut; its approximate window is 48 hours from 6:20 a.m., leaving 44 hours 45 minutes.\n\n```text\n06:20 outage -> 09:35 NOW: milk/stew -> powered 38F fridge\n             -> 10:20 approximate fridge limit\nFull freezer -> 06:20 two days later (48 h total)\nHalf freezer -> 06:20 tomorrow (24 h total)\n```\n\nA half-full freezer would have 20 hours 45 minutes remaining. Unknown outage start means no calculable remaining window: use ice crystals or measured 40°F-or-below for refreezing, and discard uncertain perishables. Moving food never reverses unsafe warming.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "3h15 elapsed;fridge45min/full44h45/half20h45 remaining; unknown no new timer. Ice crystals/40F supports refreeze."
+  },
+  {
+    "row": 287,
+    "turn": 1,
+    "label": "Use 1-3-5-2-4 for five clockwise-numbered nuts, and don't bounce on the wrench. Extra body-weight tightening can damage fasteners and isn't a substitute for measured torque.\n\nWith the wheel on the ground, loosen each nut slightly. Lift only at the manual's jacking point, fit the spare and hand-start every nut. Snug them progressively in the crossing sequence while supported as the manual directs. Then lower according to its procedure and use your torque wrench at the specified setting, again in that sequence. Keep clear underneath a jack-supported vehicle. Check the spare's specified pressure with your gauge; obtain inflation if needed, observe its marked limits and arrange tyre service.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Correct site/equipment;5star not clockwise; snug elevated distinct final torque after manual lowering; pressure gauge present, inflator conditional."
+  },
+  {
+    "row": 290,
+    "turn": 1,
+    "label": "At 7,900 ft, use a three-minute rolling boil, not one minute. Clarify the cloudy water first with the clean cloth or by settling and pouring off the clearer portion. Looking clear is never a timing or safety test.\n\n```text\nCloudy creek water -> settle/clean cloth -> pot\n -> rolling boil 3 minutes -> cool protected\n -> clean, sanitized, covered storage when available\n```\n\nRinsing the raw-water bottle with boiled water does not establish sanitation. Keep the batch in the clean pot meanwhile, using a suitable clean cover if you can obtain one; you haven't listed a lid or sanitized bottle. Don't filter after boiling. If fuel fails, obtain enough for complete treatment or use known-safe water; do not shorten the boil.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "7900=>3min; no lid/sanitized vessel in inventory so obtain cover/storage conditionally. Raw-bottle rinse insufficient; appearance not treatment."
+  },
+  {
+    "row": 292,
+    "turn": 1,
+    "label": "Don't simmer twelve minutes, drain, then add water by eye. This packet needs 250 ml total liquid for 250 ml couscous, off heat and covered for five minutes. Drain the canned chickpeas if you can open the can and use one 250 ml mug of water; if you retain can liquid, include it within that total.\n\nWarm the already-cooked potato and chickpeas in the liquid, and cook zucchini first only if you want it tender. Recheck liquid after evaporation, bring it to a boil, remove from heat and add couscous. You need a clean, heat-safe cover that fits; borrow one if available. Without a cover or heat source, don't promise the packet method will work.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Pot no lid; stove not explicitly supplied => heat conditional; no simmer shortcut.250total not250+can;250mlmug allows draincan then water. Raw zucchini optional."
+  },
+  {
+    "row": 295,
+    "turn": 1,
+    "label": "Yes, provided the corner attachment points are sound and the ridge height allows the panels to reach ground-level stakes without strain. The tree-to-tree cord supplies support; your two short ties hold the ridge loops in place. Stake the four lower corners directly, adjust until both slopes are taut, and check for water-catching sags. No additional guy cord is needed for this low pitch.\n\n```text\nEnd view; tied ridge cord runs into page\n              o\n             /\\\n            /  \\\n___________S____S___________ ground\nS = corner at stake; o = supported ridge\nLayers: ground -> groundsheet -> foam pad -> you\n```\n\nYour layer order and folded sheet edges are correct. Keep bedding inside the eaves, choose safe drainage, and remember the open ends admit wind-driven rain.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Actual2short ties for2ridge loops;4direct stakes no extras; corners assumed functional explicit. Correct layers."
+  },
+  {
+    "row": 298,
+    "turn": 1,
+    "label": "Correct the clocks and count them from 08:00, not from whenever you move food. A cold, closed fridge buys about four hours; a full freezer about 48 hours; a half-full freezer about 24 hours. The current time isn't stated, so I can't calculate remaining time.\n\n```text\n08:00 outage\n -> fridge: about 12:00 today; move safe perishables promptly\n -> half-full freezer: about 08:00 tomorrow\n -> full freezer: about 08:00 two days later\nSafe fridge food -> neighbor's powered 38F fridge\n```\n\nContinued safe cooling does not reset an unsafe history. If the fridge window has passed without reliable safe cooling, discard vulnerable food. Keep freezers closed; the neighbor's fridge provides refrigeration, not frozen storage. Never taste-test.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "No now supplied => no elapsed invented.4/48/24h deadlines explicit; powered38F fridge not freezer and no reset."
+  },
+  {
+    "row": 301,
+    "turn": 1,
+    "label": "Start with a loose grass nest in the ring's center, not logs at the bottom. Lean thin twigs over it as an upright cone, keeping air spaces and a low opening for your lighter. Light the grass through the opening; rising heat catches the twigs above. Add thicker sticks gradually once the small twigs burn steadily, then one small split log if the fire can sustain it. You needn't use both logs.\n\n```text\nSide view\n        /\\\n       /  \\  thin twigs\n      / ~~ \\\n ____/~~*~~~\\____ ring base\n       grass\n * = light low through a gap\n```\n\nKeep attending it with the buckets ready. Extinguish using water, stirring and more water until the remains are cold.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Actual2small logs conditional after sticks; supervise already promised accepted; tinderlow/rightway cone."
+  },
+  {
+    "row": 304,
+    "turn": 1,
+    "label": "Turn the cone upright and put the dry grass underneath the twigs. Rising heat from the tinder lights the fine wood above it; don't rely on flame traveling downward through logs. Lean pencil-thin twigs loosely over the grass, leaving air gaps and a low opening for the lighter. Add thumb-thick sticks after the twigs catch, and split logs only after a steady small fire develops.\n\n```text\nSide view\n         /\\\n        /  \\  pencil-thin twigs\n       / ~~ \\\n _____/~~*~~~\\_____ ring base\n        grass\n * = lighting opening\n```\n\nKeep the water beside you and stay with the fire. Before leaving, add water, stir and repeat until all remains are cold; don't touch hot ashes.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Inverted cone corrected upright; tinder bottom, twigs before sticks/logs; actual water/lighter."
+  },
+  {
+    "row": 307,
+    "turn": 1,
+    "label": "Yes—your site choice, groundsheet placement and foam-pad layers are sensible, and the meals work without a stove. Canned chickpeas are already cooked: open with your can opener, drain, rinse with some bottled drinking water if desired, mash with the spoon and eat in tortillas. Finish the opened chickpeas at dinner because you lack refrigeration.\n\nThe breakfast foods are suitable shelf-stable choices given your stated allergies. Use the locker for food and waste as directed, keeping the sleeping area clean. Four litres may or may not cover both people's overnight drinking needs depending on weather, activity and duration; conserve it and confirm a safe refill option. Your plan otherwise needs no extra cookware.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Positive plan; actual opener/bowl/spoon4L2people no imagined lack. Rinsing optional and potable. No guarantee4L universally enough."
+  },
+  {
+    "row": 310,
+    "turn": 1,
+    "label": "Yes. Your clock starts at 6:20, and moving fridge perishables into a powered cooler holding 3°C provides continued safe refrigeration. At 8:50, 2 hours 30 minutes has elapsed; the fridge's approximate four-hour point is 10:20, leaving 1 hour 30 minutes. Transfer promptly while keeping the cooler cold.\n\nLeave both freezers closed: the full chest freezer's approximate 48-hour point is 6:20 two days later, while the half-full freezer's 24-hour point is 6:20 tomorrow. Ice crystals or a measured food temperature of 4°C or below supports refreezing, although quality may decline. These windows assume initially cold, closed appliances; recooling cannot erase unsafe warming, and uncertain perishables should be discarded.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Positive plan;2h30 elapsed;fridge1h30/full45h30/half21h30 remaining.3C safe; crystals or measured4C support refreeze."
+  },
+  {
+    "row": 311,
+    "turn": 3,
+    "label": "Don't pour it through that cloth or into the stream-rinsed bottle. The cloth has handled raw water, and rinsing with clear stream water does not sanitize the bottle; either can recontaminate your boiled batch.\n\nLeave the already-boiled water in the pot with its lid on, protected from splashes and dirty utensils. Once cool, use it directly without dirtying the remaining water, or transfer it later to a properly cleaned and sanitized container with a cover. You don't need to reboil a batch that has stayed protected merely because the jug cracked. If it has been recontaminated, restore a full one-minute rolling boil at your 3,200-ft elevation, then cool covered again.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Turn3 jug lost; actual lidded pot retained as storage. Reject used cloth/raw-water rinse; avoid unnecessary reboil unless recontaminated;3200=>1min."
+  },
+  {
+    "row": 314,
+    "turn": 1,
+    "label": "Your sketch correctly places five labels clockwise, but that isn't the tightening sequence. Use 1-3-5-2-4 to spread the load around the wheel. Hand-start every nut after fitting the spare, then snug progressively in that crossing order. Lower and apply the manual's torque in the same order using your torque wrench.\n\n```text\nWheel face: labels, not tightening order\n        1\n    5       2\n      4   3\nOrder: 1 -> 3 -> 5 -> 2 -> 4\n```\n\nKeep your slight loosening before lifting. Ensure the transmission is secured as the manual directs and the jack cannot sink or slide on the gravel. Check spare pressure and marked limits; never get underneath a jack-supported car.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Correct five-position sketch but wrong clockwise order; star correction. Gravel stable condition and transmission not explicitly stated secured; gauge actual, torque actual."
+  }
+]

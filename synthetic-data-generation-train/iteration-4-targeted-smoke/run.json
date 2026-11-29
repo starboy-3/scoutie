@@ -1,0 +1,13 @@
+{
+  "kind": "iteration-4-targeted-data-smoke",
+  "status": "JOB_NOT_STARTED",
+  "parent_dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
+  "target_new_rows": 128,
+  "quoted_usd": 10.996176,
+  "reserved_usd": 11,
+  "change": "More shelter/resource-constraint examples; validator fixes inventory, batch-capacity, diagram-width and contradictory advice patterns. Task/test/judge unchanged.",
+  "inputs": "synthetic-data-generation-train/iteration-4-targeted-smoke/input",
+  "id": "739244ea-a97c-469e-8dde-162081688a25",
+  "submitted_at": "2026-11-29T03:24:31.548842Z",
+  "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25"
+}

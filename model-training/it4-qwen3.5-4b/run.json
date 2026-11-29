@@ -1,0 +1,17 @@
+{
+  "kind": "training-iteration-4-4b",
+  "status": "JOB_NOT_STARTED",
+  "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+  "student_model": "Qwen3.5-4B",
+  "quoted_usd": 0.14489925,
+  "reserved_usd": 0.15,
+  "train_rows": 444,
+  "expanded_train_rows": 558,
+  "test_rows": 16,
+  "expanded_test_rows": 20,
+  "change": "Add143 reviewed Kimi conversations to prior301; no prior row removed. Student/tuning/task/test/judge unchanged from iteration3-4B.",
+  "memory_smoke": "Same previously successful batch1/2048 nonthinking4B setup; memory smoke skipped per hackathon workflow.",
+  "id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+  "submitted_at": "2026-11-29T03:28:23.092495Z",
+  "dashboard": "https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff"
+}

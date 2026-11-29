@@ -6,7 +6,7 @@
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 49.73,
+    "reserved_usd": 61.14,
     "platform_balance_last_seen_usd": 199.74761,
     "posted_debits_verified": false,
     "cap_confirmed": "User reconfirmed200 hard cap"
@@ -363,7 +363,7 @@
     },
     {
       "kind": "iteration-3-kimi-data-smoke2",
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
       "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
       "target_new_rows": 128,
@@ -372,11 +372,48 @@
       "inputs": "synthetic-data-generation-train/iteration-3-kimi-smoke2/input",
       "id": "959fd273-fed7-47be-9e9d-c4c6b54a4aa4",
       "submitted_at": "2026-11-29T02:47:55.631487Z",
-      "dashboard": "https://app.distillabs.ai/datasets/959fd273-fed7-47be-9e9d-c4c6b54a4aa4"
+      "dashboard": "https://app.distillabs.ai/datasets/959fd273-fed7-47be-9e9d-c4c6b54a4aa4",
+      "generated_new_rows_last_seen": 126,
+      "review_status": "All187 turns independently reviewed plus all158 conversations cross-reviewed; subset approved",
+      "review": {
+        "new_conversations": 158,
+        "reviewed_assistant_turns": 187,
+        "initial_comparison_counts": {
+          "debatable": 10,
+          "agree": 163,
+          "reviewer_mistake": 13,
+          "clear_error": 1
+        },
+        "all_labels_realism_ok": true,
+        "all_labels_high_confidence": true,
+        "whole_conversation_review_count": 158,
+        "crossreview_drop_count": 7,
+        "raw_retained_conversations": 143,
+        "excluded_conversations": 15,
+        "excluded_source_rows": [
+          158,
+          163,
+          193,
+          223,
+          236,
+          241,
+          245,
+          247,
+          250,
+          263,
+          275,
+          277,
+          292,
+          300,
+          304
+        ],
+        "reviewer_serialization_defects": "13 reviewer answers lost ASCII backslashes; counted as reviewer mistakes, not teacher errors. Actual teacher drawings rechecked in conversation review.",
+        "quality_decision": "Reviewed/filtered subset approved for training; repeated inventory and batch-capacity assumptions require changed generation settings before larger generation. Targeted128-row pilot submitted; unmodified384-row expansion not submitted."
+      }
     },
     {
       "kind": "training-iteration-3",
-      "status": "JOB_NOT_STARTED",
+      "status": "JOB_SUCCESS",
       "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
       "quoted_usd": 0.1010085,
       "reserved_usd": 0.11,
@@ -388,7 +425,99 @@
       "memory_smoke": "Skipped: previously successful setup; new maximum completion shorter than existing data.",
       "id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
       "submitted_at": "2026-11-29T02:51:55.018624Z",
-      "dashboard": "https://app.distillabs.ai/slms/c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb"
+      "dashboard": "https://app.distillabs.ai/slms/c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
+      "latest_progress": "Final metrics and predictions retrieved; all20 final answers audited",
+      "training_completed_at": "2026-11-29T03:03:16Z",
+      "train_runtime_seconds": 385.812,
+      "finetuning_completed_at": "2026-11-29T03:10:26Z",
+      "metrics": {
+        "base_this_run": 0.5025,
+        "tuned": 0.85,
+        "within_run_lift": 0.3475,
+        "relative_lift": 0.691542288557214,
+        "vs_previous_tuned": 0.105,
+        "vs_previous_max_lift": 0.075,
+        "source": "Final metrics endpoint"
+      },
+      "audit": "output/review-summary.json"
+    },
+    {
+      "kind": "training-iteration-3-2b",
+      "status": "JOB_RUNNING",
+      "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
+      "student_model": "Qwen3.5-2B",
+      "quoted_usd": 0.1010085,
+      "reserved_usd": 0.11,
+      "train_rows": 301,
+      "expanded_train_rows": 392,
+      "test_rows": 16,
+      "expanded_test_rows": 20,
+      "change": "Student size only; same reviewed data,3epochs,5e-5,seed6821,task,test and judge as iteration3-4B.",
+      "selection_metric": "Within-run tuned minus base score; factual and diagram quality audited separately.",
+      "memory_smoke": "Skipped per hackathon guide:2B supported by prep, same batch1 and shorter-than-previous completions.",
+      "id": "f322e029-6137-4826-bd05-f5cadb7987ea",
+      "submitted_at": "2026-11-29T03:08:16.588712Z",
+      "dashboard": "https://app.distillabs.ai/slms/f322e029-6137-4826-bd05-f5cadb7987ea",
+      "latest_progress": "Finetuning complete in logs; final metrics/predictions pending",
+      "training_completed_at": "2026-11-29T03:22:02Z",
+      "train_runtime_seconds": 246.7389,
+      "finetuning_completed_at": "2026-11-29T03:27:59Z",
+      "metrics": {
+        "base_this_run": 0.1,
+        "tuned": 0.3725,
+        "within_run_lift": 0.2725,
+        "relative_lift": 2.725,
+        "source": "Completed evaluation in logs; final artifacts pending",
+        "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student."
+      }
+    },
+    {
+      "kind": "iteration-4-targeted-data-smoke",
+      "status": "JOB_NOT_STARTED",
+      "parent_dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
+      "target_new_rows": 128,
+      "quoted_usd": 10.996176,
+      "reserved_usd": 11,
+      "change": "More shelter/resource-constraint examples; validator fixes inventory, batch-capacity, diagram-width and contradictory advice patterns. Task/test/judge unchanged.",
+      "inputs": "synthetic-data-generation-train/iteration-4-targeted-smoke/input",
+      "id": "739244ea-a97c-469e-8dde-162081688a25",
+      "submitted_at": "2026-11-29T03:24:31.548842Z",
+      "dashboard": "https://app.distillabs.ai/datasets/739244ea-a97c-469e-8dde-162081688a25"
+    },
+    {
+      "kind": "training-iteration-4-4b",
+      "status": "JOB_NOT_STARTED",
+      "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+      "student_model": "Qwen3.5-4B",
+      "quoted_usd": 0.14489925,
+      "reserved_usd": 0.15,
+      "train_rows": 444,
+      "expanded_train_rows": 558,
+      "test_rows": 16,
+      "expanded_test_rows": 20,
+      "change": "Add143 reviewed Kimi conversations to prior301; no prior row removed. Student/tuning/task/test/judge unchanged from iteration3-4B.",
+      "memory_smoke": "Same previously successful batch1/2048 nonthinking4B setup; memory smoke skipped per hackathon workflow.",
+      "id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+      "submitted_at": "2026-11-29T03:28:23.092495Z",
+      "dashboard": "https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff"
+    },
+    {
+      "kind": "training-iteration-4-2b",
+      "status": "JOB_NOT_STARTED",
+      "dataset_id": "5a3c1272-3755-4c77-87c6-550915815b6a",
+      "student_model": "Qwen3.5-2B",
+      "quoted_usd": 0.14489925,
+      "reserved_usd": 0.15,
+      "train_rows": 444,
+      "expanded_train_rows": 558,
+      "test_rows": 16,
+      "expanded_test_rows": 20,
+      "change": "Data only versus iteration3-2B: add143 reviewed conversations, same training settings and frozen evaluation.",
+      "hypothesis": "Additional correct examples may improve the smaller student beyond its previous0.2725 absolute lift; no guarantee.",
+      "memory_smoke": "Same successful2B configuration, batch1/2048; skipped per hackathon workflow.",
+      "id": "adceb89f-7063-46b7-959f-71e67bfd9fde",
+      "submitted_at": "2026-11-29T03:29:35.096820Z",
+      "dashboard": "https://app.distillabs.ai/slms/adceb89f-7063-46b7-959f-71e67bfd9fde"
     }
   ],
   "metrics": {
@@ -406,17 +535,17 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Monitor iteration3 training; review revised generation pilot when complete. Original512-example expansion remains unsubmitted because final review exposed defects.",
+  "next": "Retrieve final iteration3-2B artifacts; compare iteration4-4B and2B runs on444 reviewed conversations; review targeted generation before use.",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-29T02:52:11.265623+00:00",
+  "last_checked_at": "2026-11-29T03:29:49.834670+00:00",
   "training_progress_verified": true,
   "training_issue": null,
-  "active_training_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
+  "active_training_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
   "training_complete": false,
   "model_artifacts": {
     "directory": "models/scout-it1",
@@ -531,11 +660,12 @@
     }
   },
   "highest_reported_score": {
-    "model_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
-    "score": 0.745,
-    "run_base": 0.495,
-    "run_lift": 0.25,
-    "confirmed_quality_improvement": false
+    "model_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb",
+    "score": 0.85,
+    "run_base": 0.5025,
+    "run_lift": 0.3475,
+    "prediction_audit_pending": false,
+    "audit": "model-training/it3-qwen3.5-4b/output/review-summary.json"
   },
   "experiments": [
     {
@@ -616,10 +746,12 @@
     }
   ],
   "active_training_ids": [
-    "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb"
+    "f322e029-6137-4826-bd05-f5cadb7987ea",
+    "70b338e2-e978-47d0-925b-fcce6fcddcff",
+    "adceb89f-7063-46b7-959f-71e67bfd9fde"
   ],
   "iteration_3": {
-    "status": "Training301 conversations submitted; revised generation pilot running",
+    "status": "JOB_SUCCESS",
     "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
     "dataset_generation_id": "f4c7a5c8-53d6-4d5d-b440-4505d33a5ff8",
     "next": "Review all new generated rows, scale only if quality passes; keep official evaluation frozen",
@@ -630,7 +762,16 @@
     "dataset_id": "7f5ca476-8913-4209-81fb-1f431739160c",
     "retained_new_conversations": 144,
     "locally_repaired_turns": 20,
-    "dropped_new_conversations": 14
+    "dropped_new_conversations": 14,
+    "metrics": {
+      "base_this_run": 0.5025,
+      "tuned": 0.85,
+      "within_run_lift": 0.3475,
+      "relative_lift": 0.691542288557214,
+      "vs_previous_tuned": 0.105,
+      "vs_previous_max_lift": 0.075,
+      "source": "Final metrics endpoint"
+    }
   },
   "teacher_evaluation_id": "a9a456d6-ece9-4994-85da-e3ed14ee84f0",
   "teacher_reference": {
@@ -649,5 +790,26 @@
     "findings": "Teacher correctly distinguishes instant/pearl couscous, uses3-minute boil at8000ft, maps full freezer48h and half24h, and puts tinder below kindling. Some shelter/fire diagrams remain geometrically weak despite high judge scores; independently review generated diagrams before training.",
     "limits": "One teacher run, small synthetic development test, lenient judge.0.995 is not99.5percent factual accuracy.",
     "target_use": "Provisional teacher reference point; not a guaranteed ceiling. Evaluation predictions never enter generation/training."
+  },
+  "selection_metric": "Within-run absolute lift (tuned minus corresponding unmodified base), user competition priority",
+  "highest_reported_lift": {
+    "base_this_run": 0.5025,
+    "tuned": 0.85,
+    "within_run_lift": 0.3475,
+    "relative_lift": 0.691542288557214,
+    "vs_previous_tuned": 0.105,
+    "vs_previous_max_lift": 0.075,
+    "source": "Final metrics endpoint",
+    "model_id": "c889bc58-9b8f-4f01-b3a4-b5ff8c641fdb"
+  },
+  "highest_reported_relative_lift": {
+    "base_this_run": 0.1,
+    "tuned": 0.3725,
+    "within_run_lift": 0.2725,
+    "relative_lift": 2.725,
+    "source": "Completed evaluation in logs; final artifacts pending",
+    "decision": "Not best absolute lift or tuned quality. Test expanded reviewed dataset with same settings to measure whether additional examples help smaller student.",
+    "model_id": "f322e029-6137-4826-bd05-f5cadb7987ea",
+    "provisional": true
   }
 }

@@ -1,0 +1,33 @@
+{
+  "candidate_low_altitude_conversations": [
+    173,
+    174,
+    180,
+    214,
+    236,
+    248,
+    262,
+    275,
+    311
+  ],
+  "candidate_high_altitude_conversations": [
+    184,
+    210,
+    223,
+    276,
+    290,
+    297,
+    309
+  ],
+  "diagram_format_flags": [
+    {
+      "row": 304,
+      "turn": 1,
+      "widths_above80": [],
+      "non_ascii": [
+        "\u2014"
+      ]
+    }
+  ],
+  "note": "Automated input/format screen only; does not establish semantic correctness, availability of fuel, or geometry. Independent review remains required."
+}
