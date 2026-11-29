@@ -617,7 +617,7 @@
     },
     {
       "kind": "training-iteration-5-4b",
-      "status": "JOB_RUNNING",
+      "status": "JOB_SUCCESS",
       "dataset_id": "46813c69-5490-47bc-a614-4e3b29eaa2d3",
       "student_model": "Qwen3.5-4B",
       "quoted_usd": 0.183201,
@@ -631,7 +631,18 @@
       "id": "ae290004-375e-4193-8b05-4952b27cd2d8",
       "submitted_at": "2026-11-29T10:28:40.997008Z",
       "dashboard": "https://app.distillabs.ai/slms/ae290004-375e-4193-8b05-4952b27cd2d8",
-      "last_checked_at": "2026-11-29T10:40:32.756226+00:00"
+      "last_checked_at": "2026-11-29T10:51:54.105837+00:00",
+      "metrics": {
+        "base_this_run": 0.4275,
+        "tuned": 0.865,
+        "within_run_lift": 0.4375,
+        "relative_lift": 1.023391812865497,
+        "vs_previous_tuned": 0.005,
+        "vs_previous_max_lift": 0.0075,
+        "source": "Final metrics endpoint",
+        "prediction_audit_pending": true,
+        "interpretation": "Small score change, within previously observed run variability; not a proven quality improvement."
+      }
     }
   ],
   "metrics": {
@@ -649,18 +660,18 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Use the working app; monitor iteration5 before replacing the current best model. Natural-prompt pilot awaits independent review.",
+  "next": "Audit iteration5 predictions before switching the demo; its reported lift is43.75 points versus43 previously.",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-29T10:40:32.756226+00:00",
+  "last_checked_at": "2026-11-29T10:51:54.105837+00:00",
   "training_progress_verified": true,
   "training_issue": null,
-  "active_training_id": "ae290004-375e-4193-8b05-4952b27cd2d8",
-  "training_complete": false,
+  "active_training_id": null,
+  "training_complete": true,
   "model_artifacts": {
     "directory": "models/scout-it1",
     "downloaded": true,
@@ -774,12 +785,12 @@
     }
   },
   "highest_reported_score": {
-    "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
-    "score": 0.86,
-    "run_base": 0.43,
-    "run_lift": 0.43,
-    "source": "Final metrics endpoint and dashboard",
-    "prediction_audit_pending": false
+    "model_id": "ae290004-375e-4193-8b05-4952b27cd2d8",
+    "score": 0.865,
+    "run_base": 0.4275,
+    "run_lift": 0.4375,
+    "source": "Final metrics endpoint",
+    "prediction_audit_pending": true
   },
   "experiments": [
     {
@@ -859,9 +870,7 @@
       }
     }
   ],
-  "active_training_ids": [
-    "ae290004-375e-4193-8b05-4952b27cd2d8"
-  ],
+  "active_training_ids": [],
   "iteration_3": {
     "status": "JOB_SUCCESS",
     "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
@@ -905,15 +914,16 @@
   },
   "selection_metric": "Within-run absolute lift (tuned minus corresponding unmodified base), user competition priority",
   "highest_reported_lift": {
-    "model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
-    "base_this_run": 0.43,
-    "tuned": 0.86,
-    "within_run_lift": 0.43,
-    "relative_lift": 1.0,
-    "source": "Final metrics endpoint and dashboard",
-    "vs_previous_tuned": 0.01,
-    "vs_previous_max_lift": 0.0825,
-    "interpretation": "Most increase in measured within-run lift reflects lower base score this run; tuned score improved only0.01. Do not claim8.25-point tuned-quality gain."
+    "model_id": "ae290004-375e-4193-8b05-4952b27cd2d8",
+    "base_this_run": 0.4275,
+    "tuned": 0.865,
+    "within_run_lift": 0.4375,
+    "relative_lift": 1.023391812865497,
+    "vs_previous_tuned": 0.005,
+    "vs_previous_max_lift": 0.0075,
+    "source": "Final metrics endpoint",
+    "prediction_audit_pending": true,
+    "interpretation": "Small score change, within previously observed run variability; not a proven quality improvement."
   },
   "highest_reported_relative_lift": {
     "model_id": "adceb89f-7063-46b7-959f-71e67bfd9fde",

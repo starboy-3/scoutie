@@ -22,9 +22,9 @@ Distil deployments last up to **six hours total or one idle hour**. The current 
 
 ## Training status
 
-Best measured absolute lift: **43 → 86 (+43 points)** on the unchanged 16-conversation / 20-turn synthetic development evaluation. These are judge scores, not factual accuracy. The selected model is [iteration 4](https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff), trained on 444 reviewed conversations. A seed repeat scored 46.25 → 76.75, so the maximum result is not a stability guarantee.
+Verified demo model: **43 → 86 (+43 points)** on the unchanged 16-conversation / 20-turn synthetic development evaluation. These are judge scores, not factual accuracy. The selected model is [iteration 4](https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff), trained on 444 reviewed conversations. A seed repeat scored 46.25 → 76.75, so the maximum result is not a stability guarantee.
 
-Iteration 5 is running on 569 reviewed conversations. The [training status](training-status.json) records model IDs, evidence, review outcomes, and the **$82.18 reserved / $200 cap** ledger. Pending runs do not replace the demo model until evaluated.
+Iteration 5 finished on 569 reviewed conversations: **42.75 → 86.5 (+43.75 points)**. This is the highest reported lift, but the small gain is within observed run variability. Its predictions await audit; the verified demo still serves iteration 4. The [training status](training-status.json) records model IDs, evidence, review outcomes, and the **$82.18 reserved / $200 cap** ledger. Pending runs do not replace the demo model until evaluated.
 
 The knowledge model teaches shelter construction, cooking, fire, repairs, roadside tasks, water treatment and household disruptions directly, without retrieval. Navigation is excluded. Teacher-generated training data is independently reviewed; the frozen evaluation is not copied into training.
 
