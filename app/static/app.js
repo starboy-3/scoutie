@@ -24,7 +24,7 @@ function renderList() {
     button.setAttribute('aria-current', c.id === activeId ? 'true' : 'false');
     const avatar = document.createElement('span'); avatar.className = 'avatar'; avatar.textContent = '✳'; avatar.setAttribute('aria-hidden','true');
     const body = document.createElement('div'), meta = document.createElement('div'); meta.className = 'chat-meta';
-    const title = document.createElement('span'); title.className = 'chat-title'; title.textContent = c.messages.length ? c.title : 'Scoutie';
+    const title = document.createElement('span'); title.className = 'chat-title'; title.textContent = c.messages.length ? c.title : 'scoutie';
     const time = document.createElement('time'); time.className = 'chat-time'; time.textContent = shortTime(c.updated);
     const preview = document.createElement('p'); preview.className = 'chat-preview'; preview.textContent = c.messages.at(-1)?.content.replace(/[`#*]/g, '') || 'What would you like to figure out?';
     meta.append(title,time); body.append(meta,preview); button.append(avatar,body);
@@ -59,7 +59,7 @@ function render() {
     const row=document.createElement('div');row.className='message-row '+m.role;
     if(m.role==='assistant'){const a=document.createElement('span');a.className='avatar tiny-avatar';a.textContent='✳';a.setAttribute('aria-hidden','true');row.append(a);}
     const stack=document.createElement('div');stack.className='message-stack';const bubble=document.createElement('div');bubble.className='bubble';renderContent(bubble,m.content);
-    const caption=document.createElement('div');caption.className='message-caption';const time=document.createElement('span');time.textContent=m.role==='user' ? (m.pending?'Sending…':m.failed?'Not sent': 'Sent · '+shortTime(m.time)) : 'Scoutie · '+shortTime(m.time);caption.append(time);
+    const caption=document.createElement('div');caption.className='message-caption';const time=document.createElement('span');time.textContent=m.role==='user' ? (m.pending?'Sending…':m.failed?'Not sent': 'Sent · '+shortTime(m.time)) : 'scoutie · '+shortTime(m.time);caption.append(time);
     if(m.role==='assistant'){const copy=document.createElement('button');copy.className='copy-message';copy.textContent='Copy';copy.setAttribute('aria-label','Copy response');copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.content);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy',1600);}catch{copy.textContent='Copy unavailable';}});caption.append(copy);}
     stack.append(bubble,caption);row.append(stack);log.append(row);
   }
@@ -67,7 +67,22 @@ function render() {
 }
 function updateSend(){const unfinished=current()?.messages.at(-1)?.role==='user';$('send').disabled=busy||!connection?.ready||!$('message-input').value.trim()||unfinished;$('message-input').disabled=busy||unfinished;$('retry').disabled=busy||!connection?.ready;$('retry').textContent=connection?.ready?'Try again':'Waiting for model';$('new-chat').disabled=busy;document.querySelectorAll('[data-prompt]').forEach(b=>b.disabled=busy||!connection?.ready);}
 function resize(){const input=$('message-input');input.style.height='auto';input.style.height=Math.min(input.scrollHeight,130)+'px';updateSend();}
-async function refreshStatus(){try{const res=await fetch('/api/status');connection=await res.json();$('connection-label').textContent=connection.ready?connection.mode:connection.message.includes('ended')?'Cloud session ended':'Cloud model starting';$('status-dot').classList.toggle('online',connection.ready);$('connection-label').title=connection.message;$('connection-note').hidden=connection.ready;$('connection-note').textContent=connection.message;if(connection.tuned_score!=null){$('model-score').textContent=Math.round(connection.base_score*100)+' → '+Math.round(connection.tuned_score*100);$('model-name').textContent='Fine-tuned Scoutie · '+connection.model;$('model-link').href=connection.dashboard;}}catch{connection={ready:false};$('connection-label').textContent='Connection unavailable';$('status-dot').classList.remove('online');$('connection-note').hidden=false;$('connection-note').textContent='Cannot reach the local app server. Start it again to continue.';}updateSend();}
+async function refreshStatus(){
+  try {
+    const res=await fetch('/api/status'); connection=await res.json();
+    $('connection-note').hidden=connection.ready;
+    $('connection-note').textContent=connection.message;
+    if(connection.tuned_score!=null){
+      $('model-score').textContent=Math.round(connection.base_score*100)+' → '+Math.round(connection.tuned_score*100);
+      $('model-name').textContent='Fine-tuned scoutie · '+connection.model;
+      $('model-link').href=connection.dashboard;
+    }
+  } catch {
+    connection={ready:false}; $('connection-note').hidden=false;
+    $('connection-note').textContent='Cannot reach the local app server. Start it again to continue.';
+  }
+  updateSend();
+}
 async function send(retry=false){
   if(busy)return; const c=current(); if(!c)return;
   if(!retry){const content=$('message-input').value.trim();if(!content||c.messages.at(-1)?.role==='user')return;c.messages.push({role:'user',content,time:Date.now(),pending:true});if(c.messages.length===1)c.title=content.slice(0,44);$('message-input').value='';resize();}
@@ -76,9 +91,9 @@ async function send(retry=false){
   try{
     const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),175000);
     let res;try{res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:c.messages.map(({role,content})=>({role,content}))}),signal:controller.signal});}finally{clearTimeout(timer);}
-    const result=await res.json();if(!res.ok)throw new Error(result.error||'Scoutie could not reply. Try again.');
+    const result=await res.json();if(!res.ok)throw new Error(result.error||'scoutie could not reply. Try again.');
     user.pending=false;c.messages.push({role:'assistant',content:result.content,time:Date.now(),model_id:result.model_id});c.updated=Date.now();
-    if(result.finish_reason==='length'){$('error-text').textContent='Scoutie reached its reply limit. Ask it to continue if you need more.';$('error-banner').hidden=false;$('retry').hidden=true;}
+    if(result.finish_reason==='length'){$('error-text').textContent='scoutie reached its reply limit. Ask it to continue if you need more.';$('error-banner').hidden=false;$('retry').hidden=true;}
   }catch(error){user.pending=false;user.failed=true;$('error-text').textContent=error.name==='AbortError'?'That reply took too long. Your message is saved—try again.':error.message;$('error-banner').hidden=false;$('retry').hidden=false;}
   finally{busy=false;save();render();refreshStatus();if(!user.failed)$('message-input').focus();}
 }
