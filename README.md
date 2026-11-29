@@ -1,4 +1,4 @@
-# Scout Offline
+# Scoutie
 
 A general offline practical-skills companion that teaches shelter construction, cooking, fire, repairs, roadside tasks, water treatment and household disruptions with clear instructions and text diagrams.
 

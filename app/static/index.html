@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f4f4f6">
-  <title>Scout — a little know-how</title>
+  <title>Scoutie — a little know-how</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
 </head>
@@ -21,17 +21,17 @@
     <div class="sidebar-heading"><h1>Messages</h1><span class="count" id="chat-count">1</span></div>
     <label class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search" autocomplete="off" aria-label="Search conversations"></label>
     <div id="chat-list" class="chat-list"></div>
-    <div class="sidebar-footer"><span class="small-scout" aria-hidden="true">✳</span><div><strong>Scout</strong><span>A little know-how goes a long way.</span></div></div>
+    <div class="sidebar-footer"><span class="small-scout" aria-hidden="true">✳</span><div><strong>Scoutie</strong><span>A little know-how goes a long way.</span></div></div>
   </aside>
   <main class="conversation">
     <header class="conversation-header">
       <button class="icon-button mobile-back" id="show-chats" aria-label="Show conversations"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
       <div class="avatar header-avatar" aria-hidden="true">✳</div>
-      <div class="contact"><h2>Scout</h2><p><span class="status-dot" id="status-dot"></span><span id="connection-label">Connecting…</span></p></div>
+      <div class="contact"><h2>Scoutie</h2><p><span class="status-dot" id="status-dot"></span><span id="connection-label">Connecting…</span></p></div>
       <button class="icon-button info-button" id="info-toggle" aria-label="About this model" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg></button>
     </header>
     <section class="model-info" id="model-info" hidden aria-label="Model details">
-      <div><span class="eyebrow">YOUR MODEL</span><strong id="model-name">Fine-tuned Scout · 4B</strong><p id="model-description">Practical skills, clear explanations, and text diagrams.</p></div>
+      <div><span class="eyebrow">YOUR MODEL</span><strong id="model-name">Fine-tuned Scoutie · 4B</strong><p id="model-description">Practical skills, clear explanations, and text diagrams.</p></div>
       <div class="model-scores"><span id="model-score">43 → 86</span><small>Development judge score · <a id="model-link" href="https://app.distillabs.ai/slms/70b338e2-e978-47d0-925b-fcce6fcddcff" target="_blank" rel="noopener noreferrer">View training ↗</a></small></div>
       <p class="info-note">Cloud replies use your trained model and need internet. Chats are saved in this browser; messages are sent to Distil when you ask a question. A cloud session can end after one idle hour or six hours total. Scores are from a small development evaluation, not a guarantee of correctness.</p>
     </section>
@@ -39,7 +39,7 @@
       <div class="date-divider" id="date-divider"></div>
       <section class="welcome" id="welcome">
         <div class="welcome-mark" aria-hidden="true">✳</div>
-        <span class="eyebrow">MEET SCOUT</span>
+        <span class="eyebrow">MEET SCOUTIE</span>
         <h3>A little know-how,<br>wherever you are.</h3>
         <p>For the things you want to fix, make,<br>cook, or figure out. Just ask.</p>
         <div class="suggestions" aria-label="Conversation starters">
@@ -49,17 +49,17 @@
         </div>
       </section>
       <div id="messages" class="messages" role="log" aria-label="Chat messages" aria-live="polite" aria-relevant="additions"></div>
-      <div id="typing" class="typing-row" hidden><span class="avatar tiny-avatar" aria-hidden="true">✳</span><div class="typing-bubble" aria-label="Scout is replying"><i></i><i></i><i></i></div><span>Scout is replying</span></div>
+      <div id="typing" class="typing-row" hidden><span class="avatar tiny-avatar" aria-hidden="true">✳</span><div class="typing-bubble" aria-label="Scoutie is replying"><i></i><i></i><i></i></div><span>Scoutie is replying</span></div>
     </div>
     <footer class="composer-area">
       <div class="error-banner" id="error-banner" hidden role="alert"><span id="error-text"></span><button id="retry">Try again</button><button id="dismiss-error" aria-label="Dismiss error">×</button></div>
       <form id="composer" class="composer">
-        <label for="message-input" class="sr-only">Message Scout</label>
-        <textarea id="message-input" rows="1" maxlength="6000" placeholder="Message Scout" aria-describedby="composer-note"></textarea>
+        <label for="message-input" class="sr-only">Message Scoutie</label>
+        <textarea id="message-input" rows="1" maxlength="6000" placeholder="Message Scoutie" aria-describedby="composer-note"></textarea>
         <button type="submit" id="send" class="send-button" disabled aria-label="Send message"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
       </form>
       <p class="composer-note connection-note" id="connection-note">Checking the model connection…</p>
-      <p class="composer-note" id="composer-note">Scout can make mistakes. Check important details before acting.</p>
+      <p class="composer-note" id="composer-note">Scoutie can make mistakes. Check important details before acting.</p>
     </footer>
   </main>
 </div>

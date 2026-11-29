@@ -1,4 +1,4 @@
-"""Scout's localhost chat app. Run: python3 app/server.py
+"""Scoutie's localhost chat app. Run: python3 app/server.py
 
 Uses only the Python standard library. Inference settings mirror the downloaded
 Distil model_client.py; credentials stay on the server, outside source control.
@@ -29,7 +29,7 @@ class AppError(Exception):
 
 def configuration():
     if not SETTINGS.exists():
-        raise AppError('Scout is being connected to its trained model. Try again shortly.')
+        raise AppError('Scoutie is being connected to its trained model. Try again shortly.')
     return json.loads(SETTINGS.read_text())
 
 
@@ -37,8 +37,8 @@ def model_health(force=False):
     with HEALTH_LOCK:
         if not force and time.monotonic() - HEALTH_CACHE['at'] < 15:
             return HEALTH_CACHE['value']
-        info = {'ready': False, 'name': 'Scout', 'model': 'Qwen3.5-4B',
-                'mode': 'Distil cloud', 'message': 'Connecting to Scout…'}
+        info = {'ready': False, 'name': 'Scoutie', 'model': 'Qwen3.5-4B',
+                'mode': 'Distil cloud', 'message': 'Connecting to Scoutie…'}
         try:
             cfg = configuration()
             info.update(model=cfg['student_model'], model_id=cfg['slm_id'],
@@ -54,7 +54,7 @@ def model_health(force=False):
                 if status['deployment_status'] != 'JOB_SUCCESS':
                     raise AppError('The trained model is still starting. Please try again shortly.')
                 if status.get('endpoint_status') in ('stopped', 'failed', 'error', 'STOPPED', 'FAILED'):
-                    raise AppError('This cloud session has ended. Reconnect Scout to a new deployment.')
+                    raise AppError('This cloud session has ended. Reconnect Scoutie to a new deployment.')
             else:
                 info['mode'] = 'On this laptop'
                 with urlopen(cfg['base_url'].rstrip('/') + '/models', timeout=3) as response:
@@ -107,7 +107,7 @@ def chat(messages):
         if exc.code in (401, 403):
             raise AppError('The model connection needs refreshing. Please try again shortly.') from None
         if exc.code == 429:
-            raise AppError('Scout is busy right now. Try again in a moment.') from None
+            raise AppError('Scoutie is busy right now. Try again in a moment.') from None
         raise AppError('The trained model could not answer. Please retry; no other model was substituted.') from None
     except (URLError, TimeoutError, OSError):
         raise AppError('The model connection timed out. Your message is still here—try again.') from None
@@ -159,7 +159,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         if not self.local_host() or self.headers.get('Origin') not in (f'http://127.0.0.1:{PORT}', f'http://localhost:{PORT}'):
-            return self.respond(403, {'error': 'Open Scout in its local browser tab.'})
+            return self.respond(403, {'error': 'Open Scoutie in its local browser tab.'})
         if self.path != '/api/chat':
             return self.respond(404, {'error': 'Not found.'})
         if self.headers.get_content_type() != 'application/json':
@@ -173,7 +173,7 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, AppError):
             return self.respond(400, {'error': 'Check your message or start a new chat.'})
         if not LOCK.acquire(blocking=False):
-            return self.respond(429, {'error': 'Scout is answering another message. Try again shortly.'})
+            return self.respond(429, {'error': 'Scoutie is answering another message. Try again shortly.'})
         try:
             self.respond(200, chat(messages))
         except AppError as exc:
@@ -190,5 +190,5 @@ if __name__ == '__main__':
     parser.add_argument('--config', type=Path, default=ROOT / 'deployment/scout-best/app.json')
     args = parser.parse_args()
     PORT, SETTINGS = args.port, args.config.resolve()
-    print(f'Scout → http://127.0.0.1:{PORT}', flush=True)
+    print(f'Scoutie → http://127.0.0.1:{PORT}', flush=True)
     ThreadingHTTPServer(('127.0.0.1', PORT), Handler).serve_forever()
