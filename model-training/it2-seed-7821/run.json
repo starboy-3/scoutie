@@ -1,0 +1,15 @@
+{
+  "kind": "it2-seed-7821",
+  "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "status": "JOB_NOT_STARTED",
+  "change": {
+    "random_seed": 7821
+  },
+  "quoted_usd": 0.05629725,
+  "reserved_usd": 0.06,
+  "train_rows": 157,
+  "test_rows": 16,
+  "id": "36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
+  "submitted_at": "2026-11-29T02:02:52.562791Z",
+  "dashboard": "https://app.distillabs.ai/slms/36ef2c21-11f7-416f-ace7-f14e3cb9e49f"
+}

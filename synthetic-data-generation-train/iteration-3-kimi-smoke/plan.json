@@ -1,0 +1,14 @@
+{
+  "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
+  "target_new_rows": 128,
+  "full_target_if_review_passes": 512,
+  "hypothesis": "A higher-reasoning teacher plus explicit contrasting conditions improves exact factual mappings and diagrams. Compare teacher error rate against34.2% prior raw batch before scaling.",
+  "review_thresholds": {
+    "max_clear_error_fraction": 0.05,
+    "max_undecidable_fraction": 0.05
+  },
+  "frozen_test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0",
+  "evaluation_judge_unchanged": true,
+  "training_not_authorized_on_unreviewed_rows": true
+}

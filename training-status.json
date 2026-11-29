@@ -6,9 +6,10 @@
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 24.96,
-    "platform_balance_last_seen_usd": 199.972799,
-    "posted_debits_verified": false
+    "reserved_usd": 36.89,
+    "platform_balance_last_seen_usd": 199.74761,
+    "posted_debits_verified": false,
+    "cap_confirmed": "User reconfirmed200 hard cap"
   },
   "jobs": [
     {
@@ -138,7 +139,7 @@
     {
       "kind": "training-iteration-2",
       "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
-      "status": "JOB_RUNNING",
+      "status": "JOB_SUCCESS",
       "quoted_usd": 0.05629725,
       "reserved_usd": 0.06,
       "train_rows": 157,
@@ -148,7 +149,152 @@
       "id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
       "submitted_at": "2026-11-29T01:09:24.893529Z",
       "dashboard": "https://app.distillabs.ai/slms/ed386080-8c15-4e26-a8e4-2453fe475a40",
-      "latest_progress": "Launching managed job; no optimizer steps visible"
+      "latest_progress": "Launching managed job; no optimizer steps visible",
+      "training_started_at": "2026-11-29T01:26:40Z",
+      "training_completed_at": "2026-11-29T01:37:32Z",
+      "finetuning_completed_at": "2026-11-29T01:45:04Z",
+      "train_runtime_seconds": 242.0072,
+      "managed_job_id": 1367,
+      "metrics": {
+        "status": "JOB_SUCCESS",
+        "primary": "llm-as-a-judge-reference-free",
+        "base_this_run": 0.495,
+        "tuned": 0.745,
+        "within_run_lift": 0.25,
+        "fixed_original_base": 0.44,
+        "lift_vs_fixed_original_base": 0.305,
+        "previous_tuned": 0.68,
+        "change_vs_previous_tuned": 0.065,
+        "decision": "Highest reported score so far, not a confirmed quality improvement. Retain both models; repeat with another seed and compare lower learning rates before promotion.",
+        "measure_warning": "Judge gave1.0 to reversed full/half freezer durations; unchanged official score retained, factual audit reported separately.",
+        "known_defects": [
+          {
+            "row": 5,
+            "issue": "Confuses instant/pearl couscous and invents recipe steps"
+          },
+          {
+            "row": 7,
+            "issue": "Uses1-minute boil at8000ft instead of3"
+          },
+          {
+            "row": 10,
+            "issue": "Reverses full/half freezer durations despite score1.0"
+          },
+          {
+            "row": 16,
+            "issue": "Says proposed incorrect order is fine then supplies corrected order"
+          },
+          {
+            "row": 17,
+            "issue": "Puts tinder at top and teaches fire traveling downward"
+          },
+          {
+            "row": 19,
+            "issue": "False claim foam pad lacks ground insulation, confused geometry"
+          }
+        ],
+        "groups": {
+          "pole repair": {
+            "turns": 3,
+            "previous": 0.8166666666666667,
+            "new": 0.9
+          },
+          "cooking": {
+            "turns": 2,
+            "previous": 0.5,
+            "new": 0.8
+          },
+          "water": {
+            "turns": 3,
+            "previous": 0.6333333333333333,
+            "new": 0.5666666666666667
+          },
+          "roadside": {
+            "turns": 4,
+            "previous": 0.875,
+            "new": 0.825
+          },
+          "outage": {
+            "turns": 1,
+            "previous": 0.3,
+            "new": 1.0
+          },
+          "tube patch": {
+            "turns": 1,
+            "previous": 0.5,
+            "new": 0.9
+          },
+          "shelter": {
+            "turns": 4,
+            "previous": 0.5875,
+            "new": 0.575
+          },
+          "fire": {
+            "turns": 2,
+            "previous": 0.8,
+            "new": 0.7
+          }
+        },
+        "caveat": "16 synthetic development conversations/20 turns; no training-noise estimate yet."
+      }
+    },
+    {
+      "kind": "it2-seed-7821",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "random_seed": 7821
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
+      "submitted_at": "2026-11-29T02:02:52.562791Z",
+      "dashboard": "https://app.distillabs.ai/slms/36ef2c21-11f7-416f-ace7-f14e3cb9e49f"
+    },
+    {
+      "kind": "it2-lr-2e-5",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "learning_rate": 2e-05
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "50624025-0c0f-49bf-98fd-86c475b44ef2",
+      "submitted_at": "2026-11-29T02:02:56.140956Z",
+      "dashboard": "https://app.distillabs.ai/slms/50624025-0c0f-49bf-98fd-86c475b44ef2"
+    },
+    {
+      "kind": "it2-lr-1e-5",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "learning_rate": 1e-05
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "fcaa0a38-936a-4816-a354-b21440265438",
+      "submitted_at": "2026-11-29T02:02:59.773527Z",
+      "dashboard": "https://app.distillabs.ai/slms/fcaa0a38-936a-4816-a354-b21440265438"
+    },
+    {
+      "kind": "iteration-3-kimi-data-smoke",
+      "status": "JOB_NOT_STARTED",
+      "parent_dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
+      "target_new_rows": 128,
+      "quoted_usd": 11.749968,
+      "reserved_usd": 11.75,
+      "inputs": "synthetic-data-generation-train/iteration-3-kimi-smoke/input",
+      "id": "f4c7a5c8-53d6-4d5d-b440-4505d33a5ff8",
+      "submitted_at": "2026-11-29T02:07:13.656980Z",
+      "dashboard": "https://app.distillabs.ai/datasets/f4c7a5c8-53d6-4d5d-b440-4505d33a5ff8"
     }
   ],
   "metrics": {
@@ -166,15 +312,15 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Monitor iteration2; compare frozen-evaluation predictions against0.68 previous tuned and0.44 fixed base",
+  "next": "Monitor3 controlled comparisons and generate higher-reasoning teacher pilot",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-29T01:19:57.940617+00:00",
-  "training_progress_verified": false,
+  "last_checked_at": "2026-11-29T02:02:22.089826+00:00",
+  "training_progress_verified": true,
   "training_issue": null,
   "active_training_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
   "training_complete": false,
@@ -187,7 +333,7 @@
   },
   "local_export_blocker": "About 9 GiB available; standard 4B merge/conversion workflow needs about 25 GB free.",
   "iteration_2": {
-    "status": "JOB_RUNNING; latest log launching managed job; no optimizer steps visible",
+    "status": "JOB_SUCCESS; score0.745, quality improvement unconfirmed",
     "hypothesis": "Broader, correct procedural-order and resource-constraint examples will improve student quality without changing evaluation",
     "best_model_id": "5c38d22c-de58-4248-853e-50d9866958c1",
     "fixed_base_score": 0.44,
@@ -206,6 +352,153 @@
       "hypothesis_unchanged": "Correct procedural-order and resource/geometry-constraint data improves model; architecture, training settings and evaluation remain frozen."
     },
     "model_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
-    "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762"
+    "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+    "result": {
+      "status": "JOB_SUCCESS",
+      "primary": "llm-as-a-judge-reference-free",
+      "base_this_run": 0.495,
+      "tuned": 0.745,
+      "within_run_lift": 0.25,
+      "fixed_original_base": 0.44,
+      "lift_vs_fixed_original_base": 0.305,
+      "previous_tuned": 0.68,
+      "change_vs_previous_tuned": 0.065,
+      "decision": "Highest reported score so far, not a confirmed quality improvement. Retain both models; repeat with another seed and compare lower learning rates before promotion.",
+      "measure_warning": "Judge gave1.0 to reversed full/half freezer durations; unchanged official score retained, factual audit reported separately.",
+      "known_defects": [
+        {
+          "row": 5,
+          "issue": "Confuses instant/pearl couscous and invents recipe steps"
+        },
+        {
+          "row": 7,
+          "issue": "Uses1-minute boil at8000ft instead of3"
+        },
+        {
+          "row": 10,
+          "issue": "Reverses full/half freezer durations despite score1.0"
+        },
+        {
+          "row": 16,
+          "issue": "Says proposed incorrect order is fine then supplies corrected order"
+        },
+        {
+          "row": 17,
+          "issue": "Puts tinder at top and teaches fire traveling downward"
+        },
+        {
+          "row": 19,
+          "issue": "False claim foam pad lacks ground insulation, confused geometry"
+        }
+      ],
+      "groups": {
+        "pole repair": {
+          "turns": 3,
+          "previous": 0.8166666666666667,
+          "new": 0.9
+        },
+        "cooking": {
+          "turns": 2,
+          "previous": 0.5,
+          "new": 0.8
+        },
+        "water": {
+          "turns": 3,
+          "previous": 0.6333333333333333,
+          "new": 0.5666666666666667
+        },
+        "roadside": {
+          "turns": 4,
+          "previous": 0.875,
+          "new": 0.825
+        },
+        "outage": {
+          "turns": 1,
+          "previous": 0.3,
+          "new": 1.0
+        },
+        "tube patch": {
+          "turns": 1,
+          "previous": 0.5,
+          "new": 0.9
+        },
+        "shelter": {
+          "turns": 4,
+          "previous": 0.5875,
+          "new": 0.575
+        },
+        "fire": {
+          "turns": 2,
+          "previous": 0.8,
+          "new": 0.7
+        }
+      },
+      "caveat": "16 synthetic development conversations/20 turns; no training-noise estimate yet."
+    }
+  },
+  "highest_reported_score": {
+    "model_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
+    "score": 0.745,
+    "run_base": 0.495,
+    "run_lift": 0.25,
+    "confirmed_quality_improvement": false
+  },
+  "experiments": [
+    {
+      "kind": "it2-seed-7821",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "random_seed": 7821
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
+      "submitted_at": "2026-11-29T02:02:52.562791Z",
+      "dashboard": "https://app.distillabs.ai/slms/36ef2c21-11f7-416f-ace7-f14e3cb9e49f"
+    },
+    {
+      "kind": "it2-lr-2e-5",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "learning_rate": 2e-05
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "50624025-0c0f-49bf-98fd-86c475b44ef2",
+      "submitted_at": "2026-11-29T02:02:56.140956Z",
+      "dashboard": "https://app.distillabs.ai/slms/50624025-0c0f-49bf-98fd-86c475b44ef2"
+    },
+    {
+      "kind": "it2-lr-1e-5",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "change": {
+        "learning_rate": 1e-05
+      },
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "test_rows": 16,
+      "id": "fcaa0a38-936a-4816-a354-b21440265438",
+      "submitted_at": "2026-11-29T02:02:59.773527Z",
+      "dashboard": "https://app.distillabs.ai/slms/fcaa0a38-936a-4816-a354-b21440265438"
+    }
+  ],
+  "active_training_ids": [
+    "36ef2c21-11f7-416f-ace7-f14e3cb9e49f",
+    "50624025-0c0f-49bf-98fd-86c475b44ef2",
+    "fcaa0a38-936a-4816-a354-b21440265438"
+  ],
+  "iteration_3": {
+    "status": "higher-reasoning teacher pilot submitted",
+    "teacher": "moonshotai.kimi-k3.1-pro-max-thinking",
+    "dataset_generation_id": "f4c7a5c8-53d6-4d5d-b440-4505d33a5ff8",
+    "next": "Review all new generated rows, scale only if quality passes; keep official evaluation frozen"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "kind": "it2-lr-2e-5",
+  "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "status": "JOB_NOT_STARTED",
+  "change": {
+    "learning_rate": 2e-05
+  },
+  "quoted_usd": 0.05629725,
+  "reserved_usd": 0.06,
+  "train_rows": 157,
+  "test_rows": 16,
+  "id": "50624025-0c0f-49bf-98fd-86c475b44ef2",
+  "submitted_at": "2026-11-29T02:02:56.140956Z",
+  "dashboard": "https://app.distillabs.ai/slms/50624025-0c0f-49bf-98fd-86c475b44ef2"
+}

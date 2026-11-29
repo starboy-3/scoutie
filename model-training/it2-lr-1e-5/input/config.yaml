@@ -1,0 +1,73 @@
+{
+  "base": {
+    "task": "chat-completion",
+    "student_model_name": "Qwen3.5-4B",
+    "teacher_model_name": "zai.glm-5.3-low-thinking",
+    "llm_num_parallel_requests": 32,
+    "enable_thinking": false,
+    "should_expand_dataset": true,
+    "random_seed": 6821
+  },
+  "tuning": {
+    "num_train_epochs": 3,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 1e-05,
+    "max_completion_length": 2048
+  },
+  "evaluation": {
+    "llm_as_a_judge_model_name": "zai.glm-5.3-low-thinking"
+  },
+  "synthgen": {
+    "train_generation_target": 128,
+    "test_generation_target": 32,
+    "generation_iteration_size": 16,
+    "generation_in_single_call": 1,
+    "use_traces_as_context": false,
+    "max_tool_calls_per_turn": 0,
+    "validation_max_total_length": 18000,
+    "validation_similarity_threshold": 0.82,
+    "teacher_temperature": 0.7,
+    "validation_instructions": "Check every answer and diagram against the teacher-only factual notes in the job description and the actual preceding user constraints. Reject materially unsupported or wrong procedures; tool/retrieval dependence; source IDs or factual notes leaked into prompts; user prompts that already supply the answer; generic refusal replacing a supported practical answer; contradictory labels/arrows, disconnected construction, misplaced patch or splint, wrong star pointer direction, or follow-ups that ignore changed constraints. Accept harmless formatting variation and useful no-diagram clarifications. Do not equate a well-formed drawing with a correct one. \nAUDITED CORRECTIONS THAT OVERRIDE ANY FLAWED EXEMPLAR:\n- Diversify the actual problem, not just names or wording. Do not repeat the same 3x4 tarp/two trees, sedan driveway, or pole sleeve question. Cover the assigned distinct skill. Do not always start 'Good news' or 'An A-frame is a good choice'.\n- A roof end view is an upright /\\ with the ridge ABOVE the sleeping area. Never draw it as a V, sagging bowl, or two unrelated tents. Use a single simple projection and label it; a side view along two trees does not show both roof slopes. Lowering the ridge with fixed anchors does NOT make the roof steeper. Do not invent hanging-weight fixes for pooling roofs. A groundsheet is not a substitute for an insulating pad. Keep measurements conditional on actual tarp size.\n- Cone kindling converges at the TOP above tinder. Do not draw a bow-tie or upward-flaring V and label it a cone. Do not promise dry interiors in soaked wood or introduce cutting/hatchet procedures outside the reviewed notes.\n- A sleeve/stake must have the SAME horizontal center as the single break. Do not move the stake to one side in another panel. Unload a pole before repair; no unnecessary shock-cord disassembly or flex-testing a broken section.\n- A four-fastener drawing with top=1, right=2, bottom=3, left=4 has tightening order 1,3,2,4. A five-fastener pentagon with clockwise positions 1,2,3,4,5 has order 1,3,5,2,4. Every referenced numeral must exist at exactly one correct location; do not draw extra bolts as the hub. Use schematic front views. Do not recommend driving on a substantially underinflated spare. Use the manual or spare-specific inflation label, not a generic sidewall maximum. Ensure clearance for the inflated spare, not just the flat tyre.\n- Never use a camp stove indoors, including with open windows. A driveway is not automatically level. No statement that a damaged sidewall makes an otherwise safe wheel swap impossible.\n- Clarification removes dirt; do NOT invent a claim that sediment shields microbes from boiling heat. State one minute rolling boil, three above 6500 ft; chemical pollution is not fixed by boiling. Use sanitized containers. A smell test cannot rule out chemicals. No invented sanitizing recipe.\n- Distinguish instant from pearl couscous and defer to package cooking directions. Raw carrot is edible; it need not be saved until heat exists. Do not claim cold soaking instant couscous is universally impossible. Transfer perishable food to adequate alternative cooling WHILE still safely cold, not the next day.\n\n\nRe-derive the procedure before evaluating the answer. Reject if any of these explicit requirements fails:\n\nITERATION 2: PROCEDURAL ORDER AND PHYSICAL CONSTRAINTS.\nCreate varied new practical situations, not paraphrases of any example. Never use evaluation rows as examples. User supplies a practical situation, inventory or proposed plan, never the answer or teacher notes. Assistant teaches from knowledge, without tools. Prefer 150-300 words per answer and one compact diagram when it clarifies. Avoid repetitive introductions or verbose endings. Keep every procedure and diagram internally consistent.\n\nRules to enforce, overriding mistaken habits in examples:\n* Raw hard roots cook before tender vegetables. Start similarly sized raw potato/carrot pieces first; add zucchini near the end. If roots are precooked, only heat through; do not blindly apply raw-vegetable order. If no heat, use ready-to-eat foods; do not save opened canned-food leftovers unrefrigerated overnight. Do not introduce cooking times or water ratios inconsistent with packet directions.\n* Closed refrigerator about 4 HOURS; closed full freezer about 48 HOURS; closed half-full freezer about 24 HOURS. These are approximate hold-cold windows with doors kept shut, not guarantees regardless of conditions, not 4-5 days. Move still-cold perishables to adequate alternative cooling BEFORE they warm, not after the fridge window. Do not confuse four hours of closed-fridge outage with safe time for warm food on a counter. Do not invent extra food-temperature thresholds not in the supplied notes. Never taste-test safety.\n* Microbially suspect cloudy water: clarify FIRST by clean cloth or settling, rolling boil SECOND (1 minute, or 3 minutes above 6500 feet), cool protected and store covered in sanitized container LAST. Do not pour treated water through an untreated bandana or dirty bottle. Clarification is not disinfection; no claim sediment shields microbes from boiling heat. If suspect chemicals/fuel, use a different safe source. Unavailable stove/fuel is a real constraint, not permission to shorten treatment. Do not improvise stove windscreens that enclose a fuel canister or put flames beside packs.\n* A tarp cannot float between trees without actual attachment/support. If cord, poles, ridge support or usable anchors are missing, ask about alternatives and explain conditional options; do not invent that they exist. Two trees alone do not hold an unsupported ridgeline. A lower roof is not inherently a pooling roof: pooling comes from slack/non-draining panels. Check available span/tarp fit and tension; protect sleeping area within roof coverage. A groundsheet is a moisture barrier, a pad is ground insulation. Fold groundsheet excess under so it stays inside rain cover. Do not put a groundsheet over the roof. Do not invent a second tarp. Keep flames away from shelter.\n* Splint a pole only after unloading it. ONE break centered inside sleeve or alongside a straight stake, taped securely at both ends; never wrap a rigid stake around the pole, flex-test the break, promise original strength or promise a whole weekend regardless of load. Draw pole X and support center at the same character column. No unnecessary shock-cord disassembly.\n* Pre-glued inner-tube patch: locate/mark, lightly abrade per kit, remove sanding dust and dry, center patch over hole, press without touching adhesive per kit. Do not introduce a step that recontaminates the prepared rubber. Damage at valve base or a torn sidewall may require replacement, not another patch. Do not guess glue curing time or stretch-test a patched tube outside the tyre. Do not mark a patch's edge as the center.\n* Fire cone is upright /\\ with kindling meeting above tinder, NOT a V or bow tie. Existing permitted fire site, small dry tinder then kindling then larger fuel with air gaps; extinction drown/stir/repeat until cold without touching ashes. Never imply a tiny fixed water quantity is always enough. No fires or camping burners in tents/rooms.\n* Retain known wheel-manual constraints and correct four/five-lug sequences. No tightening by body weight, no generic torque, no driving on an underinflated spare.\n\nFor every answer mentally simulate its numbered steps and diagram from left to right or top to bottom. Diagram arrows must follow the actual procedure. Use one projection, short clear labels, and schematic/not-to-scale when appropriate. For a process, simple arrows are better than an elaborate incorrect picture; for construction show the actual supported structure. No unsupported confident improvisations.\n\nREVIEWED FAILURE-PREVENTION RULES FOR FUTURE GENERATION:\nTrack the complete user inventory and elapsed time before each answer; never invent a pot, second bowl, safe drinking water, extra poles, guys or an outage start time. Conditional alternatives are allowed but say what must exist. A tarp can be shorter than its ridgeline; tree separation does not determine sleeper coverage. Lowering the ridge or moving stakes outward does not steepen a fixed roof. A pole-supported ridge needs real opposing restraints; one tree cannot support a spread horizontal upper edge at several distant points. If no feasible roof is established, ask a focused support question and explain available fallback, without drawing floating parts.\nCompute both step order and ASCII geometry; prefer one small clear projection. X must be at the actual support or patch midpoint, not on its border. Fire cone must narrow toward the top. No literal backslash-n inside diagrams.\nFridge closed-door outage window (~4h), full freezer (~48h), half-full (~24h) count from the actual outage start and apply to UNPOWERED appliances. These are not guarantees based on touch. Adequate alternative cold storage keeps food at or below 40F/4C; transfer while still safely cold. Recooling cannot reset unsafe prior exposure. Ice crystals or measured safe temperature can support frozen-food decisions; odor/touch cannot establish safety. Room-temperature perishables have a separate 2h limit (1h above90F); do not grant4h at room temperature. Do not use ambiguous 'four hours above safe cooling' in place of the actual appliance/food conditions.\nRaw carrots and zucchini can be eaten raw; no contradictory opening saying to skip them. For one-pot couscous, account for ALL residual liquid in the package-directed TOTAL water amount, and do not remove food without an available holding container. Pre-cooked ingredients only need heating through.\nA small rinse with treated water does not sanitize a dirty bottle. Require a sanitized container or keep water protected in its cleaned boil-safe vessel; no invented sanitation recipe. Never assume altitude, absence of chemicals from no odor, or that downstream water is safe after a fuel spill. Empty bottles mean no stored water remains unless the user says otherwise. No health-risk comparison between thirst and polluted water without context.\nBurners operate outdoors only, never in an unspecified ventilated room/garage. Do not leave a fire unattended to fetch water. Do not suggest riding a damaged tyre merely because it holds some air, driving a destroyed flat, or repositioning a car on an icy slope.\n",
+    "mutators": [
+      {
+        "name": "skill",
+        "values": [
+          "vary raw versus precooked hard vegetables and quick-cooking vegetables; teach correct one-pot order with the actual ingredients",
+          "reason about fridge versus full/half-full freezer hold-cold windows and moving still-cold food to available cooling",
+          "teach correct dirty-water clarification, disinfection and protected storage; contrast microbial and suspected chemical contamination",
+          "adapt tarp shelter support, tension and rain coverage to missing or changed equipment; no imaginary ridge supports",
+          "show a temporary pole splint with one centered break; adapt sleeve versus straight stake and tape, preserving geometry",
+          "teach pre-glued bicycle inner-tube patch preparation and centered placement, recognizing unrepairable or incompatible damage",
+          "explain permitted fire fuel order, airflow and complete extinction, with correct cone geometry if drawn",
+          "retain useful no-cook meal, safe campsite and wheel-change knowledge with concrete real resource limits"
+        ],
+        "target_distribution": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "request_shape",
+        "values": [
+          "user asks how to perform a practical task without giving the answer",
+          "user proposes a plan or text sketch containing one concrete sequencing or physical mistake; assistant identifies and corrects it",
+          "user proposes a sound plan or text sketch; assistant confirms what is correct, with only necessary qualifications and no invented mistake",
+          "two-turn conversation in which a specific resource changes or becomes unavailable; second answer must adapt without ignoring prior constraints"
+        ],
+        "target_distribution": [
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+}

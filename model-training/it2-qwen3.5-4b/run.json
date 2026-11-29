@@ -1,7 +1,7 @@
 {
   "kind": "training-iteration-2",
   "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
-  "status": "JOB_RUNNING",
+  "status": "JOB_SUCCESS",
   "quoted_usd": 0.05629725,
   "reserved_usd": 0.06,
   "train_rows": 157,
@@ -11,5 +11,92 @@
   "id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
   "submitted_at": "2026-11-29T01:09:24.893529Z",
   "dashboard": "https://app.distillabs.ai/slms/ed386080-8c15-4e26-a8e4-2453fe475a40",
-  "latest_progress": "Launching managed job; no optimizer steps visible"
+  "latest_progress": "Launching managed job; no optimizer steps visible",
+  "training_started_at": "2026-11-29T01:26:40Z",
+  "training_completed_at": "2026-11-29T01:37:32Z",
+  "finetuning_completed_at": "2026-11-29T01:45:04Z",
+  "train_runtime_seconds": 242.0072,
+  "managed_job_id": 1367,
+  "metrics": {
+    "status": "JOB_SUCCESS",
+    "primary": "llm-as-a-judge-reference-free",
+    "base_this_run": 0.495,
+    "tuned": 0.745,
+    "within_run_lift": 0.25,
+    "fixed_original_base": 0.44,
+    "lift_vs_fixed_original_base": 0.305,
+    "previous_tuned": 0.68,
+    "change_vs_previous_tuned": 0.065,
+    "decision": "Highest reported score so far, not a confirmed quality improvement. Retain both models; repeat with another seed and compare lower learning rates before promotion.",
+    "measure_warning": "Judge gave1.0 to reversed full/half freezer durations; unchanged official score retained, factual audit reported separately.",
+    "known_defects": [
+      {
+        "row": 5,
+        "issue": "Confuses instant/pearl couscous and invents recipe steps"
+      },
+      {
+        "row": 7,
+        "issue": "Uses1-minute boil at8000ft instead of3"
+      },
+      {
+        "row": 10,
+        "issue": "Reverses full/half freezer durations despite score1.0"
+      },
+      {
+        "row": 16,
+        "issue": "Says proposed incorrect order is fine then supplies corrected order"
+      },
+      {
+        "row": 17,
+        "issue": "Puts tinder at top and teaches fire traveling downward"
+      },
+      {
+        "row": 19,
+        "issue": "False claim foam pad lacks ground insulation, confused geometry"
+      }
+    ],
+    "groups": {
+      "pole repair": {
+        "turns": 3,
+        "previous": 0.8166666666666667,
+        "new": 0.9
+      },
+      "cooking": {
+        "turns": 2,
+        "previous": 0.5,
+        "new": 0.8
+      },
+      "water": {
+        "turns": 3,
+        "previous": 0.6333333333333333,
+        "new": 0.5666666666666667
+      },
+      "roadside": {
+        "turns": 4,
+        "previous": 0.875,
+        "new": 0.825
+      },
+      "outage": {
+        "turns": 1,
+        "previous": 0.3,
+        "new": 1.0
+      },
+      "tube patch": {
+        "turns": 1,
+        "previous": 0.5,
+        "new": 0.9
+      },
+      "shelter": {
+        "turns": 4,
+        "previous": 0.5875,
+        "new": 0.575
+      },
+      "fire": {
+        "turns": 2,
+        "previous": 0.8,
+        "new": 0.7
+      }
+    },
+    "caveat": "16 synthetic development conversations/20 turns; no training-noise estimate yet."
+  }
 }
