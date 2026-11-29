@@ -1,0 +1,12 @@
+{
+  "reviewed_turns": 202,
+  "counts": {
+    "agree": 72,
+    "debatable": 61,
+    "clear_error": 69
+  },
+  "clear_error_fraction": 0.3415841584158416,
+  "smoke_passed": false,
+  "decision": "Use local correction/filter workflow on platform-generated examples; reduce final expansion from 384 unchecked new conversations to at most 128 fully reviewed and corrected conversations. Upload a fresh dataset with original 37 train conversations and byte-identical frozen test split. No further paid generation in this iteration.",
+  "hypothesis_unchanged": "Correct procedural-order and resource/geometry-constraint data improves model; architecture, training settings and evaluation remain frozen."
+}

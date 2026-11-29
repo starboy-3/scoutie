@@ -1,0 +1,11 @@
+{
+  "new_rows": 128,
+  "new_assistant_turns": 202,
+  "malformed": [],
+  "max_answer_characters": 2324,
+  "previous_max_answer_characters": 2809,
+  "conversation_turn_counts": {
+    "2": 74,
+    "1": 54
+  }
+}

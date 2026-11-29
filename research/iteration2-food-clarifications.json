@@ -1,0 +1,14 @@
+{
+  "reviewed_on": "2026-11-29",
+  "method": "Playwriter page text read directly",
+  "sources": [
+    {
+      "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+      "facts": "Use thermometers; safe refrigerated or cooler storage at 40F or below. Closed unpowered refrigerator about4h, full freezer48h, half24h. Never taste-test. Ice crystals or measured40F-or-below support refreezing. Uncertain perishables should be discarded."
+    },
+    {
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+      "facts": "Room-temperature perishables should be discarded after2h, or1h if ambient exceeds90F. This page separately uses a4h threshold for refrigerator temperatures above40F; do not conflate these contexts or automatically label all4h wording erroneous."
+    }
+  ]
+}

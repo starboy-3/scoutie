@@ -1,0 +1,14 @@
+{
+  "kind": "training-iteration-2",
+  "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+  "status": "JOB_NOT_STARTED",
+  "quoted_usd": 0.05629725,
+  "reserved_usd": 0.06,
+  "train_rows": 157,
+  "expanded_train_rows": 226,
+  "test_rows": 16,
+  "change": "Expanded corrected teacher data, 37 to157 conversations; model, training hyperparameters and evaluation frozen",
+  "id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
+  "submitted_at": "2026-11-29T01:09:24.893529Z",
+  "dashboard": "https://app.distillabs.ai/slms/ed386080-8c15-4e26-a8e4-2453fe475a40"
+}

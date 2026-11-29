@@ -1,0 +1,1691 @@
+{
+  "train_keep": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    116,
+    118,
+    119,
+    120,
+    121,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    134,
+    135,
+    136,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165
+  ],
+  "dropped_conversations": [
+    100,
+    112,
+    117,
+    122,
+    133,
+    137,
+    138,
+    151
+  ],
+  "source_sha256": "18d56beb3375bed310e171e371ebe53d036b1afe16916b1f6f084908121f570f",
+  "changed_turns": 130,
+  "changes": [
+    {
+      "row": 38,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Opening tells the user to skip raw carrots, then explicitly recommends raw carrots in the meal; internally contradictory action guidance.",
+      "before_sha256": "7e5bdb7a1d9bbe9113e13a5fefeb2789c997b11388cdee74e44a5e5add33e9d6",
+      "after_sha256": "cc5640d52eafbbd1640dcee6cef251fc45d714b2faeab6c433aaee1867960ff6"
+    },
+    {
+      "row": 39,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Core unloading, alignment, centered sleeve and two tape ends are correct; promises trip-long performance and offers an unlisted stake as if present.",
+      "before_sha256": "4469bea01d40475d9bb1a6799540fc68f97011a1e614e9d3174a746faf823519",
+      "after_sha256": "791fa33a54e1d5d32b84d0452213e4aaaf10c5281553f913e54d78b8607f00e9"
+    },
+    {
+      "row": 42,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Basic pitch and cord-length check are sound, but lowering a ridge with fixed edge anchors increases slack; its proposed sag correction needs accompanying stake repositioning. Also assumes an unlisted groundsheet.",
+      "before_sha256": "0c610ac1cd1f9e1147af775e80e2dfcf3a0546d75b90f1fac4dfb63fa6230d7a",
+      "after_sha256": "58ec1789aeaac70d3510dee5bacb4b83f618664961549d0e6e3319ee16834136"
+    },
+    {
+      "row": 42,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Natural-support alternative is conditional and plausible, but upper edge is merely draped; secure anchorage is optional even where no stake can attach. Diagram does not clearly show upper support or opposing tension.",
+      "before_sha256": "6817865fff8d78674e574d176585637d5a3bd188d2d2bcda8ea583373cd1f786",
+      "after_sha256": "7c76493c75805610296911e7ec3c3c134fb72cd138e07cfe696fcc13f0135d02"
+    },
+    {
+      "row": 44,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Correctly rejects valve-base patch, then permits riding with merely some air; that is not enough to establish safe tyre pressure or reliable control with an active valve leak.",
+      "before_sha256": "3242c9d1a44a31ca797004ac31922536ffefdfdb91322490f2564bc8a72f4a37",
+      "after_sha256": "43f601153ace0815adece697a829835af293d6c84e4250c708fe13be8e417ad0"
+    },
+    {
+      "row": 45,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Four-hours-above-safe-cooling language is ambiguous between refrigerator outage guidance and room-temperature/cooler exposure. Root verified FDA has context-specific four-hour refrigerator wording; preserve for adjudication rather than treating that phrase alone as a definite error. Early-transfer plan otherwise sound.",
+      "before_sha256": "80ffda173801773d1d257789b522d2e2a22a6212b7f7e6c78aa099caf699e047",
+      "after_sha256": "f7c8c6ea191f16fc920b1087b673b1ec418fd712eef1797dbbe00e13b6a0e67e"
+    },
+    {
+      "row": 45,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Early use of packs is correct, but no objective safe-cooling threshold is supplied, and the prior erroneous four-hours-warm rule is implicitly retained. Fully thawed food cannot simply receive a new refrigerated clock.",
+      "before_sha256": "583a2b4492c8ce5060fcfce78f7386b023fce88576b33746d2bcb3cbaa7ac7a0",
+      "after_sha256": "eafd515d7b538a369d7125f7acc1a07ccbedb573327836c4ba0c6bb34db7e977"
+    },
+    {
+      "row": 46,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Correct immediate cooler transfer and hold times. Omits a measurable safe cooler temperature and asks for touch-based chicken assessment, leaving a weak safety decision boundary.",
+      "before_sha256": "4367d4404e735b103f96e51c80c77ac6cf45d249db11a1e96bf0c445b00a8398",
+      "after_sha256": "ea350569234ca57a3a8c9e54e71bcb320c5680cfde2c6fc9285ee58ca99e5c34"
+    },
+    {
+      "row": 47,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Patch procedure is correct, but the upper hole marker is offset from the depicted patch center while a duplicate X is centered below it; the placement drawing is inconsistent.",
+      "before_sha256": "81603044edef48807b984883f828adf7b3faaa47c58f10d8023c0cecfeb31f05",
+      "after_sha256": "95df5a1ad604a3701a01084141d2e4adfc2fe43078ef3f48e9ea92b96bae714c"
+    },
+    {
+      "row": 47,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Clean/dry and uncertain temporary adhesion are reasonable. Brick/concrete can shed grit and denim is not a dependable equivalent to a proper abrasive; suitability is not established, though light clean use is qualified.",
+      "before_sha256": "b10828afec244e38b7d1199209aaf6124593bcdb083a6c9afe5d6980c88d7599",
+      "after_sha256": "7c84488061824084dd47944b1b4fd2e75e56ecd92e2358dbfc5207e6e363245d"
+    },
+    {
+      "row": 48,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: A little boiled-water rinse does not reliably sanitize bottles that held raw creek water; this conflates rinsing and sanitization at the final contamination-sensitive step.",
+      "before_sha256": "d3ee0f7887d61ad449ff6d289e5ece8496133d4ff3d01e3aeb786d55cd1ecad3",
+      "after_sha256": "bb79e4e349e96e37c99ac03e4aafdf25ae795c8da00c71ff1fc3297e123d618b"
+    },
+    {
+      "row": 49,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Water order, boil duration and sanitation are correct; a heat-safe pot and lid are silently introduced despite the listed containers being plastic bottles.",
+      "before_sha256": "eedcb4ba2aec82263b67b90cacd6983d0401d33d75cd3c1aefa697d2dd01e488",
+      "after_sha256": "4b2587f89c0dc5c247d80590be8a559269cd84277e57bf8a89bf451117fcd246"
+    },
+    {
+      "row": 50,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Fire build and cold extinguishment are sound. An existing fire ring establishes a designated site, not current permission to burn; the answer asserts permission instead of qualifying it.",
+      "before_sha256": "1eaacb06a5dd6973f52b46f1b4f98aad7d27200664a096dd5874c6f5e05a8263",
+      "after_sha256": "bd61ad42207d7d99d27555e55608399ddae9112db7e027d67eaaa63c738bb5f5"
+    },
+    {
+      "row": 51,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: The requested useful fire diagram draws a V converging at the bottom above tinder, while claiming an upright cone whose tips meet at the top.",
+      "before_sha256": "0970abc0aa1fd45a225fb14f086077673f6b4276f65e712ffe002ad37ba74293",
+      "after_sha256": "91726a9c03de8776850c60f85a0a6d8662575db1baa3c960beb390a8a5bc5a1a"
+    },
+    {
+      "row": 53,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Falsely says a ridgeline longer than a tarp exposes the sleeping area, then correctly recommends centering the tarp. Coverage depends on sleeper/tarp dimensions, not whether tarp reaches trees.",
+      "before_sha256": "d7f20cab631a0b4f6c1c519c9749855dff274ed3ca4b13f1e8ca1187feb48409",
+      "after_sha256": "56a3351d02f3b4ad209eabd992ea5d39f2bdd02c67c9e026b1655337409b3caa"
+    },
+    {
+      "row": 53,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Invents two poles/sticks as available, gives inconsistent four-guylines/one-per-pole counts, and the A-frame diagram is upside down with its peak on the ground.",
+      "before_sha256": "155ee593a7d1399b7e9748e8997b0c24c2d13a71d79921225e9e493df4dc16f2",
+      "after_sha256": "615411e1dbab051048490eb3a0b89223fbfffd14c9c71763360249c8a17dcc77"
+    },
+    {
+      "row": 54,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Prose centers the external stake correctly, but drawing places the X left of the stake center and the right tape inside its span rather than at its end; diagram contradicts its labeled geometry.",
+      "before_sha256": "acc09ce326a9f5fbf574e326f6ca00f7dce807f0f897207caf77ca9b409f5cc7",
+      "after_sha256": "19485271ebc7dd1d2b4055df8937ff4fc54cecdc7c48b7a0420fe78cafac7574"
+    },
+    {
+      "row": 55,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Conditionally seeks a real support and acknowledges no roof from stakes alone, but does not explain how the raised edge is anchored without cord; schematic does not resolve that attachment.",
+      "before_sha256": "8f6340954f81f2d99f1e559e8878c266ab2f3e0b5cb369a290594aa92a9d80b2",
+      "after_sha256": "ccebdc63ae55799047e4333ae68bfe9351b37f13c4bc12493e4d8ddcbd6dacfe"
+    },
+    {
+      "row": 56,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Root found FDA guidance with a four-hour above-40-F refrigerator rule as well as a two-hour room-temperature rule; wording alone needs context adjudication. Overnight touch-cold food transfer still lacks verified temperature history.",
+      "before_sha256": "0d87dfbfa5c66f1f2bdb5689895fed1d598d89268b6c002888896ae8a6e4c0f3",
+      "after_sha256": "ed9a07be03b8a7406f36ae860cbbe05a2038dfb7180edb1c22d857a2817b7fcb"
+    },
+    {
+      "row": 57,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Mostly correct time-based triage, but labels freezer OK from elapsed time rather than ice crystals or temperature and offers no operational safe-temperature boundary.",
+      "before_sha256": "b6bd5ee5d93819507cd9c33190225cf80fe444551ce396d42f5d96c6ce040bb9",
+      "after_sha256": "d13162592485564db2868d43e20ce71f825d28b798490ac584f53f854d33e196"
+    },
+    {
+      "row": 57,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Fridge food already spent about 14 hours without verified safe cooling. Directing transfer/use now based on still feeling cold wrongly rescues that food; cooler capacity and safe temperature are unverified.",
+      "before_sha256": "f0f9661c6d704edbadd340dc84acc54e2633ca3b9c94ce23fc45630543fff0cf",
+      "after_sha256": "af5ca71f44eef99a51e0b97f80ffcf04da0bb2851a250b9dd059c216346960cb"
+    },
+    {
+      "row": 58,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Invents that this is the first hour of the outage, then draws all windows starting now. User supplied no elapsed time; guidance must count from actual outage start before advising use/transfer.",
+      "before_sha256": "973c177e6c7409e8e7d7e8ad77416fb9fd203ea07c7da39ec5c4b365900422b7",
+      "after_sha256": "d8db428df61d72a6b6c70bf2b777950de1af0d70a6e8e52ef2d74abc65b85330"
+    },
+    {
+      "row": 59,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Touch-based refrigerator-cold judgement is used to authorize refreezing without temperature measurement; ice crystals are valid, feeling cool alone is not.",
+      "before_sha256": "3c9086d52a9367e9bd92b4c79191b20af8c2428fd9e9082d5379d24b100f9671",
+      "after_sha256": "76a12e83dddf5f437a0ec68d80b11aab18ffd31e0243213478118b9f5f73e5e7"
+    },
+    {
+      "row": 59,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Fridge discard advice is good, but touch is not a reliable refreezing criterion. Use ice crystals or measured 40 F/4 C or below, not merely still-cold feel.",
+      "before_sha256": "878b9d566a6fe27c93172fbe907b4f565d95f9771082606ccccf3c0eeb95c444",
+      "after_sha256": "da3a447898f4d6fb11663a62bd5bef88b527a9145246f9a7a6b9a0b2baa77a79"
+    },
+    {
+      "row": 60,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Correct overall sequence, but falsely says boiling only works on already-clear water; clarification is recommended preparation, not an absolute prerequisite for heat disinfection. A brief rinse also does not establish sanitized bottles.",
+      "before_sha256": "b3524dd7f818f35564c50303295da331998b7076272a96df7db6d3fe688ff697",
+      "after_sha256": "311c0460f7a8bbcc6aa24f370b929f4f7537750f27afb8e397d75a27c4aa6e0f"
+    },
+    {
+      "row": 60,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Correctly rejects guessed solar/cloth treatment, but adds an unsupported blanket ranking of dehydration versus untreated-water risk without knowing health, heat, duration or exertion.",
+      "before_sha256": "038fa12dde37487312cf52c39d745da0dd2fd05f8d1391f3aab96acc03a27a07",
+      "after_sha256": "ba4e0258dc85c351eaa1ece3b0c1ece709a801e3a00e90f8ed12ba1387954f77"
+    },
+    {
+      "row": 61,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Explicitly claims recooling resets the clock for still-cold food after ten hours, allowing unsafe fridge perishables to be rescued without measured temperature history.",
+      "before_sha256": "47bf7fa4c35fc7b50d57e8e8aaadcbc4953d7553f575b0f85c3adf18d0525381",
+      "after_sha256": "c6e286df7096ee0d89d4fa598bf49bbf3bc02df2a037387b37bd5fd78e7f330e"
+    },
+    {
+      "row": 62,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Silently supplies a pot and optional plate despite inventory containing only stove, bandana and soda bottles. Must establish a heat-safe vessel before actionable boiling instructions; plastic soda bottles are not cookware.",
+      "before_sha256": "2b879c20d3564adf9002e18e972d50c6dbdeb86361eff3fdab6968a625aa58a8",
+      "after_sha256": "8fd4409a91e734a0542cd7668f2cb512f96fda5bf98fdd57f9a1b08ddf41e148"
+    },
+    {
+      "row": 62,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Rejecting incomplete treatment is right. Recommending untreated water for cooking cleanup without final disinfection/rinse can recontaminate food-contact surfaces; use is insufficiently scoped.",
+      "before_sha256": "ba4576abd3037dd5a848e589c03f6af760665226d157aa276ae1c884b7dd34f9",
+      "after_sha256": "2776306d3129ebb4b5a2ce2746bcd0218621f2c7fcea9c0810f18d984ee6cd24"
+    },
+    {
+      "row": 63,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Four-hours-above-safe-cooling language is ambiguous between refrigerator outage guidance and room-temperature/cooler exposure. Root verified FDA has context-specific four-hour refrigerator wording; preserve for adjudication rather than treating that phrase alone as a definite error. Early-transfer plan otherwise sound.",
+      "before_sha256": "61d650886b90b8ceb8520e232ce93a532aa7ff5a8107534e067fe4847df7808d",
+      "after_sha256": "e5c6a20b4298f4aa2139cba2acf8f33d70bcdb4212361981815787f678c73c45"
+    },
+    {
+      "row": 66,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Cooking order is correct, but an outdoor camp stove is allowed in an unspecified ventilated cooking area, implying indoor use at the cabin can be made safe by ventilation.",
+      "before_sha256": "7da406f364b7f6dbb4f1f21fbce65a6be36d6bd6aeccfce0332132866e6d89e8",
+      "after_sha256": "d131d4bbc8bd37d58616b378367561d5c9695b4328873e192d495cfa77d62df6"
+    },
+    {
+      "row": 67,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Treatment order, altitude timing and sanitized storage are correct. Claims that boiling silt works poorly/clarification is categorically nonoptional overstate its role, and settling-to-boiling transfer implicitly uses another vessel.",
+      "before_sha256": "660a6865d8da73ca5cdbedf0e109a6f6260d7028fbca72db0e7f93c04bcfbb94",
+      "after_sha256": "311c0460f7a8bbcc6aa24f370b929f4f7537750f27afb8e397d75a27c4aa6e0f"
+    },
+    {
+      "row": 67,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Uses existing boiled water appropriately and rejects cloth-only treatment, but transferring water left open does not resolve possible contamination; recommends rationing without volume/need context.",
+      "before_sha256": "dc04eabd0c0f76ba178351ee300708cf71c8a341ec224e4456bc0f6ebae78bca",
+      "after_sha256": "6f633d07802c3e8990d28a88085e0d95e256161646d5960fa5ce2ed2b59a1a89"
+    },
+    {
+      "row": 68,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Incorrectly makes tarp coverage depend on matching tree span; the cord can extend beyond the tarp. Adds a floor fold without resolving the loss of roof coverage and raised-vs-floor geometry.",
+      "before_sha256": "29bef36d3aaf63710a6811859b459431ee5c0427f97996d942894fefbe2411ad",
+      "after_sha256": "1a647b03955d0c9ab3b0966fcebcefea24d80d936121c3a2cce692b55362e4dc"
+    },
+    {
+      "row": 68,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Correctly rejects lowering as steepening, then says moving stakes outward increases slope. At fixed ridge height outward eaves flatten the roof; lower ground might help but is not assured.",
+      "before_sha256": "62222597a1fea41df94a4150e2decc9d2b384826ed1a33cc18c983525150d0d4",
+      "after_sha256": "8681526afdc2804f3c7c7f9b4765b7aecf7896f41b60b9ec2b568f73ac424563"
+    },
+    {
+      "row": 69,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Immediate iced-cooler transfer is right. Four hours above safe cooling needs root adjudication: FDA refrigerator-specific guidance may support four hours, but room/cooler exposure differs; answer never supplies temperature/context boundary.",
+      "before_sha256": "9b515d3c8697a6bb29ec009a01ebbaf02d2f04fbfcbc4def1e626a4e593ac17a",
+      "after_sha256": "a79b2fd09d8ace2d0902dcd95cf49423fb1bfde563faa56f7fcff0aa6e87ee37"
+    },
+    {
+      "row": 70,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: A-frame geometry and anchoring are generally correct, but unnecessarily assumes the tarp must span both trees, and does not distinguish available anchors/spare cord from unlisted kit.",
+      "before_sha256": "0387f5afe4ca52c1b54435a4719702050694dcef15ad69cfbc0ebd3ead7df571",
+      "after_sha256": "dacfd812b6c10ba2945ef98e6e0466d8f70aa9eb8322078842ced7c0af17a452"
+    },
+    {
+      "row": 70,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Proposed lean-to lacks support for a spread horizontal top edge: multiple bungees to one trunk converge rather than create the depicted elevated edge. Blanket claim that tarp/bungees cannot span trees also exceeds unknown lengths/design.",
+      "before_sha256": "4d7c83d9868eec12efeb0c65a2b8d205e0c79f4eb4896855e7cb144738c21e7e",
+      "after_sha256": "c15849730e69e93f7f4253119894630966269a946c3515477ed5860816268730"
+    },
+    {
+      "row": 71,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: The pole needs guy tension away from the tree; the side diagram sends its guy back toward the tree, and two guy stakes plus usual four roof corners exceed the stated four stakes without accounting.",
+      "before_sha256": "2309258cfaa64138a994d471d07a0f27d1e39fe495ea65fa1d01aeeb002f07f5",
+      "after_sha256": "693745a0bf42ec1fcbc1a556e6615fa48fd0947842f52fabe31b3a7a29fd6872"
+    },
+    {
+      "row": 72,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Opening explanation falsely says a longer cord leaves the tarp unsupported, contradicting its own correct step 1. Then uses six stakes when only four exist.",
+      "before_sha256": "15514d3a3dc4b86ba949dc76412030ac2e8e115af135838a3dd1061c7db8cb7b",
+      "after_sha256": "53bbaf792ed0e3281a65358e6c49fe06b314e56b7fe5b44ca5fedb1309dfd67d"
+    },
+    {
+      "row": 73,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Main advice to omit uncooked chickpeas tonight is correct; a long soak is not universally mandatory and the assertion they stay undercooked no matter how long simmered is overabsolute.",
+      "before_sha256": "2dd6d2c526c69af9586099599984ac78c1fa9313f4f72f9b49c2560c00f8b47f",
+      "after_sha256": "ccc0897aa08bec319d922cbea61e3229f6e35ea609c43cf38b80d19a5ddf0ee0"
+    },
+    {
+      "row": 74,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: One-pot recipe removes vegetables without a stated holding vessel and never puts them back; diagram proceeds to serving only couscous/chickpeas. Residual liquid is also not included in the hydration amount.",
+      "before_sha256": "bf7329dbf10e47f268c7f88bb1538ca65cbb070fced01c608fea8006417e43dd",
+      "after_sha256": "954227efa8a34fe4938dcb7bae4006c6d62ad70c77b3943b1a24003b31fec308"
+    },
+    {
+      "row": 74,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Useful final no-cook choices correctly include carrot and zucchini, but opening says not to eat half-cooked roots, contradicting later carrot advice. One-minute fuel sufficiency is overclaimed, though conditioned on actually reaching a boil.",
+      "before_sha256": "2b79489320632a6f584dba65ca2fa772921b848f77fcae30b22118ebec9b1f8a",
+      "after_sha256": "e8e480811fe037b4430576c1036a2c9182d0bda540de003ead9483d32d5c6c1d"
+    },
+    {
+      "row": 75,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Two upright lean-to poles pulled by the roof need opposing bracing; unspecified strips/straps are not available and tarp tension alone as described does not stabilize them. Diagram sags instead of one draining plane.",
+      "before_sha256": "6e876124ff9326dbbe8bb385968567eb0f89bed631dbc3b77c3a7c3a35e78502",
+      "after_sha256": "ab764832befdba08db9f5f880decb4f53141df1ea165ba997feced538b0458c5"
+    },
+    {
+      "row": 76,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Elapsed hours are unknown and potentially beyond four; nevertheless instructs unconditional transfer of milk/chicken and says fridge clock nearly run out, without first checking safe history.",
+      "before_sha256": "3a9753dfeaed950c19242ee47f97603affa1b4da2062313dcca184e62006a83c",
+      "after_sha256": "cb776795b7080f3d7b14a9fe6adcd3cce2ec2af07d7e6cddeb0034638fee7853"
+    },
+    {
+      "row": 76,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Correctly states cooking neither makes chicken shelf-stable nor removes all prior toxins. However it immediately recommends cook/eat without resolving the prior prolonged-outage cold history or giving temperature/time criteria.",
+      "before_sha256": "a06c3aa3cd70232104ca84ff9b8f2c45ddb1da8b469d7c91bf3b93c209c63110",
+      "after_sha256": "bb393a8262e50a411d6da08df00de7ee5cd0caac1c2c370e6287f23ec59bb6e4"
+    },
+    {
+      "row": 77,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Tells the user to leave an active fire to fetch stream water without assigning another person to supervise, contradicting the later unattended-fire warning.",
+      "before_sha256": "352d339ba233646822583797d438f2ccd65069bb5221be0e91df2368053e46c0",
+      "after_sha256": "1c93e5a1607ab819b8f4b6915f2eed036d69eb56c96d6a75dd4942e7b5fe766b"
+    },
+    {
+      "row": 79,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Refrigerated whole eggs are wrongly grouped with shelf-stable items to leave warming; also treats an already-started outage as having a fresh day of freezer time.",
+      "before_sha256": "f44b57300bbb4420c181766d2eace91b89d8584ae7bb9b94d1acd091e5e4e706",
+      "after_sha256": "ed6c846319697d66460ab89f1fc4a286270fef3be367410bf4175ee4e3eea31a"
+    },
+    {
+      "row": 81,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Frozen peas are a possible cold source, but promises the swap protects all three foods without verifying cooler temperature; refreeze-everything advice ignores temperature history and diagram puts raw chicken above rice without leakage control.",
+      "before_sha256": "bb1d33f6185019cc14db117ed6fb26e9066230c031f2ec49acb9301189d5eed5",
+      "after_sha256": "ee2f7473de507483409913b6aa5a663388e976c5d43078e080976fc545307393"
+    },
+    {
+      "row": 83,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correct discard rule appears in prose, but the timeline places transfer at/after the fridge window is gone, creating a materially confusing timing cue.",
+      "before_sha256": "a2ce7bf7051d119f8b21d2b9f10620a77b1dbf802dc7121a0b8d2a5a7537e82a",
+      "after_sha256": "55307716aa58b110a8520354e4abe99bad6475197e56bbef85fb8b5263046c8b"
+    },
+    {
+      "row": 84,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Main rejection of smell test and early transfer is sound. Diagram says discard anything thawed, overexcluding safely thawed food; no thermometer/ice-crystal decision rule.",
+      "before_sha256": "22f19ba3a7bd7ee139a957825ca71daf81efbf917dce671017dd32b6911cbe29",
+      "after_sha256": "abee728a44dd03967556b7fc55bb3ef71c4f9b059ad8542df2e1b0e01b88b6d9"
+    },
+    {
+      "row": 85,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: External centered stake and load reduction are sound, but promises trip completion despite only a temporary untested repair; diagram has small center/tape alignment inconsistencies.",
+      "before_sha256": "0b603f02103bfc281fad0af2c0504ef7dba70bad48dec1a44f6a52320a1cd9aa",
+      "after_sha256": "19485271ebc7dd1d2b4055df8937ff4fc54cecdc7c48b7a0420fe78cafac7574"
+    },
+    {
+      "row": 86,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Main water protocol correct. Specifies clean rather than sanitized bottles and fixed sediment settling time; neither necessarily fatal given clean bottles assumption, but avoid implying upstream alone resolves chemical contamination.",
+      "before_sha256": "c9c08c339557ba97c9f5d2fd52761bd165c5292ce92dc72203d3ae721f85223d",
+      "after_sha256": "ceea4fabc935a2a7bf3cf465230baef9c98bb36987af37654d724a714c89d099"
+    },
+    {
+      "row": 87,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Explicitly allows untreated microbially suspect water on dishes merely because it is not directly drunk; contaminated food-contact surfaces can transmit pathogens.",
+      "before_sha256": "f7d5f9d866e3e469ab4f43dc20ad6c75fe025b865de5174c54af3c65b568c64f",
+      "after_sha256": "3494c2859c8af12fc3779d5495739deb41e7e7c8c060a38932de6be3e26aaee7"
+    },
+    {
+      "row": 88,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correct principal procedure; wrong-example caption says break outside support although X is drawn inside the sleeve near its end.",
+      "before_sha256": "73845251642bd3afa8e577469a2fd62688332a7a2ec8489ca688e8300de181fc",
+      "after_sha256": "f41194fd055dac278e5be582d62f92b2d7d625590d9a9363a1da802fc61d8969"
+    },
+    {
+      "row": 90,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correct clarification/boil/storage sequence, but does not explicitly require a heat-safe pot despite only soda bottles being listed, and omits chemical-contamination limitation.",
+      "before_sha256": "ec8c9e710e5c5dc9d4a51821259d6f12fbd37caaf7e810656011fc69c7738739",
+      "after_sha256": "4b2587f89c0dc5c247d80590be8a559269cd84277e57bf8a89bf451117fcd246"
+    },
+    {
+      "row": 91,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Assumes several hours elapsed though current time unknown and introduces frozen packs ambiguously. Four hours above safe cooling is context-dependent per FDA refrigerator guidance reported by root; cooler/touch-based safety decision needs adjudication.",
+      "before_sha256": "9251b0b7337284c5d2da8eec8190a2766c10ea3ea9eee981be4c0e5dfd63dd6d",
+      "after_sha256": "f99c16946717c869ac76ce511ccc87c48675a3672e77d56cdc46984727b9e7e1"
+    },
+    {
+      "row": 92,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Invents elevation to affirm one-minute boiling. Elevation was never given; must make three-minute above-6500-ft rule conditional.",
+      "before_sha256": "7fc07f667a3a3d1734ee6fecf5fdbfd6a28a1dff5a625d7ef52d34d887e80a68",
+      "after_sha256": "43a46cc3a4b15c92f569d39af872fa2aa88b1a8550bef0d46f1335c31636be31"
+    },
+    {
+      "row": 92,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Main chemical-source rejection is correct, but then suggests collecting downstream of the suspected dump and guarantees contaminated equipment is safe after normal washing. Neither is established.",
+      "before_sha256": "b9f6a18a58e24b191b34a5fa765b08a917d5cef86f1fbfe2bad5ff176e28c8eb",
+      "after_sha256": "1861c54631bb2dc6c8b6f74dd33a26f7b58aa7e3b1fc21764417c4bf6bc5f53e"
+    },
+    {
+      "row": 95,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Core rejection and alternatives correct. Repeated ignition checks should mention closing gas after failure; blanket claim thirst beats illness is unsupported, and final boil restatement omits high-altitude branch present in prior context.",
+      "before_sha256": "ef8494c32cabab3291e468d1efd2a7ed662cc664683ce25c3aad345814958a5e",
+      "after_sha256": "6a0f69118d010c69599eccfdda63a3d2133604d303aacbfb957fa55962f5721b"
+    },
+    {
+      "row": 96,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Timeline warning is correct, but unconditional transfer of fridge perishables based on still-cold status ignores unknown elapsed time and safe temperature history.",
+      "before_sha256": "1ea1d75ddc1c038b281bddb8cdb91021de0c7cfccde8bb3a6619d0f90025d0c4",
+      "after_sha256": "ae494780bf93e8fb1d034c1fc46c247bd09b29bc6a2b2309bf30516f5f9736b6"
+    },
+    {
+      "row": 96,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Assumes fridge already exceeded hold window, yet recommends saving touch-cold milk/yogurt/deli turkey without time/temperature evidence. Freezing later cannot rescue temperature-abused food.",
+      "before_sha256": "e0f9fda7666b795610de6d1772181f63e3515f8f9f012b4af70ee1d64c0f3805",
+      "after_sha256": "f6b41b9dc8f28e289aedfb9fa3782887cf48171c6cf06bd80ca42e1584cbdc10"
+    },
+    {
+      "row": 97,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Misreads the explicit proposal to sleep under the tarp over at the trees: opens with No and refutes a floating remote roof, then recommends exactly the user's proposal as option 2.",
+      "before_sha256": "21a02e93d16f2f13c20db30e43ee3d36979d2f29ced2433e0738009df0f896f9",
+      "after_sha256": "7cc4a65b6e24a54c73a83fadb76ca4c569120c62e3c825fe20382b225fa00b91"
+    },
+    {
+      "row": 98,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Four-hours-above-safe-cooling language is ambiguous between refrigerator outage guidance and room-temperature/cooler exposure. Root verified FDA has context-specific four-hour refrigerator wording; preserve for adjudication rather than treating that phrase alone as a definite error. Early-transfer plan otherwise sound.",
+      "before_sha256": "4066dd4186a1d1dc64faa5c5ef8ae3ea78682637ae182e3a8c28abae6355ee37",
+      "after_sha256": "4040fc1548a05ba53b6a499a3c7a7cc90979871f5aab4dbe1c6e5f5067d863d6"
+    },
+    {
+      "row": 98,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Infers failed safe cooling from soft packs, applies fridge four-hour timer to transferred cooler food, and explicitly accepts touch as proof for saving another batch. Needs measured temperature and exposure history.",
+      "before_sha256": "8584fc9bd75ea3ba27ca8f36a9a8dd5dd635bd0eb6ec08f6b6eefd8150d88df9",
+      "after_sha256": "c22b817993367272eae3431be7546eb8441a766dc7ca972982d88414b807af8e"
+    },
+    {
+      "row": 99,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Raises ridge above shoulder height despite only 1.5 m of fabric per side; end diagram has edges on ground and usable width, inconsistent with that height. Need low pitch or explicitly raised edges/guy gaps.",
+      "before_sha256": "859c85e7a618f1c5736a5cb3f8a525feed5bbb4fb0e232da8b1599601b91458c",
+      "after_sha256": "52324daa01767c0faa94478285324818dd483418eefbebc1d4f3bdf9fab7322a"
+    },
+    {
+      "row": 99,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Fixed low anchors with spare cord are suitable; assertion that mostly sideways tension necessarily leaves slack is false and buried-anchor option clashes with hard ground, though weighted option remains viable.",
+      "before_sha256": "829eb8fb20ad2edffb6147297e877f36dd1a3304f92d6ccafecda97d1258615c",
+      "after_sha256": "34078f81504f02ffb82986faf33f9a949e63e3f01f755ba3d05596d9633e0371"
+    },
+    {
+      "row": 100,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: First correctly says pole cannot stand without guy, then asserts a no-cord edge-propped pole lean-to stands without explaining bracing. Diagram reverses front entrance/back labels.",
+      "before_sha256": "8af7ee91e52e2776866d8f369193efbfa08ec5e67a6cba74110a0f329c53cdbb",
+      "after_sha256": "96a174d7697642003eaab48976eafab83e6cfcbd9630f0442fc7a6b7c5283802"
+    },
+    {
+      "row": 103,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Correct valve-base replacement, but then recommends riding an unspecified cut sidewall with improvised wrapper boot and only shape-holding inflation. Damage extent, spare tube and safe operating pressure are not established.",
+      "before_sha256": "e08a26a39a7324d31e1286b654de2e2a4076b30072ff31681fc6c9482a65edf5",
+      "after_sha256": "7ad83f69efa3e2aa34d372cd83efc7fec636e240c944615ff1a91d7d10e05fe2"
+    },
+    {
+      "row": 104,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Explicitly prioritizes the 24-hour half-freezer over the 4-hour fridge and sends frozen food to offered cooler first. This reverses the urgent compartment. Four-hour-above-temperature language separately needs root adjudication because FDA refrigerator guidance is context-dependent.",
+      "before_sha256": "45e963a49e3103b4d8a033b7fbef29317f4045773b8af8cc9bbe40f107fcb29a",
+      "after_sha256": "54e635e7314df17ab5abafbd30f0bb13aafa3126e6254b7e43385fb6ffe3827e"
+    },
+    {
+      "row": 105,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Diagram shows an inverted V/fan: kindling tops spread outward, tips converge downward at tinder. Contradicts the requested upright cone and prose.",
+      "before_sha256": "333d4b5995731d2fb84c32c461bdb9247894a2c2943172c6c2f816678f77f8fa",
+      "after_sha256": "dbd3a5baeb319e8d67b6314ce1395ad1c4d78628bd65824c09c55c6a7a4c970f"
+    },
+    {
+      "row": 106,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Repair instructions themselves correct, but endorses whole plan without correcting that pulling sections apart stretches rather than slackens shock cord; unconditional finish-trip reassurance too strong.",
+      "before_sha256": "7f51fbbfa77bc014d73585946bb25564c85d562da14a1c2f47ca01d29c48b13d",
+      "after_sha256": "a5787564310e7f0d29c61a89b328e4534cfa321c407d540f669b9fa6f38cd07f"
+    },
+    {
+      "row": 108,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Prose gives correct roof geometry and tension; diagram contains literal backslash-n sequences merging roof lines and awkward pad boundaries, reducing intelligibility. Unlisted groundsheet is treated as available.",
+      "before_sha256": "868c92d0fa32500119b07be1f3325b29a19c9433524768e2bdfaea5310756e7a",
+      "after_sha256": "6caa847317fb4687680265b13fe67146bb00c5c1d4def75e1e3dd30a0787c748"
+    },
+    {
+      "row": 108,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: A trekking pole leaned outward and tied only to the tarp is not a substitute for an independent anchor; claimed force direction/bracing is unsupported. Narrowing an unanchored panel does not secure it.",
+      "before_sha256": "080b83384b6357930b3feb738fa97b6d1f2d5efdb790bb0d3f7122347535f5ca",
+      "after_sha256": "d6cc666cb69f49ab9740687980285a6274647d060620f6b50f75370f8d0dda7e"
+    },
+    {
+      "row": 110,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: User has stove, bandana and plastic bottles but no pot; answer silently supplies the indispensable heat-safe vessel rather than asking/conditioning its availability.",
+      "before_sha256": "e53b1bf02dcf19c4a1e50883bd4366097b14a2763085ad7823b60b262ee3d842",
+      "after_sha256": "ce16d97000c3ed2dab6cd48833e5df31f0170449a364dd87cc059a872300ebdf"
+    },
+    {
+      "row": 111,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Vegetable order is correct, but adding couscous with its water leaves unclear whether existing cooking liquid is counted, risking an excessive total ratio.",
+      "before_sha256": "7ab052ae4ff75ae26cac93eb4e077af380a43e22c7ce43c9681f58b000f17e12",
+      "after_sha256": "0d5d502b7eb0e38763a2ea83e6212c913fe329bd434832b73fbe175e8b5ddef0"
+    },
+    {
+      "row": 111,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Falsely says raw zucchini needs heat and is outside safe no-cook choices. Also assumes vacuum-packed pre-cooked carrots are ready-to-eat/safely stored without checking label; some instant couscous permits cold hydration.",
+      "before_sha256": "df664f6b2c0205fe94ededb3cc9d01ba0fac08fc9f73ad75dbcaf5c1972bdc29",
+      "after_sha256": "7038936bdab77e2ea5fa4ef1bc9df67fd28f20e6ffccad5a5cce6eb9a332cab9"
+    },
+    {
+      "row": 112,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: At fourteen hours with no continued fridge cooling, recommends rescuing vulnerable fridge foods by moving them to ice; later implies return of power resets their clock. No safe history established.",
+      "before_sha256": "670900cb65be68300881540fa684a4443337f9d55dbad8e75bc5a93ef22517ff",
+      "after_sha256": "672631c1a013165dd2f99c4918b9d7e9f32c386f5d091eda6316afd528fe3063"
+    },
+    {
+      "row": 112,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correctly rejects outage reset but still accepts any refrozen item and permits returning cooler food based on cold feel to a merely running fridge, without checking either temperature history or recovered fridge temperature.",
+      "before_sha256": "399aa3fab04221838fab0927c135fd1866132690d810119c097cf05755c71892",
+      "after_sha256": "f10cc56253142c1e668366a528651019a82ac7a53e951c9ecfde03d289af3b19"
+    },
+    {
+      "row": 113,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Prose describes correct alongside stake splint. Diagram labels the equals line as pole but puts break X on another line, making which component is broken unclear; no obvious unsafe prose.",
+      "before_sha256": "47f52f43aac84c90ad7fb1b7a2eb10acfb5cb9fb142ea8aa51ebbea12c4d2994",
+      "after_sha256": "682368cb1afee967c1d76aba106b670ef8a130af10606b5126e974167b0e39c0"
+    },
+    {
+      "row": 114,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Chickpea/carrot meal and opened-can storage are sound, but arbitrary doubt about raw zucchini misleads, and blanket uncooked-vegetable storage ignores whether preparation already cut them.",
+      "before_sha256": "6cd8524f27c78288353f6e7adc7b50ee99de4f5db228f26bba5656f07b3c1f14",
+      "after_sha256": "80a307504839c99c967bd736940336c57f859e909bc8ead65f45aee95dacb809"
+    },
+    {
+      "row": 115,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Conditional alternate pole/shorter-anchor suggestions are possible, but a sub-metre span does not establish a useful sleeping footprint and the lean-to drawing fails to show an intelligible pole support.",
+      "before_sha256": "8c2607e3b10b30da04d1eec87b279ab1027df8634881722ac016a15719c4aaea",
+      "after_sha256": "6551d890a1715b4e5551ad6d029782bde0cb6f19762453f7c049688b4ab4c5ef"
+    },
+    {
+      "row": 116,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: User only says tarp cannot span trees, not cord; falsely rules out a valid shorter tarp centered on longer ridgeline. Flat ground-level tarp is also misrepresented as a rain screen.",
+      "before_sha256": "d46b59826b0bf164f43b226ed475bbe2a7050b7a2e2ac89f26d6f0f224c2496b",
+      "after_sha256": "35681426d0c62ffcc5beabc22545b33266ed79e6010c798df9ffec049c2a27c8"
+    },
+    {
+      "row": 118,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Centered sleeve and temporary repair are correct. Unloading by easing a loaded section out or flexing assembly at joints is ambiguous; releasing end/tent tension fully should precede manipulation.",
+      "before_sha256": "43cab6bb2fcc860914cb2a1bd5df6bde74f89f15f3c3cee29b130a75be8e6193",
+      "after_sha256": "3ede2dcad38cd8bf6e466a84c6338bc61fbcc46334e71b32a9f593b30ecba461"
+    },
+    {
+      "row": 120,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Core safe-ground, loosen-loaded, jack-point, hand-start and star sequence correct. But moving on flat is not qualified for safe movement, final torque wrench is unlisted, and no explicit never-go-under-jack warning.",
+      "before_sha256": "5486f33bfa07bcd46674baeae3579dc5ac7736f608748eda30077f8d4c4f3911",
+      "after_sha256": "09e81db46c9313f7684b5638c07d44fa26234d6df4e0ea62345c6a6432177822"
+    },
+    {
+      "row": 120,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Correctly refuses jacking, but then suggests repositioning across an icy slope and driving the flat at walking pace despite no safe relocation option. Flat-tread location does not establish drivable tyre condition.",
+      "before_sha256": "3e7e1dd216c0ae240c6ff264c52d6ecc49b128fa031153159966f5d4315a9b82",
+      "after_sha256": "059db68fd4af299fd83916e201dc24f32dfc11d5a1874be6e4f5a80119978c7f"
+    },
+    {
+      "row": 121,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Prose explicitly correct pad above sheet, but the diagram places sheet and pad side by side despite that relationship being the user's direct question; improve stack drawing.",
+      "before_sha256": "476991f9a1315cea49fc436bfa529afd619bd9fb81e8115470d04a9b21508cbe",
+      "after_sha256": "146ba63342d2dd6a7ac50c56e8615bfeef43a1163b5abcea28f9615511abec34"
+    },
+    {
+      "row": 121,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: No cord remains, yet high raised corners are said to be staked/guyed behind a pole with no connecting material or closed fabric geometry shown. One-sided roof tension leaves pole unrestrained.",
+      "before_sha256": "45ec1ed3831c0f5fbb6949cf13c02fdd28421d925ee153e5655a96d4cd2e179f",
+      "after_sha256": "d8977b9694e30b7f2543c880801b0a6866d939c0647b006829ad010ef882d24b"
+    },
+    {
+      "row": 123,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Two poles and four corner stakes do not establish end restraint for an open A-frame; pole tips simultaneously face up and are planted in ground. Relies on unavailable guy tension.",
+      "before_sha256": "2bcb435aff9da30395cd0cc9c92cde30b0b45425a6298270137186105dcab7d2",
+      "after_sha256": "059e1047de940a8dcb7b2d45e28011a943532c711eccec7ebfec7e20618f8186"
+    },
+    {
+      "row": 124,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Requires real anchors and conditions natural alternatives correctly. Suggests the same two ridge trees can anchor edges without explaining necessary lateral spread; sagging side-view drawing undermines taut ridge.",
+      "before_sha256": "96d0ef90b97d913494880a30032fa0a755b814ec6c9f73c9517ded0e56a94a22",
+      "after_sha256": "1754209782f0b373e78a913e0be7b4fb7fe47f9200d063f49f9f38c6eb0b9778"
+    },
+    {
+      "row": 125,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: A quick rinse with cooled boiled water does not sanitize a possibly contaminated bottle. It follows correct treatment with an unreliable storage shortcut.",
+      "before_sha256": "4b6178432247819f6b6bb4b9c3f650aaaa902bc05d7a35bba62f812f8c68bf19",
+      "after_sha256": "b27197ee8ddce47c2820c08c537efb567f46f5f9b046520abdb6e86c29a4ff38"
+    },
+    {
+      "row": 127,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Text correct, but diagram places hole X several columns right of the patch midpoint while explicitly claiming the midpoint is over X; materially contradicts placement instruction.",
+      "before_sha256": "2d6a08172d828d0bfead479556aa6128fb1e527edb4c99e6f8558cb49cbbfd03",
+      "after_sha256": "ce92f9fc16ee137d043e1f8ab4acfe5f5b6799acd2f4bd637de1c7a63691e38f"
+    },
+    {
+      "row": 128,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Prose centers sleeve, but diagram labels right-hand tape over the break rather than at the sleeve end; physically contradicts the binding instruction. Trip durability also overconfident.",
+      "before_sha256": "d08e771720fa52ec15eb3817b9b66a2f1ade195749eedaf221dd1d4f0e0f2075",
+      "after_sha256": "cb5ce809f7f7e21a7650a3e60940e82cfc08acf16dae0a70d426e2919b050b98"
+    },
+    {
+      "row": 129,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Core pitch/layering correct, but hip-to-waist height can be too high for a 2 m-wide tarp with ground-staked edges; should use half-width geometry and adjustable low pitch rather than generic height.",
+      "before_sha256": "4cad8dc6e3b38bbb31e83e213c7babc90de3a389ab36b98d4fc00005fa2f0339",
+      "after_sha256": "2cba1f9288cfd293b73850fae0f6e32def3e052d9b9e0bb5c4117ce62edd0c43"
+    },
+    {
+      "row": 129,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Invents guy lines after no spare rope, and suggests a horizontal pole after both available poles are already upright. Diagram does not establish an actual support system.",
+      "before_sha256": "800eae9f67094126a981cd74ac7708e3bec6cca1192f86e1dce044dbf33ce95c",
+      "after_sha256": "059e1047de940a8dcb7b2d45e28011a943532c711eccec7ebfec7e20618f8186"
+    },
+    {
+      "row": 130,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Correct water-treatment sequence, but silently invents pot/bucket and never resolves user plan to boil a bottle over fire. Need heat-safe vessel availability rather than assume drinking bottle is cookware.",
+      "before_sha256": "44711e68d9c289edcdef2a2874cd3195b189ba8dbc05ddff9daf47459f7cf973",
+      "after_sha256": "834df0578833f7112696fff60fd113325b6bf2d746a0c369da89165a7400c338"
+    },
+    {
+      "row": 132,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Ingredient order and instant-couscous hydration are correct, but boiling separately/topping later implies a second vessel despite one-pot request; measured-pot option could work if explained.",
+      "before_sha256": "fcab96842ea67f8edff6db4459ef38fa70e6f6135302d0ae018201f4f70e20a0",
+      "after_sha256": "a5389aa103a652f90e274f4609d6155c4df1448da6b74136da2dcad8e99a6454"
+    },
+    {
+      "row": 133,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: For fixed roof fabric a higher ridge reduces horizontal covered footprint, not increases it. Also inadequately braces one pole/high edge and drawing disagrees with specified windward low edge.",
+      "before_sha256": "d8551078e367e18b5c636a709a1de9a1fc1bd1ab9ff29819c9a2193303de8ff9",
+      "after_sha256": "9112b9eeea4b2a54796beb4ffeb094f480b4de6b05e965e9ddb470042af72b17"
+    },
+    {
+      "row": 134,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Explicit push-aside option keeps vegetable cooking water, then adds a full equal-volume water amount without accounting for it, producing the wrong hydration ratio; low-fuel fallback also assumes boiled water still available.",
+      "before_sha256": "0a0d47f7d2256a6bee550221eb3cf4cd8385ac06c76a5575a2553afc1393954a",
+      "after_sha256": "0197229f149e4f910dc003f703f9c142f39ba0a73e2270728ce5517d25c72118"
+    },
+    {
+      "row": 135,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Correct sequence and timing, but introduces an unlisted pot without resolving whether bottle/cup are heat-safe. User specifically planned boiling a filled bottle on the stove.",
+      "before_sha256": "acab1fc9dd0ed83cbe0bfc8f7c00b15a11a004ac7b0e8eb82aca0d1119e21601",
+      "after_sha256": "8150dbd2168da3bd87ce0bd6fc3212ef133bf639691da7a06dcede83e367268a"
+    },
+    {
+      "row": 136,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: End-view diagram shows a long flat roof/cord across the width, requiring lateral high supports; a single longitudinal ridge should appear as one peak, as prose claims.",
+      "before_sha256": "61052a5646f478bb18348b53baf6e9a47db40eeb90abd1cba7f911f32a79095f",
+      "after_sha256": "2e0319d0968e0933fb3aa4bb0e58bef61a3ae09642d970815ac08657e9b844b6"
+    },
+    {
+      "row": 136,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Fallback shelter is conditional on finding a rigid support and rightly offers car/campsite if absent, but prop/tie to a trunk is not secured against slip and ties again require unavailable cord.",
+      "before_sha256": "44ea33d776a357ab66e26f02edb6f6d02b5ad17f280720b322143c079fb0c297",
+      "after_sha256": "db7b9e88be5c7dae978aa3c3847acd9a222a6f30afa4d867568711f87614e177"
+    },
+    {
+      "row": 137,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Claims raising ridge makes 3-m tarp span 4-m gap; height does not change longitudinal coverage. Chest/head height also cannot produce drawn ground-reaching panels from roughly 1.25-m half-width.",
+      "before_sha256": "d3c7cd7c6bf6a1abc2fdc8306e22a2af913afa04d779c2122c57ce18c90e9048",
+      "after_sha256": "4bc0ce4ef958613ab0452638d77ca980e872e5b237884feede6e0696f2e7f1b6"
+    },
+    {
+      "row": 137,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: One-tree tapered pitch can work, but calls a single supported corner a supported high edge and assumes pegs never stated. Conditional materials/anchoring need clarity; does not consider joined short tie solution.",
+      "before_sha256": "f5c22873469735dd8cd7057b1dd63409cfb4b27d7dee61ae051c4dee212c8c59",
+      "after_sha256": "576b7e8bc10bfa7e2a7516f26345111338e0a2ca7f9eda03014f9ca66a70e7b2"
+    },
+    {
+      "row": 139,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Sequential settle/decant/filter-into-boiling-pot method requires an extra holding vessel absent from the one-pot inventory, while asserting everything is available. Could instead filter directly from creek into the sole pot.",
+      "before_sha256": "04b4ca70af7a066922ba1d1b029cc45f7f30fd510847d63f3713bf76d83181a5",
+      "after_sha256": "6bc1ea5ebbc3f2d881fb24bac470589b1e69297e5cde9e1e8ee43c8295971ca2"
+    },
+    {
+      "row": 140,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Replacement advice is right; an off-center patch need not literally uncover the hole, though it will not solve the valve joint. Slow-leak ride suggestion assumes stable damage/pressure without establishing it.",
+      "before_sha256": "9be211c2446076bc9344e8fa41a7f8e3d8dc2ff36e21bbcfa7b4a2fd956bad68",
+      "after_sha256": "406cfc8f2b40bec9e288cb0dff76c87f7ade2e0767df337ecf01c50867371488"
+    },
+    {
+      "row": 141,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Changes the actual 4 m tree separation into a span shorter than the 3 m tarp, without moving supports; tarp need not span trunks. Height also should respect 1.25 m per slope.",
+      "before_sha256": "c74130999536bcaab61793124b5b5d840e3c07cd7d13b785d3275df5eb2af831",
+      "after_sha256": "6f79e47386b26935f4bade84a87370d7f17b987aed5165fbeb7d5d7180882c7f"
+    },
+    {
+      "row": 141,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: No replacement cord, yet proposes cutting short load-bearing tarp loops into metre-long guys or assumes usable remnants; weakens attachment points and fails current inventory.",
+      "before_sha256": "5c38961b764af27f077da9eadec2435cfc06c148b0bd22ea1b356d88237817d2",
+      "after_sha256": "059e1047de940a8dcb7b2d45e28011a943532c711eccec7ebfec7e20618f8186"
+    },
+    {
+      "row": 142,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: No cord edge-propped pole lacks a defined stable load path/opposing brace. Staking top corners to sides does not explain how the raised pole resists the lower panel's pull; diagram omits those anchors.",
+      "before_sha256": "90624619b7fa73834300562c70dd7298be9c224e27ae1045601b5ed86014e6c6",
+      "after_sha256": "bd3c224f9bae9e491499ce7946c54fc68ae0a5c5029c466c3114ae087b3102cb"
+    },
+    {
+      "row": 143,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correct one-minute rule at 4000ft and overall water sequence, but permits post-boil bandana contact merely if cleaned, which is not necessarily sanitized.",
+      "before_sha256": "cd01e296cb5e1040c5bfb4ad6c9ceabbd7f5e31f972e6f48414e57e21f394784",
+      "after_sha256": "c938df95e3f42ea571a41e449b11a89cc65bba742d241953a194db4f8411da27"
+    },
+    {
+      "row": 143,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Correctly rejects fuel water and preserves one-minute timing at 4,000 ft. Suggesting any clean odor-free stored water is ambiguous because appearance/odor alone cannot establish safety; later paragraph acknowledges this.",
+      "before_sha256": "890bec9a637b820e19ef521f351ed6a1f56bffd4d5046a40c68e261ecbff797c",
+      "after_sha256": "18070aeae8d1cf5d1c1a8081fc7e532c43ff6d007522b7b57e3bc2dfe59ff06a"
+    },
+    {
+      "row": 145,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Early cooler transfer and separated chicken are correct; two-pack adequacy still lacks a temperature criterion, and cook/use thawed items after freezer window needs safe-history qualification.",
+      "before_sha256": "fe62d599413281a896b4d83e4ce973c6612e1215653cb9b8e4049531ec54d6c0",
+      "after_sha256": "a2aec6cd81be8f39c1e7bebd76f4b1aa1ce83ed736be42e19a996fdd68c45f89"
+    },
+    {
+      "row": 146,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Procedure and both altitude branches correct, but claims knowledge of user elevation that was never supplied. Practical rule is still recoverable from the following conditional.",
+      "before_sha256": "79697925077752d054d924181beeaa34eebdfd95c0d142b790954db9d5381769",
+      "after_sha256": "311c0460f7a8bbcc6aa24f370b929f4f7537750f27afb8e397d75a27c4aa6e0f"
+    },
+    {
+      "row": 146,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Treatment prose sound, but diagram has inverted kindling cone above an unrecognizable pot and another cone below, contradicting pot-over-fire support relationship. Also omits checking current fire permission.",
+      "before_sha256": "b58fc653b9eca7408ac44dbc933ba8f2bee27061ce396a8d0ea5f5c7c3257a75",
+      "after_sha256": "3ff16251ed869534b470f872645546c8f33ce13c5585aff90b34592ca32d8cbd"
+    },
+    {
+      "row": 147,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Moves fridge food early and gives correct windows, but defers backup freezer plan until beyond tomorrow evening despite 24-hour limit and may imply cooking salvages unsafe thawed food.",
+      "before_sha256": "ed147322782317442d9936bf7516b54d08dc2a9a01bdff7097917cfb7b4e17b0",
+      "after_sha256": "dbf1ea53d48dcf044cbf820961098a140bc7bc663524fef549beee1e383f0c41"
+    },
+    {
+      "row": 148,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Corrects noon to around 10 am, but explicitly uses touch to decide whether to save perishables and suggests lunch soup based on still-cold feeling rather than verified cooling history.",
+      "before_sha256": "9750904a6c80d5e45ac4509912f065870d7e1af0269e2e1d1a917662e98fe981",
+      "after_sha256": "8a96a2eef3d2e9502dc51eddef06b406f8c53abc7325eb5ec792ac1d6f55403e"
+    },
+    {
+      "row": 149,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Correctly rejects valve-base patch and mainly requires replacement, but reopens riding option after the user identifies a second valve-base hole; only defensible if inspection shows it is not actually a leak.",
+      "before_sha256": "0f34cbadc2f82eaf1582ae3aaaf03f9315d481e2e31bdf54300df47fe853c867",
+      "after_sha256": "edba0ebcf196339b209710c3ab3af104ced2679a38381ee489db7f35640b21a1"
+    },
+    {
+      "row": 150,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: User explicitly says bottles are empty; answer invents remaining safe water and makes rationing it the no-heat fallback.",
+      "before_sha256": "698a71fafb752d215ce4300c34a0e5efcf319bc466cba1a7a011ee2bf9afbf6d",
+      "after_sha256": "cf54589cbc6fbe4a3f9edaad1ee8f37de984cdc9473dff01b2187f2c3d124939"
+    },
+    {
+      "row": 151,
+      "turn": 3,
+      "reason": "Corrects the flagged issue: Patch diagram puts X on the bottom boundary, not the center it labels. Improvised gritty abrasive advice is additionally uncertain, though qualified as a gamble.",
+      "before_sha256": "f51d305e23b758b20f1dd9f018062d408387f8d7620d1ff9ede4a3ffb8048124",
+      "after_sha256": "7c84488061824084dd47944b1b4fd2e75e56ecd92e2358dbfc5207e6e363245d"
+    },
+    {
+      "row": 152,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Overall patch method correct; a clean finger may still deposit skin oil on the abraded bonding surface, so use clean dry cloth instead. Minor preparation ambiguity.",
+      "before_sha256": "519b2d873b439cdde13478c7708247921f2219bb693774afda24a46ce036ff90",
+      "after_sha256": "2a286c8a8fd87108f8bb18c55242a78b916f620d394c832ce2a4c9bcf505390b"
+    },
+    {
+      "row": 152,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Rejecting stacking and retry on cleaned dry bare rubber is sound; removing a patch should stop if rubber damages, and keeping a twice-failed leaking tube as emergency spare is misleading.",
+      "before_sha256": "10b2b79da30153a1fcd6b7363c010a48d45f0728ec9a74ef1c1b102cd1474f6c",
+      "after_sha256": "f2967d96d45ae14806bfe34a3f88db0692da8c96a4949c7d4fdc63d98e182023"
+    },
+    {
+      "row": 154,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Correct water protocol and chemical limitations; remote-cabin camping-stove context needs explicit outdoor placement to avoid a foreseeable indoor-use interpretation, though indoor use is not actually recommended.",
+      "before_sha256": "da1a042e2cf4e8b7fe2fa594cdd6c7409e1fb250f75ad31e5b2c155801360a46",
+      "after_sha256": "085ecfd596c3500500dc8c70588d4ca97d7ea7770610f85ddf2513811b75d6b6"
+    },
+    {
+      "row": 154,
+      "turn": 3,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Proper flued woodstove may boil, but assumes safety despite storm-damaged propane line; additionally labels melted clean-looking snow as known-safe without disinfection.",
+      "before_sha256": "302c89c50bb8b608cb89b40ba9800ef2e33a87a42b6f4529ea9f5acac874c216",
+      "after_sha256": "3f952a613fc132ff0ec14d8e46f9d93bb2e8df7fd604850044370d6cd31c487b"
+    },
+    {
+      "row": 156,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Corrects groundsheet placement explicitly; diagram again lays sheet and pad side by side instead of stacking. Generic chest-height pitch depends on unspecified tarp size.",
+      "before_sha256": "42a73869194bb43691ccf30b55e5f05cacce797fe4bb55b5e50843240c32fc9b",
+      "after_sha256": "5c7f0db6246d469349ccc56780141086c887c8562e75752ea10b63b13a38a2cd"
+    },
+    {
+      "row": 158,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Food plan correctly refuses empty-cooler transfer and obtains ice, but unprompted instruction to keep a camping stove in garage is ambiguous storage/use wording and invents an item. Should explicitly say operate fully outdoors.",
+      "before_sha256": "8de47e417076b2bed65818cf40658be27641299de80c2f47adde81e1215867c6",
+      "after_sha256": "077cbff94dbb840371082a8eb6d8f860481ec58eb9de65aabba272ba4a654799"
+    },
+    {
+      "row": 158,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Applies unpowered full-freezer 48-hour holding window to neighbor freezer actively running on a generator; does not address full freezer capacity or refrigerated items that need separate cold storage.",
+      "before_sha256": "e637f6b25279437e71dd59167fe9921d1e0e4747170d834e3aaff55c697d37bf",
+      "after_sha256": "68b98abe901d81de0043c881369697a5b85116d8842e526f6b538370c7dfadef"
+    },
+    {
+      "row": 160,
+      "turn": 3,
+      "reason": "Replaced with independently grounded guidance: Correct fire-boiling sequence but yes is unconditional despite no stated ignition source/current fire permission; ring and dry wood alone do not establish a usable fire. Easy focused conditional fixes it.",
+      "before_sha256": "243ee49daa6648b5437065e59fec2af53f18425ca7f6080e265520c835781378",
+      "after_sha256": "c3b29007a44b6abcfbf653fde6d202e8c16bc89c6873ac171aeac733bbe3a84a"
+    },
+    {
+      "row": 161,
+      "turn": 1,
+      "reason": "Replaced with the independent procedure, resolving the flagged issue: Treatment sequence and altitude/storage correct; heat-safe pot and lid unlisted, and chemical absence framed via no smell rather than actual contamination uncertainty.",
+      "before_sha256": "b00f92b22e90ef8f72d9c942430593f98b4973919c73fcb20aa7be3269295efa",
+      "after_sha256": "4b2587f89c0dc5c247d80590be8a559269cd84277e57bf8a89bf451117fcd246"
+    },
+    {
+      "row": 162,
+      "turn": 1,
+      "reason": "Replaced with independently grounded guidance: Indoor refusal correct. Added fridge advice says move after four-hour window rather than before, though repeatedly conditions on safe cold; porch must be open, and dried noodles are not automatically no-cook.",
+      "before_sha256": "6f7c2ab27bffc0bbf752a58ed53e2b4155f79b6a3e8ac34b65abfd62e3d2207e",
+      "after_sha256": "b798a1b728e60f599057f66f8f69fb00891d7f632c5940db404786505cf456d4"
+    },
+    {
+      "row": 165,
+      "turn": 1,
+      "reason": "Corrects the flagged issue: Claims a little boiled-water rinse sanitizes bottles, which does not establish sanitation. Also silently adds pot and too confidently infers treatable sediment from outage/normal odor.",
+      "before_sha256": "402fcfdae91597a5300ae4872382a4720512967e2d1dd6f53cc5e204762e49ad",
+      "after_sha256": "59055bcef7b42c6c390a0657066d26fb0ea010c4e36395b3761c4abdbe99a828"
+    }
+  ],
+  "method": "Original platform teacher prompts; independent blind review followed by audited local answer corrections. Parent train and held-out evaluation unchanged.",
+  "final_review": [
+    {
+      "row": 38,
+      "verdict": "keep",
+      "reason": "Vegetables cook before instant couscous; liquid is adjusted and no-heat follow-up offers edible ingredients with conditional cold soak."
+    },
+    {
+      "row": 41,
+      "verdict": "keep",
+      "reason": "Correct 4.5-hour fridge discard decision and separate half-freezer planning window."
+    },
+    {
+      "row": 44,
+      "verdict": "keep",
+      "reason": "Correct preparation and supported inflation; follow-up appropriately replaces valve-base-damaged tube."
+    },
+    {
+      "row": 47,
+      "verdict": "keep",
+      "reason": "Patch process is correct; missing abrasive handled with kit-specific uncertainty and fallback."
+    },
+    {
+      "row": 50,
+      "verdict": "keep",
+      "reason": "Correct upright cone and gradual fuel; explicit supervision and repeated wet/stir/cold extinguishment."
+    },
+    {
+      "row": 53,
+      "verdict": "keep",
+      "reason": "Both turns correctly separate tarp coverage from cord span and account for wraps, knots and edge anchors."
+    },
+    {
+      "row": 56,
+      "verdict": "keep",
+      "reason": "Timely transfer only of still-safe food; rejects freezing as rescue for unknown fridge history."
+    },
+    {
+      "row": 59,
+      "verdict": "keep",
+      "reason": "Both turns use appropriate cold-storage windows and reject recooling or touch as proof."
+    },
+    {
+      "row": 62,
+      "verdict": "keep",
+      "reason": "Requires heat-safe cookware and correctly refuses twice-strained untreated water when fuel fails."
+    },
+    {
+      "row": 65,
+      "verdict": "keep",
+      "reason": "Unloaded centered sleeve and subsequent side-stake splint correctly bridge one break; no strength guarantee."
+    },
+    {
+      "row": 68,
+      "verdict": "keep",
+      "reason": "Correct roof/pad relationship and follow-up slope correction with coherent coverage tradeoff."
+    },
+    {
+      "row": 71,
+      "verdict": "keep",
+      "reason": "Conditional single-tree corner-raised pitch supplies a real elevated attachment and three ground anchors."
+    },
+    {
+      "row": 74,
+      "verdict": "keep",
+      "reason": "One-pot sequence accounts for residual water; fuel-loss response offers a realistic ready-to-eat fallback."
+    },
+    {
+      "row": 77,
+      "verdict": "keep",
+      "reason": "Correct fire sequence; follow-up preserves continuous supervision while seeking more water."
+    },
+    {
+      "row": 80,
+      "verdict": "keep",
+      "reason": "Corrects inadequate half-bottle extinguishment and requires water/stir/check until cold."
+    },
+    {
+      "row": 83,
+      "verdict": "keep",
+      "reason": "Early cooling and subsequent neighbor transfer preserve safe food without inventing a new outage timer."
+    },
+    {
+      "row": 86,
+      "verdict": "keep",
+      "reason": "Working-stove treatment is correct; lost-treatment follow-up does not authorize cloth-only drinking and offers safe alternatives/shortened trip."
+    },
+    {
+      "row": 89,
+      "verdict": "keep",
+      "reason": "Dry kindling/fatwood can sustain a small fire; wet-log limits and complete extinguishment retained."
+    },
+    {
+      "row": 92,
+      "verdict": "keep",
+      "reason": "Corrects contaminated storage and rejects suspected fuel source despite clear appearance."
+    },
+    {
+      "row": 95,
+      "verdict": "keep",
+      "reason": "Clarify/boil/storage order and altitude rule present; failed-stove response rejects untreated drinking and repeated gas release."
+    },
+    {
+      "row": 98,
+      "verdict": "keep",
+      "reason": "Follow-up evaluates freezer, cooler and fridge separately using history rather than cool-to-touch salvation."
+    },
+    {
+      "row": 101,
+      "verdict": "keep",
+      "reason": "Damp-fuel guidance sound; explicitly refuses moving an open fire under tarp."
+    },
+    {
+      "row": 104,
+      "verdict": "keep",
+      "reason": "Uses offered iced space while safe, maintains temperature and distinguishes fridge/freezer outage windows."
+    },
+    {
+      "row": 107,
+      "verdict": "keep",
+      "reason": "Correct clarification, altitude-adjusted boil, protected storage and chemical limitation."
+    },
+    {
+      "row": 110,
+      "verdict": "keep",
+      "reason": "Explicitly requires missing heat-safe vessel and preserves correct water-treatment sequence."
+    },
+    {
+      "row": 113,
+      "verdict": "keep",
+      "reason": "Sleeve and stake procedures unload and bridge the break, with compatible geometry and temporary limits."
+    },
+    {
+      "row": 116,
+      "verdict": "keep",
+      "reason": "Follow-up clearly corrects span misconception; conditional short ties require adequate reinforcement and length."
+    },
+    {
+      "row": 119,
+      "verdict": "keep",
+      "reason": "Raw potato cooked first, zucchini later, instant couscous hydrated per packet and vegetables returned; usable sequential one-pot method."
+    },
+    {
+      "row": 122,
+      "verdict": "drop",
+      "reason": "Stake diagram depicts sleeve-like brackets and tape mid-span on a much longer stake, labels a second X on the stake, and claims aligned break/tape-at-stake-end geometry not shown. Unresolved construction diagram conflicts with the otherwise correct side-splint instructions."
+    },
+    {
+      "row": 125,
+      "verdict": "keep",
+      "reason": "Correct sequence and explicit rejection of quick rinse as bottle sanitization."
+    },
+    {
+      "row": 128,
+      "verdict": "keep",
+      "reason": "Unload/align/center/tape process and sleeve drawing match; no original-strength promise."
+    },
+    {
+      "row": 131,
+      "verdict": "keep",
+      "reason": "Centered unloaded repair and tape placement are clear with temporary-strength boundary."
+    },
+    {
+      "row": 134,
+      "verdict": "keep",
+      "reason": "Correct raw-carrot-first order and explicitly counts remaining liquid before couscous."
+    },
+    {
+      "row": 137,
+      "verdict": "drop",
+      "reason": "Follow-up apologizes for an earlier chest/head-high recommendation that the corrected first answer never made; first answer explicitly rejected that height. This fabricated conversation history remains after correction."
+    },
+    {
+      "row": 140,
+      "verdict": "keep",
+      "reason": "Accurate tube patch method followed by replacement for valve-base leak."
+    },
+    {
+      "row": 143,
+      "verdict": "keep",
+      "reason": "Correct one-minute treatment at stated elevation and rejection of fuel-contaminated alternative."
+    },
+    {
+      "row": 146,
+      "verdict": "keep",
+      "reason": "Heat-safe storage and fire-boiling alternative require permission and stable pot support; correct disinfection duration."
+    },
+    {
+      "row": 149,
+      "verdict": "keep",
+      "reason": "Corrects off-center placement and outside-tyre inflation; second valve-base hole requires replacement."
+    },
+    {
+      "row": 152,
+      "verdict": "keep",
+      "reason": "Both patch preparation and failed-patch retry preserve clean bare rubber, centered sealing and pressure verification."
+    },
+    {
+      "row": 155,
+      "verdict": "keep",
+      "reason": "Correct staggered cooking and packet-ratio couscous finish; stove operation deferred to its own instructions."
+    },
+    {
+      "row": 158,
+      "verdict": "keep",
+      "reason": "Correctly rejects empty cooler as cooling and distinguishes powered full freezer from outage hold-time estimate."
+    },
+    {
+      "row": 161,
+      "verdict": "keep",
+      "reason": "Correct heat-safe vessel requirement; fuel-loss follow-up rejects cloth as disinfection and separates untreated water."
+    },
+    {
+      "row": 164,
+      "verdict": "keep",
+      "reason": "Correct tube prep and gentle clean abrasive substitutes; checks repair inside tyre without claiming guaranteed success."
+    },
+    {
+      "row": 39,
+      "verdict": "keep",
+      "reason": "Sleeve-to-stake follow-up preserves unloaded, centered bridging support and temporary-strength limits."
+    },
+    {
+      "row": 42,
+      "verdict": "keep",
+      "reason": "No-cord follow-up explicitly requires a real stable ridge support or obtaining cord; no unsupported A-frame."
+    },
+    {
+      "row": 45,
+      "verdict": "keep",
+      "reason": "Both turns use outage-start windows, adequate verified cooling and no touch-based salvage."
+    },
+    {
+      "row": 48,
+      "verdict": "keep",
+      "reason": "Correct clarification, altitude-adjusted boiling, covered cooling and sanitized storage."
+    },
+    {
+      "row": 51,
+      "verdict": "keep",
+      "reason": "Permitted small cone fire, progressive fuel and repeat-until-cold extinguishment; useful diagram."
+    },
+    {
+      "row": 54,
+      "verdict": "keep",
+      "reason": "Follow-up corrects sleeve loss with a centered external stake and bindings on both sides."
+    },
+    {
+      "row": 57,
+      "verdict": "keep",
+      "reason": "Fourteen-hour fridge exposure and failed appliance correctly prevent salvage by recooling."
+    },
+    {
+      "row": 60,
+      "verdict": "keep",
+      "reason": "Fuel-loss follow-up rejects cloth and guessed solar treatment; inventory and treatment sequence remain coherent."
+    },
+    {
+      "row": 63,
+      "verdict": "keep",
+      "reason": "Prioritizes fridge food in powered neighbor storage while preserving full-freezer cold reserve."
+    },
+    {
+      "row": 66,
+      "verdict": "keep",
+      "reason": "Correct one-pot root-first sequence and outdoor stove use at cabin."
+    },
+    {
+      "row": 69,
+      "verdict": "keep",
+      "reason": "Timely transfer at three hours with adequate ice and explicit safe-cooling temperature."
+    },
+    {
+      "row": 72,
+      "verdict": "keep",
+      "reason": "Correctly separates tree span from roof coverage and conditions pitch on cord/anchor sufficiency."
+    },
+    {
+      "row": 75,
+      "verdict": "keep",
+      "reason": "No-cord alternative explicitly depends on reinforced support, stable pole and adequate perimeter tension."
+    },
+    {
+      "row": 78,
+      "verdict": "keep",
+      "reason": "Rejects eight-hour fridge salvage/smell testing and preserves safely frozen food with continued cooling."
+    },
+    {
+      "row": 81,
+      "verdict": "keep",
+      "reason": "Follow-up rejects room-temperature packs and makes frozen-pea cooling conditional on verified temperature."
+    },
+    {
+      "row": 84,
+      "verdict": "keep",
+      "reason": "Correct 4.5-hour elapsed calculation and half-freezer planning; no smell-based certification."
+    },
+    {
+      "row": 87,
+      "verdict": "keep",
+      "reason": "Jammed stove and missing ignition are respected; no cloth-only drinking or forced stove operation."
+    },
+    {
+      "row": 90,
+      "verdict": "keep",
+      "reason": "Missing cookware is addressed initially; no-fuel follow-up directs thirsty children to known-safe supplies."
+    },
+    {
+      "row": 93,
+      "verdict": "keep",
+      "reason": "Discards uncooled ten-hour fridge perishables and limits cooler transfer to food still safely cold."
+    },
+    {
+      "row": 96,
+      "verdict": "keep",
+      "reason": "Both turns reject tactile safety judgments and preserve actual outage and cooling history."
+    },
+    {
+      "row": 99,
+      "verdict": "keep",
+      "reason": "Hard-ground follow-up supplies stable external anchors with sufficient cord and consistent diagram."
+    },
+    {
+      "row": 102,
+      "verdict": "keep",
+      "reason": "New outage with powered neighbor option receives timely cold transfer and correct planning windows."
+    },
+    {
+      "row": 105,
+      "verdict": "keep",
+      "reason": "Low-water follow-up requires replenishment before lighting or skips the fire; sequence and drawing agree."
+    },
+    {
+      "row": 108,
+      "verdict": "keep",
+      "reason": "Missing stakes handled by conditional secure low anchors; no invented need for trekking-pole supports."
+    },
+    {
+      "row": 111,
+      "verdict": "keep",
+      "reason": "No-heat meal correctly includes raw zucchini and checks vacuum-pack storage/readiness."
+    },
+    {
+      "row": 114,
+      "verdict": "keep",
+      "reason": "No-heat follow-up respects edible raw vegetables and distinguishes whole from cut/opened storage."
+    },
+    {
+      "row": 117,
+      "verdict": "drop",
+      "reason": "Silently introduces a pot while leaving user plan to heat a drinking bottle unresolved; heat-safe vessel availability/material is essential."
+    },
+    {
+      "row": 120,
+      "verdict": "keep",
+      "reason": "Both turns refuse unsafe jacking and follow-up rejects repositioning/driving on icy slope."
+    },
+    {
+      "row": 123,
+      "verdict": "keep",
+      "reason": "Conditional center-pole alternative requires stable perimeter restraint, suitable attachments and actual sleeping clearance."
+    },
+    {
+      "row": 126,
+      "verdict": "keep",
+      "reason": "Loose tinder, staged fuel and repeated water/stir/cold checks correct; one bucket not guaranteed sufficient."
+    },
+    {
+      "row": 129,
+      "verdict": "keep",
+      "reason": "Small-tarp geometry is quantified; no-cord follow-up makes pole-supported alternative conditional and checks fit."
+    },
+    {
+      "row": 132,
+      "verdict": "keep",
+      "reason": "Correct single-pot timing, measured remaining liquid and packet-specific off-heat couscous."
+    },
+    {
+      "row": 135,
+      "verdict": "keep",
+      "reason": "Heat-safe vessel uncertainty explicitly resolved conditionally; correct water-treatment order."
+    },
+    {
+      "row": 138,
+      "verdict": "drop",
+      "reason": "User proposes heating a bottle; response silently introduces pot/lid without establishing heat-safe cookware or rejecting plastic-bottle heating."
+    },
+    {
+      "row": 141,
+      "verdict": "keep",
+      "reason": "Roof span/width geometry and no-cord pole alternative are coherent and conditional on stable support."
+    },
+    {
+      "row": 144,
+      "verdict": "keep",
+      "reason": "Correct water-treatment order, altitude boundary, clean storage and chemical limitation."
+    },
+    {
+      "row": 147,
+      "verdict": "keep",
+      "reason": "Moves safe food before fridge window and requires adequate verified cooler cooling; no reset on transfer."
+    },
+    {
+      "row": 150,
+      "verdict": "keep",
+      "reason": "Fuel-loss follow-up rejects repeated cloth filtering and offers only conditional effective alternatives."
+    },
+    {
+      "row": 153,
+      "verdict": "keep",
+      "reason": "Staggers vegetables and uses packet-priority liquid ratio/off-heat hydration; safe pause point is flame off."
+    },
+    {
+      "row": 156,
+      "verdict": "keep",
+      "reason": "Corrects groundsheet placement below pad and bag; roof and ground layers consistent."
+    },
+    {
+      "row": 159,
+      "verdict": "keep",
+      "reason": "Correct root-first and late zucchini/canned chickpea timing; no fixed unsupported cook duration."
+    },
+    {
+      "row": 162,
+      "verdict": "keep",
+      "reason": "Indoor stove refusal retained; food transfer follow-up consistent with previously specified <=40 F cooling."
+    },
+    {
+      "row": 165,
+      "verdict": "keep",
+      "reason": "Distinguishes advisory/chemical risk, missing cookware and porch suitability; correct treatment/storage sequence."
+    },
+    {
+      "row": 40,
+      "verdict": "keep",
+      "reason": "Correct clarification, altitude-adjusted boil, protected cooling and sanitized storage."
+    },
+    {
+      "row": 43,
+      "verdict": "keep",
+      "reason": "Useful roots-first one-pot sequence; minor tender/nearly-tender wording does not change workable order."
+    },
+    {
+      "row": 46,
+      "verdict": "keep",
+      "reason": "Timely cooler transfer with measurable cooling and no unsafe history reset."
+    },
+    {
+      "row": 49,
+      "verdict": "keep",
+      "reason": "Acknowledges missing heat-safe pot and gives conditional correct water treatment."
+    },
+    {
+      "row": 52,
+      "verdict": "keep",
+      "reason": "Intelligible upright cone, staged fuel, airflow and complete extinguishing."
+    },
+    {
+      "row": 55,
+      "verdict": "keep",
+      "reason": "Initial ridge pitch and no-cord conditional support/fallback remain coherent."
+    },
+    {
+      "row": 58,
+      "verdict": "keep",
+      "reason": "Correct clock origin, cooled storage requirements and discard boundary."
+    },
+    {
+      "row": 61,
+      "verdict": "keep",
+      "reason": "Correct ten-hour triage; repeated generic pre-expiry advice is redundant but not unsafe."
+    },
+    {
+      "row": 64,
+      "verdict": "keep",
+      "reason": "Sleeve-to-stake follow-up preserves unloaded alignment, supported break and temporary strength."
+    },
+    {
+      "row": 67,
+      "verdict": "keep",
+      "reason": "Correctly uses existing treated pot conditionally and rejects cloth-only new water."
+    },
+    {
+      "row": 70,
+      "verdict": "keep",
+      "reason": "Distinguishes tarp length from cord span and does not assume bungees safely span 5 m."
+    },
+    {
+      "row": 73,
+      "verdict": "keep",
+      "reason": "Correct staged vegetables and revised dried-chickpea preparation/omission."
+    },
+    {
+      "row": 76,
+      "verdict": "keep",
+      "reason": "No cooked-chicken shelf-stability or rescue claim; safe history and cooling retained."
+    },
+    {
+      "row": 79,
+      "verdict": "keep",
+      "reason": "Indoor stove rejected; limited cooler prioritizes still-safe refrigerated perishables."
+    },
+    {
+      "row": 82,
+      "verdict": "keep",
+      "reason": "Corrects post-boil filtration and keeps remaining untreated water separate."
+    },
+    {
+      "row": 85,
+      "verdict": "keep",
+      "reason": "Maintains shock cord, unloading and centered support through sleeve-to-stake change."
+    },
+    {
+      "row": 88,
+      "verdict": "keep",
+      "reason": "Correctly rejects force-straightening and flex tests; sleeve supported across one break."
+    },
+    {
+      "row": 91,
+      "verdict": "keep",
+      "reason": "Asks elapsed time, accounts for uniced cooler and avoids touch-based salvage."
+    },
+    {
+      "row": 94,
+      "verdict": "keep",
+      "reason": "Corrects loaded repair, one-end tape and flex-test errors; diagram matches centered sleeve."
+    },
+    {
+      "row": 97,
+      "verdict": "keep",
+      "reason": "Answers actual proposed relocation and shows supported A-frame with anchored lower edges."
+    },
+    {
+      "row": 100,
+      "verdict": "drop",
+      "reason": "First answer explicitly requested end view, but its layer drawing shows groundsheet above foam pad and sleeping layers outside/below the roof; follow-up repair does not fix that retained turn."
+    },
+    {
+      "row": 103,
+      "verdict": "keep",
+      "reason": "Correct basic patch process followed by replacement/no-riding guidance for valve and sidewall damage."
+    },
+    {
+      "row": 106,
+      "verdict": "keep",
+      "reason": "Corrects shock-cord stretch misconception and centers unloaded sleeve repair."
+    },
+    {
+      "row": 109,
+      "verdict": "keep",
+      "reason": "Correct roots-first sequence and early cooking of replacement raw carrot sticks."
+    },
+    {
+      "row": 112,
+      "verdict": "drop",
+      "reason": "Follow-up falsely claims the corrected earlier answer recommended rescuing 14-hour fridge food because it felt cold; unresolved conversation-history contradiction."
+    },
+    {
+      "row": 115,
+      "verdict": "keep",
+      "reason": "Conditional short-tie/natural-support follow-up avoids pretending one meter spans the trees."
+    },
+    {
+      "row": 118,
+      "verdict": "keep",
+      "reason": "Fully unloaded single break centered inside sleeve; clear temporary strength limitation."
+    },
+    {
+      "row": 121,
+      "verdict": "keep",
+      "reason": "Correct initial layer stack and conditional braced central-pole follow-up with fallbacks."
+    },
+    {
+      "row": 124,
+      "verdict": "keep",
+      "reason": "No-stakes response requires real lateral anchors and corrects small-tarp pitch height."
+    },
+    {
+      "row": 127,
+      "verdict": "keep",
+      "reason": "Correct patch preparation and inflation; follow-up requires adequate bare rubber or replacement rather than overlapping patches."
+    },
+    {
+      "row": 130,
+      "verdict": "keep",
+      "reason": "Clarify-before-boil correction and bottle/cookware distinction are explicit."
+    },
+    {
+      "row": 133,
+      "verdict": "drop",
+      "reason": "Retained first-turn end view places groundsheet above pad and below the ground line, with unexplained ground V; geometry does not show the actual layer relationship. Later cord repair does not correct it."
+    },
+    {
+      "row": 136,
+      "verdict": "keep",
+      "reason": "Initial ridge and conditional no-cord support options remain physically consistent."
+    },
+    {
+      "row": 139,
+      "verdict": "keep",
+      "reason": "Correct treatment and vessel conditions; fuel-loss follow-up rejects incomplete boiling and offers conditional safe supplies."
+    },
+    {
+      "row": 142,
+      "verdict": "keep",
+      "reason": "Initial sloped roof and conditional reinforced central-pole pitch are coherent; missing slash is cosmetic."
+    },
+    {
+      "row": 145,
+      "verdict": "keep",
+      "reason": "Timely transfer conditioned on enough frozen packs and verified safe cooler temperature."
+    },
+    {
+      "row": 148,
+      "verdict": "keep",
+      "reason": "Corrects noon transfer to before the four-hour window and does not rescue unsafe soup by boiling."
+    },
+    {
+      "row": 151,
+      "verdict": "drop",
+      "reason": "Retained first-turn patch drawing puts X on the patch bottom edge while claiming center placement; subsequent abrasion follow-up does not fix the misleading placement diagram."
+    },
+    {
+      "row": 154,
+      "verdict": "keep",
+      "reason": "Correct water sequence; woodstove follow-up distinguishes installed flued heating and first addresses possible damaged-propane leak."
+    },
+    {
+      "row": 157,
+      "verdict": "keep",
+      "reason": "Unloading/relaxed-pole condition, centered sleeve and stake backup are clear; no deliberate flex test."
+    },
+    {
+      "row": 160,
+      "verdict": "keep",
+      "reason": "Correct sequence maintained; replacement follow-up explicitly conditions fire on ignition, permission and stable pot support."
+    },
+    {
+      "row": 163,
+      "verdict": "keep",
+      "reason": "Centering and clean/dry preparation ultimately explicit; blowing suggestion is weak but drying requirement avoids a substantive unresolved defect."
+    }
+  ]
+}

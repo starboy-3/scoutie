@@ -1,0 +1,386 @@
+[
+  {
+    "row": 38,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes: make a cold chickpea and raw-vegetable meal. Drain the canned chickpeas; rinse if you have spare safe water. Wash zucchini and carrots with safe water, cut finely and mix; ordinary fresh carrots/zucchini can be eaten raw. Check the couscous package: only cold-soak it if the product supports that preparation, using safe water and the stated method; do not assume the five-minute hot-water method works cold. Otherwise leave the couscous out. Eat promptly and safely chill any leftovers; opened chickpeas are no longer shelf-stable.",
+    "reason": "Replaced with independently grounded guidance: Opening tells the user to skip raw carrots, then explicitly recommends raw carrots in the meal; internally contradictory action guidance."
+  },
+  {
+    "row": 42,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Without cord or another ridge support, tarp and stakes alone cannot make the tree-supported A-frame. Look for a safe existing low rounded support you can drape it over, with enough reach to stake both sides taut; use only if stable and not overhead dead wood or sharp enough to tear it. Do not rely on fabric casually wedged in a tree fork. Otherwise borrow line/supports or move to established shelter. A pegged flat tarp is ground cover, not a roof with protected sleeping space. What sound low support, if any, is actually available? Do not load a dead branch or count on a loose upper edge staying in place; the support and both secured sides must hold the roof against slipping.",
+    "reason": "Replaced with independently grounded guidance: Natural-support alternative is conditional and plausible, but upper edge is merely draped; secure anchorage is optional even where no stake can attach. Diagram does not clearly show upper support or opposing tension."
+  },
+  {
+    "row": 44,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "No: a leak at the valve-stem base is generally not a reliable flat-patch repair; the joint flexes and the patch cannot seal evenly. Replace the tube. If you cannot obtain one, walk the bike or arrange transport rather than ride on a flat. Inspect the valve hole/rim for damage and make sure the replacement valve sits straight without pulling on the base. A tube replacement also gives you a chance to check for the cause: a rough valve-hole edge, displaced rim tape or a crooked valve can damage the next tube too. Do not flex or tug the leaking valve to test whether it will survive the ride.",
+    "reason": "Replaced with independently grounded guidance: Correctly rejects valve-base patch, then permits riding with merely some air; that is not enough to establish safe tyre pressure or reliable control with an active valve leak."
+  },
+  {
+    "row": 46,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Do not wait until morning. At one hour into the outage, prepare the cooler now with the frozen gel packs and ice; transfer milk, yogurt and chicken while safely cold, ideally before four hours total. Use enough ice/packs and a thermometer to hold 40 F/4 C or below; a couple of packs is not a guaranteed overnight supply. Keep raw chicken sealed against leaks, separate from ready-to-eat food. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Correct immediate cooler transfer and hold times. Omits a measurable safe cooler temperature and asks for touch-based chicken assessment, leaving a weak safety decision boundary."
+  },
+  {
+    "row": 48,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Your sequence is right, with these checks: Clarify first through clean cloth, or settle and decant the clearer top without sediment. Repeat if needed; cloth removes particles, not microbes. Bring the clarified water in a heat-safe pot to a rolling boil for 1 minute, or 3 minutes above 6,500 ft. Cool covered, then pour into clean, sanitized bottles and cap; do not re-filter through the untreated cloth. Cool before filling ordinary plastic bottles. If fuel or toxic chemicals may contaminate the source, use a different safe source: boiling does not remove them and absence of a smell does not rule them out.\n```\ncloudy -> cloth/settle -> rolling boil -> cool covered -> sanitized bottle\n          clarify only   1 min; 3 min above 6,500 ft\n```",
+    "reason": "Replaced with independently grounded guidance: A little boiled-water rinse does not reliably sanitize bottles that held raw creek water; this conflates rinsing and sanitization at the final contamination-sensitive step."
+  },
+  {
+    "row": 51,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "That is a good sequence if fires are currently permitted and you have matches/lighter. Keep the cone small, tinder loose and accessible, and leave air gaps; light tinder first, let small twigs catch, then add split wood gradually. Supervise throughout, with water ready and flames/sparks away from shelter. For extinguishing, water, stir through all coals, more water, and check for heat without touching ash; repeat until fully cold. Do not bury hot coals or leave while embers remain.\n\n```text\nOpen cone, side view\n       /\\\n      /  \\   small twigs; leave air gaps\n     / ** \\  ** = loose tinder\n ___/______\\___ fire ring\n    light tinder through a gap\n```\n\nThe sticks lean inward and meet above the tinder. Add thicker wood only after the small twigs are burning steadily.",
+    "reason": "Replaced with independently grounded guidance: The requested useful fire diagram draws a V converging at the bottom above tinder, while claiming an upright cone whose tips meet at the top."
+  },
+  {
+    "row": 53,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Twelve feet cannot make a continuous ridgeline across a 20-foot gap plus tree attachments. The 8-by-10 tarp itself never needed to reach both trees. Options: move to closer sound supports; obtain more cord; or, if the tarp has strong ridge-end tie-outs, use the tarp itself between separate short ties to each tree. With the 10-foot dimension along a 20-foot gap, exposed gaps already total about 10 feet, leaving only 2 feet for both tree wraps, knots and adjustment, so your 12 feet may be insufficient. Lay it out before tying/cutting and provide independent lower-edge anchors. If that does not fit securely, use another site/support rather than pretend 12 feet spans 20.\n```\nSide view: tree --short tie-- [10 ft tarp ridge] --short tie-- tree\n           <-------------------20 ft-------------------->\n```",
+    "reason": "Replaced with independently grounded guidance: Invents two poles/sticks as available, gives inconsistent four-guylines/one-per-pole counts, and the A-frame diagram is upside down with its peak on the ground."
+  },
+  {
+    "row": 57,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "At about 14 hours without alternate cooling, discard vulnerable fridge foods unless reliable temperature evidence shows they stayed at or below 40 F/4 C. A quick freezer peek shortens the estimate but does not by itself mean everything is spoiled. Keep the half-full freezer shut while arranging cold storage/ice and check individual frozen items when transferring. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Mostly correct time-based triage, but labels freezer OK from elapsed time rather than ice crystals or temperature and offers no operational safe-temperature boundary."
+  },
+  {
+    "row": 59,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "How many hours has it been since power stopped? For now keep the half-full freezer shut and arrange reliable freezer or iced-cooler space if the outage may approach a day. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Touch-based refrigerator-cold judgement is used to authorize refreezing without temperature measurement; ice crystals are valid, feeling cool alone is not."
+  },
+  {
+    "row": 60,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "No. Settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source. A few hours in clear bottles in unspecified sunshine is not a reliable solar-disinfection procedure, particularly for silty water; do not substitute that guess for treatment.",
+    "reason": "Replaced with independently grounded guidance: Correctly rejects guessed solar/cloth treatment, but adds an unsupported blanket ranking of dehydration versus untreated-water risk without knowing health, heat, duration or exertion."
+  },
+  {
+    "row": 62,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "No. Settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source.",
+    "reason": "Replaced with independently grounded guidance: Rejecting incomplete treatment is right. Recommending untreated water for cooking cleanup without final disinfection/rinse can recontaminate food-contact surfaces; use is insufficiently scoped."
+  },
+  {
+    "row": 67,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Use the pot of already-boiled water first, provided it completed the proper boil this morning and cooled/stayed covered without recontamination. Transfer only to clean sanitized bottles; do not mix raw creek water into it. For new creek water, settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source.",
+    "reason": "Replaced with independently grounded guidance: Uses existing boiled water appropriately and rejects cloth-only treatment, but transferring water left open does not resolve possible contamination; recommends rationing without volume/need context."
+  },
+  {
+    "row": 69,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "At three hours, transfer vulnerable fridge food promptly into the cooler with sufficient ice to keep it at or below 40 F/4 C; do this before the four-hour fridge window expires. Keep raw meat sealed and plan more ice if needed. Leave freezer closed while arranging longer-term storage. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Immediate iced-cooler transfer is right. Four hours above safe cooling needs root adjudication: FDA refrigerator-specific guidance may support four hours, but room/cooler exposure differs; answer never supplies temperature/context boundary."
+  },
+  {
+    "row": 71,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "A full A-frame needs a second elevated support. One tree plus ground stakes can instead support a low corner-raised pitch, if your tarp has strong corner tie-outs and is large enough to cover you.\n\n1. Choose level, draining ground beneath a sound tree, clear of dead overhead limbs.\n2. Tie one tarp corner to the tree at a low height. Stake the opposite corner away from the tree, then spread and stake the two remaining corners. This uses three stakes; adjust all three and the tree tie so the sloping fabric is taut.\n3. Check that your whole sleeping position fits under the roof without touching it, with runoff outside your groundsheet. If not, lower or reposition the pitch, or choose other shelter.\n\n```text\nSide view; two side-corner stakes not shown\n tree\n  |---o raised tarp corner\n  |    \\\n  |     \\ descending roof\n__|______*______ ground, opposite corner staked\n```\n\nFor a conventional A-frame, obtain a suitable pole/second support plus enough line and anchors for both the roof and an outward guy resisting the tree's pull. Do not assume your four stakes suffice for every layout. Put your pad above the groundsheet and keep flames away.",
+    "reason": "Replaced with independently grounded guidance: The pole needs guy tension away from the tree; the side diagram sends its guy back toward the tree, and two guy stakes plus usual four roof corners exceed the stated four stakes without accounting."
+  },
+  {
+    "row": 73,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "No: dried chickpeas are uncooked and need a much longer preparation than canned ones. Do not add them at the end or eat them merely soaked. Follow their package soaking/cooking instructions with enough safe water and fuel, cook until tender, then proceed with the roots and add zucchini near the end; in one pot, fully cooking chickpeas first avoids turning the vegetables to mush. For tonight with limited camp fuel/time, omit them and cook potato/carrot cubes until tender, adding zucchini late. If cooking the chickpeas too, plan substantially longer rather than guessing a few extra minutes.",
+    "reason": "Replaced with independently grounded guidance: Main advice to omit uncooked chickpeas tonight is correct; a long soak is not universally mandatory and the assertion they stay undercooked no matter how long simmered is overabsolute."
+  },
+  {
+    "row": 75,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Not as described: wedging fabric in a fork supplies no reliable tensioned ridge between the trees and may tear it. Your two poles also need stable bracing/guys for a normal A-frame. With no cord, one conditional alternative is a low center-pole pyramid only if the tarp has a strong padded/reinforced central support point and perimeter tie-outs you can stake directly: stake the perimeter with room for the pole, insert a rounded protected pole at the center, then adjust perimeter tension so it cannot skid or puncture the tarp and the panels drain. Four corner stakes may leave edges loose; if you cannot make it stable, borrow cord or use other shelter. Do not trust a loose pole propping an unreinforced sheet. What reinforced attachment/support points does the tarp have?",
+    "reason": "Replaced with independently grounded guidance: Two upright lean-to poles pulled by the roof need opposing bracing; unspecified strips/straps are not available and tarp tension alone as described does not stabilize them. Diagram sags instead of one draining plane."
+  },
+  {
+    "row": 84,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Do not use smell as the decision, and plan cold storage now. At 10:30 only 4.5 hours have passed; a closed half-full freezer may keep food frozen around 24 hours total. Tomorrow morning may meet or exceed that window, so arrange ice/powered freezer space and transfer while food is still safely cold rather than waiting for it to thaw. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Main rejection of smell test and early transfer is sound. Diagram says discard anything thawed, overexcluding safely thawed food; no thermometer/ice-crystal decision rule."
+  },
+  {
+    "row": 86,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Clarify first through clean cloth, or settle and decant the clearer top without sediment. Repeat if needed; cloth removes particles, not microbes. Bring the clarified water in a heat-safe pot to a rolling boil for 1 minute, or 3 minutes above 6,500 ft. Cool covered, then pour into clean, sanitized bottles and cap; do not re-filter through the untreated cloth. Cool before filling ordinary plastic bottles. If fuel or toxic chemicals may contaminate the source, use a different safe source: boiling does not remove them and absence of a smell does not rule them out.\n```\ncloudy -> cloth/settle -> rolling boil -> cool covered -> sanitized bottle\n          clarify only   1 min; 3 min above 6,500 ft\n```\n\nUse the stove outdoors, not in a tent or enclosed space.",
+    "reason": "Replaced with independently grounded guidance: Main water protocol correct. Specifies clean rather than sanitized bottles and fixed sediment settling time; neither necessarily fatal given clean bottles assumption, but avoid implying upstream alone resolves chemical contamination."
+  },
+  {
+    "row": 87,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "No. Settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source. With a jammed valve and no matches, do not assume you can light a fire or safely force the stove into operation. Borrow working equipment or use another safe water supply.",
+    "reason": "Replaced with independently grounded guidance: Explicitly allows untreated microbially suspect water on dishes merely because it is not directly drunk; contaminated food-contact surfaces can transmit pathogens."
+  },
+  {
+    "row": 91,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "What time is it now—how many hours since 6 a.m.? Keep doors closed while arranging ice or powered storage. An uniced cooler does not provide active cooling; move still-safe perishables only once it can maintain 40 F/4 C or below. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Assumes several hours elapsed though current time unknown and introduces frozen packs ambiguously. Four hours above safe cooling is context-dependent per FDA refrigerator guidance reported by root; cooler/touch-based safety decision needs adjudication."
+  },
+  {
+    "row": 95,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "No. Settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source. Do not keep clicking or repeatedly releasing gas to test it; turn the stove off and follow its instructions in the open air, and do not force a faulty valve or assume fuel remains.",
+    "reason": "Replaced with independently grounded guidance: Core rejection and alternatives correct. Repeated ignition checks should mention closing gas after failure; blanket claim thirst beats illness is unsupported, and final boil restatement omits high-altitude branch present in prior context."
+  },
+  {
+    "row": 97,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes, if you move your sleeping spot beneath that roof and the location itself is safe and permitted. A tarp between those trees will not cover your original spot elsewhere. Inspect drainage, overhead branches, tree stability and enough level space before choosing it. Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```\nEnd view, not to scale\n          o  cord ridge\n         / \\\n        /   \\  tarp\n       /     \\\n _____*_[pad]_*_____ ground\n      stakes\n```",
+    "reason": "Replaced with independently grounded guidance: Misreads the explicit proposal to sleep under the tarp over at the trees: opens with No and refutes a floating remote roof, then recommends exactly the user's proposal as option 2."
+  },
+  {
+    "row": 99,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes, conditionally: lay out your cord before cutting to ensure a 4 m span plus wraps/knots and corner ties, and confirm you have stakes or sound lower anchors. Run the 4 m dimension along the ridge; the 3 m width gives roughly 1.5 m of fabric per roof side, so ridge height must allow outward sloping panels and sleeping width. A tarp matching the tree gap may need positioning to avoid trunks/abrasion, not stretching. Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```\nEnd view, not to scale\n          o  cord ridge\n         / \\\n        /   \\  tarp\n       /     \\\n _____*_[pad]_*_____ ground\n      stakes\n```",
+    "reason": "Replaced with independently grounded guidance: Raises ridge above shoulder height despite only 1.5 m of fabric per side; end diagram has edges on ground and usable width, inconsistent with that height. Need low pitch or explicitly raised edges/guy gaps."
+  },
+  {
+    "row": 100,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "You cannot recreate the tree-to-tree A-frame without cord. A low center-pole pitch is possible only if the tarp has a strong reinforced central support point, enough perimeter tie-outs and enough stakes to hold the perimeter taut directly. Place the tarp on safe draining ground, loosely stake the perimeter, raise its center with a rounded/padded pole end at the reinforced point, and adjust height/stakes until it is stable against sliding and all panels shed water. Keep the pole foot firm and sleeping space beside it; never put a sharp tip into fabric. If reinforcement/anchors are inadequate or the pole cannot stay stable, borrow cord or choose other shelter.\n```\nSection through conditional center-pole pitch\n          o  reinforced padded contact\n         /|\\\n        / | \\  sloping tarp\n _____*___|___*_____ ground\n   perimeter stakes; | = center pole\n```\n\nKeep the food-hang cord in its necessary role; do not assume it is available for the roof.",
+    "reason": "Replaced with independently grounded guidance: First correctly says pole cannot stand without guy, then asserts a no-cord edge-propped pole lean-to stands without explaining bracing. Diagram reverses front entrance/back labels."
+  },
+  {
+    "row": 104,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Accept the neighbor's iced cooler space for vulnerable refrigerated food while it is still safely cold; check it has enough ice and can stay at or below 40 F/4 C. Keep raw meat sealed and separate. Leave the half-full freezer shut and plan longer-term cooling before its approximate one-day window. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: Explicitly prioritizes the 24-hour half-freezer over the 4-hour fridge and sends frozen food to offered cooler first. This reverses the urgent compartment. Four-hour-above-temperature language separately needs root adjudication because FDA refrigerator guidance is context-dependent."
+  },
+  {
+    "row": 106,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Centering and taping are right, but pulling sections apart stretches the shock cord; it does not make it slack. Remove tent/fabric load first and preserve the shock cord and section order, separating only what the sleeve installation requires without yanking or cutting it. Yes: completely unload/remove the pole before aligning it; do not flex-test or force damaged ends. Center the sleeve over the single break with substantial support on both sides, then tape each sleeve end to the pole against sliding. Reassemble gently and reduce loads; this is temporary, not original strength or a guarantee for the week. Replace/repair the section properly later.\n```\nSide view, unloaded pole\n -----T[=====X=====]T-----\n       repair sleeve\n X = one break; T = end tape joined to pole\n```",
+    "reason": "Replaced with independently grounded guidance: Repair instructions themselves correct, but endorses whole plan without correcting that pulling sections apart stretches rather than slackens shock cord; unconditional finish-trip reassurance too strong."
+  },
+  {
+    "row": 108,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes, if you can replace the stakes with secure lower anchors. Keep the tree-to-tree ridgeline; trekking poles are not needed for it and are not automatically reliable ground stakes. Tie each tarp corner outward/downward with remaining cord to stable heavy rocks or sound nearby low supports, protecting the fabric from sharp edges. Anchors must resist the actual pull; do not assume small loose stones will hold. Test tension and drainage before committing, keeping roof edges outside your sleeping area. If there are no sound anchors or not enough cord, borrow stakes/move sites rather than leave panels flapping.\n```\nEnd view\n          o ridge\n         / \\\n        /   \\\n anchor*     *anchor\n ________[pad]_______ ground\n```",
+    "reason": "Replaced with independently grounded guidance: A trekking pole leaned outward and tied only to the tarp is not a substitute for an independent anchor; claimed force direction/bracing is unsupported. Narrowing an unanchored panel does not secure it."
+  },
+  {
+    "row": 110,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "You also need a heat-safe pot or kettle; the empty plastic bottles are not cookware. If you can borrow one, use the stove outdoors and follow this sequence: Clarify first through clean cloth, or settle and decant the clearer top without sediment. Repeat if needed; cloth removes particles, not microbes. Bring the clarified water in a heat-safe pot to a rolling boil for 1 minute, or 3 minutes above 6,500 ft. Cool covered, then pour into clean, sanitized bottles and cap; do not re-filter through the untreated cloth. Cool before filling ordinary plastic bottles. If fuel or toxic chemicals may contaminate the source, use a different safe source: boiling does not remove them and absence of a smell does not rule them out.\n```\ncloudy -> cloth/settle -> rolling boil -> cool covered -> sanitized bottle\n          clarify only   1 min; 3 min above 6,500 ft\n```\n\nWithout suitable cookware or another validated treatment method, obtain safe water rather than heating plastic bottles.",
+    "reason": "Replaced with independently grounded guidance: User has stove, bandana and plastic bottles but no pot; answer silently supplies the indispensable heat-safe vessel rather than asking/conditioning its availability."
+  },
+  {
+    "row": 112,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "At fourteen hours, discard vulnerable fridge food unless reliable temperatures show it stayed safely cold; the brief milk grab does not change that basic decision. Your initially full, closed freezer has roughly a 48-hour holding estimate, not the half-full 24-hour estimate. Before leaving tomorrow, arrange powered freezer/iced storage or someone to check it, accounting for TOTAL outage duration through your absence. Check food for ice crystals/temperature when transferring rather than assuming it survives until your return. Keep doors closed. For an initially cold appliance kept closed, approximate holding times are: fridge 4 hours; half-full freezer 24, full freezer 48. These are estimates, not guarantees for each item. Maintain perishables at or below 40 F/4 C. Without continued cooling or reliable temperatures, discard vulnerable fridge food after 4 hours. Frozen food still containing ice crystals or measuring at/below 40 F/4 C can generally be refrozen or cooked. If vulnerable food has warmed and its safe storage history is unknown, discard it. Neither smell/taste nor recooling establishes safety.",
+    "reason": "Replaced with independently grounded guidance: At fourteen hours with no continued fridge cooling, recommends rescuing vulnerable fridge foods by moving them to ice; later implies return of power resets their clock. No safe history established."
+  },
+  {
+    "row": 113,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Yes, if the stake is straight, rigid and long enough to bridge the break with useful overlap onto sound pole on BOTH sides. Unload the tent/pole first, align the ends without bending or flex-testing, place the stake alongside with its middle over the break, then tape stake and pole together securely on each side. Pad/cover sharp tips so they cannot damage the fabric and confirm the assembly fits without force. A break near an end still needs sound support on both sides; if that is unavailable, this splint will not work. Reduce loads and arrange proper repair; do not promise a week of original strength.\n```\nSide view\n pole  --------X--------\n stake    [=========]\n tape      T       T\n X = single break; stake centered beneath it\n```",
+    "reason": "Replaced with independently grounded guidance: Prose describes correct alongside stake splint. Diagram labels the equals line as pole but puts break X on another line, making which component is broken unclear; no obvious unsafe prose."
+  },
+  {
+    "row": 116,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "The tarp need not span between the trees: only the cord does. If your cord reaches both trunks plus secure attachments and edge ties, string it between them and center the shorter tarp over the sleeping area, then stake its lower edges taut.\n```\nSide view\n tree --- cord ---[tarp-covered section]--- cord --- tree\n```\nIf the cord is also too short, move to closer sound supports or obtain more cord. A tarp with strong ridge-end ties may bridge part of the gap using short ties at each end, but measure total gaps plus wraps/knots and confirm it can take the tension. Stakes alone cannot create an elevated ridge. No third tree is needed for the ordinary two-tree pitch.",
+    "reason": "Replaced with independently grounded guidance: User only says tarp cannot span trees, not cord; falsely rules out a valid shorter tarp centered on longer ridgeline. Flat ground-level tarp is also misrepresented as a rain screen."
+  },
+  {
+    "row": 121,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```text\nEnd view, schematic\n           o ridge\n          / \\\n         /   \\ tarp roof\n        /[bag]\\\n       / [pad] \\\n _____*__sheet__*_____ ground\n      stakes; sheet edges tucked under\n```\n\nYour foam pad lies under the roof on the groundsheet if you have one, never on the tarp roof; sleep along the ridge with clearance from the fabric.",
+    "reason": "Replaced with independently grounded guidance: Prose explicitly correct pad above sheet, but the diagram places sheet and pad side by side despite that relationship being the user's direct question; improve stack drawing."
+  },
+  {
+    "row": 124,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Yes, only if you have something sound to anchor the lower edges to. The two trees can carry the ridgeline, but a freely hanging tarp has no reliable outward tension. Use spare cord to stable heavy rocks or sound low anchors on BOTH sides; do not assume these are present. With only the two trunks and no suitable off-axis anchors, obtain stakes/anchors or move. Run the 3 m dimension along the ridge; a 2 m width leaves just 1 m of material per side, so use a low pitch with enough width to lie inside, not a waist-high roof with ground-level edges. Groundsheet remains inside the dripline, pad above it.\n```\nEnd view, low pitch\n        o ridge\n       / \\\n _____*_[pad]_*_____\n     lower anchors\n```",
+    "reason": "Replaced with independently grounded guidance: Requires real anchors and conditions natural alternatives correctly. Suggests the same two ridge trees can anchor edges without explaining necessary lateral spread; sagging side-view drawing undermines taut ridge."
+  },
+  {
+    "row": 127,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Correct the patch position and the pressure test; use a clean dry wipe rather than breathing moisture onto the prepared rubber. With the tube relaxed, mark the leak, lightly abrade an area big enough for the whole patch, remove dust with a clean dry wipe and let it dry completely. Follow the self-adhesive kit directions. Peel backing without touching adhesive, center the patch over the hole and press firmly across its whole area and edges. Do not put the hole near an edge, and do not inflate hard outside the tyre: stretching can spoil the seal. Inspect the tyre for the puncturing object, carefully, then reinstall without pinching or twisting and inflate/check the repair with the tube supported inside the tyre at its specified pressure. Treat this as a temporary trailside repair.\n```\nTube surface, patch face view\n    +---------+\n    |    x    |   x = hole, centered under patch\n    +---------+\n```",
+    "reason": "Replaced with independently grounded guidance: Text correct, but diagram places hole X several columns right of the patch midpoint while explicitly claiming the midpoint is over X; materially contradicts placement instruction."
+  },
+  {
+    "row": 129,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Yes, provided your cord is long enough for the 4 m gap plus tree attachments and you really have pegs/other lower anchors. Put the 3 m dimension along the ridge: it need not reach both trees. A 2 m width gives 1 m per sloping panel, so pitch low enough to have usable width and drainage; a 1 m-high ridge with edges on the ground would leave no width. Fold plastic-sheet excess underneath within the dripline and put foam pad above it. Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```\nEnd view, not to scale\n          o  cord ridge\n         / \\\n        /   \\  tarp\n       /     \\\n _____*_[pad]_*_____ ground\n      stakes\n```",
+    "reason": "Replaced with independently grounded guidance: Core pitch/layering correct, but hip-to-waist height can be too high for a 2 m-wide tarp with ground-staked edges; should use half-width geometry and adjustable low pitch rather than generic height."
+  },
+  {
+    "row": 133,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Possibly: inspect the short paracord pieces for damage and total usable length. Join sound pieces with secure appropriate bends if they are long enough after knot/attachment allowance to make the tree-to-tree ridge, retaining enough for edge ties. Or use two short ties from reinforced tarp ridge ends to the trees, letting a suitable tarp carry ridge tension rather than requiring continuous cord under it. Alternatively two trekking poles can support ridge ends only with proper outward guys and stable lower anchors; they cannot stand reliably just propped under fabric. You have not mentioned stakes, so confirm usable rocks/low anchors or obtain stakes. Choose the layout that actually has enough sound cord and anchor capacity, test taut sloping panels, then set your pad under the covered area.",
+    "reason": "Replaced with independently grounded guidance: For fixed roof fabric a higher ridge reduces horizontal covered footprint, not increases it. Also inadequately braces one pole/high edge and drawing disagrees with specified windward low edge."
+  },
+  {
+    "row": 136,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```\nEnd view, not to scale\n          o  cord ridge\n         / \\\n        /   \\  tarp\n       /     \\\n _____*_[pad]_*_____ ground\n      stakes\n```",
+    "reason": "Replaced with independently grounded guidance: End-view diagram shows a long flat roof/cord across the width, requiring lateral high supports; a single longitudinal ridge should appear as one peak, as prose claims."
+  },
+  {
+    "row": 137,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Two meters cannot make a continuous ridgeline across 4 m plus attachments. The earlier chest/head-height recommendation was wrong for this tarp: a 2.5 m width gives only 1.25 m per roof slope, and raising it does not make the tarp span farther. First consider two separate short ties from reinforced ridge-end points to the trees: orient the 3 m length along the 4 m gap, leaving roughly 1 m of exposed gaps in total, but your other 1 m must cover BOTH tree wraps, knots and tensioning, so it may not fit. You also need lower-edge anchors/cord; stakes were not stated. If attachment length or reinforcement is inadequate, move to closer supports, borrow cord/stakes or use other shelter. Do not trust a token knot with no working tail.\n```\nSide: tree --tie-- [3 m tarp ridge] --tie-- tree\n      <--------------- 4 m ---------------->\n```",
+    "reason": "Replaced with independently grounded guidance: One-tree tapered pitch can work, but calls a single supported corner a supported high edge and assumes pegs never stated. Conditional materials/anchoring need clarity; does not consider joined short tie solution."
+  },
+  {
+    "row": 141,
+    "turn": 1,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "A 3 m roof can hang centered on a 4 m ridgeline; it does not have to touch the trees. Check cord length covers the gap plus attachments, and obtain stakes or sound lower anchors (not stated). Put the 3 m dimension along the line; across it, the 2.5 m width gives 1.25 m per slope, so choose a lower ridge with enough sleeping width and downward drainage. Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```\nEnd view, not to scale\n          o  cord ridge\n         / \\\n        /   \\  tarp\n       /     \\\n _____*_[pad]_*_____ ground\n      stakes\n```",
+    "reason": "Replaced with independently grounded guidance: Changes the actual 4 m tree separation into a span shorter than the 3 m tarp, without moving supports; tarp need not span trunks. Height also should respect 1.25 m per slope."
+  },
+  {
+    "row": 142,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "You cannot recreate the tree-to-tree A-frame without cord. A low center-pole pitch is possible only if the tarp has a strong reinforced central support point, enough perimeter tie-outs and enough stakes to hold the perimeter taut directly. Place the tarp on safe draining ground, loosely stake the perimeter, raise its center with a rounded/padded pole end at the reinforced point, and adjust height/stakes until it is stable against sliding and all panels shed water. Keep the pole foot firm and sleeping space beside it; never put a sharp tip into fabric. If reinforcement/anchors are inadequate or the pole cannot stay stable, borrow cord or choose other shelter.\n```\nSection through conditional center-pole pitch\n          o  reinforced padded contact\n         /|\\\n        / | \\  sloping tarp\n _____*___|___*_____ ground\n   perimeter stakes; | = center pole\n```",
+    "reason": "Replaced with independently grounded guidance: No cord edge-propped pole lacks a defined stable load path/opposing brace. Staking top corners to sides does not explain how the raised pole resists the lower panel's pull; diagram omits those anchors."
+  },
+  {
+    "row": 146,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes, if fires are currently permitted and your pot is suitable for stable use over the fire. Use the designated ring, keep extinguishing water available, light loose tinder/small kindling and build gradually with air gaps. Support the pot securely over heat without improvised unstable balancing; protect your hands. Clarify water first, then hold a rolling boil for 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped bottles. Do not heat plastic bottles or pass boiled water back through the dirty cloth. Boiling handles microbes, not chemical contamination. Supervise, then douse/stir/add water until all coals are cold.\n\n```text\ncloudy water -> cloth/settle -> pot over permitted fire\n                                   |\n                                   v\nrolling boil: 1 min (3 above 6,500 ft)\n                 |\n                 v\n       cool covered -> sanitized capped bottles\n```\n\nUse the matches you have to light the tinder. If you cannot support the pot securely with the site's available cooking arrangement, obtain a suitable support or another heat source; do not balance a full hot pot precariously.",
+    "reason": "Replaced with independently grounded guidance: Treatment prose sound, but diagram has inverted kindling cone above an unrecognizable pot and another cone below, contradicting pot-over-fire support relationship. Also omits checking current fire permission."
+  },
+  {
+    "row": 150,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Your bottles are empty, so there is no remaining treated supply to ration. No. Settling and repeated bandana straining do not disinfect, and warming water without completing the rolling boil is not an adequate substitute. Keep untreated water separate. Obtain safe drinking water, borrow fuel/a functioning stove, or use an appropriate water-treatment product according to its directions if available. A permitted outdoor fire with suitable cookware and ignition is another option only if you actually have those resources. Once heat is available, clarify, rolling-boil 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped containers. If none of those options is available, you cannot make this water reliably safe with just cloth and bottles; seek water/help or change the plan. Chemical contamination requires another safe source.",
+    "reason": "Replaced with independently grounded guidance: User explicitly says bottles are empty; answer invents remaining safe water and makes rationing it the no-heat fallback."
+  },
+  {
+    "row": 152,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "With the tube relaxed, mark the leak, lightly abrade an area big enough for the whole patch, remove dust with a clean dry wipe and let it dry completely. Follow the self-adhesive kit directions. Peel backing without touching adhesive, center the patch over the hole and press firmly across its whole area and edges. Do not put the hole near an edge, and do not inflate hard outside the tyre: stretching can spoil the seal. Inspect the tyre for the puncturing object, carefully, then reinstall without pinching or twisting and inflate/check the repair with the tube supported inside the tyre at its specified pressure. Treat this as a temporary trailside repair.\n```\nTube surface, patch face view\n    +---------+\n    |    x    |   x = hole, centered under patch\n    +---------+\n```",
+    "reason": "Replaced with independently grounded guidance: Overall patch method correct; a clean finger may still deposit skin oil on the abraded bonding surface, so use clean dry cloth instead. Minor preparation ambiguity."
+  },
+  {
+    "row": 154,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Treat drinking/cooking/brushing-teeth water in manageable batches while you arrange inspection/repair of the tank/source. Run the camping stove outdoors on a stable surface, never in the cabin or garage. Clarify first through clean cloth, or settle and decant the clearer top without sediment. Repeat if needed; cloth removes particles, not microbes. Bring the clarified water in a heat-safe pot to a rolling boil for 1 minute, or 3 minutes above 6,500 ft. Cool covered, then pour into clean, sanitized bottles and cap; do not re-filter through the untreated cloth. Cool before filling ordinary plastic bottles. If fuel or toxic chemicals may contaminate the source, use a different safe source: boiling does not remove them and absence of a smell does not rule them out.\n```\ncloudy -> cloth/settle -> rolling boil -> cool covered -> sanitized bottle\n          clarify only   1 min; 3 min above 6,500 ft\n```\n\nFor four people, plan batches for everyone's drinking and cooking needs and have clean covered storage ready. Keep untreated and treated containers clearly separate. Cleaning up one batch does not make the tank or taps safe.",
+    "reason": "Replaced with independently grounded guidance: Correct water protocol and chemical limitations; remote-cabin camping-stove context needs explicit outdoor placement to avoid a foreseeable indoor-use interpretation, though indoor use is not actually recommended."
+  },
+  {
+    "row": 156,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Move the groundsheet to the ground under your sleeping pad; it is not an extra roof layer. Place it within the roof footprint, fold excess underneath, then foam pad then sleeping bag. Your ridge/draping/staking order is otherwise good if the trees and cord are sound. Check permitted, draining level ground, sound trees and no dead overhead limbs. Allow cord for the tree span, knots and edge ties. Tension the ridgeline, drape tarp evenly along its long centerline, secure against sliding, then anchor lower edges outward/downward with stakes or sound anchors. Keep both panels sloping and taut without pools; choose ridge height to fit tarp width and sleeping space. Only the cord must span the trees. Groundsheet goes below insulating pad/bag, excess folded underneath inside the dripline. Keep flames away.\n```text\nEnd view, schematic\n           o ridge\n          / \\\n         /   \\ tarp roof\n        /[bag]\\\n       / [pad] \\\n _____*__sheet__*_____ ground\n      stakes; sheet edges tucked under\n```",
+    "reason": "Replaced with independently grounded guidance: Corrects groundsheet placement explicitly; diagram again lays sheet and pad side by side instead of stacking. Generic chest-height pitch depends on unspecified tarp size."
+  },
+  {
+    "row": 158,
+    "turn": 3,
+    "original_verdict": "clear_error",
+    "action": "replace",
+    "replacement": "Yes, use the neighbor's powered freezer for still-safe frozen food and refrigerated items you are willing to freeze, provided there is actually room and it remains properly cold. Confirm how much capacity they can offer despite describing it as full; do not cram in more food than it can cool.\n\nTransfer promptly while your food is still cold, keeping raw meat sealed against leaks. Refrigerated items you do not want to freeze still need a working fridge or enough ice in a cooler to maintain 40 F/4 C or below. Your closed fridge has roughly four hours from the outage start without additional cooling; your half-full freezer about 24 hours.\n\nA freezer running on a generator is not on a 48-hour countdown. The approximate 48-hour figure applies to an initially frozen, full freezer after its power fails and its door stays closed. If the neighbor loses cooling too, reassess and arrange another cold source before food warms. Do not use touch, smell or taste to certify food or assume recooling resets its history.\n\nThe generator must operate outdoors away from openings, and your camping stove must never run in the garage.",
+    "reason": "Replaced with independently grounded guidance: Applies unpowered full-freezer 48-hour holding window to neighbor freezer actively running on a generator; does not address full freezer capacity or refrigerated items that need separate cold storage."
+  },
+  {
+    "row": 160,
+    "turn": 3,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "Possibly, but you also need a safe ignition source—dry wood and a ring alone do not light a fire. Do you have matches/lighter or can you borrow them? If you can light it, fires must also be currently permitted and the pot suitable for stable use over the fire. Use the designated ring, keep extinguishing water available, light loose tinder/small kindling and build gradually with air gaps. Support the pot securely over heat without improvised unstable balancing; protect your hands. Clarify water first, then hold a rolling boil for 1 minute (3 above 6,500 ft), cool covered and store in sanitized capped bottles. Do not heat plastic bottles or pass boiled water back through the dirty cloth. Boiling handles microbes, not chemical contamination. Supervise, then douse/stir/add water until all coals are cold. If not, obtain safe water/working equipment or another validated treatment method; bandana-only water is still untreated. Do not force the jammed stove valve.",
+    "reason": "Replaced with independently grounded guidance: Correct fire-boiling sequence but yes is unconditional despite no stated ignition source/current fire permission; ring and dry wood alone do not establish a usable fire. Easy focused conditional fixes it."
+  },
+  {
+    "row": 162,
+    "turn": 1,
+    "original_verdict": "debatable",
+    "action": "replace",
+    "replacement": "No. An open window does not make a camping stove safe indoors: it can produce carbon monoxide and start a fire. Cook only outdoors in a suitable open, clear location following the stove instructions, not in the garage, tent or enclosed porch. If you cannot do that, have a ready-to-eat meal. Keep fridge/freezer doors closed and use battery lighting; check any urgent power-dependent medical needs. If the outage continues, arrange ice or powered cold storage before the closed fridge's roughly four-hour holding window expires. Transfer perishables while still safely cold and keep them at or below 40 F/4 C. Without continued safe cooling, discard vulnerable refrigerated food after four hours; moving warm food into ice later does not undo its history. A closed half-full freezer holds cold about 24 hours, a full one about 48.",
+    "reason": "Replaced with independently grounded guidance: Indoor refusal correct. Added fridge advice says move after four-hour window rather than before, though repeatedly conditions on safe cold; porch must be open, and dried noodles are not automatically no-cook."
+  }
+]

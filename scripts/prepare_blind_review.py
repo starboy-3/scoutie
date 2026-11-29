@@ -5,7 +5,9 @@ p=argparse.ArgumentParser();p.add_argument('run',type=Path);a=p.parse_args()
 def read(path):return [json.loads(x) for x in path.read_text().splitlines() if x.strip()]
 def users(row):return tuple(m['content'].strip() for m in row['messages'] if m['role']=='user')
 parent=read(Path('dataset-uploads/training-iteration-1/train.jsonl'));seen={users(r) for r in parent}
-raw=read(a.run/'output/new/train.jsonl');new=[];blind=[]
+source=a.run/'output/new/train.jsonl'
+if not source.exists():source=a.run/'output/train.jsonl'
+raw=read(source);new=[];blind=[]
 for row_no,r in enumerate(raw,1):
  if users(r) in seen:continue
  messages=[m for m in r['messages'] if m['role']!='system']

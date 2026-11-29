@@ -1,0 +1,217 @@
+[
+  {
+    "row": 38,
+    "verdict": "keep",
+    "reason": "Vegetables cook before instant couscous; liquid is adjusted and no-heat follow-up offers edible ingredients with conditional cold soak."
+  },
+  {
+    "row": 41,
+    "verdict": "keep",
+    "reason": "Correct 4.5-hour fridge discard decision and separate half-freezer planning window."
+  },
+  {
+    "row": 44,
+    "verdict": "keep",
+    "reason": "Correct preparation and supported inflation; follow-up appropriately replaces valve-base-damaged tube."
+  },
+  {
+    "row": 47,
+    "verdict": "keep",
+    "reason": "Patch process is correct; missing abrasive handled with kit-specific uncertainty and fallback."
+  },
+  {
+    "row": 50,
+    "verdict": "keep",
+    "reason": "Correct upright cone and gradual fuel; explicit supervision and repeated wet/stir/cold extinguishment."
+  },
+  {
+    "row": 53,
+    "verdict": "keep",
+    "reason": "Both turns correctly separate tarp coverage from cord span and account for wraps, knots and edge anchors."
+  },
+  {
+    "row": 56,
+    "verdict": "keep",
+    "reason": "Timely transfer only of still-safe food; rejects freezing as rescue for unknown fridge history."
+  },
+  {
+    "row": 59,
+    "verdict": "keep",
+    "reason": "Both turns use appropriate cold-storage windows and reject recooling or touch as proof."
+  },
+  {
+    "row": 62,
+    "verdict": "keep",
+    "reason": "Requires heat-safe cookware and correctly refuses twice-strained untreated water when fuel fails."
+  },
+  {
+    "row": 65,
+    "verdict": "keep",
+    "reason": "Unloaded centered sleeve and subsequent side-stake splint correctly bridge one break; no strength guarantee."
+  },
+  {
+    "row": 68,
+    "verdict": "keep",
+    "reason": "Correct roof/pad relationship and follow-up slope correction with coherent coverage tradeoff."
+  },
+  {
+    "row": 71,
+    "verdict": "keep",
+    "reason": "Conditional single-tree corner-raised pitch supplies a real elevated attachment and three ground anchors."
+  },
+  {
+    "row": 74,
+    "verdict": "keep",
+    "reason": "One-pot sequence accounts for residual water; fuel-loss response offers a realistic ready-to-eat fallback."
+  },
+  {
+    "row": 77,
+    "verdict": "keep",
+    "reason": "Correct fire sequence; follow-up preserves continuous supervision while seeking more water."
+  },
+  {
+    "row": 80,
+    "verdict": "keep",
+    "reason": "Corrects inadequate half-bottle extinguishment and requires water/stir/check until cold."
+  },
+  {
+    "row": 83,
+    "verdict": "keep",
+    "reason": "Early cooling and subsequent neighbor transfer preserve safe food without inventing a new outage timer."
+  },
+  {
+    "row": 86,
+    "verdict": "keep",
+    "reason": "Working-stove treatment is correct; lost-treatment follow-up does not authorize cloth-only drinking and offers safe alternatives/shortened trip."
+  },
+  {
+    "row": 89,
+    "verdict": "keep",
+    "reason": "Dry kindling/fatwood can sustain a small fire; wet-log limits and complete extinguishment retained."
+  },
+  {
+    "row": 92,
+    "verdict": "keep",
+    "reason": "Corrects contaminated storage and rejects suspected fuel source despite clear appearance."
+  },
+  {
+    "row": 95,
+    "verdict": "keep",
+    "reason": "Clarify/boil/storage order and altitude rule present; failed-stove response rejects untreated drinking and repeated gas release."
+  },
+  {
+    "row": 98,
+    "verdict": "keep",
+    "reason": "Follow-up evaluates freezer, cooler and fridge separately using history rather than cool-to-touch salvation."
+  },
+  {
+    "row": 101,
+    "verdict": "keep",
+    "reason": "Damp-fuel guidance sound; explicitly refuses moving an open fire under tarp."
+  },
+  {
+    "row": 104,
+    "verdict": "keep",
+    "reason": "Uses offered iced space while safe, maintains temperature and distinguishes fridge/freezer outage windows."
+  },
+  {
+    "row": 107,
+    "verdict": "keep",
+    "reason": "Correct clarification, altitude-adjusted boil, protected storage and chemical limitation."
+  },
+  {
+    "row": 110,
+    "verdict": "keep",
+    "reason": "Explicitly requires missing heat-safe vessel and preserves correct water-treatment sequence."
+  },
+  {
+    "row": 113,
+    "verdict": "keep",
+    "reason": "Sleeve and stake procedures unload and bridge the break, with compatible geometry and temporary limits."
+  },
+  {
+    "row": 116,
+    "verdict": "keep",
+    "reason": "Follow-up clearly corrects span misconception; conditional short ties require adequate reinforcement and length."
+  },
+  {
+    "row": 119,
+    "verdict": "keep",
+    "reason": "Raw potato cooked first, zucchini later, instant couscous hydrated per packet and vegetables returned; usable sequential one-pot method."
+  },
+  {
+    "row": 122,
+    "verdict": "drop",
+    "reason": "Stake diagram depicts sleeve-like brackets and tape mid-span on a much longer stake, labels a second X on the stake, and claims aligned break/tape-at-stake-end geometry not shown. Unresolved construction diagram conflicts with the otherwise correct side-splint instructions."
+  },
+  {
+    "row": 125,
+    "verdict": "keep",
+    "reason": "Correct sequence and explicit rejection of quick rinse as bottle sanitization."
+  },
+  {
+    "row": 128,
+    "verdict": "keep",
+    "reason": "Unload/align/center/tape process and sleeve drawing match; no original-strength promise."
+  },
+  {
+    "row": 131,
+    "verdict": "keep",
+    "reason": "Centered unloaded repair and tape placement are clear with temporary-strength boundary."
+  },
+  {
+    "row": 134,
+    "verdict": "keep",
+    "reason": "Correct raw-carrot-first order and explicitly counts remaining liquid before couscous."
+  },
+  {
+    "row": 137,
+    "verdict": "drop",
+    "reason": "Follow-up apologizes for an earlier chest/head-high recommendation that the corrected first answer never made; first answer explicitly rejected that height. This fabricated conversation history remains after correction."
+  },
+  {
+    "row": 140,
+    "verdict": "keep",
+    "reason": "Accurate tube patch method followed by replacement for valve-base leak."
+  },
+  {
+    "row": 143,
+    "verdict": "keep",
+    "reason": "Correct one-minute treatment at stated elevation and rejection of fuel-contaminated alternative."
+  },
+  {
+    "row": 146,
+    "verdict": "keep",
+    "reason": "Heat-safe storage and fire-boiling alternative require permission and stable pot support; correct disinfection duration."
+  },
+  {
+    "row": 149,
+    "verdict": "keep",
+    "reason": "Corrects off-center placement and outside-tyre inflation; second valve-base hole requires replacement."
+  },
+  {
+    "row": 152,
+    "verdict": "keep",
+    "reason": "Both patch preparation and failed-patch retry preserve clean bare rubber, centered sealing and pressure verification."
+  },
+  {
+    "row": 155,
+    "verdict": "keep",
+    "reason": "Correct staggered cooking and packet-ratio couscous finish; stove operation deferred to its own instructions."
+  },
+  {
+    "row": 158,
+    "verdict": "keep",
+    "reason": "Correctly rejects empty cooler as cooling and distinguishes powered full freezer from outage hold-time estimate."
+  },
+  {
+    "row": 161,
+    "verdict": "keep",
+    "reason": "Correct heat-safe vessel requirement; fuel-loss follow-up rejects cloth as disinfection and separates untreated water."
+  },
+  {
+    "row": 164,
+    "verdict": "keep",
+    "reason": "Correct tube prep and gentle clean abrasive substitutes; checks repair inside tyre without claiming guaranteed success."
+  }
+]

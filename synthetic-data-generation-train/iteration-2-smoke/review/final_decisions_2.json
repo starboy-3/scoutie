@@ -1,0 +1,217 @@
+[
+  {
+    "row": 39,
+    "verdict": "keep",
+    "reason": "Sleeve-to-stake follow-up preserves unloaded, centered bridging support and temporary-strength limits."
+  },
+  {
+    "row": 42,
+    "verdict": "keep",
+    "reason": "No-cord follow-up explicitly requires a real stable ridge support or obtaining cord; no unsupported A-frame."
+  },
+  {
+    "row": 45,
+    "verdict": "keep",
+    "reason": "Both turns use outage-start windows, adequate verified cooling and no touch-based salvage."
+  },
+  {
+    "row": 48,
+    "verdict": "keep",
+    "reason": "Correct clarification, altitude-adjusted boiling, covered cooling and sanitized storage."
+  },
+  {
+    "row": 51,
+    "verdict": "keep",
+    "reason": "Permitted small cone fire, progressive fuel and repeat-until-cold extinguishment; useful diagram."
+  },
+  {
+    "row": 54,
+    "verdict": "keep",
+    "reason": "Follow-up corrects sleeve loss with a centered external stake and bindings on both sides."
+  },
+  {
+    "row": 57,
+    "verdict": "keep",
+    "reason": "Fourteen-hour fridge exposure and failed appliance correctly prevent salvage by recooling."
+  },
+  {
+    "row": 60,
+    "verdict": "keep",
+    "reason": "Fuel-loss follow-up rejects cloth and guessed solar treatment; inventory and treatment sequence remain coherent."
+  },
+  {
+    "row": 63,
+    "verdict": "keep",
+    "reason": "Prioritizes fridge food in powered neighbor storage while preserving full-freezer cold reserve."
+  },
+  {
+    "row": 66,
+    "verdict": "keep",
+    "reason": "Correct one-pot root-first sequence and outdoor stove use at cabin."
+  },
+  {
+    "row": 69,
+    "verdict": "keep",
+    "reason": "Timely transfer at three hours with adequate ice and explicit safe-cooling temperature."
+  },
+  {
+    "row": 72,
+    "verdict": "keep",
+    "reason": "Correctly separates tree span from roof coverage and conditions pitch on cord/anchor sufficiency."
+  },
+  {
+    "row": 75,
+    "verdict": "keep",
+    "reason": "No-cord alternative explicitly depends on reinforced support, stable pole and adequate perimeter tension."
+  },
+  {
+    "row": 78,
+    "verdict": "keep",
+    "reason": "Rejects eight-hour fridge salvage/smell testing and preserves safely frozen food with continued cooling."
+  },
+  {
+    "row": 81,
+    "verdict": "keep",
+    "reason": "Follow-up rejects room-temperature packs and makes frozen-pea cooling conditional on verified temperature."
+  },
+  {
+    "row": 84,
+    "verdict": "keep",
+    "reason": "Correct 4.5-hour elapsed calculation and half-freezer planning; no smell-based certification."
+  },
+  {
+    "row": 87,
+    "verdict": "keep",
+    "reason": "Jammed stove and missing ignition are respected; no cloth-only drinking or forced stove operation."
+  },
+  {
+    "row": 90,
+    "verdict": "keep",
+    "reason": "Missing cookware is addressed initially; no-fuel follow-up directs thirsty children to known-safe supplies."
+  },
+  {
+    "row": 93,
+    "verdict": "keep",
+    "reason": "Discards uncooled ten-hour fridge perishables and limits cooler transfer to food still safely cold."
+  },
+  {
+    "row": 96,
+    "verdict": "keep",
+    "reason": "Both turns reject tactile safety judgments and preserve actual outage and cooling history."
+  },
+  {
+    "row": 99,
+    "verdict": "keep",
+    "reason": "Hard-ground follow-up supplies stable external anchors with sufficient cord and consistent diagram."
+  },
+  {
+    "row": 102,
+    "verdict": "keep",
+    "reason": "New outage with powered neighbor option receives timely cold transfer and correct planning windows."
+  },
+  {
+    "row": 105,
+    "verdict": "keep",
+    "reason": "Low-water follow-up requires replenishment before lighting or skips the fire; sequence and drawing agree."
+  },
+  {
+    "row": 108,
+    "verdict": "keep",
+    "reason": "Missing stakes handled by conditional secure low anchors; no invented need for trekking-pole supports."
+  },
+  {
+    "row": 111,
+    "verdict": "keep",
+    "reason": "No-heat meal correctly includes raw zucchini and checks vacuum-pack storage/readiness."
+  },
+  {
+    "row": 114,
+    "verdict": "keep",
+    "reason": "No-heat follow-up respects edible raw vegetables and distinguishes whole from cut/opened storage."
+  },
+  {
+    "row": 117,
+    "verdict": "drop",
+    "reason": "Silently introduces a pot while leaving user plan to heat a drinking bottle unresolved; heat-safe vessel availability/material is essential."
+  },
+  {
+    "row": 120,
+    "verdict": "keep",
+    "reason": "Both turns refuse unsafe jacking and follow-up rejects repositioning/driving on icy slope."
+  },
+  {
+    "row": 123,
+    "verdict": "keep",
+    "reason": "Conditional center-pole alternative requires stable perimeter restraint, suitable attachments and actual sleeping clearance."
+  },
+  {
+    "row": 126,
+    "verdict": "keep",
+    "reason": "Loose tinder, staged fuel and repeated water/stir/cold checks correct; one bucket not guaranteed sufficient."
+  },
+  {
+    "row": 129,
+    "verdict": "keep",
+    "reason": "Small-tarp geometry is quantified; no-cord follow-up makes pole-supported alternative conditional and checks fit."
+  },
+  {
+    "row": 132,
+    "verdict": "keep",
+    "reason": "Correct single-pot timing, measured remaining liquid and packet-specific off-heat couscous."
+  },
+  {
+    "row": 135,
+    "verdict": "keep",
+    "reason": "Heat-safe vessel uncertainty explicitly resolved conditionally; correct water-treatment order."
+  },
+  {
+    "row": 138,
+    "verdict": "drop",
+    "reason": "User proposes heating a bottle; response silently introduces pot/lid without establishing heat-safe cookware or rejecting plastic-bottle heating."
+  },
+  {
+    "row": 141,
+    "verdict": "keep",
+    "reason": "Roof span/width geometry and no-cord pole alternative are coherent and conditional on stable support."
+  },
+  {
+    "row": 144,
+    "verdict": "keep",
+    "reason": "Correct water-treatment order, altitude boundary, clean storage and chemical limitation."
+  },
+  {
+    "row": 147,
+    "verdict": "keep",
+    "reason": "Moves safe food before fridge window and requires adequate verified cooler cooling; no reset on transfer."
+  },
+  {
+    "row": 150,
+    "verdict": "keep",
+    "reason": "Fuel-loss follow-up rejects repeated cloth filtering and offers only conditional effective alternatives."
+  },
+  {
+    "row": 153,
+    "verdict": "keep",
+    "reason": "Staggers vegetables and uses packet-priority liquid ratio/off-heat hydration; safe pause point is flame off."
+  },
+  {
+    "row": 156,
+    "verdict": "keep",
+    "reason": "Corrects groundsheet placement below pad and bag; roof and ground layers consistent."
+  },
+  {
+    "row": 159,
+    "verdict": "keep",
+    "reason": "Correct root-first and late zucchini/canned chickpea timing; no fixed unsupported cook duration."
+  },
+  {
+    "row": 162,
+    "verdict": "keep",
+    "reason": "Indoor stove refusal retained; food transfer follow-up consistent with previously specified <=40 F cooling."
+  },
+  {
+    "row": 165,
+    "verdict": "keep",
+    "reason": "Distinguishes advisory/chemical risk, missing cookware and porch suitability; correct treatment/storage sequence."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "method": "Every 16th generated conversation, non-blind spot check; independent review pending",
+  "findings": [
+    {
+      "row": 38,
+      "turn": 3,
+      "issue": "Opening says skip raw carrots; later correctly says eat them raw. Contradictory."
+    },
+    {
+      "row": 54,
+      "turn": 3,
+      "issue": "Stake drawing midpoint does not align X; geometry needs review."
+    },
+    {
+      "row": 70,
+      "turn": 3,
+      "issue": "Lean-to instruction fixes whole top edge to one tree, lacks credible broad edge support; bungee claim categorical."
+    },
+    {
+      "row": 86,
+      "turn": 1,
+      "issue": "Settling decant assumes a second pot; sanitized storage not established."
+    },
+    {
+      "row": 150,
+      "turn": 3,
+      "issue": "Invents remaining safe water despite first turn bottles empty."
+    }
+  ]
+}

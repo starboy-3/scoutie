@@ -2,10 +2,13 @@
   "kind": "iteration-2-training-data-smoke",
   "id": "722a90d5-e928-4a7d-b809-dea4e535e893",
   "parent_dataset_id": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
-  "status": "JOB_RUNNING",
+  "status": "JOB_SUCCESS",
   "reserved_usd": 1.26,
   "quoted_usd": 1.25468,
   "target_new_rows": 128,
   "inputs": "synthetic-data-generation-train/iteration-2-smoke/input",
-  "submitted_at": "2026-11-29T00:40:41.231104Z"
+  "submitted_at": "2026-11-29T00:40:41.231104Z",
+  "new_conversations": 128,
+  "new_assistant_turns": 202,
+  "review_status": "blind review underway"
 }

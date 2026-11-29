@@ -6,7 +6,7 @@
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 24.9,
+    "reserved_usd": 24.96,
     "platform_balance_last_seen_usd": 199.972799,
     "posted_debits_verified": false
   },
@@ -125,12 +125,29 @@
       "kind": "iteration-2-training-data-smoke",
       "id": "722a90d5-e928-4a7d-b809-dea4e535e893",
       "parent_dataset_id": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
-      "status": "JOB_RUNNING",
+      "status": "JOB_SUCCESS",
       "reserved_usd": 1.26,
       "quoted_usd": 1.25468,
       "target_new_rows": 128,
       "inputs": "synthetic-data-generation-train/iteration-2-smoke/input",
-      "submitted_at": "2026-11-29T00:40:41.231104Z"
+      "submitted_at": "2026-11-29T00:40:41.231104Z",
+      "new_conversations": 128,
+      "new_assistant_turns": 202,
+      "review_status": "blind review underway"
+    },
+    {
+      "kind": "training-iteration-2",
+      "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762",
+      "status": "JOB_NOT_STARTED",
+      "quoted_usd": 0.05629725,
+      "reserved_usd": 0.06,
+      "train_rows": 157,
+      "expanded_train_rows": 226,
+      "test_rows": 16,
+      "change": "Expanded corrected teacher data, 37 to157 conversations; model, training hyperparameters and evaluation frozen",
+      "id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
+      "submitted_at": "2026-11-29T01:09:24.893529Z",
+      "dashboard": "https://app.distillabs.ai/slms/ed386080-8c15-4e26-a8e4-2453fe475a40"
     }
   ],
   "metrics": {
@@ -148,18 +165,18 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Generate and independently review focused additions; train iteration 2 on expanded data with frozen evaluation",
+  "next": "Monitor iteration2; compare frozen-evaluation predictions against0.68 previous tuned and0.44 fixed base",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
     "push_authorized": true
   },
   "training_submitted": true,
-  "last_checked_at": "2026-11-28T22:50:56Z",
-  "training_progress_verified": true,
+  "last_checked_at": "2026-11-29T00:53:46.351133+00:00",
+  "training_progress_verified": false,
   "training_issue": null,
-  "active_training_id": "5c38d22c-de58-4248-853e-50d9866958c1",
-  "training_complete": true,
+  "active_training_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
+  "training_complete": false,
   "model_artifacts": {
     "directory": "models/scout-it1",
     "downloaded": true,
@@ -169,11 +186,25 @@
   },
   "local_export_blocker": "About 9 GiB available; standard 4B merge/conversion workflow needs about 25 GB free.",
   "iteration_2": {
-    "status": "generating review batch",
+    "status": "submitted; waiting for GPU/start",
     "hypothesis": "Broader, correct procedural-order and resource-constraint examples will improve student quality without changing evaluation",
     "best_model_id": "5c38d22c-de58-4248-853e-50d9866958c1",
     "fixed_base_score": 0.44,
     "previous_tuned_score": 0.68,
-    "evaluation_frozen": true
+    "evaluation_frozen": true,
+    "review": {
+      "reviewed_turns": 202,
+      "counts": {
+        "agree": 72,
+        "debatable": 61,
+        "clear_error": 69
+      },
+      "clear_error_fraction": 0.3415841584158416,
+      "smoke_passed": false,
+      "decision": "Use local correction/filter workflow on platform-generated examples; reduce final expansion from 384 unchecked new conversations to at most 128 fully reviewed and corrected conversations. Upload a fresh dataset with original 37 train conversations and byte-identical frozen test split. No further paid generation in this iteration.",
+      "hypothesis_unchanged": "Correct procedural-order and resource/geometry-constraint data improves model; architecture, training settings and evaluation remain frozen."
+    },
+    "model_id": "ed386080-8c15-4e26-a8e4-2453fe475a40",
+    "dataset_id": "928b13b4-e40f-48db-9596-ea4b3aa5e762"
   }
 }

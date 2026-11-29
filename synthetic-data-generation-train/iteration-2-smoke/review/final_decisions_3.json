@@ -1,0 +1,212 @@
+[
+  {
+    "row": 40,
+    "verdict": "keep",
+    "reason": "Correct clarification, altitude-adjusted boil, protected cooling and sanitized storage."
+  },
+  {
+    "row": 43,
+    "verdict": "keep",
+    "reason": "Useful roots-first one-pot sequence; minor tender/nearly-tender wording does not change workable order."
+  },
+  {
+    "row": 46,
+    "verdict": "keep",
+    "reason": "Timely cooler transfer with measurable cooling and no unsafe history reset."
+  },
+  {
+    "row": 49,
+    "verdict": "keep",
+    "reason": "Acknowledges missing heat-safe pot and gives conditional correct water treatment."
+  },
+  {
+    "row": 52,
+    "verdict": "keep",
+    "reason": "Intelligible upright cone, staged fuel, airflow and complete extinguishing."
+  },
+  {
+    "row": 55,
+    "verdict": "keep",
+    "reason": "Initial ridge pitch and no-cord conditional support/fallback remain coherent."
+  },
+  {
+    "row": 58,
+    "verdict": "keep",
+    "reason": "Correct clock origin, cooled storage requirements and discard boundary."
+  },
+  {
+    "row": 61,
+    "verdict": "keep",
+    "reason": "Correct ten-hour triage; repeated generic pre-expiry advice is redundant but not unsafe."
+  },
+  {
+    "row": 64,
+    "verdict": "keep",
+    "reason": "Sleeve-to-stake follow-up preserves unloaded alignment, supported break and temporary strength."
+  },
+  {
+    "row": 67,
+    "verdict": "keep",
+    "reason": "Correctly uses existing treated pot conditionally and rejects cloth-only new water."
+  },
+  {
+    "row": 70,
+    "verdict": "keep",
+    "reason": "Distinguishes tarp length from cord span and does not assume bungees safely span 5 m."
+  },
+  {
+    "row": 73,
+    "verdict": "keep",
+    "reason": "Correct staged vegetables and revised dried-chickpea preparation/omission."
+  },
+  {
+    "row": 76,
+    "verdict": "keep",
+    "reason": "No cooked-chicken shelf-stability or rescue claim; safe history and cooling retained."
+  },
+  {
+    "row": 79,
+    "verdict": "keep",
+    "reason": "Indoor stove rejected; limited cooler prioritizes still-safe refrigerated perishables."
+  },
+  {
+    "row": 82,
+    "verdict": "keep",
+    "reason": "Corrects post-boil filtration and keeps remaining untreated water separate."
+  },
+  {
+    "row": 85,
+    "verdict": "keep",
+    "reason": "Maintains shock cord, unloading and centered support through sleeve-to-stake change."
+  },
+  {
+    "row": 88,
+    "verdict": "keep",
+    "reason": "Correctly rejects force-straightening and flex tests; sleeve supported across one break."
+  },
+  {
+    "row": 91,
+    "verdict": "keep",
+    "reason": "Asks elapsed time, accounts for uniced cooler and avoids touch-based salvage."
+  },
+  {
+    "row": 94,
+    "verdict": "keep",
+    "reason": "Corrects loaded repair, one-end tape and flex-test errors; diagram matches centered sleeve."
+  },
+  {
+    "row": 97,
+    "verdict": "keep",
+    "reason": "Answers actual proposed relocation and shows supported A-frame with anchored lower edges."
+  },
+  {
+    "row": 100,
+    "verdict": "drop",
+    "reason": "First answer explicitly requested end view, but its layer drawing shows groundsheet above foam pad and sleeping layers outside/below the roof; follow-up repair does not fix that retained turn."
+  },
+  {
+    "row": 103,
+    "verdict": "keep",
+    "reason": "Correct basic patch process followed by replacement/no-riding guidance for valve and sidewall damage."
+  },
+  {
+    "row": 106,
+    "verdict": "keep",
+    "reason": "Corrects shock-cord stretch misconception and centers unloaded sleeve repair."
+  },
+  {
+    "row": 109,
+    "verdict": "keep",
+    "reason": "Correct roots-first sequence and early cooking of replacement raw carrot sticks."
+  },
+  {
+    "row": 112,
+    "verdict": "drop",
+    "reason": "Follow-up falsely claims the corrected earlier answer recommended rescuing 14-hour fridge food because it felt cold; unresolved conversation-history contradiction."
+  },
+  {
+    "row": 115,
+    "verdict": "keep",
+    "reason": "Conditional short-tie/natural-support follow-up avoids pretending one meter spans the trees."
+  },
+  {
+    "row": 118,
+    "verdict": "keep",
+    "reason": "Fully unloaded single break centered inside sleeve; clear temporary strength limitation."
+  },
+  {
+    "row": 121,
+    "verdict": "keep",
+    "reason": "Correct initial layer stack and conditional braced central-pole follow-up with fallbacks."
+  },
+  {
+    "row": 124,
+    "verdict": "keep",
+    "reason": "No-stakes response requires real lateral anchors and corrects small-tarp pitch height."
+  },
+  {
+    "row": 127,
+    "verdict": "keep",
+    "reason": "Correct patch preparation and inflation; follow-up requires adequate bare rubber or replacement rather than overlapping patches."
+  },
+  {
+    "row": 130,
+    "verdict": "keep",
+    "reason": "Clarify-before-boil correction and bottle/cookware distinction are explicit."
+  },
+  {
+    "row": 133,
+    "verdict": "drop",
+    "reason": "Retained first-turn end view places groundsheet above pad and below the ground line, with unexplained ground V; geometry does not show the actual layer relationship. Later cord repair does not correct it."
+  },
+  {
+    "row": 136,
+    "verdict": "keep",
+    "reason": "Initial ridge and conditional no-cord support options remain physically consistent."
+  },
+  {
+    "row": 139,
+    "verdict": "keep",
+    "reason": "Correct treatment and vessel conditions; fuel-loss follow-up rejects incomplete boiling and offers conditional safe supplies."
+  },
+  {
+    "row": 142,
+    "verdict": "keep",
+    "reason": "Initial sloped roof and conditional reinforced central-pole pitch are coherent; missing slash is cosmetic."
+  },
+  {
+    "row": 145,
+    "verdict": "keep",
+    "reason": "Timely transfer conditioned on enough frozen packs and verified safe cooler temperature."
+  },
+  {
+    "row": 148,
+    "verdict": "keep",
+    "reason": "Corrects noon transfer to before the four-hour window and does not rescue unsafe soup by boiling."
+  },
+  {
+    "row": 151,
+    "verdict": "drop",
+    "reason": "Retained first-turn patch drawing puts X on the patch bottom edge while claiming center placement; subsequent abrasion follow-up does not fix the misleading placement diagram."
+  },
+  {
+    "row": 154,
+    "verdict": "keep",
+    "reason": "Correct water sequence; woodstove follow-up distinguishes installed flued heating and first addresses possible damaged-propane leak."
+  },
+  {
+    "row": 157,
+    "verdict": "keep",
+    "reason": "Unloading/relaxed-pole condition, centered sleeve and stake backup are clear; no deliberate flex test."
+  },
+  {
+    "row": 160,
+    "verdict": "keep",
+    "reason": "Correct sequence maintained; replacement follow-up explicitly conditions fire on ignition, permission and stable pot support."
+  },
+  {
+    "row": 163,
+    "verdict": "keep",
+    "reason": "Centering and clean/dry preparation ultimately explicit; blowing suggestion is weak but drying requirement avoids a substantive unresolved defect."
+  }
+]

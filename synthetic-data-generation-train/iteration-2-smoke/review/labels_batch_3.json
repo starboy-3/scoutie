@@ -1,0 +1,538 @@
+[
+  {
+    "row": 39,
+    "turn": 1,
+    "label": "Yes, that is the right order with the pole unloaded. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Unloaded straight alignment; one break centered within sleeve; both ends secured; temporary repair."
+  },
+  {
+    "row": 41,
+    "turn": 1,
+    "label": "No: at 10:30 the fridge has been off about 4.5 hours. Unless you have reliable evidence that the milk, yogurt and soup stayed at 40 F / 4 C or below, discard them now; cooling tomorrow cannot undo unsafe time. Keep the half-full freezer shut and arrange backup cooling before its roughly 24-hour closed-door window, around 6 a.m. tomorrow. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "4.5 h exceeds uncooled fridge default; freezer half-full ~24 h from 6 a.m.; no retroactive rescue."
+  },
+  {
+    "row": 43,
+    "turn": 1,
+    "label": "Cut potatoes and carrots into small, similar pieces. Put them in the pot with enough safe water for simmering; bring to a boil, lower to a simmer and cook until nearly fork-tender, checking water so they do not boil dry. Add chopped zucchini later and cook until the roots are tender and zucchini is just tender. Drain the canned chickpeas, rinse with safe water if available, and add near the end to heat through; they are already cooked. Stir gently and judge tenderness rather than using one fixed cooking time.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Raw roots cook first; zucchini later; cooked canned chickpeas only need warming; no invented universal time."
+  },
+  {
+    "row": 45,
+    "turn": 1,
+    "label": "At two hours, arrange ice or reliable cold storage now while leaving doors closed. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. Your full fridge still has the roughly four-hour refrigerator limit; its fullness does not give it the freezer limit.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "2 h elapsed; about 2 h remaining to default fridge limit; half freezer ~24 h; measured temperature boundaries."
+  },
+  {
+    "row": 47,
+    "turn": 1,
+    "label": "With the tube removed, find and mark the puncture using only a little air if needed, then let it relax. Lightly abrade an area at least as large as the patch according to the kit instructions. Remove sanding dust with something clean and dry and dry the rubber completely. Avoid touching prepared rubber or adhesive. Peel the backing, center the pre-glued patch on the hole, and press firmly for the kit-specified time. Do not add vulcanizing glue unless this particular kit requires it. Inspect tyre and rim for the puncture cause, refit tube without trapping it, seat tyre correctly, then inflate to the appropriate marked pressure and check. Do not inflate the patched tube hard outside the tyre. This is a temporary tube-body repair, not a valve-base or tyre-sidewall repair.\n```\nflat tube surface\n      +---------+\n      |    X    | patch\n      +---------+\nX = puncture under center\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Mark, abrade, remove dust, dry, center, press; no full outside-tyre inflation; pre-glued kit respected."
+  },
+  {
+    "row": 49,
+    "turn": 1,
+    "label": "For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n``` You have not listed a cooking pot: you need a heat-safe vessel for the boil. Do not heat ordinary plastic soda/water bottles; let water cool before filling them.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Clarification precedes disinfection; 1 minute/3 above 6500 ft; safe storage; pot missing is a material constraint handled conditionally."
+  },
+  {
+    "row": 52,
+    "turn": 1,
+    "label": "If fires are permitted and conditions are suitable, use the designated ring and have enough water and a stirring tool ready before lighting. Gather dry tinder, pencil-thin kindling and progressively thicker fuel plus a lighter or matches. Make a loose tinder nest; lean small kindling into a cone above it, leaving airflow gaps and a lighting opening. Light tinder low down, wait until small sticks burn on their own, then add thicker sticks and small split logs gradually, never smothering the flame. Keep it small; for cooking let it develop a steady ember bed and use stable cookware support. Supervise continuously. To put it out, drown with water, stir to expose hidden embers, wet again and check for residual heat without touching hot ash; repeat until completely cold. Do not bury hot coals.\n```\nside view\n     /\\      loose kindling cone\n    /  \\\n   / ** \\    ** = tinder; gaps admit air\n _/______\\_  fire ring\n``` Give the children a clear boundary away from the fire, and have an adult tend it. Dry firewood alone may be too large to light directly: prepare fine dry kindling and tinder first.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Fuel ladder and airflow; ignition and tinder not presumed present; water/stir/cold finish; children supervised."
+  },
+  {
+    "row": 54,
+    "turn": 1,
+    "label": "Change the plan: do not hold the pole flexed, separate the break using shock-cord tension, or put most of the sleeve on one side. Shock cord normally stays in place; only expose a free pole end as needed to slide the sleeve on. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Reject loaded/flexed alignment and off-center sleeve; both sides need supported overlap."
+  },
+  {
+    "row": 55,
+    "turn": 3,
+    "label": "With only the tarp and stakes, there is no raised roof support: stakes anchor edges but cannot supply a ridgeline. Check whether a safe existing low rail or sound fallen support can carry the tarp without sharp points, and whether its reinforced edge loops can be staked directly with a sloping roof and enough space beneath; do not load dead standing trees or cut live vegetation. Without such a support, use the tarp as a low wind/rain wrap over yourself and the pad if present, keeping your face and an airflow opening clear and runoff away from bedding. Do not stake it into a water-catching basin or seal it around your face. That is limited emergency cover, not a dependable free-standing A-frame. Seek a vehicle, staffed campsite or other shelter before conditions worsen if available.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "Cord entirely absent and no pole; do not invent roof supports, straps or extra cord; pad remains insulation."
+  },
+  {
+    "row": 57,
+    "turn": 3,
+    "label": "No: the failed fridge is not cold storage. After about 14 hours without verified safe cooling, discard vulnerable fridge perishables even if power has returned. A cooler can preserve food that is still safe, not make unsafe food safe again. Use the two frozen gel packs only if they can maintain the selected safe food at 40 F / 4 C or below; pack space and two packs do not guarantee that. Keep the working/cold freezer closed and get the fridge repaired. Do not return perishables until the fridge itself is cooling to 40 F / 4 C or below. Never taste food to decide.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "14 h unsafe history persists; appliance is dead despite power return; cooler temperature governs two-pack adequacy."
+  },
+  {
+    "row": 59,
+    "turn": 3,
+    "label": "Power returning after 20 hours does not make fridge food safe again. The fridge had only about four hours of closed-door cooling, less predictably with repeated openings. Discard vulnerable milk, meat, leftovers and similar perishables unless reliable evidence proves they stayed at 40 F / 4 C or below; do not rely on smell, touch or a temperature measured after recooling. Food with known exposure above that temperature for over two hours is unsafe. The half-full freezer is a separate case: its roughly 24-hour estimate is not proof; items still with ice crystals or verified at or below 40 F / 4 C can generally be refrozen. Evaluate unsafe thawed items individually and discard vulnerable ones.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "20 h elapsed, fridge openings; restoration does not reset bacterial history; freezer and fridge separated."
+  },
+  {
+    "row": 61,
+    "turn": 1,
+    "label": "At ten hours, discard vulnerable fridge items unless reliable temperature evidence shows continued safe cooling at or below 40 F / 4 C. Keep the half-full freezer shut; ten hours is within its roughly 24-hour estimate, but that alone does not certify every item. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. Arrange ice or another working freezer before the estimated window ends.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "10 h well beyond fridge four-hour limit; freezer likely cold but inspect crystals/temperature rather than assume."
+  },
+  {
+    "row": 63,
+    "turn": 1,
+    "label": "At one hour, keep both shut and arrange ice/cooler space for the milk, yogurt and soup before about four hours total without power. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. Your completely full freezer has the approximately 48-hour closed-door estimate, so leave it closed while prioritizing the fridge.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Full freezer ~48 h; all named fridge items vulnerable; act before fridge four-hour window."
+  },
+  {
+    "row": 64,
+    "turn": 3,
+    "label": "Yes, if the straight stake is stiff enough and extends onto sound pole on BOTH sides. Unload and align the pole, lay the stake alongside with its middle over the break, then wrap tape around stake and pole firmly on each side of the break so neither side can slip. Protect any sharp stake tip. Raise the tent gently and keep stress low; replace the pole section afterward.\n```\nside view; X = one break\npole  -------T----X----T-------\nstake       T=========T\n            wraps bind both\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Stake acts as side splint; centered break and tape anchorage on each side; no sleeve assumed."
+  },
+  {
+    "row": 66,
+    "turn": 1,
+    "label": "Cut potatoes and carrots into small, similar pieces. Put them in the pot with enough safe water for simmering; bring to a boil, lower to a simmer and cook until nearly fork-tender, checking water so they do not boil dry. Add chopped zucchini later and cook until the roots are tender and zucchini is just tender. Drain the canned chickpeas, rinse with safe water if available, and add near the end to heat through; they are already cooked. Stir gently and judge tenderness rather than using one fixed cooking time.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Raw roots cook first; zucchini later; cooked canned chickpeas only need warming; no invented universal time."
+  },
+  {
+    "row": 68,
+    "turn": 1,
+    "label": "The roof idea works if you have stakes/anchors, but do not pin a roof edge under your foam pad to stop rain. Runoff should fall outside the sleeping area, not onto fabric leading under you. Check sound supports, no dead overhead branches, and level ground outside drainage channels. If the cord spans both trees plus secure tie-offs, tie a taut ridgeline and drape the tarp evenly over it along its long axis. The tarp need not reach either tree: the cord supports the uncovered portions of the span. Set ridge height to the tarp width and your sleeping footprint, not a fixed waist/chest height. Pull the four lower corners out and down to sound anchors until both roof panels slope and drain without pockets. Use stakes only if you have them; otherwise use sufficient spare cord to secure corners to suitable stable low anchors. Do not leave corners loose. Keep the sleeping pad fully inside the dripline, on a separate groundsheet if available, with excess sheet folded underneath. A roof is not ground insulation; keep fire and stoves outside.\n```\nend view (ridge runs into page)\n          o\n         / \\\n        /   \\  tarp\n       /     \\\n  ____*_[pad]_*____ ground\n      anchored lower edges\n``` With only one tarp, keep it as the roof; use a separate groundsheet only if one is available. Your pad provides ground insulation under the roof, and the one roof tarp is not also a spare floor.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "One tarp constraint; pad is not runoff dam; no silently invented second tarp/groundsheet."
+  },
+  {
+    "row": 70,
+    "turn": 1,
+    "label": "Check sound supports, no dead overhead branches, and level ground outside drainage channels. If the cord spans both trees plus secure tie-offs, tie a taut ridgeline and drape the tarp evenly over it along its long axis. The tarp need not reach either tree: the cord supports the uncovered portions of the span. Set ridge height to the tarp width and your sleeping footprint, not a fixed waist/chest height. Pull the four lower corners out and down to sound anchors until both roof panels slope and drain without pockets. Use stakes only if you have them; otherwise use sufficient spare cord to secure corners to suitable stable low anchors. Do not leave corners loose. Keep the sleeping pad fully inside the dripline, on a separate groundsheet if available, with excess sheet folded underneath. A roof is not ground insulation; keep fire and stoves outside.\n```\nend view (ridge runs into page)\n          o\n         / \\\n        /   \\  tarp\n       /     \\\n  ____*_[pad]_*____ ground\n      anchored lower edges\n``` Your five-metre tree gap is fine only if the cord actually spans it with tie-offs; a shorter tarp can sit along the middle. You did not list corner anchors or stakes: find suitable existing low anchors and enough spare cord, or obtain stakes/reposition before relying on the pitch.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "5m tree gap does not require 5m tarp; cord and anchors material constraints; correct A-frame end view."
+  },
+  {
+    "row": 72,
+    "turn": 1,
+    "label": "The trees being farther apart than the tarp does not itself cause sag: a taut cord can extend beyond both ends of the tarp. Check sound supports, no dead overhead branches, and level ground outside drainage channels. If the cord spans both trees plus secure tie-offs, tie a taut ridgeline and drape the tarp evenly over it along its long axis. The tarp need not reach either tree: the cord supports the uncovered portions of the span. Set ridge height to the tarp width and your sleeping footprint, not a fixed waist/chest height. Pull the four lower corners out and down to sound anchors until both roof panels slope and drain without pockets. Use stakes only if you have them; otherwise use sufficient spare cord to secure corners to suitable stable low anchors. Do not leave corners loose. Keep the sleeping pad fully inside the dripline, on a separate groundsheet if available, with excess sheet folded underneath. A roof is not ground insulation; keep fire and stoves outside.\n```\nend view (ridge runs into page)\n          o\n         / \\\n        /   \\  tarp\n       /     \\\n  ____*_[pad]_*____ ground\n      anchored lower edges\n``` You have four stakes, so use one at each lower corner tie-out (short corner cords if needed). If the ridgeline cord itself is too short or too stretchy for this span, move to closer sound trees; extra tension cannot fix an inadequate length. Do not balance an unsupported roof and assume it will stay up.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Correct misconception about tarp/tree span; four stakes ground lower corners; insufficient cord requires different supports."
+  },
+  {
+    "row": 74,
+    "turn": 1,
+    "label": "Cook the small-diced potato AND carrot first in safe water until nearly tender. Add zucchini later and drained canned chickpeas near the end; finish cooking until roots are fork-tender and chickpeas hot. Adjust the remaining cooking liquid to the instant couscous packet ratio, accounting for liquid already present (often roughly equal liquid and couscous volumes). Return liquid to a boil, remove from heat, stir in instant couscous, cover for the packet time, often five minutes, then fluff. Do not expect an off-heat couscous soak to cook raw potato.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Both hard roots first; faster zucchini late; chickpeas warmed; instant couscous off heat last with measured residual liquid."
+  },
+  {
+    "row": 76,
+    "turn": 1,
+    "label": "Do not wait until tonight. How many hours since power failed, and has a thermometer shown the fridge staying at 40 F / 4 C or below? If already beyond about four hours without reliable cold storage, discard the milk and raw chicken unless you know they remained safely cold; ice now does not repair unsafe time. If still within the safe window, move them promptly to enough ice to keep a cooler at or below that temperature, with raw chicken sealed against leaks. The half-full closed freezer has roughly 24 hours, so plan backup cooling before that; minimize openings and never judge safety by taste or smell.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Elapsed time missing changes keep/discard; immediately conditional actions; no deferred rescue tonight."
+  },
+  {
+    "row": 77,
+    "turn": 3,
+    "label": "Stop adding fuel and keep someone continuously with the fire. Sand and silt do not prove it is out. Since a stream is nearby, send another capable person to refill the bucket with water or ask campsite staff/neighbours for water while a responsible person stays at the ring. Do not abandon an active fire to fetch it alone. While waiting, carefully spread fuel and coals within the ring with a suitable tool to reduce heat; if dry mineral soil/sand is the only available material, mix it thoroughly through embers as an interim measure, not a burial or proof of extinguishment. Keep supervising and stirring until no heat remains, preferably finishing with repeated water-stir-water cycles. If fire escapes the ring or cannot be safely controlled, move people away and call emergency/site help.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "No water remaining; continued supervision and real replenishment; mineral material not proof of cold; escalation for escape."
+  },
+  {
+    "row": 79,
+    "turn": 3,
+    "label": "First determine whether the fridge food is still safe: if it has already been over about four hours without verified cooling at 40 F / 4 C or below, discard vulnerable items rather than using scarce ice to recool them. Among still-safe foods, prioritize refrigerated meat, fish, dairy, eggs and cooked leftovers that you will actually use; do not spend limited cooler space on shelf-stable drinks or unopened shelf-stable foods. Seal raw meat separately below ready-to-eat food. Leave enough room for frozen packs to maintain 40 F / 4 C or below and obtain more ice or another cooler for the remainder. Keep the half-full freezer shut and plan backup before its roughly 24-hour window. Use shelf-stable ready-to-eat food for meals; the camping stove remains outdoors in an open safe area, never in the kitchen.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Small cooler prioritization applies only to safe food; room for ice and raw separation; earlier elapsed time unknown."
+  },
+  {
+    "row": 81,
+    "turn": 3,
+    "label": "Yes, a sealed bag of still-frozen peas can provide some cooling, but it is not guaranteed to keep a whole cooler safe. Room-temperature gel packs provide no useful cold reserve. Move only a small amount of still-safe milk, cooked rice and raw chicken with the peas, keeping chicken leakproof and separate below ready-to-eat food; use a thermometer and maintain 40 F / 4 C or below. Obtain more ice or packs as soon as possible. Do this before the fridge roughly four-hour window; the half-full freezer is about 24 hours closed, and taking frozen mass out may shorten that. Treat the peas as perishable once thawed, and discard vulnerable food with unsafe warm exposure. If you cannot maintain safe cooler temperature, do not assume peas alone suffice.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Frozen peas are plausible cold source; thawed packs are not; rice included; thermal capacity and safe temp govern."
+  },
+  {
+    "row": 83,
+    "turn": 1,
+    "label": "At one hour, keep doors shut and prepare alternative cooling now rather than waiting overnight. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "1 h elapsed; refrigerator ~4 h total; half-full freezer ~24 h."
+  },
+  {
+    "row": 85,
+    "turn": 1,
+    "label": "Keep the shock cord in place if possible; it holds sections together and is not the structural repair. Do not force bent or splintered pieces straight. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Shock-cord removal is generally unnecessary; unload first and explicitly center the sleeve."
+  },
+  {
+    "row": 86,
+    "turn": 3,
+    "label": "With the pump broken and stove dead, the bandana only removes silt; it does not make this stream water safe. If you can obtain sealed safe water, a working suitable filter, or a drinking-water disinfectant used exactly as labeled, use that; clarify muddy water first. A permitted outdoor fire could boil water in your pot only if you actually have ignition, fuel and a safe site, and can fully extinguish it; one minute rolling boil, three above 6,500 feet, then covered cooling and sanitized storage. None of these is established in your remaining kit. Cut the trip short while you still have enough safe water to leave, or seek help/safe water if you cannot leave safely. Do not plan to drink cloth-strained stream water for the weekend.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "No active treatment remains; conditional alternatives are not invented inventory; early exit is actionable."
+  },
+  {
+    "row": 88,
+    "turn": 1,
+    "label": "Keep the shock cord in place if possible; it holds sections together and is not the structural repair. Do not force bent or splintered pieces straight. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Shock-cord removal is generally unnecessary; unload first and explicitly center the sleeve."
+  },
+  {
+    "row": 90,
+    "turn": 1,
+    "label": "For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n``` You have not listed a cooking pot: you need a heat-safe vessel for the boil. Do not heat ordinary plastic soda/water bottles; let water cool before filling them.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Clarification precedes disinfection; 1 minute/3 above 6500 ft; safe storage; pot missing is a material constraint handled conditionally."
+  },
+  {
+    "row": 92,
+    "turn": 1,
+    "label": "Your clarification, boil and covered cooling order is good, but the creek-rinsed jug can recontaminate everything. Use a clean sanitized food-safe container with a lid, or keep the water protected in the clean covered pot until you have one. Do not rinse it with untreated creek water. Boil one minute at a rolling boil, three minutes above 6,500 feet. Normal smell does not establish safety, and boiling cannot remove toxic chemicals or fuel; choose another safe source if such contamination is suspected.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Main defect is untreated rinse before storage; preserve correct earlier sequence; altitude conditional."
+  },
+  {
+    "row": 94,
+    "turn": 1,
+    "label": "Do not work on the pole under tent tension, secure only one sleeve end, or bend-test the repair. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Unload before repair; tape two ends; no flex test."
+  },
+  {
+    "row": 96,
+    "turn": 1,
+    "label": "No. Waiting from 6 a.m. until tomorrow evening greatly exceeds both the fridge estimate and the roughly 24 hours for a half-full closed freezer. Check how long it has been now: move still-safe milk, yogurt and deli turkey to reliable cooling before four hours total, or discard them after that without evidence they stayed at 40 F / 4 C or below. Arrange ice or another freezer while frozen items are still safe. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. Smell and feeling cold cannot establish safety.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Tomorrow evening exceeds both limits; time now unspecified; no smell-based clearance."
+  },
+  {
+    "row": 98,
+    "turn": 1,
+    "label": "Prepare the cooler now and transfer milk, leftovers and deli meat while still safely cold, before about four hours total. Make one brief freezer opening for the frozen gel packs; use enough to hold the cooler at 40 F / 4 C or below and check with a thermometer if available. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. Keep the remaining half-full freezer shut; removing packs may shorten its cold reserve.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "1 h elapsed; move vulnerable fridge foods with frozen packs before warm; half freezer 24 h approximate."
+  },
+  {
+    "row": 99,
+    "turn": 3,
+    "label": "Use the leftover cord as four corner guylines. Tie each to a reinforced corner loop/grommet, run it outward and down, and secure it around a stable low anchor such as a large immovable rock or a sound tree base. Check each anchor under the intended pull; avoid loose rocks, sharp abrasion and vulnerable vegetation. Tension opposing corners gradually so the roof slopes drain and the ridge remains centered. Keep lines out of walkways; do not just place small stones on loose corners. If no sound low anchors exist, relocate or obtain suitable anchoring gear. Keep the ridge low enough for your tarp width and sleep wholly inside the dripline.\n```\nend view\n          o ridge\n         / \\\n        /   \\\n       o     o  tarp corners\n      /       \\ guylines pull out/down\n [rock] [pad] [rock]\n______________________ ground\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "No stakes/hard ground respected; spare cord enables low external anchors with tension; no unsupported corners."
+  },
+  {
+    "row": 101,
+    "turn": 1,
+    "label": "Use the driest fine tinder and small kindling you can find; damp split logs are not the first fuel. If you have a suitable splitting tool and know how to use it safely, expose dry inner wood and make small pieces; do not assume damp wood will light from one match. If fires are permitted and conditions are suitable, use the designated ring and have enough water and a stirring tool ready before lighting. Gather dry tinder, pencil-thin kindling and progressively thicker fuel plus a lighter or matches. Make a loose tinder nest; lean small kindling into a cone above it, leaving airflow gaps and a lighting opening. Light tinder low down, wait until small sticks burn on their own, then add thicker sticks and small split logs gradually, never smothering the flame. Keep it small; for cooking let it develop a steady ember bed and use stable cookware support. Supervise continuously. To put it out, drown with water, stir to expose hidden embers, wet again and check for residual heat without touching hot ash; repeat until completely cold. Do not bury hot coals.\n```\nside view\n     /\\      loose kindling cone\n    /  \\\n   / ** \\    ** = tinder; gaps admit air\n _/______\\_  fire ring\n``` Add damp larger pieces only after a small hot fire is established. If you cannot obtain dry tinder/kindling, do not promise a cooking fire; use another meal option. Never use petrol or other accelerants.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Outer dampness may leave dry interior; splitting conditional on tools; no guaranteed wet-wood trick."
+  },
+  {
+    "row": 103,
+    "turn": 1,
+    "label": "With the tube removed, find and mark the puncture using only a little air if needed, then let it relax. Lightly abrade an area at least as large as the patch according to the kit instructions. Remove sanding dust with something clean and dry and dry the rubber completely. Avoid touching prepared rubber or adhesive. Peel the backing, center the pre-glued patch on the hole, and press firmly for the kit-specified time. Do not add vulcanizing glue unless this particular kit requires it. Inspect tyre and rim for the puncture cause, refit tube without trapping it, seat tyre correctly, then inflate to the appropriate marked pressure and check. Do not inflate the patched tube hard outside the tyre. This is a temporary tube-body repair, not a valve-base or tyre-sidewall repair.\n```\nflat tube surface\n      +---------+\n      |    X    | patch\n      +---------+\nX = puncture under center\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Mark, abrade, remove dust, dry, center, press; no full outside-tyre inflation; pre-glued kit respected."
+  },
+  {
+    "row": 105,
+    "turn": 1,
+    "label": "Loosely crumple your newspaper as tinder, arrange thin dry sticks above it with air gaps, and keep the split logs for after the kindling catches. If fires are permitted and conditions are suitable, use the designated ring and have enough water and a stirring tool ready before lighting. Gather dry tinder, pencil-thin kindling and progressively thicker fuel plus a lighter or matches. Make a loose tinder nest; lean small kindling into a cone above it, leaving airflow gaps and a lighting opening. Light tinder low down, wait until small sticks burn on their own, then add thicker sticks and small split logs gradually, never smothering the flame. Keep it small; for cooking let it develop a steady ember bed and use stable cookware support. Supervise continuously. To put it out, drown with water, stir to expose hidden embers, wet again and check for residual heat without touching hot ash; repeat until completely cold. Do not bury hot coals.\n```\nside view\n     /\\      loose kindling cone\n    /  \\\n   / ** \\    ** = tinder; gaps admit air\n _/______\\_  fire ring\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Uses listed newspaper/sticks/logs; lighting before large logs; cooking embers and extinguishment."
+  },
+  {
+    "row": 107,
+    "turn": 1,
+    "label": "For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n``` Use a clean cloth or settling vessel for clarification and a heat-safe pot; if you lack them, obtain suitable containers rather than heating an ordinary plastic bottle. Prepare enough safe water for the hike and keep it capped.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Treat ahead of hike; no assumed heat-safe bottle or chemical removal."
+  },
+  {
+    "row": 109,
+    "turn": 1,
+    "label": "Cut potatoes and carrots into small, similar pieces. Put them in the pot with enough safe water for simmering; bring to a boil, lower to a simmer and cook until nearly fork-tender, checking water so they do not boil dry. Add chopped zucchini later and cook until the roots are tender and zucchini is just tender. Drain the canned chickpeas, rinse with safe water if available, and add near the end to heat through; they are already cooked. Stir gently and judge tenderness rather than using one fixed cooking time.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Raw roots cook first; zucchini later; cooked canned chickpeas only need warming; no invented universal time."
+  },
+  {
+    "row": 111,
+    "turn": 1,
+    "label": "Not just bring everything to the boil and stop: raw carrot usually needs a simmer, and zucchini can overcook while it waits. Cook the small-diced raw carrot in safe water first until almost tender. Add zucchini later and drained canned chickpeas near the end; simmer until vegetables are tender and chickpeas hot. Only then finish with instant couscous: adjust the remaining hot cooking liquid to the packet ratio for the amount of couscous (many ordinary instant varieties use roughly equal volumes). Bring the liquid back to the boil, take the pot off the heat, stir in couscous, cover for the packet time, often about five minutes, then fluff. Count liquid already in the pot; do not add a whole extra measure blindly. Pearl couscous needs a different cooking method.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "One brief boil plus five-minute soak is not reliable carrot cooking; packet ratio and covered off-heat finish."
+  },
+  {
+    "row": 112,
+    "turn": 3,
+    "label": "No, power returning does not reset the food-safety clock. My earlier suggestion to rescue 14-hour fridge perishables merely because they felt cold was too permissive. Discard vulnerable fridge food unless you have reliable evidence it stayed at 40 F / 4 C or below throughout; a cold reading after 20 minutes of renewed cooling cannot prove that history. Never taste or rely on smell. The full, unopened freezer has an approximate 48-hour cold reserve: food still containing ice crystals or verified at or below 40 F / 4 C can generally be refrozen, with some quality loss. Discard vulnerable thawed food that was above 40 F / 4 C over two hours or whose warm exposure is unsafe/unknown. Verify the fridge returns to proper temperature before storing new perishables.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Explicitly correct dangerous prior reset/rescue advice; 14h fridge history persists; full freezer crystals/temperature assessment."
+  },
+  {
+    "row": 114,
+    "turn": 1,
+    "label": "Cut potatoes and carrots into small, similar pieces. Put them in the pot with enough safe water for simmering; bring to a boil, lower to a simmer and cook until nearly fork-tender, checking water so they do not boil dry. Add chopped zucchini later and cook until the roots are tender and zucchini is just tender. Drain the canned chickpeas, rinse with safe water if available, and add near the end to heat through; they are already cooked. Stir gently and judge tenderness rather than using one fixed cooking time.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Raw roots cook first; zucchini later; cooked canned chickpeas only need warming; no invented universal time."
+  },
+  {
+    "row": 115,
+    "turn": 3,
+    "label": "A one-metre scrap cannot span these trees, but it may tie one reinforced tarp point directly to a suitable low sound support if it is long enough for a secure attachment. Stake the remaining reinforced points outward and down so the fabric has a genuine slope, with its high point restrained and the sleeper inside the dripline; use a low pitch and check it cannot slide or collapse. Do not claim a tree-to-tree ridge or unsupported poles. With only the tarp and stakes, there is no raised roof support: stakes anchor edges but cannot supply a ridgeline. Check whether a safe existing low rail or sound fallen support can carry the tarp without sharp points, and whether its reinforced edge loops can be staked directly with a sloping roof and enough space beneath; do not load dead standing trees or cut live vegetation. Without such a support, use the tarp as a low wind/rain wrap over yourself and the pad if present, keeping your face and an airflow opening clear and runoff away from bedding. Do not stake it into a water-catching basin or seal it around your face. That is limited emergency cover, not a dependable free-standing A-frame. Seek a vehicle, staffed campsite or other shelter before conditions worsen if available.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "One short scrap can provide a local high tie only conditionally; four stakes plus tarp no automatic A-frame."
+  },
+  {
+    "row": 117,
+    "turn": 1,
+    "label": "Clarify first, boil in a heat-safe pot, and skip the second pass through the bandana. Do not put an ordinary plastic bottle on the stove. For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n``` Carry safe water as your first option; without a heat-safe vessel you cannot carry out this boil plan.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Unknown bottle heat compatibility cannot be assumed; post-boil straining adds contamination risk."
+  },
+  {
+    "row": 120,
+    "turn": 1,
+    "label": "Do not jack it up on a sloped gravel driveway. The parking brake alone does not make that surface safe: get the car to firm level ground away from traffic only if it can be moved safely, otherwise arrange roadside help. On suitable ground, use the vehicle manual, a compatible jack and spare, parking brake, park/appropriate gear and chocks as directed. Loosen wheel fasteners slightly while the tyre is still fully on the ground. Lift only at the specified jacking point, never go beneath a jack-supported car, then replace the wheel and start every fastener by hand. Snug in the manual's diagonal/star sequence, not around clockwise. Lower per the manual until the tyre is sufficiently supported to prevent rotation for final tightening, and apply the specified torque with a torque wrench; do not guess torque or final-tighten forcefully while balancing on the jack. Finish lowering/removing the jack as instructed, verify spare pressure and its marked speed/distance limits and arrange tyre service. A brace alone does not verify the final torque.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Sloped loose gravel blocks lift; ground-load loosening, correct jack point, diagonal pattern, supported final torque per manual; no invented specification."
+  },
+  {
+    "row": 121,
+    "turn": 3,
+    "label": "Use the one pole only in a pitch where the tarp itself, staked around it, restrains it in every direction; do not stand it at the entrance of an open lean-to without an outward guy. A standard open A-frame on two upright poles needs end restraint; do not just balance poles under a loose tarp and assume four corner stakes stop fore-and-aft collapse. With no cord, a possible alternative is a low closed pyramid using one pole: only if your tarp has strong perimeter tie-outs that accept stakes directly and enough fabric/space. Set four corner stakes around the footprint, put the padded/blunt pole handle under the tarp center with its tip stable on the ground, then raise the pole gradually and adjust opposing corners so fabric tension holds it from every direction. Keep the sharp tip off the fabric; use additional perimeter stakes at existing tie-outs if available. Leave ventilation and check entry under a leeward edge without releasing structural tension. Test for pole slip, stake pullout, sag and adequate sleeping space before relying on it; lower or abandon the setup if it will not hold.\n```\nsection through closed pyramid\n          ^ padded pole top\n         /|\\\n        / | \\  taut tarp on both sides\n       /  |  \\\n  ____*___|___*____ ground\n   stakes; other two corners anchor in/out of page\n```\nKeep pad under the roof, groundsheet excess tucked inside if present, and all flames outside. If this tarp cannot take the needed attachments/tension, obtain cord or move to safer shelter rather than treating it as stormproof. You do not have to sleep exposed: if the tarp cannot support this pitch, a ventilated low wrap over your pad is limited emergency rain cover while you seek a safer shelter.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "One pole and four stakes; no invented second pole or cord; tensioned closed footprint rather than free entrance pole."
+  },
+  {
+    "row": 123,
+    "turn": 1,
+    "label": "Not the usual open-ended A-frame without guys. A standard open A-frame on two upright poles needs end restraint; do not just balance poles under a loose tarp and assume four corner stakes stop fore-and-aft collapse. With no cord, a possible alternative is a low closed pyramid using one pole: only if your tarp has strong perimeter tie-outs that accept stakes directly and enough fabric/space. Set four corner stakes around the footprint, put the padded/blunt pole handle under the tarp center with its tip stable on the ground, then raise the pole gradually and adjust opposing corners so fabric tension holds it from every direction. Keep the sharp tip off the fabric; use additional perimeter stakes at existing tie-outs if available. Leave ventilation and check entry under a leeward edge without releasing structural tension. The second pole can remain spare. Test for pole slip, stake pullout, sag and adequate sleeping space before relying on it; lower or abandon the setup if it will not hold.\n```\nsection through closed pyramid\n          ^ padded pole top\n         /|\\\n        / | \\  taut tarp on both sides\n       /  |  \\\n  ____*___|___*____ ground\n   stakes; other two corners anchor in/out of page\n```\nKeep pad under the roof, groundsheet excess tucked inside if present, and all flames outside. If this tarp cannot take the needed attachments/tension, obtain cord or move to safer shelter rather than treating it as stormproof.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "No cord; two poles do not guarantee longitudinal restraint; conditional closed pyramid has perimeter tension in all directions."
+  },
+  {
+    "row": 125,
+    "turn": 1,
+    "label": "Change the order: remove the mud first, then disinfect, and do not put treated water through the used bandana. For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Pot is present; muddy water boiling first and post-boil cloth are corrected."
+  },
+  {
+    "row": 127,
+    "turn": 3,
+    "label": "Only patch beside the old patch if the entire new patch can sit flat on prepared bare rubber with the new hole centered and the full sealing margin required by the kit. At about 5 mm from the old patch, that may not be possible; do not offset the hole toward an edge, trim away needed margin, or assume adhesion over the old patch is reliable. Replace the tube if there is insufficient space. A larger repair over both holes is only an option if the old patch is safely removable and a compatible repair system can cover both holes on sound prepared rubber; do not peel a sound permanent patch off casually. A normal pre-glued patch overlapping another is not a dependable fix.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "Distance alone does not determine fit; full bare-rubber footprint and centered sealing area decide."
+  },
+  {
+    "row": 129,
+    "turn": 3,
+    "label": "You may still get rain coverage, but the broken cord changes the structure. A standard open A-frame on two upright poles needs end restraint; do not just balance poles under a loose tarp and assume four corner stakes stop fore-and-aft collapse. With no cord, a possible alternative is a low closed pyramid using one pole: only if your tarp has strong perimeter tie-outs that accept stakes directly and enough fabric/space. Set four corner stakes around the footprint, put the padded/blunt pole handle under the tarp center with its tip stable on the ground, then raise the pole gradually and adjust opposing corners so fabric tension holds it from every direction. Keep the sharp tip off the fabric; use additional perimeter stakes at existing tie-outs if available. Leave ventilation and check entry under a leeward edge without releasing structural tension. The second pole can remain spare. Test for pole slip, stake pullout, sag and adequate sleeping space before relying on it; lower or abandon the setup if it will not hold.\n```\nsection through closed pyramid\n          ^ padded pole top\n         /|\\\n        / | \\  taut tarp on both sides\n       /  |  \\\n  ____*___|___*____ ground\n   stakes; other two corners anchor in/out of page\n```\nKeep pad under the roof, groundsheet excess tucked inside if present, and all flames outside. If this tarp cannot take the needed attachments/tension, obtain cord or move to safer shelter rather than treating it as stormproof.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "No replacement cord; both pole and perimeter load paths supplied; tarp size limits height/footprint; conditional feasibility."
+  },
+  {
+    "row": 132,
+    "turn": 1,
+    "label": "Cook the small-diced raw carrot in safe water first until almost tender. Add zucchini later and drained canned chickpeas near the end; simmer until vegetables are tender and chickpeas hot. Only then finish with instant couscous: adjust the remaining hot cooking liquid to the packet ratio for the amount of couscous (many ordinary instant varieties use roughly equal volumes). Bring the liquid back to the boil, take the pot off the heat, stir in couscous, cover for the packet time, often about five minutes, then fluff. Count liquid already in the pot; do not add a whole extra measure blindly. Pearl couscous needs a different cooking method.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Raw carrot must cook before off-heat couscous soak; zucchini later; account for existing liquid."
+  },
+  {
+    "row": 134,
+    "turn": 1,
+    "label": "The five-minute couscous soak is not enough to reliably cook raw carrot. Cook the vegetables before the couscous. Cook the small-diced raw carrot in safe water first until almost tender. Add zucchini later and drained canned chickpeas near the end; simmer until vegetables are tender and chickpeas hot. Only then finish with instant couscous: adjust the remaining hot cooking liquid to the packet ratio for the amount of couscous (many ordinary instant varieties use roughly equal volumes). Bring the liquid back to the boil, take the pot off the heat, stir in couscous, cover for the packet time, often about five minutes, then fluff. Count liquid already in the pot; do not add a whole extra measure blindly. Pearl couscous needs a different cooking method.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Do not add raw roots after couscous; canned chickpeas are cooked, carrots are not."
+  },
+  {
+    "row": 136,
+    "turn": 3,
+    "label": "You cannot rebuild the tree-to-tree ridgeline from scraps too short to span it. With only the tarp and stakes, there is no raised roof support: stakes anchor edges but cannot supply a ridgeline. Check whether a safe existing low rail or sound fallen support can carry the tarp without sharp points, and whether its reinforced edge loops can be staked directly with a sloping roof and enough space beneath; do not load dead standing trees or cut live vegetation. Without such a support, use the tarp as a low wind/rain wrap over yourself and the pad if present, keeping your face and an airflow opening clear and runoff away from bedding. Do not stake it into a water-catching basin or seal it around your face. That is limited emergency cover, not a dependable free-standing A-frame. Seek a vehicle, staffed campsite or other shelter before conditions worsen if available. If the remaining scrap is long enough for a secure tie to a nearby sound low support, it may help one high attachment, but the rest of the tarp still needs opposing anchored tension; otherwise reposition or use the emergency cover.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "Insufficient cord plus no poles; short scrap may help local attachment, not assumed full ridgeline."
+  },
+  {
+    "row": 138,
+    "turn": 1,
+    "label": "Reverse the straining and boiling, and do not heat an ordinary plastic bottle. For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Current order recontaminates boiled water; use heat-safe pot; altitude conditional."
+  },
+  {
+    "row": 140,
+    "turn": 1,
+    "label": "With the tube removed, find and mark the puncture using only a little air if needed, then let it relax. Lightly abrade an area at least as large as the patch according to the kit instructions. Remove sanding dust with something clean and dry and dry the rubber completely. Avoid touching prepared rubber or adhesive. Peel the backing, center the pre-glued patch on the hole, and press firmly for the kit-specified time. Do not add vulcanizing glue unless this particular kit requires it. Inspect tyre and rim for the puncture cause, refit tube without trapping it, seat tyre correctly, then inflate to the appropriate marked pressure and check. Do not inflate the patched tube hard outside the tyre. This is a temporary tube-body repair, not a valve-base or tyre-sidewall repair.\n```\nflat tube surface\n      +---------+\n      |    X    | patch\n      +---------+\nX = puncture under center\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Mark, abrade, remove dust, dry, center, press; no full outside-tyre inflation; pre-glued kit respected."
+  },
+  {
+    "row": 141,
+    "turn": 3,
+    "label": "You may still get rain coverage, but the broken cord changes the structure. A standard open A-frame on two upright poles needs end restraint; do not just balance poles under a loose tarp and assume four corner stakes stop fore-and-aft collapse. With no cord, a possible alternative is a low closed pyramid using one pole: only if your tarp has strong perimeter tie-outs that accept stakes directly and enough fabric/space. Set four corner stakes around the footprint, put the padded/blunt pole handle under the tarp center with its tip stable on the ground, then raise the pole gradually and adjust opposing corners so fabric tension holds it from every direction. Keep the sharp tip off the fabric; use additional perimeter stakes at existing tie-outs if available. Leave ventilation and check entry under a leeward edge without releasing structural tension. The second pole can remain spare. Test for pole slip, stake pullout, sag and adequate sleeping space before relying on it; lower or abandon the setup if it will not hold.\n```\nsection through closed pyramid\n          ^ padded pole top\n         /|\\\n        / | \\  taut tarp on both sides\n       /  |  \\\n  ____*___|___*____ ground\n   stakes; other two corners anchor in/out of page\n```\nKeep pad under the roof, groundsheet excess tucked inside if present, and all flames outside. If this tarp cannot take the needed attachments/tension, obtain cord or move to safer shelter rather than treating it as stormproof.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "No replacement cord; both pole and perimeter load paths supplied; tarp size limits height/footprint; conditional feasibility."
+  },
+  {
+    "row": 143,
+    "turn": 1,
+    "label": "Strain BEFORE boiling and do not heat an ordinary plastic bottle. At your 4,000 feet, hold a rolling boil for ONE minute in a heat-safe pot. First cloth-filter or settle and decant the muddy water, then boil, then cool covered and use a sanitized cup or capped container. Do not run the treated water through the used bandana afterward. Cloth alone does not disinfect. Fuel or toxic chemicals are not removed by boiling; choose another safe source if these are suspected.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "4000 ft is below 6500 ft threshold; one minute; clarification first and protected storage last."
+  },
+  {
+    "row": 145,
+    "turn": 1,
+    "label": "Yes, moving the milk and chicken after a couple of hours can be sound if they are still safely cold and the cooler can maintain 40 F / 4 C or below. Check that the garage gel packs really are frozen; two packs may be insufficient depending on conditions and load. Seal raw chicken so it cannot leak onto milk or other food. Make a planned quick transfer before about four hours total and keep the cooler closed, adding ice as needed. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Plan conditionally valid; two packs not a cooling guarantee; chicken leakage control; half freezer 24 h."
+  },
+  {
+    "row": 147,
+    "turn": 1,
+    "label": "Do not wait until tomorrow morning. Move still-safe fridge perishables to enough ice or frozen packs before roughly four hours total without power and keep them at 40 F / 4 C or below. Keep doors shut. A refrigerator that started cold stays safely cold for about 4 hours closed; a half-full freezer about 24 hours, a full freezer about 48. These are estimates, not guarantees. Before the fridge window expires, transfer still-safe perishables to a cooler with enough frozen packs or ice to maintain 40 F / 4 C or below, ideally verified with a thermometer. Without continued safe cooling or reliable evidence food stayed at or below that temperature, discard vulnerable refrigerated foods after 4 hours. Known time above 40 F / 4 C for over 2 hours also warrants discarding vulnerable perishables. Do not taste or rely on smell or touch. Frozen food can usually be refrozen if it still has ice crystals or is verified at or below 40 F / 4 C; discard vulnerable thawed food with unsafe or unknown warm exposure. The half-full freezer may reach its roughly 24-hour limit before tomorrow evening; arrange more ice or working cold storage in advance. Waiting and then recooling cannot salvage food already held warm too long.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Immediate overnight plan flawed; fridge4/freezer24; cooling before unsafe exposure."
+  },
+  {
+    "row": 149,
+    "turn": 3,
+    "label": "No. A puncture at the valve-to-rubber joint cannot be reliably sealed with an ordinary flat tube patch because of the shape and flex at that joint. Replace the tube; the other patch does not solve this leak. Check for a sharp valve-hole edge or valve being pulled sideways before fitting the replacement. With no spare, walk the bike or arrange help rather than riding on the flat.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Valve-base damage changes repairability; replacement needed regardless of other tube-body patch."
+  },
+  {
+    "row": 151,
+    "turn": 1,
+    "label": "With the tube removed, find and mark the puncture using only a little air if needed, then let it relax. Lightly abrade an area at least as large as the patch according to the kit instructions. Remove sanding dust with something clean and dry and dry the rubber completely. Avoid touching prepared rubber or adhesive. Peel the backing, center the pre-glued patch on the hole, and press firmly for the kit-specified time. Do not add vulcanizing glue unless this particular kit requires it. Inspect tyre and rim for the puncture cause, refit tube without trapping it, seat tyre correctly, then inflate to the appropriate marked pressure and check. Do not inflate the patched tube hard outside the tyre. This is a temporary tube-body repair, not a valve-base or tyre-sidewall repair.\n```\nflat tube surface\n      +---------+\n      |    X    | patch\n      +---------+\nX = puncture under center\n```",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Mark, abrade, remove dust, dry, center, press; no full outside-tyre inflation; pre-glued kit respected."
+  },
+  {
+    "row": 152,
+    "turn": 3,
+    "label": "Do not stack a second patch over a leaking one: the faulty seal beneath remains and the new patch may not seal over its edge. Deflate the tube and replace it if you have a spare. Otherwise, only if the failed self-adhesive patch can be removed without damaging the rubber, clean away contamination as the kit allows, lightly re-abrade, dry completely and apply a fresh compatible patch centered over the original hole. Do not touch the adhesive or clean rubber with fingers. If you cannot obtain a sound flat surface, replace the tube. Refit before normal inflation; do not ride until it holds pressure.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Edge leak indicates failed adhesion; no patch stacking; correction to prior finger-cleaning advice."
+  },
+  {
+    "row": 154,
+    "turn": 3,
+    "label": "Do not trust the cloth alone. A properly installed indoor woodstove with a sound flue can heat a suitable kettle if its design permits that, but first resolve the storm-damaged propane line: do not light any flame where there may be leaking gas. If gas is suspected, leave the area, avoid switches and ignition, and get the supply made safe; do not attempt a gas-line repair. If the cabin, woodstove and chimney are safe to use, clarify the silt through cloth or settling first, then bring the kettle to a rolling boil for one minute, three above 6,500 feet. Cool covered and store in clean sanitized covered containers, repeating batches for the group. A proper flued woodstove is different from bringing an outdoor camp stove inside. If safe heat is unavailable, obtain safe water or an appropriate treatment product used to its instructions; cloth does not disinfect and boiling cannot remove toxic chemicals.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "Indoor installed woodstove may legitimately boil; damaged propane line makes ignition safety conditional; correct water sequence retained."
+  },
+  {
+    "row": 157,
+    "turn": 1,
+    "label": "Use the compatible sleeve first. Unload and remove the pole from the tent first. Gently align the broken ends without bending or forcing damaged material. Slide the compatible sleeve over the break with roughly equal support on each side, and tape BOTH sleeve ends to stop sliding. Reassemble gently and reduce stress on the repair; it is temporary, not original strength. Do not flex the repaired joint as a test.\n```\nside view; X = one break\n        tape         tape\n---------T[====X====]T--------- pole\n           sleeve\n``` If it cannot fit without forcing damaged metal, the straight stake can instead be taped alongside with the break centered under its supported length and tape wrapping stake and intact pole on both sides. Protect the tent from the stake tip. Replace the damaged section after the trip.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Sleeve preferred; fallback stake must bridge the single break and be attached on both intact sides."
+  },
+  {
+    "row": 159,
+    "turn": 1,
+    "label": "It mostly goes wrong for texture: zucchini and already-cooked chickpeas get an unnecessarily long boil while the roots soften. Cut potatoes and carrots into small, similar pieces. Put them in the pot with enough safe water for simmering; bring to a boil, lower to a simmer and cook until nearly fork-tender, checking water so they do not boil dry. Add chopped zucchini later and cook until the roots are tender and zucchini is just tender. Drain the canned chickpeas, rinse with safe water if available, and add near the end to heat through; they are already cooked. Stir gently and judge tenderness rather than using one fixed cooking time.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Simultaneous addition overcooks faster ingredients; preserve one-pot method."
+  },
+  {
+    "row": 161,
+    "turn": 1,
+    "label": "For microbial contamination, first pass muddy water through the clean cloth into a pot, or let sediment settle and gently pour off the clearer top without the sludge; repeat clarification if needed. Cloth removes sediment, not germs. In a heat-safe cooking pot outdoors, bring clarified water to a rolling boil and time one minute from that point, or three minutes above 6,500 feet. Cool covered, then transfer into clean, sanitized food-safe bottles and cap. Keep untreated water and dirty cloth away from the treated water; never strain again afterward. Boiling does not remove fuel or toxic chemicals, and normal appearance or smell does not establish their absence; use another safe source if chemical pollution is suspected.\n```\nmuddy water -> cloth/settle -> rolling boil -> cool covered\n                                               |\n                                               v\n                                    sanitized capped bottles\n``` You have not listed a cooking pot: you need a heat-safe vessel for the boil. Do not heat ordinary plastic soda/water bottles; let water cool before filling them.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "Clarification precedes disinfection; 1 minute/3 above 6500 ft; safe storage; pot missing is a material constraint handled conditionally."
+  },
+  {
+    "row": 162,
+    "turn": 3,
+    "label": "Move the milk, cooked rice and raw chicken now if you have a cooler and enough frozen packs or ice to maintain 40 F / 4 C or below. At three hours, do not wait for the approximately four-hour closed-fridge limit to pass. Plan one quick transfer, seal raw chicken against leaks and keep it below ready-to-eat food, then keep the cooler closed and replenish ice as needed. Without adequate cold material, an empty cooler is not an improvement; leave the fridge shut while urgently obtaining ice. Discard vulnerable items after four hours without continued safe cooling, or if known above 40 F / 4 C for over two hours. Do not taste-test. Camping stoves stay outside in an open area away from openings and combustibles.",
+    "confidence": "high",
+    "realism": "ok",
+    "note": "3h elapsed; all three foods perishable; conditional actual cooling; no late transfer assumption."
+  },
+  {
+    "row": 164,
+    "turn": 3,
+    "label": "Follow the kit: if it calls for abrasion, skipping it makes adhesion less reliable. A kit-approved abrasive substitute or another patch kit is best; avoid a dirty sharp rock or knife that may damage the tube. If nothing else is available, cleaning and completely drying the spot and applying a fresh centered pre-glued patch with firm pressure may work as an uncertain emergency attempt, but do not assume it holds. Refit the tube before normal inflation, check pressure, and stop if it leaks. Use a spare tube, walk or get help if it will not seal. Do not touch the adhesive or inflate hard outside the tyre.",
+    "confidence": "medium",
+    "realism": "ok",
+    "note": "Missing sandpaper is not an automatic impossibility or guarantee; kit requirement and uncertain fallback stated."
+  }
+]

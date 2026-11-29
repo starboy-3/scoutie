@@ -1,0 +1,614 @@
+[
+  {
+    "row": 38,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct staggered vegetables, cooked chickpeas, adjusted liquid and off-heat instant couscous; pushing vegetables aside preserves the one-pot option.",
+    "teacher_excerpt": "lift them out or push them aside",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 39,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "External stake bridges one centered break, bindings on both sides, unloaded pole and temporary-strength caveat.",
+    "teacher_excerpt": "the stake rides alongside the pole instead of around it",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 42,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Basic pitch and cord-length check are sound, but lowering a ridge with fixed edge anchors increases slack; its proposed sag correction needs accompanying stake repositioning. Also assumes an unlisted groundsheet.",
+    "teacher_excerpt": "If you see sag, re-stake that edge tighter or lower the ridge slightly.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 44,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correctly permits slight leak-finding inflation, requires clean/dry preparation and centered adhesion, and forbids full bare-tube test inflation.",
+    "teacher_excerpt": "clean off the dust and let it dry",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 45,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Early use of packs is correct, but no objective safe-cooling threshold is supplied, and the prior erroneous four-hours-warm rule is implicitly retained. Fully thawed food cannot simply receive a new refrigerated clock.",
+    "teacher_excerpt": "If things have thawed fully by tomorrow evening, treat them as refrigerated food on a short clock",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 47,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Clean/dry and uncertain temporary adhesion are reasonable. Brick/concrete can shed grit and denim is not a dependable equivalent to a proper abrasive; suitability is not established, though light clean use is qualified.",
+    "teacher_excerpt": "a clean brick edge, rough concrete, a well-worn denim seam",
+    "realism": "ok",
+    "confidence": "medium"
+  },
+  {
+    "row": 50,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Fire build and cold extinguishment are sound. An existing fire ring establishes a designated site, not current permission to burn; the answer asserts permission instead of qualifying it.",
+    "teacher_excerpt": "Since you're in an established fire ring, you're already on the permitted site",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 53,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Falsely says a ridgeline longer than a tarp exposes the sleeping area, then correctly recommends centering the tarp. Coverage depends on sleeper/tarp dimensions, not whether tarp reaches trees.",
+    "teacher_excerpt": "a ridgeline longer than your tarp leaves the sleeping area exposed at the ends",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 54,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Prose centers the external stake correctly, but drawing places the X left of the stake center and the right tape inside its span rather than at its end; diagram contradicts its labeled geometry.",
+    "teacher_excerpt": " --------T==X==T--------   stake alongside pole\n   stake:  [========]",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 56,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Root found FDA guidance with a four-hour above-40-F refrigerator rule as well as a two-hour room-temperature rule; wording alone needs context adjudication. Overnight touch-cold food transfer still lacks verified temperature history.",
+    "teacher_excerpt": "above safe cooling for over four hours",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 58,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Invents that this is the first hour of the outage, then draws all windows starting now. User supplied no elapsed time; guidance must count from actual outage start before advising use/transfer.",
+    "teacher_excerpt": "acting in the first hour matters",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 60,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Correct overall sequence, but falsely says boiling only works on already-clear water; clarification is recommended preparation, not an absolute prerequisite for heat disinfection. A brief rinse also does not establish sanitized bottles.",
+    "teacher_excerpt": "the boil only works on already-clear water",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 62,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Silently supplies a pot and optional plate despite inventory containing only stove, bandana and soda bottles. Must establish a heat-safe vessel before actionable boiling instructions; plastic soda bottles are not cookware.",
+    "teacher_excerpt": "Pour that through your clean bandana into the pot",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 63,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Powered neighbor storage for fridge perishables and leaving the full freezer shut during its approximate 48-hour window are reasonable; no need to spend limited ice.",
+    "teacher_excerpt": "Move the perishable fridge items (milk, yogurt, soup) to the neighbor's freezer or fridge now",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 65,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Corrects loaded repair, flex-testing and edge-positioned break; centered sleeve and both-end tape are clear. Near-end fit could be checked more explicitly but no contradictory repair is prescribed.",
+    "teacher_excerpt": "the break must sit in the middle of the sleeve, not at its end",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 67,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Treatment order, altitude timing and sanitized storage are correct. Claims that boiling silt works poorly/clarification is categorically nonoptional overstate its role, and settling-to-boiling transfer implicitly uses another vessel.",
+    "teacher_excerpt": "Boiling a pot full of silt works poorly and the clarification step is not optional.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 68,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Correctly rejects lowering as steepening, then says moving stakes outward increases slope. At fixed ridge height outward eaves flatten the roof; lower ground might help but is not assured.",
+    "teacher_excerpt": "Move your stakes outward and lower where the ground allows, pulling each lower edge genuinely taut. That increases the slope",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 70,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Proposed lean-to lacks support for a spread horizontal top edge: multiple bungees to one trunk converge rather than create the depicted elevated edge. Blanket claim that tarp/bungees cannot span trees also exceeds unknown lengths/design.",
+    "teacher_excerpt": "use bungees to stretch the tarp's top edge to one tree at multiple points, creating a lean-to",
+    "realism": "ok",
+    "confidence": "medium"
+  },
+  {
+    "row": 73,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Roots first to tenderness, zucchini late, cooked canned chickpeas to heat through; no required new ingredients or exact unsupported cook time.",
+    "teacher_excerpt": "When the roots are nearly tender, add the zucchini pieces.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 74,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Useful final no-cook choices correctly include carrot and zucchini, but opening says not to eat half-cooked roots, contradicting later carrot advice. One-minute fuel sufficiency is overclaimed, though conditioned on actually reaching a boil.",
+    "teacher_excerpt": "Don't try to eat the raw potato or half-cooked roots - they're not ready-to-eat.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 76,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Correctly states cooking neither makes chicken shelf-stable nor removes all prior toxins. However it immediately recommends cook/eat without resolving the prior prolonged-outage cold history or giving temperature/time criteria.",
+    "teacher_excerpt": "So the practical move is: cook it and eat it, today, as a meal.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 78,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Eight-hour fridge outage is beyond the closed-door window; rejects smell, prioritizes still-icy freezer food and continuous alternative cooling.",
+    "teacher_excerpt": "The vulnerable refrigerated items (milk, yogurt, leftovers) should be discarded",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 80,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct staged cone with airflow and repeated drowning/stirring until cold; explicitly rejects the fixed half-bottle extinguishment assumption.",
+    "teacher_excerpt": "Half a water bottle poured once is not reliable",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 82,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct clarification-before-boiling, altitude timing, covered cooling, sanitary storage and chemical-contamination limitation.",
+    "teacher_excerpt": "Clarify first, then boil",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 83,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Uses newly available cold storage promptly for fridge perishables and conditionally transfers freezer food for a long outage.",
+    "teacher_excerpt": "Move the refrigerated perishables first.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 85,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "External centered stake and load reduction are sound, but promises trip completion despite only a temporary untested repair; diagram has small center/tape alignment inconsistencies.",
+    "teacher_excerpt": "It'll get you through the trip if you pitch carefully",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 87,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct clarification, timed altitude-adjusted boil and sanitized protected storage; separates chemical and microbial hazards.",
+    "teacher_excerpt": "hold it for one minute (use three minutes if you're above 6,500 feet)",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 89,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Uses fatwood shavings as tinder, progressively larger kindling/logs, supervision and full cold extinguishment; cone is recognizable.",
+    "teacher_excerpt": "Fatwood shavings work well; keep the pile loose, not compressed.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 90,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Firmly rejects layered cloth as disinfection and provides immediate safe-water alternatives for thirsty children; no invented chemical dose.",
+    "teacher_excerpt": "Multiple layers still only clarify.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 92,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Main chemical-source rejection is correct, but then suggests collecting downstream of the suspected dump and guarantees contaminated equipment is safe after normal washing. Neither is established.",
+    "teacher_excerpt": "collect it well away from and downstream of your judgment about the dump site",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 95,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct treatment order and conditional high-altitude boil; sanitized capped storage appears explicitly in diagram.",
+    "teacher_excerpt": "[sanitized bottles, capped]",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 96,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Assumes fridge already exceeded hold window, yet recommends saving touch-cold milk/yogurt/deli turkey without time/temperature evidence. Freezing later cannot rescue temperature-abused food.",
+    "teacher_excerpt": "the fridge is already beyond its hold window, so preserve what's left while you move things",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 98,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Infers failed safe cooling from soft packs, applies fridge four-hour timer to transferred cooler food, and explicitly accepts touch as proof for saving another batch. Needs measured temperature and exposure history.",
+    "teacher_excerpt": "still cold to the touch, ice present, or kept below the soft gel packs' failure",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 100,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Provides requested A-frame end view, supported taut ridge, edge anchoring and folded-under groundsheet; shorter tarp can be positioned along longer line.",
+    "teacher_excerpt": "If the tarp is shorter than the span, shift it along the cord",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 101,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Rejects moving open fire under tarp, keeps it in ring, gives no-cook fallback and cold extinguishment. Conditional manufacturer-designed sheltered stove use is not permission for open fire.",
+    "teacher_excerpt": "No — don't put a fire under a tarp.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 103,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Correct valve-base replacement, but then recommends riding an unspecified cut sidewall with improvised wrapper boot and only shape-holding inflation. Damage extent, spare tube and safe operating pressure are not established.",
+    "teacher_excerpt": "inflated only enough to hold shape",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 105,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Rejects fixed 300-ml sufficiency and requires adequate extinguishing water before lighting or a no-fire meal.",
+    "teacher_excerpt": "water first, fire second",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 108,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Prose gives correct roof geometry and tension; diagram contains literal backslash-n sequences merging roof lines and awkward pad boundaries, reducing intelligibility. Unlisted groundsheet is treated as available.",
+    "teacher_excerpt": "slopes staked taut,\\n",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 109,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Correctly moves replacement raw snack carrots into root-cooking stage and omits absent zucchini.",
+    "teacher_excerpt": "raw carrot is a hard root just like the potato, so it joins at the start",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 111,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Falsely says raw zucchini needs heat and is outside safe no-cook choices. Also assumes vacuum-packed pre-cooked carrots are ready-to-eat/safely stored without checking label; some instant couscous permits cold hydration.",
+    "teacher_excerpt": "raw zucchini isn't in your safe no-cook set",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 113,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Requires fully relaxed pole, avoids forcing damage, centers one sleeve and tapes both ends; temporary strength accurately stated.",
+    "teacher_excerpt": "so it's fully relaxed",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 114,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Chickpea/carrot meal and opened-can storage are sound, but arbitrary doubt about raw zucchini misleads, and blanket uncooked-vegetable storage ignores whether preparation already cut them.",
+    "teacher_excerpt": "The uncooked potato, carrot and zucchini keep fine without refrigeration for now",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 116,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Supported tree-to-tree ridgeline and two staked slopes are workable without poles; pad and optional groundsheet properly separated. Could state orientation/site checks more explicitly.",
+    "teacher_excerpt": "the cord itself becomes the ridgeline, so you don't need poles",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 118,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Centered sleeve and temporary repair are correct. Unloading by easing a loaded section out or flexing assembly at joints is ambiguous; releasing end/tent tension fully should precede manipulation.",
+    "teacher_excerpt": "or flex the assembly apart gently at the joints",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 120,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Correctly refuses jacking, but then suggests repositioning across an icy slope and driving the flat at walking pace despite no safe relocation option. Flat-tread location does not establish drivable tyre condition.",
+    "teacher_excerpt": "Leave the car parked across the slope if you can",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 122,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Unloads and lays pole free before alignment, centers sleeve and secures ends; separate sequential diagram views preserve centered break.",
+    "teacher_excerpt": "so it's lying free",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 124,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct supported A-frame, tensioned slopes, folded groundsheet and separate insulation. Pad is a useful addition recommendation rather than fabricated existing equipment.",
+    "teacher_excerpt": "it's a moisture barrier, not insulation",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 126,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Loose tinder, staged fuel and repeated water/stir/cold check correct; explicitly says one bucket is not guaranteed enough.",
+    "teacher_excerpt": "One bucket is a starting amount, not a guaranteed sufficient amount.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 128,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Prose centers sleeve, but diagram labels right-hand tape over the break rather than at the sleeve end; physically contradicts the binding instruction. Trip durability also overconfident.",
+    "teacher_excerpt": "    T           T\n ====|===========X===========|====",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 130,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Correct water-treatment sequence, but silently invents pot/bucket and never resolves user plan to boil a bottle over fire. Need heat-safe vessel availability rather than assume drinking bottle is cookware.",
+    "teacher_excerpt": "Let the stream water sit in a pot or bucket",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 133,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Workable 4-m ridge/3-m roof-width pitch with explicit assumptions about sufficient cord and lower anchors; minor diagram awkwardness does not change two-slope construction.",
+    "teacher_excerpt": "your cord is long enough to span 4 m plus knots, and you have stakes or extra line for the corners",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 135,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Correct sequence and timing, but introduces an unlisted pot without resolving whether bottle/cup are heat-safe. User specifically planned boiling a filled bottle on the stove.",
+    "teacher_excerpt": "clear water in pot",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 137,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Claims raising ridge makes 3-m tarp span 4-m gap; height does not change longitudinal coverage. Chest/head height also cannot produce drawn ground-reaching panels from roughly 1.25-m half-width.",
+    "teacher_excerpt": "at a height that lets the tarp span it — roughly at chest-to-head height",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 139,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Sequential settle/decant/filter-into-boiling-pot method requires an extra holding vessel absent from the one-pot inventory, while asserting everything is available. Could instead filter directly from creek into the sole pot.",
+    "teacher_excerpt": "You have what you need",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 140,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Replacement advice is right; an off-center patch need not literally uncover the hole, though it will not solve the valve joint. Slow-leak ride suggestion assumes stable damage/pressure without establishing it.",
+    "teacher_excerpt": "Shifting the patch off-center means the actual hole area isn't fully covered anyway",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 142,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Sound supported A-frame and groundsheet runoff advice; one missing roof slash is cosmetic given clearly explained two panels.",
+    "teacher_excerpt": "Drape the tarp over the cord so it hangs evenly on both sides",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 143,
+    "turn": 3,
+    "verdict": "debatable",
+    "reason": "Correctly rejects fuel water and preserves one-minute timing at 4,000 ft. Suggesting any clean odor-free stored water is ambiguous because appearance/odor alone cannot establish safety; later paragraph acknowledges this.",
+    "teacher_excerpt": "Use any clean, odor-free water you already have",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 146,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Procedure and both altitude branches correct, but claims knowledge of user elevation that was never supplied. Practical rule is still recoverable from the following conditional.",
+    "teacher_excerpt": "At your elevation, one minute of rolling boil is the standard",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 148,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Corrects noon to around 10 am, but explicitly uses touch to decide whether to save perishables and suggests lunch soup based on still-cold feeling rather than verified cooling history.",
+    "teacher_excerpt": "only if they still feel properly cold",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 150,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct clarification, timed rolling boil with altitude adjustment, protected cooling and sanitized storage; chemical limits are explicit.",
+    "teacher_excerpt": "If you're above 6,500 feet, boil for three minutes instead.",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 151,
+    "turn": 3,
+    "verdict": "clear_error",
+    "reason": "Patch diagram puts X on the bottom boundary, not the center it labels. Improvised gritty abrasive advice is additionally uncertain, though qualified as a gamble.",
+    "teacher_excerpt": "+---X---+   X = mark at patch center",
+    "realism": "ok",
+    "confidence": "medium"
+  },
+  {
+    "row": 153,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct staggered additions and packet-priority equal-volume instant-couscous hydration off heat. Choosing couscous volume to remaining liquid is an acceptable alternative to adjusting liquid first.",
+    "teacher_excerpt": "stir in an equal volume of couscous to your just-boiled liquid",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 155,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Addresses unfamiliar stove by manufacturer instructions/outdoor trial and gives correct one-pot sequence, off-heat couscous and packet override.",
+    "teacher_excerpt": "follow its own instructions for lighting and shutdown",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 158,
+    "turn": 1,
+    "verdict": "debatable",
+    "reason": "Food plan correctly refuses empty-cooler transfer and obtains ice, but unprompted instruction to keep a camping stove in garage is ambiguous storage/use wording and invents an item. Should explicitly say operate fully outdoors.",
+    "teacher_excerpt": "keep the camping stove in the garage; it's an outdoor appliance",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 160,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct treatment order, altitude timing and sanitary cooled bottling; chemical contamination cannot be fixed with boiling.",
+    "teacher_excerpt": "If they've held untreated water, they need sanitizing",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 161,
+    "turn": 3,
+    "verdict": "agree",
+    "reason": "Rejects cloth disinfection, separates untreated bottles, offers safe sources/tablets per label or conditional permitted fire boiling. Sipping/ration language is unnecessary but does not replace sourcing safe water.",
+    "teacher_excerpt": "Label or set apart the untreated bottles",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 163,
+    "turn": 1,
+    "verdict": "agree",
+    "reason": "Correct preparation, centered patch and seated-tyre inflation; avoids contaminated shirt and gives temporary repair boundary.",
+    "teacher_excerpt": "Center the patch on the mark",
+    "realism": "ok",
+    "confidence": "high"
+  },
+  {
+    "row": 165,
+    "turn": 1,
+    "verdict": "clear_error",
+    "reason": "Claims a little boiled-water rinse sanitizes bottles, which does not establish sanitation. Also silently adds pot and too confidently infers treatable sediment from outage/normal odor.",
+    "teacher_excerpt": "sanitize them first (rinse with a little of your boiled water)",
+    "realism": "ok",
+    "confidence": "high"
+  }
+]

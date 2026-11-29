@@ -10,6 +10,13 @@
   ],
   "test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0",
   "smoke_new_rows": 128,
-  "full_new_rows_target": 384,
-  "review": "Blind review restored per hackathon guide because generated rows and learned answers contained errors. Memory smoke skipped: same successful model/batch/length setup."
+  "full_new_rows_target": 128,
+  "review": "Blind review restored per hackathon guide because generated rows and learned answers contained errors. Memory smoke skipped: same successful model/batch/length setup.",
+  "review_thresholds": {
+    "max_clear_error_fraction": 0.05,
+    "max_undecidable_fraction": 0.05,
+    "malformed_rows_allowed": 0,
+    "note": "Chosen before independent reviews returned; every flagged row adjudicated. Clear errors removed or corrected before training even if batch passes."
+  },
+  "revision": "Use local correction/filter workflow on platform-generated examples; reduce final expansion from 384 unchecked new conversations to at most 128 fully reviewed and corrected conversations. Upload a fresh dataset with original 37 train conversations and byte-identical frozen test split. No further paid generation in this iteration."
 }
