@@ -9,10 +9,10 @@ from pathlib import Path
 import subprocess
 import threading
 import time
+from http.client import HTTPConnection, HTTPSConnection, HTTPException
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
-from urllib.request import Request, urlopen
+
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = Path(__file__).parent / 'static'
@@ -25,6 +25,43 @@ HEALTH_CACHE = {'at': 0, 'value': None}
 
 class AppError(Exception):
     pass
+
+
+class ProviderError(Exception):
+    def __init__(self, code):
+        self.code = code
+        super().__init__("Model provider request failed")
+
+
+def inference_connection(cfg, timeout):
+    """Only connect to the known provider or the explicit local inference port.
+
+    HTTPConnection never follows redirects, so neither response redirects nor a
+    modified URL can send the inference key to another host or a metadata service.
+    """
+    base_url = cfg.get('base_url', '').rstrip('/')
+    if cfg.get('deployment_id') and base_url == 'https://inference.distillabs.ai/v1':
+        return HTTPSConnection('inference.distillabs.ai', timeout=timeout)
+    if not cfg.get('deployment_id') and base_url == 'http://127.0.0.1:8000/v1':
+        return HTTPConnection('127.0.0.1', 8000, timeout=timeout)
+    raise AppError('Unsupported model address. Use the configured Distil provider or local model port.')
+
+
+def inference_json(cfg, *, payload=None, key=None, timeout):
+    connection = inference_connection(cfg, timeout)
+    try:
+        if payload is None:
+            connection.request('GET', '/v1/models')
+        else:
+            connection.request('POST', '/v1/chat/completions', body=json.dumps(payload).encode(),
+                               headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+        response = connection.getresponse()
+        if response.status != 200:
+            # Redirects are errors. Never follow them with the API credential.
+            raise ProviderError(response.status)
+        return json.load(response)
+    finally:
+        connection.close()
 
 
 def configuration():
@@ -57,12 +94,11 @@ def model_health(force=False):
                     raise AppError('This cloud session has ended. Reconnect Scoutie to a new deployment.')
             else:
                 info['mode'] = 'On this laptop'
-                with urlopen(cfg['base_url'].rstrip('/') + '/models', timeout=3) as response:
-                    json.load(response)
+                inference_json(cfg, timeout=3)
             if not (ROOT / cfg['api_key_file']).exists():
                 raise AppError('The model connection is not configured yet.')
             info.update(ready=True, message='Ready when you are')
-        except (AppError, OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+        except (AppError, OSError, ValueError, KeyError, HTTPException, ProviderError, subprocess.SubprocessError) as exc:
             info['message'] = str(exc) if isinstance(exc, AppError) else 'Model connection unavailable. Try again shortly.'
         HEALTH_CACHE.update(at=time.monotonic(), value=info)
         return info
@@ -97,20 +133,16 @@ def chat(messages):
     payload = {'model': cfg['endpoint_name'], 'messages': [{'role': 'system', 'content': task}] + messages,
                'temperature': 0.7, 'top_p': 0.8, 'top_k': 20,
                'chat_template_kwargs': {'enable_thinking': False}, 'max_tokens': 2048}
-    request = Request(cfg['base_url'].rstrip('/') + '/chat/completions',
-                      data=json.dumps(payload).encode(),
-                      headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
     try:
-        with urlopen(request, timeout=150) as response:
-            answer = json.load(response)
-    except HTTPError as exc:
+        answer = inference_json(cfg, payload=payload, key=key, timeout=150)
+    except ProviderError as exc:
         # Do not expose upstream bodies, credentials or internal configuration in the browser.
         if exc.code in (401, 403):
             raise AppError('The model connection needs refreshing. Please try again shortly.') from None
         if exc.code == 429:
             raise AppError('Scoutie is busy right now. Try again in a moment.') from None
         raise AppError('The trained model could not answer. Please retry; no other model was substituted.') from None
-    except (URLError, TimeoutError, OSError):
+    except (TimeoutError, OSError, HTTPException):
         raise AppError('The model connection timed out. Your message is still here—try again.') from None
     try:
         message = answer['choices'][0]['message']['content']
