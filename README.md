@@ -16,7 +16,7 @@ python3 app/server.py
 
 Open **http://127.0.0.1:8765**. Python 3.10+ and an authenticated `distil` CLI are required. The app supports multiple saved conversations, search, follow-up messages, copy, retry, and monospace diagrams. Chats are stored in the browser. Prompts and conversation history are sent to Distil for inference.
 
-The current deployment configuration is [app.json](deployment/scout-best/app.json). Its linked inference key belongs in the ignored `.secrets/scout-demo.json` as `{"secret":"YOUR_LINKED_KEY"}`; never commit it. The exact training prompt is loaded from [job_description.json](deployment/scout-best/model/job_description.json). A teammate needs their own authorized linked key or a securely shared team key to run the app.
+The current deployment configuration is [app.json](deployment/scout-best/app.json). Its linked inference key belongs in the ignored `.secrets/scout-demo.json` as `{"secret":"YOUR_LINKED_KEY"}`; never commit it. The training prompt is loaded from [job_description.json](deployment/scout-best/model/job_description.json). The app appends a casual Scoutie voice instruction from [style-prompt.txt](app/style-prompt.txt); official evaluation scores were measured without this addition. A teammate needs their own authorized linked key or a securely shared team key to run the app.
 
 Distil deployments last up to **six hours total or one idle hour**. The current session began at 11:27 CET on November 29, 2026. The app displays when the session ends. Renewing requires a new paid deployment and endpoint, linking the key, and updating `deployment_id` and `endpoint_name` in app.json. There is no fallback model: failed requests remain retryable rather than silently using a different model.
 
@@ -31,7 +31,7 @@ The knowledge model teaches shelter construction, cooking, fire, repairs, roadsi
 ## Implementation
 
 - Python standard-library HTTP backend, bound to localhost.
-- Distil-hosted fine-tuned Qwen3.5-4B with the original training system prompt and sampling settings; thinking disabled.
+- Distil-hosted fine-tuned Qwen3.5-4B with the training system prompt plus an app-only conversational style instruction, original sampling settings, and thinking disabled.
 - Plain HTML/CSS/JavaScript interface, blue and gray message bubbles, and preserved text-diagram spacing.
 - API credentials stay server-side. Model text is rendered using text nodes, not HTML.
 - Model weights and LoRA adapter are downloaded locally for future offline deployment; a working local runtime is still pending.

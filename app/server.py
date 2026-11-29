@@ -92,7 +92,8 @@ def chat(messages):
     cfg = configuration()
     key = json.loads((ROOT / cfg['api_key_file']).read_text())['secret']
     task = json.loads((ROOT / cfg['job_description_file']).read_text())['task_description']
-    # Same system prompt, sampling and non-thinking template as Distil's model client.
+    # Keep the trained task; append the app-only voice instruction. Evaluation data stays frozen.
+    task += "\n\nConversation style for this app:\n" + (Path(__file__).parent / "style-prompt.txt").read_text()
     payload = {'model': cfg['endpoint_name'], 'messages': [{'role': 'system', 'content': task}] + messages,
                'temperature': 0.7, 'top_p': 0.8, 'top_k': 20,
                'chat_template_kwargs': {'enable_thinking': False}, 'max_tokens': 2048}
