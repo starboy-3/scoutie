@@ -941,5 +941,17 @@
     "mode": "Distil cloud",
     "verified": true,
     "evidence": "deployment/scout-best/app-verification.json"
+  },
+  "security": {
+    "provider": "Aikido",
+    "open_findings": 0,
+    "preexisting_ignored_findings": 10,
+    "verified_at": "2026-11-29T11:16:11.223159+00:00",
+    "report": "security/aikido/result.json",
+    "submission_screenshot": "security/aikido/final-open-issues.png",
+    "fix_commits": [
+      "98da892",
+      "86bed83"
+    ]
   }
 }

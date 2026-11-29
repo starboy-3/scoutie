@@ -1,0 +1,136 @@
+{
+  "verified_at": "2026-11-29T11:16:11.223159+00:00",
+  "repository": "starboy-3/scout-offline",
+  "branch": "main",
+  "scanned_fix_commit": "86bed83",
+  "fix_commits": [
+    "98da892",
+    "86bed83"
+  ],
+  "repository_url": "https://app.aikido.dev/repositories/3952893",
+  "generated_report_url": "https://app.aikido.dev/reports/audit-reports/external/requests/63859",
+  "open_findings": 0,
+  "open_findings_by_severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0
+  },
+  "open_findings_by_type": {
+    "Open-source Dependencies": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Container Images": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Cloud Configurations": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Virtual Machines": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Secrets in source code history": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "DAST/Surface Monitoring": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "SAST/Static App Security Testing": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Infrastructure As Code": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Mobile": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "End-of-life Runtimes": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Access Controls": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Licenses": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "Malware Issues": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "AI Pentest Issues": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    },
+    "agentic_review": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    }
+  },
+  "preexisting_ignored_findings": 10,
+  "ignored_findings_changed_by_this_work": false,
+  "fixes": [
+    "Require review-time SHA-256 input identities before dataset assembly; parse and record the same verified bytes.",
+    "Replace assert-based input validation with ValueError so checks remain enabled under python -O.",
+    "Restrict model HTTP connections to the exact Distil host or explicit local inference port; fixed API paths, no redirect following."
+  ],
+  "validation": {
+    "unit_tests_normal": 14,
+    "unit_tests_optimized": 14,
+    "live_app_http_status": 200,
+    "live_app_model_id": "70b338e2-e978-47d0-925b-fcce6fcddcff",
+    "live_app_response_id": "chatcmpl-bd89311358724e35"
+  },
+  "screenshots": {
+    "submission": "final-open-issues.png",
+    "repository": "final-repository.png",
+    "inventory_with_ignored_count": "final-repository-overview.png"
+  },
+  "limitations": [
+    "Aikido reports zero open findings; ten previously ignored findings remain and were not reclassified by this work.",
+    "Aikido displays a missing-lockfile coverage notice. The app runtime uses the Python standard library; optional model tooling is outside this scan coverage.",
+    "The submission screenshot is the official Aikido report preview Open Issues Snapshot. A report record was generated; PDF download did not complete.",
+    "No security scan establishes that a project is vulnerability-free."
+  ]
+}
