@@ -6,8 +6,8 @@
   "runtime": "Laptop, <=4B, GGUF via llama.cpp; export not yet tested",
   "budget": {
     "cap_usd": 200,
-    "reserved_usd": 23.64,
-    "platform_balance_last_seen_usd": 199.9863995,
+    "reserved_usd": 24.9,
+    "platform_balance_last_seen_usd": 199.972799,
     "posted_debits_verified": false
   },
   "jobs": [
@@ -120,6 +120,17 @@
       "expanded_train_rows": 38,
       "expanded_test_rows": 20,
       "managed_job_id": 1254
+    },
+    {
+      "kind": "iteration-2-training-data-smoke",
+      "id": "722a90d5-e928-4a7d-b809-dea4e535e893",
+      "parent_dataset_id": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
+      "status": "JOB_RUNNING",
+      "reserved_usd": 1.26,
+      "quoted_usd": 1.25468,
+      "target_new_rows": 128,
+      "inputs": "synthetic-data-generation-train/iteration-2-smoke/input",
+      "submitted_at": "2026-11-29T00:40:41.231104Z"
     }
   ],
   "metrics": {
@@ -137,7 +148,7 @@
     "verified": false,
     "staff_report": "Maciej confirmed retry 1 queued for H100; actual allocation unverified"
   },
-  "next": "Free sufficient disk or use another export disk, convert downloaded adapter to GGUF, verify local inference; review procedural errors before another training iteration",
+  "next": "Generate and independently review focused additions; train iteration 2 on expanded data with frozen evaluation",
   "user_preferences": {
     "include_project_status_in_each_response": true,
     "training_authorized": true,
@@ -156,5 +167,13 @@
     "gguf_ready": false,
     "local_inference_verified": false
   },
-  "local_export_blocker": "About 9 GiB available; standard 4B merge/conversion workflow needs about 25 GB free."
+  "local_export_blocker": "About 9 GiB available; standard 4B merge/conversion workflow needs about 25 GB free.",
+  "iteration_2": {
+    "status": "generating review batch",
+    "hypothesis": "Broader, correct procedural-order and resource-constraint examples will improve student quality without changing evaluation",
+    "best_model_id": "5c38d22c-de58-4248-853e-50d9866958c1",
+    "fixed_base_score": 0.44,
+    "previous_tuned_score": 0.68,
+    "evaluation_frozen": true
+  }
 }

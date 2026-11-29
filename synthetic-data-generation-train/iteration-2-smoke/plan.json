@@ -1,0 +1,15 @@
+{
+  "parent_dataset": "b67b2dbe-cc16-485a-a64c-1ac63d11ae4b",
+  "change": "Add diverse teacher conversations targeting procedural order and resource/geometry constraints, with correct-plan counterexamples",
+  "unchanged": [
+    "base model",
+    "training hyperparameters",
+    "runtime system prompt",
+    "judge rubric",
+    "evaluation conversations"
+  ],
+  "test_sha256": "4f658d247e797cfd11a3ea1ed8010b8f554f0e0b3c2e3222b23681f3ee6919a0",
+  "smoke_new_rows": 128,
+  "full_new_rows_target": 384,
+  "review": "Blind review restored per hackathon guide because generated rows and learned answers contained errors. Memory smoke skipped: same successful model/batch/length setup."
+}
